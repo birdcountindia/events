@@ -53,16 +53,16 @@
   --chip-date: #e9c032;
 
   /* Map/data scale (5 steps, low → high checklist density) */
-  --scale-1: #a7c49a;
-  --scale-2: #e8832a;
-  --scale-3: #e9c032;
-  --scale-4: #d9553f;
-  --scale-5: #2f6b4a;
+  --scale-1: #dbe7cc;
+  --scale-2: #aecb95;
+  --scale-3: #74a765;
+  --scale-4: #3d7b4c;
+  --scale-5: #1f4b3a;
   --map-empty: #e7dfca;
   --map-stroke: #f8f3e6;
 
   /* Charts */
-  --chart-1: #8fae7c;
+  --chart-1: #3d7b4c;
   --chart-2: #e9c032;
   --chart-3: #e8832a;
   --chart-4: #4f86a6;
@@ -120,15 +120,15 @@
   --chip-past-ink: #121211;
   --chip-date: #f2c53d;
 
-  --scale-1: #8fb98a;
-  --scale-2: #f0943f;
-  --scale-3: #f2c53d;
-  --scale-4: #e86a52;
-  --scale-5: #4f9a68;
+  --scale-1: #2e4232;
+  --scale-2: #416a4a;
+  --scale-3: #5f9468;
+  --scale-4: #8fc08a;
+  --scale-5: #d2eabd;
   --map-empty: #2a2a26;
   --map-stroke: #121211;
 
-  --chart-1: #4f9a68;
+  --chart-1: #8fc08a;
   --chart-2: #f2c53d;
   --chart-3: #f0943f;
   --chart-4: #6fa3c2;

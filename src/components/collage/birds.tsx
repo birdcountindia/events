@@ -1,4 +1,5 @@
 import type { SVGProps } from 'react';
+import { cn } from '@/lib/cn';
 import type { SilhouetteKind } from '@/api/types';
 
 /**
@@ -39,9 +40,15 @@ export function KingfisherCharacter(p: Props) {
 }
 
 /** Oriental Magpie-Robin standing, tail cocked. */
-export function MagpieRobinCharacter(p: Props) {
+export function MagpieRobinCharacter({ className, ...p }: Props) {
   return (
-    <svg viewBox="0 0 200 180" {...hidden} {...p}>
+    // A faint light outline keeps the black bird visible on the dark theme.
+    <svg
+      viewBox="0 0 200 180"
+      {...hidden}
+      {...p}
+      className={cn("dark:drop-shadow-[0_0_1.5px_rgba(239,231,211,0.85)]", className)}
+    >
       <path d="M20 170h160" stroke="currentColor" strokeWidth="2" strokeLinecap="round" opacity="0.4" />
       {/* tail */}
       <path d="M54 102 8 52l10-6 50 44Z" fill="#1a1a17" />

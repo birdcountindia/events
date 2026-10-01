@@ -35,7 +35,7 @@ export function Sidebar() {
 
 function SidebarCharacter() {
   return (
-    <div className="relative mt-auto hidden pt-10 lg:block" aria-hidden>
+    <div className="relative mt-auto hidden pt-10 lg:block [@media(max-height:760px)]:!hidden" aria-hidden>
       <div className="relative -ml-5 h-44">
         <KingfisherCharacter className="absolute bottom-3 left-0 h-36 -rotate-3" />
         <Tape className="bottom-0 left-6" rotate={-8} />

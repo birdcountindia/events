@@ -18,3 +18,15 @@ export function toIstIsoDate(date: Date): string {
     day: '2-digit',
   }).format(date);
 }
+
+/** Whole days from `fromIso` to `toIso` (both "YYYY-MM-DD"); negative if in the past. */
+export function daysBetween(fromIso: string, toIso: string): number {
+  const toUtc = (iso: string) => Date.UTC(Number(iso.slice(0, 4)), Number(iso.slice(5, 7)) - 1, Number(iso.slice(8, 10)));
+  return Math.round((toUtc(toIso) - toUtc(fromIso)) / 86_400_000);
+}
+
+export function countdownLabel(days: number): string {
+  if (days <= 0) return 'Starts today';
+  if (days === 1) return 'Starts tomorrow';
+  return `Starts in ${days} days`;
+}
