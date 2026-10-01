@@ -10,7 +10,11 @@ import { Section, WithResults, type ResultsQuery } from './Section';
 export function CountriesSection({ event, query }: { event: BCIEvent; query: ResultsQuery }) {
   const countries = event.scope.countries ?? [];
   return (
-    <Section id="countries" title="Participating countries" description="One count, coordinated across borders.">
+    <Section
+      id="countries"
+      title="Participating countries"
+      description="One count, coordinated across borders."
+    >
       <WithResults
         query={query}
         skeleton={
@@ -36,20 +40,27 @@ export function CountriesSection({ event, query }: { event: BCIEvent; query: Res
                     </span>
                     <span className="mt-3 grid grid-cols-3 gap-2 text-xs text-muted">
                       <span>
-                        <span className="block font-display text-xl text-ink tabular">{formatNumber(r?.checklists)}</span>
+                        <span className="block font-display text-xl text-ink tabular">
+                          {formatNumber(r?.checklists)}
+                        </span>
                         Checklists
                       </span>
                       <span>
-                        <span className="block font-display text-xl text-ink tabular">{formatNumber(r?.species)}</span>
+                        <span className="block font-display text-xl text-ink tabular">
+                          {formatNumber(r?.species)}
+                        </span>
                         Species
                       </span>
                       <span>
-                        <span className="block font-display text-xl text-ink tabular">{formatNumber(r?.eBirders)}</span>
+                        <span className="block font-display text-xl text-ink tabular">
+                          {formatNumber(r?.eBirders)}
+                        </span>
                         eBirders
                       </span>
                     </span>
                     <span className="mt-auto flex items-center justify-end gap-1.5 pt-4 text-sm font-bold">
-                      View <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+                      View{' '}
+                      <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
                     </span>
                   </Link>
                 </li>

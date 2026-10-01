@@ -41,13 +41,17 @@ export function SectionHeading({
     <div className={cn('flex flex-wrap items-end justify-between gap-x-6 gap-y-2', className)}>
       <div className="min-w-0">
         {eyebrow && (
-          <p className="mb-1.5 text-xs font-bold tracking-[0.14em] text-muted uppercase">{eyebrow}</p>
+          <p className="mb-1.5 text-xs font-bold tracking-[0.14em] text-muted uppercase">
+            {eyebrow}
+          </p>
         )}
         <Tag id={id} className={cn('font-display flex items-center gap-2', SIZES[size])}>
           <span className="min-w-0">{title}</span>
           {sparks && <Sparks className="size-6 shrink-0 text-ink" />}
         </Tag>
-        {description && <p className="mt-2 max-w-2xl text-sm text-muted sm:text-base">{description}</p>}
+        {description && (
+          <p className="mt-2 max-w-2xl text-sm text-muted sm:text-base">{description}</p>
+        )}
       </div>
       {children}
       {action && (

@@ -115,7 +115,11 @@ export const DISTRICTS: Record<string, DistrictInfo[]> = {
     d('TN-DGL', 'Dindigul', 0.5),
   ],
   'IN-OD': [d('OD-KHO', 'Khordha', 1.5), d('OD-PUR', 'Puri', 1), d('OD-GAN', 'Ganjam', 0.8)],
-  'IN-KA': [d('KA-BLR', 'Bengaluru Urban', 2), d('KA-MYS', 'Mysuru', 1), d('KA-UKN', 'Uttara Kannada', 0.8)],
+  'IN-KA': [
+    d('KA-BLR', 'Bengaluru Urban', 2),
+    d('KA-MYS', 'Mysuru', 1),
+    d('KA-UKN', 'Uttara Kannada', 0.8),
+  ],
 };
 
 /** Kerala is the only state with a bundled district boundary file. */

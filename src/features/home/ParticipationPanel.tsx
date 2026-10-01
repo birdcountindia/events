@@ -26,23 +26,49 @@ export default function ParticipationPanel() {
     complete.length >= 2 && (complete[complete.length - 1]?.value ?? 0) > (complete[0]?.value ?? 0);
 
   return (
-    <section aria-labelledby="participation-title" className="relative h-full border-2 border-hairline bg-surface p-5">
-      <SectionHeading id="participation-title" title="Participation over the years" size="sm" sparks />
-      <p className="mt-1 text-xs text-muted">eBirders across all BCI events{series.some((s) => s.partial) ? ' · * year in progress' : ''}</p>
+    <section
+      aria-labelledby="participation-title"
+      className="relative h-full border-2 border-hairline bg-surface p-5"
+    >
+      <SectionHeading
+        id="participation-title"
+        title="Participation over the years"
+        size="sm"
+        sparks
+      />
+      <p className="mt-1 text-xs text-muted">
+        eBirders across all BCI events{series.some((s) => s.partial) ? ' · * year in progress' : ''}
+      </p>
       <div className="mt-4 grid grid-cols-[1fr_auto] items-center gap-2">
         {isError ? (
-          <ErrorState compact className="col-span-2" onRetry={() => refetch()} retrying={isRefetching} />
+          <ErrorState
+            compact
+            className="col-span-2"
+            onRetry={() => refetch()}
+            retrying={isRefetching}
+          />
         ) : isPending ? (
           <LoadingRegion label="Loading chart" className="col-span-2">
             <Skeleton className="h-[200px] w-full" />
           </LoadingRegion>
         ) : series.length === 0 ? (
-          <EmptyState compact className="col-span-2">No yearly figures yet.</EmptyState>
+          <EmptyState compact className="col-span-2">
+            No yearly figures yet.
+          </EmptyState>
         ) : (
           <>
-            <YearBarChart data={series} valueLabel="eBirders" title="eBirders per year, all events" />
+            <YearBarChart
+              data={series}
+              valueLabel="eBirders"
+              title="eBirders per year, all events"
+            />
             {growing && (
-              <HandNote arrow="down-left" arrowPlacement="below" rotate={-10} className="w-20 text-lg">
+              <HandNote
+                arrow="down-left"
+                arrowPlacement="below"
+                rotate={-10}
+                className="w-20 text-lg"
+              >
                 {'Growing\nevery\nyear!'}
               </HandNote>
             )}

@@ -19,10 +19,18 @@ export function YearComparison({ current, previous }: { current: YearPoint; prev
         </caption>
         <thead className="bg-surface-2 text-left text-xs uppercase">
           <tr>
-            <th scope="col" className="px-4 py-2.5">Metric</th>
-            <th scope="col" className="px-4 py-2.5 text-right">{previous.year}</th>
-            <th scope="col" className="px-4 py-2.5 text-right">{current.year}</th>
-            <th scope="col" className="px-4 py-2.5 text-right">Change</th>
+            <th scope="col" className="px-4 py-2.5">
+              Metric
+            </th>
+            <th scope="col" className="px-4 py-2.5 text-right">
+              {previous.year}
+            </th>
+            <th scope="col" className="px-4 py-2.5 text-right">
+              {current.year}
+            </th>
+            <th scope="col" className="px-4 py-2.5 text-right">
+              Change
+            </th>
           </tr>
         </thead>
         <tbody className="bg-surface">
@@ -31,10 +39,14 @@ export function YearComparison({ current, previous }: { current: YearPoint; prev
             const b = current[r.key] as number | null | undefined;
             return (
               <tr key={r.key} className="border-t border-hairline">
-                <th scope="row" className="px-4 py-2.5 text-left font-semibold">{r.label}</th>
+                <th scope="row" className="px-4 py-2.5 text-left font-semibold">
+                  {r.label}
+                </th>
                 <td className="px-4 py-2.5 text-right">{formatNumber(a)}</td>
                 <td className="px-4 py-2.5 text-right font-semibold">{formatNumber(b)}</td>
-                <td className="px-4 py-2.5 text-right">{formatPercentChange(percentChange(b, a))}</td>
+                <td className="px-4 py-2.5 text-right">
+                  {formatPercentChange(percentChange(b, a))}
+                </td>
               </tr>
             );
           })}

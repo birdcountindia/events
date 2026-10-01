@@ -2,8 +2,8 @@ import { Link } from 'react-router-dom';
 import { cn } from '@/lib/cn';
 import { formatMonthRangeShort, formatDateRange } from '@/lib/format';
 import { eventCta, headlineStats } from '@/lib/eventPresentation';
-import { useToday, type EventWithStatus } from "@/hooks/queries";
-import { countdownLabel, daysBetween } from "@/lib/dates";
+import { useToday, type EventWithStatus } from '@/hooks/queries';
+import { countdownLabel, daysBetween } from '@/lib/dates';
 import { Card } from '@/components/ui/Card';
 import { Chip } from '@/components/ui/Chip';
 import { StatBlock, StatRow } from '@/components/ui/StatBlock';
@@ -26,9 +26,14 @@ export function EventCard({ event, className, priority, style }: EventCardProps)
   const titleId = `event-card-${event.slug}`;
   const today = useToday();
   // Upcoming with nothing to show yet: a countdown beats a row of N/A.
-  const showCountdown = event.status === "upcoming" && stats.every((s) => s.value === null);
+  const showCountdown = event.status === 'upcoming' && stats.every((s) => s.value === null);
   return (
-    <Card as="article" aria-labelledby={titleId} className={cn('flex flex-col', className)} style={style}>
+    <Card
+      as="article"
+      aria-labelledby={titleId}
+      className={cn('flex flex-col', className)}
+      style={style}
+    >
       <div className="relative">
         <BirdImage
           src={event.image.src}
@@ -42,14 +47,20 @@ export function EventCard({ event, className, priority, style }: EventCardProps)
         <div className="absolute inset-x-3 top-3 flex items-start justify-between gap-2">
           <StatusChip status={event.status} isNext={event.isNext} />
           <Chip tone="date">
-            <span className="sr-only">Dates: {formatDateRange(event.startDate, event.endDate)}</span>
+            <span className="sr-only">
+              Dates: {formatDateRange(event.startDate, event.endDate)}
+            </span>
             <span aria-hidden>{formatMonthRangeShort(event.startDate, event.endDate)}</span>
           </Chip>
         </div>
       </div>
       <div className="flex flex-1 flex-col px-4 pt-3 pb-5 sm:px-5">
         <h3 id={titleId} className="font-display text-[1.45rem] !leading-[1.02]">
-          <Link to={`/events/${event.slug}`} className="line-clamp-3 hover:underline" title={event.name}>
+          <Link
+            to={`/events/${event.slug}`}
+            className="line-clamp-3 hover:underline"
+            title={event.name}
+          >
             {event.shortName && event.name.length > 60 ? event.shortName : event.name}
           </Link>
         </h3>
@@ -57,13 +68,23 @@ export function EventCard({ event, className, priority, style }: EventCardProps)
         <div className="my-4 h-px bg-hairline" />
         {showCountdown ? (
           <div className="mb-5">
-            <p className="font-display text-[1.7rem] !leading-none">{countdownLabel(daysBetween(today, event.startDate))}</p>
-            <p className="mt-1.5 text-xs text-muted">{formatDateRange(event.startDate, event.endDate)}</p>
+            <p className="font-display text-[1.7rem] !leading-none">
+              {countdownLabel(daysBetween(today, event.startDate))}
+            </p>
+            <p className="mt-1.5 text-xs text-muted">
+              {formatDateRange(event.startDate, event.endDate)}
+            </p>
           </div>
         ) : (
           <StatRow className="mb-5" label="Key numbers">
             {stats.map((s) => (
-              <StatBlock key={s.key} label={s.label} value={s.value} pending={s.pending} size="md" />
+              <StatBlock
+                key={s.key}
+                label={s.label}
+                value={s.value}
+                pending={s.pending}
+                size="md"
+              />
             ))}
           </StatRow>
         )}

@@ -13,11 +13,18 @@ const COLUMNS: Column<SpeciesSummary & { rank: number }>[] = [
     rowHeader: true,
     render: (s) => (
       <>
-        {s.commonName} <span className="text-xs font-normal text-muted italic">{s.scientificName}</span>
+        {s.commonName}{' '}
+        <span className="text-xs font-normal text-muted italic">{s.scientificName}</span>
       </>
     ),
   },
-  { key: 'checklists', header: 'Checklists', value: (s) => s.checklists, align: 'right', render: (s) => formatNumber(s.checklists) },
+  {
+    key: 'checklists',
+    header: 'Checklists',
+    value: (s) => s.checklists,
+    align: 'right',
+    render: (s) => formatNumber(s.checklists),
+  },
   {
     key: 'frequency',
     header: 'Frequency',

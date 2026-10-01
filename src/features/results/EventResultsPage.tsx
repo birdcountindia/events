@@ -20,10 +20,27 @@ import { GeoCoverage } from './GeoCoverage';
 import { SpeciesResults } from './SpeciesResults';
 import { ResultsDataTable } from './ResultsDataTable';
 
-function Block({ id, title, description, children }: { id: string; title: string; description?: string; children: ReactNode }) {
+function Block({
+  id,
+  title,
+  description,
+  children,
+}: {
+  id: string;
+  title: string;
+  description?: string;
+  children: ReactNode;
+}) {
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-6">
-      <SectionHeading id={`${id}-title`} title={title} description={description} size="sm" sparks className="mb-4" />
+      <SectionHeading
+        id={`${id}-title`}
+        title={title}
+        description={description}
+        size="sm"
+        sparks
+        className="mb-4"
+      />
       {children}
     </section>
   );
@@ -46,7 +63,9 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
               </>
             ) : (
               <EmptyState compact title="No numbers yet">
-                {event.status === 'upcoming' ? 'The count hasn’t started yet.' : 'Results are being compiled.'}
+                {event.status === 'upcoming'
+                  ? 'The count hasn’t started yet.'
+                  : 'Results are being compiled.'}
               </EmptyState>
             )}
           </Block>
@@ -57,20 +76,28 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
             {results.regions.length > 0 ? (
               <GeoCoverage event={event} results={results} />
             ) : (
-              <p className="text-sm text-muted">{hasData ? COMING_SOON : 'No regional data yet.'}</p>
+              <p className="text-sm text-muted">
+                {hasData ? COMING_SOON : 'No regional data yet.'}
+              </p>
             )}
           </Block>
           <Block id="species-highlights" title="Species highlights">
             {results.topSpecies.length > 0 ? (
               <SpeciesResults results={results} />
             ) : (
-              <p className="text-sm text-muted">{hasData ? COMING_SOON : 'Species will appear once checklists arrive.'}</p>
+              <p className="text-sm text-muted">
+                {hasData ? COMING_SOON : 'Species will appear once checklists arrive.'}
+              </p>
             )}
           </Block>
           <Block
             id="data-table"
             title={results.campuses.length > 0 ? 'Campus table' : 'Data table'}
-            description={results.campuses.length > 0 ? 'Every participating campus. Rows marked “Pending” are still being added.' : undefined}
+            description={
+              results.campuses.length > 0
+                ? 'Every participating campus. Rows marked “Pending” are still being added.'
+                : undefined
+            }
           >
             {results.regions.length > 0 || results.campuses.length > 0 ? (
               <ResultsDataTable results={results} />
@@ -107,9 +134,15 @@ export default function EventResultsPage() {
   usePageTitle(event.data ? `${event.data.name} results` : 'Results');
 
   if (event.isPending) return <PageSkeleton label="Loading results" />;
-  if (event.isError) return <ErrorState onRetry={() => event.refetch()} retrying={event.isRefetching} />;
+  if (event.isError)
+    return <ErrorState onRetry={() => event.refetch()} retrying={event.isRefetching} />;
   if (!event.data) {
-    return <NotFoundContent title="We couldn’t find those results" message={`There’s no event called “${slug}”.`} />;
+    return (
+      <NotFoundContent
+        title="We couldn’t find those results"
+        message={`There’s no event called “${slug}”.`}
+      />
+    );
   }
   const e = event.data;
 
@@ -124,19 +157,32 @@ export default function EventResultsPage() {
         ]}
       />
       <header>
-        <Link to={`/events/${e.slug}`} className="mb-3 inline-flex items-center gap-1.5 text-sm font-semibold hover:underline">
+        <Link
+          to={`/events/${e.slug}`}
+          className="mb-3 inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
+        >
           <ArrowLeft className="size-4" /> Back to event
         </Link>
-        <h1 className="font-display text-[clamp(2.2rem,5vw,3.75rem)] !leading-[0.95]">Event results</h1>
+        <h1 className="font-display text-[clamp(2.2rem,5vw,3.75rem)] !leading-[0.95]">
+          Event results
+        </h1>
         <p className="mt-2 text-lg font-semibold break-words">{e.name}</p>
       </header>
-      <StatusBanner stage={results.data?.dataStage ?? e.dataStage} status={e.status} asOf={results.data?.asOf ?? e.lastUpdated} startDate={e.startDate} endDate={e.endDate} />
+      <StatusBanner
+        stage={results.data?.dataStage ?? e.dataStage}
+        status={e.status}
+        asOf={results.data?.asOf ?? e.lastUpdated}
+        startDate={e.startDate}
+        endDate={e.endDate}
+      />
       {results.isPending ? (
         <PageSkeleton label="Loading results" />
       ) : results.isError ? (
         <ErrorState onRetry={() => results.refetch()} retrying={results.isRefetching} />
       ) : !results.data ? (
-        <EmptyState title="No results yet">Results for this event haven’t been published.</EmptyState>
+        <EmptyState title="No results yet">
+          Results for this event haven’t been published.
+        </EmptyState>
       ) : (
         <ResultsBody event={e} results={results.data} />
       )}

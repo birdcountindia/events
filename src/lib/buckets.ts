@@ -30,7 +30,10 @@ export function buildBuckets(values: (number | null | undefined)[], classes = 5)
   for (let i = 1; i < classes; i++) {
     const q = sorted[Math.floor((i / classes) * (sorted.length - 1))] ?? 0;
     const nice = niceCeil(q);
-    if (nice > (thresholds[thresholds.length - 1] ?? 0) && nice < (sorted[sorted.length - 1] ?? 0)) {
+    if (
+      nice > (thresholds[thresholds.length - 1] ?? 0) &&
+      nice < (sorted[sorted.length - 1] ?? 0)
+    ) {
       thresholds.push(nice);
     }
   }
@@ -57,5 +60,9 @@ export const HOME_DENSITY_BUCKETS: Bucket[] = [
 /** Bucket for a value, or null for no data / zero. */
 export function bucketFor(value: number | null | undefined, buckets: Bucket[]): Bucket | null {
   if (typeof value !== 'number' || !Number.isFinite(value) || value <= 0) return null;
-  return buckets.find((b) => value >= b.min && (b.max === null || value <= b.max)) ?? buckets[buckets.length - 1] ?? null;
+  return (
+    buckets.find((b) => value >= b.min && (b.max === null || value <= b.max)) ??
+    buckets[buckets.length - 1] ??
+    null
+  );
 }

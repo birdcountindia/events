@@ -33,7 +33,10 @@ const SOURCES = [
 
 const STAGES = [
   { stage: 'live', text: 'While a count is on, numbers update from eBird every few hours.' },
-  { stage: 'preliminary', text: 'Within days of the count, a first summary. Figures can still change.' },
+  {
+    stage: 'preliminary',
+    text: 'Within days of the count, a first summary. Figures can still change.',
+  },
   { stage: 'final', text: 'Weeks later, reviewed results with regional and species detail.' },
 ] as const;
 
@@ -69,7 +72,10 @@ export default function ExploreDataPage() {
         </PaperScrap>
       </div>
 
-      <section aria-labelledby="download-title" className="border-2 border-line bg-surface p-5 shadow-brut sm:p-6">
+      <section
+        aria-labelledby="download-title"
+        className="border-2 border-line bg-surface p-5 shadow-brut sm:p-6"
+      >
         <h2 id="download-title" className="mb-4 font-display text-2xl">
           Download by event
         </h2>
@@ -86,20 +92,31 @@ export default function ExploreDataPage() {
                 label="Event"
                 className="w-full max-w-md"
                 value={selected.slug}
-                options={options.map((e) => ({ value: e.slug, label: `${e.shortName ?? e.name} · ${DATA_STAGE_LABEL[e.dataStage]}` }))}
+                options={options.map((e) => ({
+                  value: e.slug,
+                  label: `${e.shortName ?? e.name} · ${DATA_STAGE_LABEL[e.dataStage]}`,
+                }))}
                 onChange={(slug) => setParams({ event: slug }, { replace: true })}
               />
-              <Link to={`/events/${selected.slug}/results`} className="inline-flex h-11 items-center gap-1.5 text-sm font-semibold hover:underline">
+              <Link
+                to={`/events/${selected.slug}/results`}
+                className="inline-flex h-11 items-center gap-1.5 text-sm font-semibold hover:underline"
+              >
                 View results page <ArrowRight className="size-4" />
               </Link>
             </div>
             <p className="text-sm text-muted">
-              {formatDateRange(selected.startDate, selected.endDate)} · {DATA_STAGE_LABEL[selected.dataStage]}
+              {formatDateRange(selected.startDate, selected.endDate)} ·{' '}
+              {DATA_STAGE_LABEL[selected.dataStage]}
             </p>
             {results.isPending ? (
               <Skeleton className="h-28 w-full" />
             ) : results.isError ? (
-              <ErrorState compact onRetry={() => results.refetch()} retrying={results.isRefetching} />
+              <ErrorState
+                compact
+                onRetry={() => results.refetch()}
+                retrying={results.isRefetching}
+              />
             ) : (
               <DownloadPanel event={selected} results={results.data} />
             )}
@@ -108,7 +125,12 @@ export default function ExploreDataPage() {
       </section>
 
       <section aria-labelledby="sources-title">
-        <SectionHeading id="sources-title" title="Where the numbers come from" sparks className="mb-5" />
+        <SectionHeading
+          id="sources-title"
+          title="Where the numbers come from"
+          sparks
+          className="mb-5"
+        />
         <ul className="grid gap-4 md:grid-cols-3">
           {SOURCES.map(({ icon: Icon, title, body }) => (
             <li key={title} className="border-2 border-hairline bg-surface p-5">
@@ -132,8 +154,8 @@ export default function ExploreDataPage() {
           ))}
         </ol>
         <p className="mt-4 text-sm text-muted">
-          Each number on this site carries its source and the date it was last updated. Exports include both, so you can
-          always tell where a figure came from.
+          Each number on this site carries its source and the date it was last updated. Exports
+          include both, so you can always tell where a figure came from.
         </p>
       </section>
     </div>

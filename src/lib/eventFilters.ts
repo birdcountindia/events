@@ -54,7 +54,12 @@ export function serializeFilters(filters: EventFilterState): URLSearchParams {
 }
 
 export function hasActiveFilters(filters: EventFilterState): boolean {
-  return Boolean(filters.q.trim()) || filters.type !== 'all' || filters.month !== 'all' || filters.status !== 'all';
+  return (
+    Boolean(filters.q.trim()) ||
+    filters.type !== 'all' ||
+    filters.month !== 'all' ||
+    filters.status !== 'all'
+  );
 }
 
 /** Text an event can be found by: names, audience, tagline, and where it happens. */
@@ -69,11 +74,15 @@ function searchableText(event: BCIEvent): string[] {
   ].filter((v): v is string => Boolean(v));
 }
 
-export function filterEvents<T extends WithStatus<BCIEvent>>(events: T[], filters: EventFilterState): T[] {
+export function filterEvents<T extends WithStatus<BCIEvent>>(
+  events: T[],
+  filters: EventFilterState,
+): T[] {
   return events.filter((e) => {
     if (filters.type !== 'all' && e.category !== filters.type) return false;
     if (filters.status !== 'all' && e.status !== filters.status) return false;
-    if (filters.month !== 'all' && !monthsInRange(e.startDate, e.endDate).includes(filters.month)) return false;
+    if (filters.month !== 'all' && !monthsInRange(e.startDate, e.endDate).includes(filters.month))
+      return false;
     return matchesQuery(filters.q, ...searchableText(e));
   });
 }

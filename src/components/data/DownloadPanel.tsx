@@ -61,7 +61,11 @@ function DownloadButton({
         )}
       >
         <span className="grid size-10 shrink-0 place-items-center border-2 border-line bg-mustard text-on-accent">
-          {phase === 'done' ? <CheckIcon className="size-5" /> : <DownloadIcon className={cn('size-5', phase === 'preparing' && 'animate-bounce')} />}
+          {phase === 'done' ? (
+            <CheckIcon className="size-5" />
+          ) : (
+            <DownloadIcon className={cn('size-5', phase === 'preparing' && 'animate-bounce')} />
+          )}
         </span>
         <span className="min-w-0">
           <span className="block font-display text-lg !leading-tight">{info.title}</span>
@@ -86,7 +90,13 @@ function DownloadButton({
 }
 
 /** "Download Data": Current Summary, Full Timeline, Raw Data (wireframe page 7). */
-export function DownloadPanel({ event, results }: { event: BCIEvent; results: EventResults | null | undefined }) {
+export function DownloadPanel({
+  event,
+  results,
+}: {
+  event: BCIEvent;
+  results: EventResults | null | undefined;
+}) {
   return (
     <div className="grid gap-4 md:grid-cols-3">
       {(['summary', 'timeline', 'raw'] as const).map((kind) => (

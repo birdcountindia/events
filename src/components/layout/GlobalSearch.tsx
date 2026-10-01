@@ -1,4 +1,12 @@
-import { useCallback, useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import {
+  useCallback,
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent,
+} from 'react';
 import { useNavigate } from 'react-router-dom';
 import { cn } from '@/lib/cn';
 import { searchAll } from '@/api/client';
@@ -104,9 +112,7 @@ export function GlobalSearch() {
       <div
         className={cn(
           'sm:relative sm:inset-auto sm:z-auto sm:block sm:w-64 lg:w-80',
-          mobileOpen
-            ? 'fixed inset-x-4 top-[4.25rem] z-40 block'
-            : 'hidden',
+          mobileOpen ? 'fixed inset-x-4 top-[4.25rem] z-40 block' : 'hidden',
         )}
       >
         <label htmlFor={`${listId}-input`} className="sr-only">
@@ -149,9 +155,7 @@ export function GlobalSearch() {
         )}
 
         {showList && (
-          <div
-            className="absolute top-[calc(100%+8px)] right-0 left-0 z-50 max-h-[70vh] overflow-y-auto border-2 border-line bg-surface shadow-brut sm:left-auto sm:w-[26rem]"
-          >
+          <div className="absolute top-[calc(100%+8px)] right-0 left-0 z-50 max-h-[70vh] overflow-y-auto border-2 border-line bg-surface shadow-brut sm:left-auto sm:w-[26rem]">
             <ul id={`${listId}-list`} role="listbox" aria-label="Search suggestions">
               {results.map((r, i) => {
                 const Icon = KIND_ICON[r.kind];
@@ -184,7 +188,12 @@ export function GlobalSearch() {
                       <span className="min-w-0">
                         <span className="block truncate text-sm font-semibold">{r.label}</span>
                         {r.sublabel && (
-                          <span className={cn('block truncate text-xs', i === active ? 'opacity-80' : 'text-muted')}>
+                          <span
+                            className={cn(
+                              'block truncate text-xs',
+                              i === active ? 'opacity-80' : 'text-muted',
+                            )}
+                          >
                             {r.sublabel}
                           </span>
                         )}

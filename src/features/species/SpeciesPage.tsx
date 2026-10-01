@@ -42,9 +42,13 @@ export default function SpeciesPage() {
   }, [debounced, params, setParams]);
 
   const species = useMemo(() => {
-    const hits = (data ?? []).filter((s) => matchesQuery(debounced, s.commonName, s.scientificName));
+    const hits = (data ?? []).filter((s) =>
+      matchesQuery(debounced, s.commonName, s.scientificName),
+    );
     return hits.sort((a, b) =>
-      sort === 'az' ? a.commonName.localeCompare(b.commonName) : (b.checklists ?? -1) - (a.checklists ?? -1),
+      sort === 'az'
+        ? a.commonName.localeCompare(b.commonName)
+        : (b.checklists ?? -1) - (a.checklists ?? -1),
     );
   }, [data, debounced, sort]);
 
@@ -58,7 +62,11 @@ export default function SpeciesPage() {
           title="Species"
           description="Birds recorded across BCI counts, with the number of checklists that reported each one."
         />
-        <HandNote className="absolute top-0 right-0 hidden text-xl xl:flex" arrow="down-left" arrowPlacement="below">
+        <HandNote
+          className="absolute top-0 right-0 hidden text-xl xl:flex"
+          arrow="down-left"
+          arrowPlacement="below"
+        >
           {'how many have\nyou seen?'}
         </HandNote>
       </div>
@@ -96,7 +104,10 @@ export default function SpeciesPage() {
       {isError ? (
         <ErrorState onRetry={() => refetch()} retrying={isRefetching} />
       ) : isPending ? (
-        <LoadingRegion label="Loading species" className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
+        <LoadingRegion
+          label="Loading species"
+          className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5"
+        >
           {Array.from({ length: 10 }, (_, i) => (
             <SpeciesTileSkeleton key={i} />
           ))}
@@ -116,7 +127,10 @@ export default function SpeciesPage() {
         <ul className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
           {species.map((s, i) => (
             <li key={s.code}>
-              <SpeciesTile species={s} rank={sort === 'reported' && !debounced ? i + 1 : undefined} />
+              <SpeciesTile
+                species={s}
+                rank={sort === 'reported' && !debounced ? i + 1 : undefined}
+              />
             </li>
           ))}
         </ul>

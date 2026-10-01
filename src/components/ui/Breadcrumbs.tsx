@@ -19,7 +19,10 @@ export function Breadcrumbs({ items, className }: { items: Crumb[]; className?: 
                   {item.label}
                 </Link>
               ) : (
-                <span aria-current={last ? 'page' : undefined} className="truncate font-semibold text-ink">
+                <span
+                  aria-current={last ? 'page' : undefined}
+                  className="truncate font-semibold text-ink"
+                >
                   {item.label}
                 </span>
               )}

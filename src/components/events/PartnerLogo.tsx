@@ -6,7 +6,12 @@ function initials(name: string): string {
     .replace(/[^\p{L}\s]/gu, ' ')
     .split(/\s+/)
     .filter((w) => w.length > 2 || /^[A-Z]/.test(w));
-  return (words.slice(0, 3).map((w) => w[0]).join('') || name.slice(0, 2)).toUpperCase();
+  return (
+    words
+      .slice(0, 3)
+      .map((w) => w[0])
+      .join('') || name.slice(0, 2)
+  ).toUpperCase();
 }
 
 /** Partner logo, or a monogram stamp until a logo file is supplied. */

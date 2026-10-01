@@ -40,7 +40,11 @@ export function AppShell() {
       <MobileDrawer open={menuOpen} onClose={closeMenu} />
       <div className="flex min-w-0 flex-1 flex-col">
         <TopBar onOpenMenu={() => setMenuOpen(true)} menuOpen={menuOpen} />
-        <main id="main" tabIndex={-1} className="flex-1 px-4 pt-6 sm:px-6 lg:px-8 focus:outline-none">
+        <main
+          id="main"
+          tabIndex={-1}
+          className="flex-1 px-4 pt-6 sm:px-6 lg:px-8 focus:outline-none"
+        >
           <Suspense fallback={<PageSkeleton />}>
             <Outlet />
           </Suspense>

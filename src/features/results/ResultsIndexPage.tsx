@@ -40,7 +40,9 @@ function ResultRow({ event }: { event: EventWithStatus }) {
             <Chip tone={STAGE_TONE[stage]}>{DATA_STAGE_LABEL[stage]}</Chip>
             <StatusChip status={event.status} wording="long" />
           </div>
-          <p className="font-display text-xl break-words !leading-tight sm:text-2xl">{event.name}</p>
+          <p className="font-display text-xl break-words !leading-tight sm:text-2xl">
+            {event.name}
+          </p>
           <p className="mt-1 text-sm text-muted">
             {formatDateRange(event.startDate, event.endDate)}
             {event.lastUpdated && <> · Updated {formatTimestampDate(event.lastUpdated)}</>}
@@ -64,7 +66,9 @@ export default function ResultsIndexPage() {
   usePageTitle('Results');
   const [params, setParams] = useSearchParams();
   const requested = params.get('stage') as StageFilter | null;
-  const stage: StageFilter = FILTERS.some((f) => f.key === requested) ? (requested as StageFilter) : 'all';
+  const stage: StageFilter = FILTERS.some((f) => f.key === requested)
+    ? (requested as StageFilter)
+    : 'all';
   const { data: events, isPending, isError, refetch, isRefetching } = useEvents();
 
   const withResults = useMemo(() => (events ?? []).filter((e) => e.dataStage !== 'none'), [events]);
@@ -72,7 +76,8 @@ export default function ResultsIndexPage() {
     .filter((e) => stage === 'all' || e.dataStage === stage)
     .sort((a, b) => b.endDate.localeCompare(a.endDate));
   const awaiting = (events ?? []).filter((e) => e.dataStage === 'none');
-  const count = (k: StageFilter) => (k === 'all' ? withResults.length : withResults.filter((e) => e.dataStage === k).length);
+  const count = (k: StageFilter) =>
+    k === 'all' ? withResults.length : withResults.filter((e) => e.dataStage === k).length;
 
   return (
     <div className="mx-auto max-w-6xl space-y-8">
@@ -93,7 +98,9 @@ export default function ResultsIndexPage() {
             onClick={() => setParams(f.key === 'all' ? {} : { stage: f.key }, { replace: true })}
             className={cn(
               'border-2 border-line px-3.5 py-2 text-sm font-bold uppercase',
-              stage === f.key ? 'bg-mustard text-on-accent shadow-brut-sm' : 'bg-surface hover:bg-surface-2',
+              stage === f.key
+                ? 'bg-mustard text-on-accent shadow-brut-sm'
+                : 'bg-surface hover:bg-surface-2',
             )}
           >
             {f.label} {!isPending && <span className="font-normal">({count(f.key)})</span>}
@@ -127,11 +134,15 @@ export default function ResultsIndexPage() {
           <ul className="grid gap-3 sm:grid-cols-2">
             {awaiting.map((e) => (
               <li key={e.slug}>
-                <Link to={`/events/${e.slug}`} className="flex items-center justify-between gap-3 border-2 border-dashed border-hairline p-4 hover:border-line">
+                <Link
+                  to={`/events/${e.slug}`}
+                  className="flex items-center justify-between gap-3 border-2 border-dashed border-hairline p-4 hover:border-line"
+                >
                   <span className="min-w-0">
                     <span className="block font-semibold break-words">{e.name}</span>
                     <span className="text-sm text-muted">
-                      {e.status === 'upcoming' ? 'Starts' : 'Held'} {formatDateRange(e.startDate, e.endDate)}
+                      {e.status === 'upcoming' ? 'Starts' : 'Held'}{' '}
+                      {formatDateRange(e.startDate, e.endDate)}
                     </span>
                   </span>
                   <StatusChip status={e.status} isNext={e.isNext} wording="long" />

@@ -186,4 +186,3 @@ export const GALLERY: Record<string, GalleryPhoto[]> = {
     ['Lodhi Garden, Delhi', 'Sanjay Gandhi NP, Mumbai'],
   ),
 };
-

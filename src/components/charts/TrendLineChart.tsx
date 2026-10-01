@@ -1,4 +1,12 @@
-import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import {
+  CartesianGrid,
+  Line,
+  LineChart,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from 'recharts';
 import { formatCompact, formatNumber } from '@/lib/format';
 import { ChartTooltipCard } from './ChartTooltip';
 
@@ -17,7 +25,13 @@ interface TrendLineChartProps {
 }
 
 /** Single-metric trend with crosshair tooltip. Gaps (null) are shown as breaks. */
-export function TrendLineChart({ data, valueLabel, title, height = 240, highlightYear }: TrendLineChartProps) {
+export function TrendLineChart({
+  data,
+  valueLabel,
+  title,
+  height = 240,
+  highlightYear,
+}: TrendLineChartProps) {
   return (
     <figure className="m-0">
       <div style={{ height }} aria-hidden>
@@ -44,7 +58,12 @@ export function TrendLineChart({ data, valueLabel, title, height = 240, highligh
               content={({ active, payload }) => {
                 const row = payload?.[0]?.payload as TrendPoint | undefined;
                 if (!active || !row) return null;
-                return <ChartTooltipCard title={String(row.year)} rows={[{ label: valueLabel, value: row.value }]} />;
+                return (
+                  <ChartTooltipCard
+                    title={String(row.year)}
+                    rows={[{ label: valueLabel, value: row.value }]}
+                  />
+                );
               }}
             />
             <Line
@@ -56,7 +75,8 @@ export function TrendLineChart({ data, valueLabel, title, height = 240, highligh
               isAnimationActive={false}
               dot={(props: { cx?: number; cy?: number; payload?: TrendPoint; index?: number }) => {
                 const { cx, cy, payload, index } = props;
-                if (cx === undefined || cy === undefined || payload?.value === null) return <g key={index} />;
+                if (cx === undefined || cy === undefined || payload?.value === null)
+                  return <g key={index} />;
                 const hl = payload?.year === highlightYear;
                 return (
                   <circle

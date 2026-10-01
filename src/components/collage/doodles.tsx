@@ -79,7 +79,10 @@ const ARROWS: Record<ArrowDirection, { d: string; head: string }> = {
 };
 
 /** Hand-drawn arrow for margin notes. */
-export function HandArrow({ direction = 'down-left', ...p }: DoodleProps & { direction?: ArrowDirection }) {
+export function HandArrow({
+  direction = 'down-left',
+  ...p
+}: DoodleProps & { direction?: ArrowDirection }) {
   const a = ARROWS[direction];
   return (
     <svg viewBox="0 0 56 52" strokeWidth={2} {...base} {...p}>

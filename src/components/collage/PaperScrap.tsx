@@ -15,7 +15,10 @@ const TORN =
 /** A torn scrap of paper holding a short handwritten aside. Never holds essential info. */
 export function PaperScrap({ children, className, rotate = -3, taped = true }: PaperScrapProps) {
   return (
-    <div className={cn('relative inline-block', className)} style={{ transform: `rotate(${rotate}deg)` }}>
+    <div
+      className={cn('relative inline-block', className)}
+      style={{ transform: `rotate(${rotate}deg)` }}
+    >
       <div
         className="bg-scrap px-4 pt-4 pb-3 font-hand text-[1.35rem] leading-[1.05] text-[#2a2620] shadow-[2px_3px_0_rgb(0_0_0/0.12)]"
         style={{ clipPath: TORN }}

@@ -8,7 +8,12 @@ import { DistrictMapSection } from './sections/DistrictMapSection';
 import { CountriesSection } from './sections/CountriesSection';
 import { SubEventsSection } from './sections/SubEventsSection';
 import { SpeciesHighlights } from './sections/SpeciesHighlights';
-import { ExploreDataSection, LookingBackSection, PartnersSection, StoriesSection } from './sections/CommonSections';
+import {
+  ExploreDataSection,
+  LookingBackSection,
+  PartnersSection,
+  StoriesSection,
+} from './sections/CommonSections';
 import type { ResultsQuery } from './sections/Section';
 
 export interface LayoutProps {

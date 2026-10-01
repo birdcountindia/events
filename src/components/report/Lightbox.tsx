@@ -39,7 +39,13 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
 
   return createPortal(
     <div className="fixed inset-0 z-[70] flex items-center justify-center p-4">
-      <button type="button" tabIndex={-1} aria-label="Close photo" className="absolute inset-0 cursor-default bg-black/80" onClick={close} />
+      <button
+        type="button"
+        tabIndex={-1}
+        aria-label="Close photo"
+        className="absolute inset-0 cursor-default bg-black/80"
+        onClick={close}
+      />
       <div
         ref={dialog}
         role="dialog"

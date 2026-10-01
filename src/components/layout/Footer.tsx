@@ -10,7 +10,10 @@ function PartnerStrip() {
   const { data, isPending, isError } = usePartners();
   if (isError) return null;
   return (
-    <ul aria-label="Partners" className="grid grid-cols-2 gap-x-4 gap-y-4 sm:flex sm:flex-wrap sm:items-center sm:gap-x-6">
+    <ul
+      aria-label="Partners"
+      className="grid grid-cols-2 gap-x-4 gap-y-4 sm:flex sm:flex-wrap sm:items-center sm:gap-x-6"
+    >
       {isPending
         ? Array.from({ length: 6 }, (_, i) => (
             <li key={i}>

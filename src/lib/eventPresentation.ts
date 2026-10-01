@@ -12,7 +12,10 @@ export interface EventCta {
  * Card call to action, from date status and data stage (mockup wording):
  * upcoming → Learn more · ongoing → View results · completed → View report.
  */
-export function eventCta(event: Pick<BCIEvent, 'slug' | 'dataStage'>, status: EventStatus): EventCta {
+export function eventCta(
+  event: Pick<BCIEvent, 'slug' | 'dataStage'>,
+  status: EventStatus,
+): EventCta {
   const detail = `/events/${event.slug}`;
   const results = `${detail}/results`;
   if (status === 'upcoming' || event.dataStage === 'none') {

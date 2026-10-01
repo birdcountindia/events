@@ -15,8 +15,13 @@ export function CountAtAGlance({ event, query }: { event: EventWithStatus; query
       {event.dataStage === 'none' && event.status === 'upcoming' ? (
         <div className="flex flex-wrap items-end gap-6 border-2 border-dashed border-line p-6">
           <div>
-            <p className="font-display text-5xl">{countdownLabel(daysBetween(today, event.startDate))}</p>
-            <p className="mt-2 text-muted">{formatDateRange(event.startDate, event.endDate)}. Live numbers will appear here once the count begins.</p>
+            <p className="font-display text-5xl">
+              {countdownLabel(daysBetween(today, event.startDate))}
+            </p>
+            <p className="mt-2 text-muted">
+              {formatDateRange(event.startDate, event.endDate)}. Live numbers will appear here once
+              the count begins.
+            </p>
           </div>
           <HandNote rotate={-6} className="text-xl">
             {'get your\nbinoculars ready!'}

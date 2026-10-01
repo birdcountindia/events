@@ -35,7 +35,8 @@
   --color-scrap: var(--scrap);
 
   --font-display: 'Archivo Variable', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
-  --font-sans: 'DM Sans Variable', 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-sans:
+    'DM Sans Variable', 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-hand: 'Caveat', 'Segoe Print', 'Comic Sans MS', cursive;
 
   --radius-none: 0;
@@ -127,7 +128,26 @@
 
 @layer utilities {
   .torn-bottom {
-    clip-path: polygon(0 0, 100% 0, 100% 88%, 96% 92%, 91% 89%, 85% 94%, 78% 90%, 70% 95%, 62% 91%, 55% 96%, 47% 92%, 39% 97%, 31% 92%, 24% 96%, 16% 91%, 9% 95%, 4% 91%, 0 94%);
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% 88%,
+      96% 92%,
+      91% 89%,
+      85% 94%,
+      78% 90%,
+      70% 95%,
+      62% 91%,
+      55% 96%,
+      47% 92%,
+      39% 97%,
+      31% 92%,
+      24% 96%,
+      16% 91%,
+      9% 95%,
+      4% 91%,
+      0 94%
+    );
   }
   .animate-rise {
     animation: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;

@@ -9,7 +9,8 @@ import type { RegionStat } from '@/api/types';
 export function useSelectedRegion(regions: RegionStat[]) {
   const [params, setParams] = useSearchParams();
   const requested = params.get('region');
-  const fallback = [...regions].sort((a, b) => (b.checklists ?? 0) - (a.checklists ?? 0))[0]?.id ?? null;
+  const fallback =
+    [...regions].sort((a, b) => (b.checklists ?? 0) - (a.checklists ?? 0))[0]?.id ?? null;
   const known = requested ? regions.some((r) => r.id === requested) : false;
   const select = (id: string) => {
     const next = new URLSearchParams(params);

@@ -3,8 +3,8 @@ import type { RegionStat } from '@/api/types';
 import { cn } from '@/lib/cn';
 import { bucketFor, type Bucket } from '@/lib/buckets';
 import { formatNumber } from '@/lib/format';
-import type { GeoLayer } from "./geoData";
-import { bucketFill, METRIC_LABEL, type MapMetric } from "./mapScale";
+import type { GeoLayer } from './geoData';
+import { bucketFill, METRIC_LABEL, type MapMetric } from './mapScale';
 
 interface ChoroplethMapProps {
   layer: GeoLayer;
@@ -78,7 +78,8 @@ export function ChoroplethMap({
     const i = order.indexOf(id);
     let next: string | undefined;
     if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = order[(i + 1) % order.length];
-    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = order[(i - 1 + order.length) % order.length];
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp')
+      next = order[(i - 1 + order.length) % order.length];
     else if (e.key === 'Home') next = order[0];
     else if (e.key === 'End') next = order[order.length - 1];
     else if ((e.key === 'Enter' || e.key === ' ') && onSelect) {
@@ -99,7 +100,8 @@ export function ChoroplethMap({
   const hoveredStats = hover ? byId.get(hover.id) : undefined;
   // Draw the selected shape last so its outline sits on top.
   const shapes = useMemo(
-    () => [...layer.shapes].sort((a, b) => Number(a.id === selectedId) - Number(b.id === selectedId)),
+    () =>
+      [...layer.shapes].sort((a, b) => Number(a.id === selectedId) - Number(b.id === selectedId)),
     [layer.shapes, selectedId],
   );
 
@@ -113,14 +115,32 @@ export function ChoroplethMap({
         onPointerLeave={() => setHover(null)}
       >
         <defs>
-          <pattern id={`${uid}-hatch`} width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <pattern
+            id={`${uid}-hatch`}
+            width="6"
+            height="6"
+            patternUnits="userSpaceOnUse"
+            patternTransform="rotate(45)"
+          >
             <rect width="6" height="6" fill="var(--map-empty)" />
-            <line x1="0" y1="0" x2="0" y2="6" stroke="var(--muted)" strokeWidth="1" opacity="0.35" />
+            <line
+              x1="0"
+              y1="0"
+              x2="0"
+              y2="6"
+              stroke="var(--muted)"
+              strokeWidth="1"
+              opacity="0.35"
+            />
           </pattern>
         </defs>
         {shapes.map((shape) => {
           const stats = byId.get(shape.id);
-          const fill = bucketFill(bucketFor(stats?.[metric], buckets), buckets.length, `${uid}-hatch`);
+          const fill = bucketFill(
+            bucketFor(stats?.[metric], buckets),
+            buckets.length,
+            `${uid}-hatch`,
+          );
           const selected = shape.id === selectedId;
           return (
             <path

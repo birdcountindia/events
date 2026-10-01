@@ -4,13 +4,7 @@
  * follows the seven regions BCI uses when summarising common species.
  */
 export type BroadRegion =
-  | 'North'
-  | 'South'
-  | 'East'
-  | 'West'
-  | 'Central'
-  | 'Himalaya'
-  | 'Andaman and Nicobar Islands';
+  'North' | 'South' | 'East' | 'West' | 'Central' | 'Himalaya' | 'Andaman and Nicobar Islands';
 
 export interface StateInfo {
   id: string;

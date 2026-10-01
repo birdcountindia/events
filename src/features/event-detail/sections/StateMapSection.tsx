@@ -1,6 +1,6 @@
 import { lazy, Suspense, useMemo } from 'react';
-import { Link } from "react-router-dom";
-import { useSelectedRegion } from "@/hooks/useSelectedRegion";
+import { Link } from 'react-router-dom';
+import { useSelectedRegion } from '@/hooks/useSelectedRegion';
 import type { BCIEvent, Campus, EventResults, RegionStat } from '@/api/types';
 import { stateName } from '@/api/reference/states';
 import { formatNumber } from '@/lib/format';
@@ -12,9 +12,19 @@ import { ArrowRight, CampusIcon, PinIcon } from '@/components/icons';
 import { HandNote } from '@/components/collage/HandNote';
 import { Section, WithResults, type ResultsQuery } from './Section';
 
-const RegionMap = lazy(() => import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })));
+const RegionMap = lazy(() =>
+  import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })),
+);
 
-function CampusList({ campuses, slug, stateCode }: { campuses: Campus[]; slug: string; stateCode: string }) {
+function CampusList({
+  campuses,
+  slug,
+  stateCode,
+}: {
+  campuses: Campus[];
+  slug: string;
+  stateCode: string;
+}) {
   const sorted = [...campuses].sort((a, b) => (b.species ?? -1) - (a.species ?? -1));
   if (sorted.length === 0) {
     return <p className="text-sm text-muted">No campuses from this state have reported yet.</p>;
@@ -29,7 +39,9 @@ function CampusList({ campuses, slug, stateCode }: { campuses: Campus[]; slug: s
           <li key={c.id} className="flex items-baseline justify-between gap-3 py-2">
             <span className="min-w-0 break-words">
               {c.name}
-              {c.mostCommonSpecies && <span className="block text-xs text-muted">Most common: {c.mostCommonSpecies}</span>}
+              {c.mostCommonSpecies && (
+                <span className="block text-xs text-muted">Most common: {c.mostCommonSpecies}</span>
+              )}
             </span>
             <span className="shrink-0 text-right tabular">
               <span className="font-semibold">{formatNumber(c.species, 'Pending')}</span>
@@ -39,7 +51,10 @@ function CampusList({ campuses, slug, stateCode }: { campuses: Campus[]; slug: s
         ))}
       </ul>
       {sorted.length > 8 && (
-        <Link to={`/events/${slug}/results?state=${stateCode}#data-table`} className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold hover:underline">
+        <Link
+          to={`/events/${slug}/results?state=${stateCode}#data-table`}
+          className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
+        >
           See all {formatNumber(sorted.length)} campuses <ArrowRight className="size-4" />
         </Link>
       )}
@@ -59,7 +74,8 @@ function SelectedStatePanel({
   const ranked = [...results.regions].sort((a, b) => (b.checklists ?? 0) - (a.checklists ?? 0));
   const rank = ranked.findIndex((r) => r.id === region.id) + 1;
   const total = results.regions.reduce((acc, r) => acc + (r.checklists ?? 0), 0);
-  const share = total && region.checklists ? Math.round((region.checklists / total) * 1000) / 10 : null;
+  const share =
+    total && region.checklists ? Math.round((region.checklists / total) * 1000) / 10 : null;
   const campuses = results.campuses.filter((c) => c.stateCode === region.id);
 
   return (
@@ -78,13 +94,19 @@ function SelectedStatePanel({
           <p className="mb-5 text-sm text-muted">
             Ranked <strong className="text-ink">#{rank}</strong> of {ranked.length} by checklists
             {share !== null && <> · {share}% of all lists</>}
-            {region.districtsCovered ? <> · {formatNumber(region.districtsCovered)} districts covered</> : null}
+            {region.districtsCovered ? (
+              <> · {formatNumber(region.districtsCovered)} districts covered</>
+            ) : null}
           </p>
         </>
       ) : (
-        <p className="mb-4 text-sm text-muted">No checklists were submitted from {region.name} for this count.</p>
+        <p className="mb-4 text-sm text-muted">
+          No checklists were submitted from {region.name} for this count.
+        </p>
       )}
-      {results.campuses.length > 0 && <CampusList campuses={campuses} slug={slug} stateCode={region.id} />}
+      {results.campuses.length > 0 && (
+        <CampusList campuses={campuses} slug={slug} stateCode={region.id} />
+      )}
     </div>
   );
 }
@@ -106,7 +128,10 @@ export function StateMapSection({ event, query }: { event: BCIEvent; query: Resu
 
 function StateMapBody({ event, results }: { event: BCIEvent; results: EventResults }) {
   const { selectedId, unknownRequest, select } = useSelectedRegion(results.regions);
-  const region = useMemo(() => results.regions.find((r) => r.id === selectedId), [results.regions, selectedId]);
+  const region = useMemo(
+    () => results.regions.find((r) => r.id === selectedId),
+    [results.regions, selectedId],
+  );
 
   if (results.regions.length === 0) {
     return (
@@ -142,8 +167,8 @@ function StateMapBody({ event, results }: { event: BCIEvent; results: EventResul
       <div>
         {unknownRequest && (
           <p role="alert" className="mb-4 border-2 border-dashed border-coral-text p-3 text-sm">
-            We couldn’t find “{stateName(unknownRequest, unknownRequest)}” in this count’s data, so we’re showing the
-            busiest state instead.
+            We couldn’t find “{stateName(unknownRequest, unknownRequest)}” in this count’s data, so
+            we’re showing the busiest state instead.
           </p>
         )}
         {region && <SelectedStatePanel region={region} results={results} slug={event.slug} />}

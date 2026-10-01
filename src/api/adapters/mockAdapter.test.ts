@@ -10,7 +10,12 @@ describe('mock catalogue', () => {
     expect(events.length).toBeGreaterThanOrEqual(10);
     const layouts = new Set(events.map((e) => e.layoutType));
     expect(layouts).toEqual(
-      new Set(['national-state-map', 'multi-country', 'state-district-map', 'parent-with-subevents']),
+      new Set([
+        'national-state-map',
+        'multi-country',
+        'state-district-map',
+        'parent-with-subevents',
+      ]),
     );
   });
 
@@ -25,13 +30,17 @@ describe('mock catalogue', () => {
 
   it('contains ongoing, upcoming and completed events on the reference date', async () => {
     const events = await mockAdapter.listEvents();
-    const statuses = new Set(events.map((e) => deriveStatus(e.startDate, e.endDate, REFERENCE_DATE)));
+    const statuses = new Set(
+      events.map((e) => deriveStatus(e.startDate, e.endDate, REFERENCE_DATE)),
+    );
     expect(statuses).toEqual(new Set(['ongoing', 'upcoming', 'past']));
   });
 
   it('covers every data stage', async () => {
     const events = await mockAdapter.listEvents();
-    expect(new Set(events.map((e) => e.dataStage))).toEqual(new Set(['none', 'live', 'preliminary', 'final']));
+    expect(new Set(events.map((e) => e.dataStage))).toEqual(
+      new Set(['none', 'live', 'preliminary', 'final']),
+    );
   });
 
   it('links sub-events to their parent', async () => {

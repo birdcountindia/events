@@ -13,7 +13,11 @@ export function SubEventsSection({ event }: { event: BCIEvent }) {
   const subs = event.subEvents ?? [];
 
   return (
-    <Section id="sub-events" title="Select a sub-event" description="Each festival count has its own results.">
+    <Section
+      id="sub-events"
+      title="Select a sub-event"
+      description="Each festival count has its own results."
+    >
       {subs.length === 0 ? (
         <p className="text-sm text-muted">No sub-events are listed for this count.</p>
       ) : (
@@ -31,7 +35,11 @@ export function SubEventsSection({ event }: { event: BCIEvent }) {
                     {isPending ? (
                       <Skeleton className="mt-1 h-4 w-40" />
                     ) : (
-                      full && <span className="text-sm text-muted">{formatDateRange(full.startDate, full.endDate)}</span>
+                      full && (
+                        <span className="text-sm text-muted">
+                          {formatDateRange(full.startDate, full.endDate)}
+                        </span>
+                      )
                     )}
                   </span>
                   <span className="flex items-center gap-3">
@@ -56,7 +64,9 @@ export function SubEventsSection({ event }: { event: BCIEvent }) {
           <LayersIcon className="size-7" />
           <span>
             <span className="block font-display text-2xl">{event.name}</span>
-            <span className="text-sm text-panel-muted">Cumulative results · All {subs.length} events</span>
+            <span className="text-sm text-panel-muted">
+              Cumulative results · All {subs.length} events
+            </span>
           </span>
         </span>
         <span className="flex items-center gap-1.5 font-bold">

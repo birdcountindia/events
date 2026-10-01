@@ -15,7 +15,10 @@ export function SpeciesHighlights({ event, query }: { event: BCIEvent; query: Re
       title="What did they find?"
       description="The species reported on the most checklists."
       aside={
-        <Link to={`/events/${event.slug}/results#gallery`} className="inline-flex items-center gap-1.5 text-sm font-semibold hover:underline">
+        <Link
+          to={`/events/${event.slug}/results#gallery`}
+          className="inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
+        >
           Species & gallery <ArrowRight className="size-4" />
         </Link>
       }

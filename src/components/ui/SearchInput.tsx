@@ -2,7 +2,10 @@ import { forwardRef, useId, type InputHTMLAttributes } from 'react';
 import { cn } from '@/lib/cn';
 import { CloseIcon, SearchIcon } from '@/components/icons';
 
-interface SearchInputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'onChange' | 'size'> {
+interface SearchInputProps extends Omit<
+  InputHTMLAttributes<HTMLInputElement>,
+  'onChange' | 'size'
+> {
   label: string;
   value: string;
   onChange: (value: string) => void;

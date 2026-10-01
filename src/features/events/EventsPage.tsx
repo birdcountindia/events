@@ -28,16 +28,29 @@ const GROUPS: { status: EventStatus; title: string }[] = [
   { status: 'past', title: 'Completed' },
 ];
 
-function ViewToggle({ view, onChange }: { view: EventFilterState['view']; onChange: (v: EventFilterState['view']) => void }) {
+function ViewToggle({
+  view,
+  onChange,
+}: {
+  view: EventFilterState['view'];
+  onChange: (v: EventFilterState['view']) => void;
+}) {
   return (
-    <div role="group" aria-label="Layout" className="flex border-2 border-line text-xs font-bold uppercase">
+    <div
+      role="group"
+      aria-label="Layout"
+      className="flex border-2 border-line text-xs font-bold uppercase"
+    >
       {(['list', 'grid'] as const).map((v) => (
         <button
           key={v}
           type="button"
           aria-pressed={view === v}
           onClick={() => onChange(v)}
-          className={cn('px-3 py-1.5 [&+&]:border-l-2 [&+&]:border-line', view === v ? 'bg-ink text-bg' : 'bg-surface')}
+          className={cn(
+            'px-3 py-1.5 [&+&]:border-l-2 [&+&]:border-line',
+            view === v ? 'bg-ink text-bg' : 'bg-surface',
+          )}
         >
           {v}
         </button>
@@ -53,16 +66,19 @@ export default function EventsPage() {
   const { data: events, isPending, isError, refetch, isRefetching } = useEvents();
 
   const update = useCallback(
-    (next: Partial<EventFilterState>) => setParams(serializeFilters({ ...filters, ...next }), { replace: true }),
+    (next: Partial<EventFilterState>) =>
+      setParams(serializeFilters({ ...filters, ...next }), { replace: true }),
     [filters, setParams],
   );
-  const clear = () => setParams(serializeFilters({ ...DEFAULT_FILTERS, view: filters.view }), { replace: true });
+  const clear = () =>
+    setParams(serializeFilters({ ...DEFAULT_FILTERS, view: filters.view }), { replace: true });
 
   const results = useMemo(() => (events ? filterEvents(events, filters) : []), [events, filters]);
   const names = useMemo(() => new Map((events ?? []).map((e) => [e.slug, e.name])), [events]);
-  const grouped = GROUPS.map((g) => ({ ...g, items: results.filter((e) => e.status === g.status) })).filter(
-    (g) => g.items.length > 0,
-  );
+  const grouped = GROUPS.map((g) => ({
+    ...g,
+    items: results.filter((e) => e.status === g.status),
+  })).filter((g) => g.items.length > 0);
 
   const renderItems = (items: EventWithStatus[]) =>
     filters.view === 'grid' ? (
@@ -75,7 +91,10 @@ export default function EventsPage() {
       <ul className="space-y-3">
         {items.map((e) => (
           <li key={e.slug}>
-            <EventListItem event={e} parentName={e.parentSlug ? names.get(e.parentSlug) : undefined} />
+            <EventListItem
+              event={e}
+              parentName={e.parentSlug ? names.get(e.parentSlug) : undefined}
+            />
           </li>
         ))}
       </ul>
@@ -91,7 +110,12 @@ export default function EventsPage() {
           title="Bird counts around the year"
           description="Explore bird counting events arranged by date, with ongoing and upcoming events highlighted."
         />
-        <HandNote className="absolute -top-2 right-0 hidden text-xl xl:flex" arrow="down-left" arrowPlacement="below" rotate={6}>
+        <HandNote
+          className="absolute -top-2 right-0 hidden text-xl xl:flex"
+          arrow="down-left"
+          arrowPlacement="below"
+          rotate={6}
+        >
           {'Pick a count,\nany count!'}
         </HandNote>
       </div>
@@ -100,7 +124,9 @@ export default function EventsPage() {
 
       <div className="mt-8 mb-4 flex items-center justify-between gap-4">
         <p role="status" aria-live="polite" className="text-sm text-muted">
-          {isPending ? 'Loading events…' : `${results.length} ${results.length === 1 ? 'event' : 'events'}`}
+          {isPending
+            ? 'Loading events…'
+            : `${results.length} ${results.length === 1 ? 'event' : 'events'}`}
         </p>
         <ViewToggle view={filters.view} onChange={(view) => update({ view })} />
       </div>
@@ -128,9 +154,14 @@ export default function EventsPage() {
         <div className="space-y-10">
           {grouped.map((g) => (
             <section key={g.status} aria-labelledby={`group-${g.status}`}>
-              <h2 id={`group-${g.status}`} className="mb-4 flex items-center gap-3 font-display text-2xl">
+              <h2
+                id={`group-${g.status}`}
+                className="mb-4 flex items-center gap-3 font-display text-2xl"
+              >
                 {g.title}
-                <span className="font-sans text-sm font-semibold text-muted normal-case">({g.items.length})</span>
+                <span className="font-sans text-sm font-semibold text-muted normal-case">
+                  ({g.items.length})
+                </span>
               </h2>
               {renderItems(g.items)}
             </section>

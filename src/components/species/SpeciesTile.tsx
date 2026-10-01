@@ -13,7 +13,12 @@ interface SpeciesTileProps {
 }
 
 /** Ranked photo tile: image, common name, scientific name, count. */
-export function SpeciesTile({ species, rank, countLabel = 'checklists', className }: SpeciesTileProps) {
+export function SpeciesTile({
+  species,
+  rank,
+  countLabel = 'checklists',
+  className,
+}: SpeciesTileProps) {
   return (
     <figure className={cn('m-0 min-w-0', className)}>
       <div className="relative border-2 border-line">
@@ -32,10 +37,15 @@ export function SpeciesTile({ species, rank, countLabel = 'checklists', classNam
         )}
       </div>
       <figcaption className="mt-2">
-        <span className="line-clamp-2 text-[0.8rem] leading-tight font-semibold" title={species.commonName}>
+        <span
+          className="line-clamp-2 text-[0.8rem] leading-tight font-semibold"
+          title={species.commonName}
+        >
           {species.commonName}
         </span>
-        <span className="mt-0.5 line-clamp-2 text-[0.7rem] leading-tight text-muted italic">({species.scientificName})</span>
+        <span className="mt-0.5 line-clamp-2 text-[0.7rem] leading-tight text-muted italic">
+          ({species.scientificName})
+        </span>
         <span className="mt-1 block font-display text-lg tabular !leading-none">
           {formatNumber(species.checklists)}
           <span className="sr-only"> {countLabel}</span>

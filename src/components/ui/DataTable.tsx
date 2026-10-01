@@ -74,7 +74,9 @@ export function DataTable<T>({
 
   const toggleSort = (key: string) => {
     setPage(0);
-    setSort((s) => (s?.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: 'desc' }));
+    setSort((s) =>
+      s?.key === key ? { key, dir: s.dir === 'asc' ? 'desc' : 'asc' } : { key, dir: 'desc' },
+    );
   };
 
   return (
@@ -110,7 +112,11 @@ export function DataTable<T>({
       <div className="overflow-x-auto border-2 border-line">
         <table className="w-full min-w-[36rem] text-sm tabular">
           <caption className="sr-only">
-            {caption}. {filtered.length} rows{sort ? `, sorted by ${columns.find((c) => c.key === sort.key)?.header} ${sort.dir === 'asc' ? 'ascending' : 'descending'}` : ''}.
+            {caption}. {filtered.length} rows
+            {sort
+              ? `, sorted by ${columns.find((c) => c.key === sort.key)?.header} ${sort.dir === 'asc' ? 'ascending' : 'descending'}`
+              : ''}
+            .
           </caption>
           <thead className="bg-surface-2 text-xs uppercase">
             <tr>
@@ -120,8 +126,13 @@ export function DataTable<T>({
                   <th
                     key={c.key}
                     scope="col"
-                    aria-sort={active ? (sort.dir === 'asc' ? 'ascending' : 'descending') : undefined}
-                    className={cn('px-3 py-2.5 font-bold whitespace-nowrap', c.align === 'right' ? 'text-right' : 'text-left')}
+                    aria-sort={
+                      active ? (sort.dir === 'asc' ? 'ascending' : 'descending') : undefined
+                    }
+                    className={cn(
+                      'px-3 py-2.5 font-bold whitespace-nowrap',
+                      c.align === 'right' ? 'text-right' : 'text-left',
+                    )}
                   >
                     {c.sortable === false ? (
                       c.header
@@ -129,11 +140,18 @@ export function DataTable<T>({
                       <button
                         type="button"
                         onClick={() => toggleSort(c.key)}
-                        className={cn('inline-flex items-center gap-1 uppercase', c.align === 'right' && 'flex-row-reverse')}
+                        className={cn(
+                          'inline-flex items-center gap-1 uppercase',
+                          c.align === 'right' && 'flex-row-reverse',
+                        )}
                       >
                         {c.header}
                         {active ? (
-                          sort.dir === 'asc' ? <ArrowUp className="size-3.5" /> : <ArrowDown className="size-3.5" />
+                          sort.dir === 'asc' ? (
+                            <ArrowUp className="size-3.5" />
+                          ) : (
+                            <ArrowDown className="size-3.5" />
+                          )
                         ) : (
                           <SortIcon className="size-3.5 opacity-40" />
                         )}
@@ -158,7 +176,11 @@ export function DataTable<T>({
                     const content = c.render ? c.render(row) : (c.value(row) ?? '–');
                     const cls = cn('px-3 py-2', c.align === 'right' ? 'text-right' : 'text-left');
                     return c.rowHeader ? (
-                      <th key={c.key} scope="row" className={cn(cls, 'max-w-[26rem] font-medium break-words')}>
+                      <th
+                        key={c.key}
+                        scope="row"
+                        className={cn(cls, 'max-w-[26rem] font-medium break-words')}
+                      >
                         {content}
                       </th>
                     ) : (
@@ -174,7 +196,10 @@ export function DataTable<T>({
         </table>
       </div>
 
-      <nav aria-label="Table pages" className="flex flex-wrap items-center justify-between gap-3 text-sm">
+      <nav
+        aria-label="Table pages"
+        className="flex flex-wrap items-center justify-between gap-3 text-sm"
+      >
         <p className="text-muted">
           {filtered.length === 0
             ? 'No rows'

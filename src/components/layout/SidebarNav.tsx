@@ -8,8 +8,7 @@ interface SidebarNavProps {
   onNavigate?: () => void;
 }
 
-const MARKER_CLIP =
-  'polygon(0 6%, 40% 0, 100% 8%, 97% 50%, 100% 94%, 60% 100%, 2% 96%, 0 50%)';
+const MARKER_CLIP = 'polygon(0 6%, 40% 0, 100% 8%, 97% 50%, 100% 94%, 60% 100%, 2% 96%, 0 50%)';
 
 export function SidebarNav({ rail, onNavigate }: SidebarNavProps) {
   const { pathname } = useLocation();

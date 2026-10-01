@@ -10,10 +10,7 @@ export type EventCategory = 'main' | 'regional' | 'partner';
 
 /** Which detail-page template an event uses. */
 export type LayoutType =
-  | 'national-state-map'
-  | 'multi-country'
-  | 'state-district-map'
-  | 'parent-with-subevents';
+  'national-state-map' | 'multi-country' | 'state-district-map' | 'parent-with-subevents';
 
 /**
  * How far along an event's reporting is. Independent of date status: a completed

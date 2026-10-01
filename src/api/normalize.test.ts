@@ -1,5 +1,12 @@
 import { describe, expect, it } from 'vitest';
-import { cleanText, normalizeCampusRows, optionalText, parseCount, stateIdFromName, toStat } from './normalize';
+import {
+  cleanText,
+  normalizeCampusRows,
+  optionalText,
+  parseCount,
+  stateIdFromName,
+  toStat,
+} from './normalize';
 
 describe('cleanText', () => {
   it('repairs mojibake apostrophes and dashes', () => {
@@ -61,7 +68,11 @@ describe('normalizeCampusRows', () => {
       row('  IISER,  Pune ', '96', '31', 'Ashy Prinia'),
     ]);
     expect(campuses).toHaveLength(1);
-    expect(campuses[0]).toMatchObject({ species: 96, eBirders: 31, mostCommonSpecies: 'Ashy Prinia' });
+    expect(campuses[0]).toMatchObject({
+      species: 96,
+      eBirders: 31,
+      mostCommonSpecies: 'Ashy Prinia',
+    });
   });
 
   it('keeps pending values as null and drops rows without a known state', () => {

@@ -25,7 +25,16 @@ const s = (
   silhouette: SilhouetteKind,
   tone: ImageTone,
   regions?: string[],
-): MockSpecies => ({ code, commonName, scientificName, commonness, silhouette, tone, regions, photo: null });
+): MockSpecies => ({
+  code,
+  commonName,
+  scientificName,
+  commonness,
+  silhouette,
+  tone,
+  regions,
+  photo: null,
+});
 
 export const MOCK_SPECIES: MockSpecies[] = [
   s('inpeaf1', 'Indian Peafowl', 'Pavo cristatus', 0.62, 'peacock', 'forest'),
@@ -67,10 +76,17 @@ export const MOCK_SPECIES: MockSpecies[] = [
   s('bkrfla1', 'Black-rumped Flameback', 'Dinopium benghalense', 0.09, 'perched', 'mustard'),
   s('inpafl1', 'Indian Paradise-Flycatcher', 'Terpsiphone paradisi', 0.07, 'perched', 'dusk'),
   s('maghor2', 'Malabar Grey Hornbill', 'Ocyceros griseus', 0.06, 'perched', 'forest', ['South']),
-  s('blwthr1', 'Blue Whistling-Thrush', 'Myophonus caeruleus', 0.06, 'perched', 'dusk', ['Himalaya']),
-  s('wcrred1', 'White-capped Redstart', 'Phoenicurus leucocephalus', 0.04, 'perched', 'coral', ['Himalaya']),
+  s('blwthr1', 'Blue Whistling-Thrush', 'Myophonus caeruleus', 0.06, 'perched', 'dusk', [
+    'Himalaya',
+  ]),
+  s('wcrred1', 'White-capped Redstart', 'Phoenicurus leucocephalus', 0.04, 'perched', 'coral', [
+    'Himalaya',
+  ]),
   s('sarcra1', 'Sarus Crane', 'Antigone antigone', 0.04, 'wader', 'mustard', ['North', 'Central']),
-  s('bahgoo', 'Bar-headed Goose', 'Anser indicus', 0.035, 'flying', 'wetland', ['North', 'Himalaya']),
+  s('bahgoo', 'Bar-headed Goose', 'Anser indicus', 0.035, 'flying', 'wetland', [
+    'North',
+    'Himalaya',
+  ]),
   s('grehor1', 'Great Hornbill', 'Buceros bicornis', 0.02, 'perched', 'forest', ['South', 'East']),
   s('greadj1', 'Greater Adjutant', 'Leptoptilos dubius', 0.015, 'wader', 'wetland', ['East']),
   s('himmon1', 'Himalayan Monal', 'Lophophorus impejanus', 0.01, 'peacock', 'coral', ['Himalaya']),

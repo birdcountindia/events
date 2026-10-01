@@ -16,10 +16,21 @@ export default function EventDetailPage() {
 
   if (event.isPending) return <PageSkeleton label="Loading event" />;
   if (event.isError) {
-    return <ErrorState title="We couldn’t load this event" onRetry={() => event.refetch()} retrying={event.isRefetching} />;
+    return (
+      <ErrorState
+        title="We couldn’t load this event"
+        onRetry={() => event.refetch()}
+        retrying={event.isRefetching}
+      />
+    );
   }
   if (!event.data) {
-    return <NotFoundContent title="We couldn’t find that event" message={`There’s no event called “${slug}”. It may have moved or ended.`} />;
+    return (
+      <NotFoundContent
+        title="We couldn’t find that event"
+        message={`There’s no event called “${slug}”. It may have moved or ended.`}
+      />
+    );
   }
 
   const Layout = LAYOUTS[event.data.layoutType];

@@ -2,14 +2,7 @@ import type { HTMLAttributes } from 'react';
 import { cn } from '@/lib/cn';
 
 export type ChipTone =
-  | 'ongoing'
-  | 'upcoming'
-  | 'past'
-  | 'date'
-  | 'neutral'
-  | 'outline'
-  | 'forest'
-  | 'live';
+  'ongoing' | 'upcoming' | 'past' | 'date' | 'neutral' | 'outline' | 'forest' | 'live';
 
 const TONES: Record<ChipTone, string> = {
   ongoing: 'bg-[var(--chip-ongoing)] text-[var(--chip-ongoing-ink)]',

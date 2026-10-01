@@ -16,7 +16,15 @@ interface SelectProps extends Omit<SelectHTMLAttributes<HTMLSelectElement>, 'onC
 }
 
 /** Native select (familiar, accessible) dressed in the brutalist style. */
-export function Select({ label, hideLabel, options, onChange, className, id, ...rest }: SelectProps) {
+export function Select({
+  label,
+  hideLabel,
+  options,
+  onChange,
+  className,
+  id,
+  ...rest
+}: SelectProps) {
   const autoId = useId();
   const selectId = id ?? autoId;
   return (

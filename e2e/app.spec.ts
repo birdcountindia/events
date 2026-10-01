@@ -1,0 +1,174 @@
+import { expect, test } from '@playwright/test';
+
+test.describe('home', () => {
+  for (const theme of ['light', 'dark'] as const) {
+    test(`loads in the ${theme} theme`, async ({ page }) => {
+      await page.addInitScript((t) => localStorage.setItem('bci-theme', t), theme);
+      await page.goto('/');
+      await expect(
+        page.getByRole('heading', { level: 1, name: /bird counts around the year/i }),
+      ).toBeVisible();
+      await expect(page.locator('html')).toHaveClass(theme === 'dark' ? /dark/ : /^(?!.*dark).*$/);
+      await expect(page.getByRole('heading', { name: /featured events/i })).toBeVisible();
+      await expect(page.locator('article').filter({ hasText: 'Wild Bird Day 2026' })).toBeVisible();
+      await expect(page.getByRole('heading', { name: /where did people bird/i })).toBeVisible();
+      await expect(page.locator('[data-region="IN-KL"]')).toBeVisible();
+    });
+  }
+
+  test('theme toggle persists across reloads without a flash', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('switch', { name: /dark theme/i }).click();
+    await expect(page.locator('html')).toHaveClass(/dark/);
+    await page.reload();
+    // The inline script applies the class before React mounts.
+    expect(await page.evaluate(() => document.documentElement.classList.contains('dark'))).toBe(
+      true,
+    );
+  });
+
+  test('"/" focuses global search and suggestions navigate', async ({ page }) => {
+    await page.goto('/');
+    await page.keyboard.press('/');
+    await page.keyboard.type('lapwing');
+    await page.getByRole('option', { name: /red-wattled lapwing/i }).click();
+    await expect(page).toHaveURL(/\/species\?q=Red-wattled/);
+    await expect(page.getByRole('searchbox', { name: /search species/i })).toHaveValue(
+      'Red-wattled Lapwing',
+    );
+  });
+});
+
+test.describe('events explorer', () => {
+  test('search and filters are URL-synced and can show an empty state', async ({ page }) => {
+    await page.goto('/events');
+    await page.getByRole('searchbox', { name: /search for an event/i }).fill('onam');
+    await expect(page).toHaveURL(/q=onam/);
+    await expect(page.getByRole('heading', { level: 3 })).toHaveCount(1);
+    await expect(page.getByRole('link', { name: 'Onam Bird Count 2026' })).toBeVisible();
+
+    await page.getByText('Upcoming', { exact: true }).click();
+    await expect(page).toHaveURL(/status=upcoming/);
+    await expect(page.getByText(/nothing here yet/i)).toBeVisible();
+
+    await page
+      .getByRole('button', { name: /clear filters/i })
+      .first()
+      .click();
+    await expect(page).toHaveURL(/\/events$/);
+    await expect(page.getByRole('status').filter({ hasText: /\d+ events/ })).toContainText(
+      '18 events',
+    );
+  });
+
+  test('month filter includes events that span months', async ({ page }) => {
+    await page.goto('/events?month=10');
+    await expect(page.getByRole('link', { name: /karnataka rajyotsava/i })).toBeVisible();
+  });
+});
+
+test.describe('event detail variants', () => {
+  const cases = [
+    { slug: 'gbbc-2026', layout: 'national-state-map', marker: /where did people bird/i },
+    {
+      slug: 'himalayan-bird-count-2026',
+      layout: 'multi-country',
+      marker: /participating countries/i,
+    },
+    {
+      slug: 'onam-bird-count-2026',
+      layout: 'state-district-map',
+      marker: /where did people bird/i,
+    },
+    {
+      slug: 'bihu-bird-count-2026',
+      layout: 'parent-with-subevents',
+      marker: /select a sub-event/i,
+    },
+  ];
+  for (const c of cases) {
+    test(`${c.layout} (${c.slug})`, async ({ page }) => {
+      await page.goto(`/events/${c.slug}`);
+      await expect(page.locator(`[data-layout="${c.layout}"]`)).toBeVisible();
+      await expect(page.getByRole('heading', { name: c.marker })).toBeVisible();
+      await expect(page.getByRole('navigation', { name: /breadcrumb/i })).toContainText('Events');
+    });
+  }
+
+  test('selecting a state on the GBBC map updates the panel and URL', async ({ page }) => {
+    await page.goto('/events/gbbc-2026');
+    await page.locator('[data-region="IN-UK"]').click();
+    await expect(page).toHaveURL(/region=IN-UK/);
+    await expect(page.getByRole('heading', { level: 3, name: 'Uttarakhand' })).toBeVisible();
+  });
+
+  test('Bihu sub-event navigation', async ({ page }) => {
+    await page.goto('/events/bihu-bird-count-2026');
+    await page.getByRole('link', { name: /rongali bihu/i }).click();
+    await expect(
+      page.getByRole('heading', { level: 1, name: /rongali bihu bird count 2026/i }),
+    ).toBeVisible();
+    await page.getByRole('link', { name: /part of bihu bird count 2026/i }).click();
+    await expect(page.getByRole('heading', { name: /select a sub-event/i })).toBeVisible();
+  });
+});
+
+test.describe('results', () => {
+  test('downloads the current summary as CSV', async ({ page }) => {
+    await page.goto('/events/gbbc-2026/results');
+    await expect(page.getByText('Final results', { exact: true })).toBeVisible();
+    const [download] = await Promise.all([
+      page.waitForEvent('download'),
+      page.locator('[data-download="summary"]').click(),
+    ]);
+    expect(download.suggestedFilename()).toBe('gbbc-2026-summary.csv');
+    const path = await download.path();
+    const { readFileSync } = await import('node:fs');
+    const text = readFileSync(path, 'utf8');
+    expect(text).toContain('Event,Metric,Value');
+    expect(text).toContain('Great Backyard Bird Count 2026,eBirders,7512');
+  });
+
+  test('disables downloads with an explanation when there is no data', async ({ page }) => {
+    await page.goto('/events/wild-bird-day-2026/results');
+    await expect(page.locator('[data-download="raw"]')).toBeDisabled();
+    await expect(page.getByText(/detailed data will be available/i)).toBeVisible();
+  });
+
+  test('gallery lightbox is keyboard accessible', async ({ page }) => {
+    await page.goto('/events/gbbc-2026/results#gallery');
+    await page
+      .getByRole('button', { name: /open photo/i })
+      .first()
+      .click();
+    const dialog = page.getByRole('dialog');
+    await expect(dialog).toBeVisible();
+    await page.keyboard.press('ArrowRight');
+    await expect(dialog).toContainText('2 /');
+    await page.keyboard.press('Escape');
+    await expect(dialog).toBeHidden();
+  });
+});
+
+test('unknown routes show the 404 page', async ({ page }) => {
+  await page.goto('/this/does/not/exist');
+  await expect(page.getByText('404')).toBeVisible();
+  await expect(page.getByRole('link', { name: /back to home/i })).toBeVisible();
+});
+
+test.describe('mobile', () => {
+  test.use({ viewport: { width: 360, height: 760 } });
+
+  test('drawer navigation works and nothing overflows', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('button', { name: /open navigation/i }).click();
+    const drawer = page.getByRole('dialog', { name: /navigation/i });
+    await expect(drawer).toBeVisible();
+    await drawer.getByRole('link', { name: 'Species' }).click();
+    await expect(page.getByRole('heading', { level: 1, name: 'Species' })).toBeVisible();
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - document.documentElement.clientWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+  });
+});

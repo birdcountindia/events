@@ -1,4 +1,13 @@
-import { Bar, BarChart, CartesianGrid, Cell, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import {
+  Bar,
+  BarChart,
+  CartesianGrid,
+  Cell,
+  ResponsiveContainer,
+  Tooltip,
+  XAxis,
+  YAxis,
+} from 'recharts';
 import { formatCompact, formatNumber } from '@/lib/format';
 import { ChartTooltipCard } from './ChartTooltip';
 
@@ -24,9 +33,19 @@ export function YearBarChart({ data, valueLabel, height = 200, title }: YearBarC
     <figure className="m-0">
       <div style={{ height }} aria-hidden>
         <ResponsiveContainer width="100%" height="100%">
-          <BarChart data={rows} margin={{ top: 8, right: 4, bottom: 0, left: -12 }} barCategoryGap="22%">
+          <BarChart
+            data={rows}
+            margin={{ top: 8, right: 4, bottom: 0, left: -12 }}
+            barCategoryGap="22%"
+          >
             <defs>
-              <pattern id="bar-partial" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+              <pattern
+                id="bar-partial"
+                width="6"
+                height="6"
+                patternUnits="userSpaceOnUse"
+                patternTransform="rotate(45)"
+              >
                 <rect width="6" height="6" fill="var(--chart-1)" opacity="0.35" />
                 <line x1="0" y1="0" x2="0" y2="6" stroke="var(--chart-1)" strokeWidth="3" />
               </pattern>

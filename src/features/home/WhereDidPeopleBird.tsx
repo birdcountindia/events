@@ -12,12 +12,20 @@ export default function WhereDidPeopleBird() {
   const { data, isPending, isError, refetch, isRefetching } = useHomeSummary();
 
   return (
-    <section aria-labelledby="where-title" className="relative flex h-full flex-col border-2 border-hairline bg-surface px-4 pt-5 pb-4 sm:px-5">
+    <section
+      aria-labelledby="where-title"
+      className="relative flex h-full flex-col border-2 border-hairline bg-surface px-4 pt-5 pb-4 sm:px-5"
+    >
       <Tape className="-top-3 right-8" rotate={8} tone="blue" />
-      <h2 id="where-title" className="w-fit -rotate-2 bg-mustard px-3 py-1.5 font-display text-2xl !leading-[1] text-on-accent shadow-brut-sm sm:text-[1.7rem]">
+      <h2
+        id="where-title"
+        className="w-fit -rotate-2 bg-mustard px-3 py-1.5 font-display text-2xl !leading-[1] text-on-accent shadow-brut-sm sm:text-[1.7rem]"
+      >
         Where did people bird?
       </h2>
-      <p className="mt-3 text-xs text-muted">Checklists per state and union territory, all events.</p>
+      <p className="mt-3 text-xs text-muted">
+        Checklists per state and union territory, all events.
+      </p>
       <div className="mt-3 flex-1">
         {isError ? (
           <ErrorState compact onRetry={() => refetch()} retrying={isRefetching} />

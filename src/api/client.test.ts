@@ -4,8 +4,18 @@ import { MOCK_EVENTS } from '@/mocks/events';
 import type { SpeciesSummary } from './types';
 
 const species: SpeciesSummary[] = [
-  { code: 'inpeaf1', commonName: 'Indian Peafowl', scientificName: 'Pavo cristatus', checklists: 10 },
-  { code: 'rewlap1', commonName: 'Red-wattled Lapwing', scientificName: 'Vanellus indicus', checklists: 5 },
+  {
+    code: 'inpeaf1',
+    commonName: 'Indian Peafowl',
+    scientificName: 'Pavo cristatus',
+    checklists: 10,
+  },
+  {
+    code: 'rewlap1',
+    commonName: 'Red-wattled Lapwing',
+    scientificName: 'Vanellus indicus',
+    checklists: 5,
+  },
 ];
 
 describe('search helpers', () => {
@@ -27,7 +37,9 @@ describe('searchAll', () => {
     expect(results.some((r) => r.kind === 'location' && r.label === 'Kerala')).toBe(true);
 
     const lapwing = searchAll('wattled', MOCK_EVENTS, species);
-    expect(lapwing).toEqual([expect.objectContaining({ kind: 'species', label: 'Red-wattled Lapwing' })]);
+    expect(lapwing).toEqual([
+      expect.objectContaining({ kind: 'species', label: 'Red-wattled Lapwing' }),
+    ]);
 
     const gbbc = searchAll('backyard', MOCK_EVENTS, species);
     expect(gbbc[0]).toMatchObject({ kind: 'event', to: '/events/gbbc-2026' });

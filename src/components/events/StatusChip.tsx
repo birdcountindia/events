@@ -16,7 +16,12 @@ const DOT: Record<EventStatus, string> = {
 };
 
 /** Status is carried by text and a glyph, not colour alone. */
-export function StatusChip({ status, isNext = false, wording = 'short', className }: StatusChipProps) {
+export function StatusChip({
+  status,
+  isNext = false,
+  wording = 'short',
+  className,
+}: StatusChipProps) {
   const label = wording === 'short' ? STATUS_CHIP_LABEL[status] : statusLongLabel(status, isNext);
   return (
     <Chip tone={status} className={className}>

@@ -7,7 +7,15 @@ interface Row {
 }
 
 /** Shared tooltip body for Recharts (pass via `content`). Text uses ink tokens, not series colours. */
-export function ChartTooltipCard({ title, rows, note }: { title: string; rows: Row[]; note?: string }) {
+export function ChartTooltipCard({
+  title,
+  rows,
+  note,
+}: {
+  title: string;
+  rows: Row[];
+  note?: string;
+}) {
   return (
     <div className="border-2 border-line bg-surface px-3 py-2 text-xs shadow-brut-sm">
       <p className="mb-1 text-sm font-bold">{title}</p>
@@ -15,7 +23,9 @@ export function ChartTooltipCard({ title, rows, note }: { title: string; rows: R
         {rows.map((r) => (
           <div key={r.label} className="contents">
             <dt className="flex items-center gap-1.5 text-muted">
-              {r.swatch && <span aria-hidden className="size-2.5" style={{ background: r.swatch }} />}
+              {r.swatch && (
+                <span aria-hidden className="size-2.5" style={{ background: r.swatch }} />
+              )}
               {r.label}
             </dt>
             <dd className="text-right font-semibold">{formatNumber(r.value)}</dd>

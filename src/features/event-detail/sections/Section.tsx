@@ -19,8 +19,18 @@ interface SectionProps {
 /** Editorial report section with a heading and a hairline rule. */
 export function Section({ id, title, description, aside, children, className }: SectionProps) {
   return (
-    <section id={id} aria-labelledby={`${id}-title`} className={cn('scroll-mt-6 border-t-2 border-line pt-8', className)}>
-      <SectionHeading id={`${id}-title`} title={title} description={description} sparks className="mb-6">
+    <section
+      id={id}
+      aria-labelledby={`${id}-title`}
+      className={cn('scroll-mt-6 border-t-2 border-line pt-8', className)}
+    >
+      <SectionHeading
+        id={`${id}-title`}
+        title={title}
+        description={description}
+        sparks
+        className="mb-6"
+      >
         {aside}
       </SectionHeading>
       {children}

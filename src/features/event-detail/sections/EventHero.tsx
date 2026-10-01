@@ -12,16 +12,23 @@ import { StatusChip } from '@/components/events/StatusChip';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Tape } from '@/components/collage/Tape';
 import { HandNote } from '@/components/collage/HandNote';
-import { ArrowDown, ArrowLeft, CalendarIcon } from "@/components/icons";
-import { buttonClasses } from "@/components/ui/buttonStyles";
+import { ArrowDown, ArrowLeft, CalendarIcon } from '@/components/icons';
+import { buttonClasses } from '@/components/ui/buttonStyles';
 
-const CATEGORY_LABEL = { main: 'Main event', regional: 'Regional event', partner: 'Partner event' } as const;
+const CATEGORY_LABEL = {
+  main: 'Main event',
+  regional: 'Regional event',
+  partner: 'Partner event',
+} as const;
 
 function ParentLink({ slug }: { slug: string }) {
   const { data: parent } = useEvent(slug);
   if (!parent) return null;
   return (
-    <Link to={`/events/${parent.slug}`} className="inline-flex items-center gap-1.5 text-sm font-semibold underline-offset-4 hover:underline">
+    <Link
+      to={`/events/${parent.slug}`}
+      className="inline-flex items-center gap-1.5 text-sm font-semibold underline-offset-4 hover:underline"
+    >
       <ArrowLeft className="size-4" />
       Part of {parent.name}
     </Link>
@@ -41,7 +48,11 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
   return (
     <header className="relative">
       <Breadcrumbs
-        items={[{ label: 'Home', to: '/' }, { label: 'Events', to: '/events' }, { label: event.shortName ?? event.name }]}
+        items={[
+          { label: 'Home', to: '/' },
+          { label: 'Events', to: '/events' },
+          { label: event.shortName ?? event.name },
+        ]}
         className="mb-5"
       />
       <div className="grid gap-8 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-center">
@@ -61,7 +72,9 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
           <h1
             className={cn(
               'font-display break-words',
-              long ? 'text-[clamp(1.9rem,3.6vw,2.8rem)] !leading-[1]' : 'text-[clamp(2.6rem,6vw,4.75rem)] !leading-[0.9]',
+              long
+                ? 'text-[clamp(1.9rem,3.6vw,2.8rem)] !leading-[1]'
+                : 'text-[clamp(2.6rem,6vw,4.75rem)] !leading-[0.9]',
             )}
           >
             {event.name}
@@ -73,26 +86,42 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
               {event.status === 'past' ? 'Held on ' : ''}
               {formatDateRange(event.startDate, event.endDate)}
             </span>
-            <span aria-hidden className="text-muted">•</span>
+            <span aria-hidden className="text-muted">
+              •
+            </span>
             <span className="text-muted">{event.audience}</span>
           </p>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/90">{event.description}</p>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink/90">
+            {event.description}
+          </p>
 
           {showStats && event.stats.some((s) => s.value !== null || s.pending) && (
             <div className="relative mt-7 max-w-xl">
               <StatRow label="Key numbers">
                 {event.stats.slice(0, 3).map((s) => (
-                  <StatBlock key={s.key} label={s.label} value={s.value} pending={s.pending} size="lg" countUp />
+                  <StatBlock
+                    key={s.key}
+                    label={s.label}
+                    value={s.value}
+                    pending={s.pending}
+                    size="lg"
+                    countUp
+                  />
                 ))}
               </StatRow>
               {event.stats.some((s) => s.value) && (
-                <HandNote className="absolute -top-10 -right-4 hidden text-lg md:flex" arrow="down-left" rotate={-6}>
+                <HandNote
+                  className="absolute -top-10 -right-4 hidden text-lg md:flex"
+                  arrow="down-left"
+                  rotate={-6}
+                >
                   {'every list\ncounts!'}
                 </HandNote>
               )}
               {event.lastUpdated && (
                 <p className="mt-3 text-xs text-muted">
-                  {DATA_STAGE_LABEL[event.dataStage]} · Updated {formatTimestampDate(event.lastUpdated)}
+                  {DATA_STAGE_LABEL[event.dataStage]} · Updated{' '}
+                  {formatTimestampDate(event.lastUpdated)}
                 </p>
               )}
             </div>
@@ -104,7 +133,7 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
                 View results
               </ButtonLink>
             )}
-            <a href="#explore-data" className={buttonClasses({ variant: "outline" })}>
+            <a href="#explore-data" className={buttonClasses({ variant: 'outline' })}>
               <span>Explore the data</span>
               <ArrowDown className="size-[1.15em]" />
             </a>

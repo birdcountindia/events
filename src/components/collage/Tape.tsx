@@ -13,7 +13,10 @@ export function Tape({ className, rotate = -4, tone = 'mustard', style }: TapePr
   return (
     <span
       aria-hidden
-      className={cn('pointer-events-none absolute block h-6 w-24 mix-blend-multiply dark:mix-blend-normal', className)}
+      className={cn(
+        'pointer-events-none absolute block h-6 w-24 mix-blend-multiply dark:mix-blend-normal',
+        className,
+      )}
       style={{
         background: tone === 'mustard' ? 'var(--tape)' : 'var(--tape-alt)',
         transform: `rotate(${rotate}deg)`,

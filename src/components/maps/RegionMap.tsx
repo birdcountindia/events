@@ -7,8 +7,8 @@ import { formatNumber } from '@/lib/format';
 import { Skeleton, LoadingRegion } from '@/components/ui/Skeleton';
 import { ErrorState } from '@/components/ui/ErrorState';
 import { MapIcon } from '@/components/icons';
-import { ChoroplethMap } from "./ChoroplethMap";
-import type { MapMetric } from "./mapScale";
+import { ChoroplethMap } from './ChoroplethMap';
+import type { MapMetric } from './mapScale';
 import { MapLegend } from './MapLegend';
 import { hasGeoLayer, loadGeoLayer } from './geoData';
 
@@ -37,16 +37,26 @@ function RegionTable({ regions, metric }: { regions: RegionStat[]; metric: MapMe
         <caption className="sr-only">Figures by region</caption>
         <thead className="sticky top-0 bg-surface-2 text-left text-xs uppercase">
           <tr>
-            <th scope="col" className="px-3 py-2">Region</th>
-            <th scope="col" className="px-3 py-2 text-right">Checklists</th>
-            <th scope="col" className="px-3 py-2 text-right">Species</th>
-            <th scope="col" className="px-3 py-2 text-right">eBirders</th>
+            <th scope="col" className="px-3 py-2">
+              Region
+            </th>
+            <th scope="col" className="px-3 py-2 text-right">
+              Checklists
+            </th>
+            <th scope="col" className="px-3 py-2 text-right">
+              Species
+            </th>
+            <th scope="col" className="px-3 py-2 text-right">
+              eBirders
+            </th>
           </tr>
         </thead>
         <tbody>
           {sorted.map((r) => (
             <tr key={r.id} className="border-t border-hairline">
-              <th scope="row" className="px-3 py-1.5 text-left font-medium">{r.name}</th>
+              <th scope="row" className="px-3 py-1.5 text-left font-medium">
+                {r.name}
+              </th>
               <td className="px-3 py-1.5 text-right">{formatNumber(r.checklists, '–')}</td>
               <td className="px-3 py-1.5 text-right">{formatNumber(r.species, '–')}</td>
               <td className="px-3 py-1.5 text-right">{formatNumber(r.eBirders, '–')}</td>
@@ -97,7 +107,10 @@ export function RegionMap({
     enabled: available,
     staleTime: Infinity,
   });
-  const classes = useMemo(() => buckets ?? buildBuckets(regions.map((r) => r[metric])), [buckets, regions, metric]);
+  const classes = useMemo(
+    () => buckets ?? buildBuckets(regions.map((r) => r[metric])),
+    [buckets, regions, metric],
+  );
   const showTable = view === 'table' || !available;
 
   return (
@@ -135,7 +148,12 @@ export function RegionMap({
               </LoadingRegion>
             )}
             {geo.isError && (
-              <ErrorState compact title="Map unavailable" message="The boundary file failed to load." onRetry={() => geo.refetch()} />
+              <ErrorState
+                compact
+                title="Map unavailable"
+                message="The boundary file failed to load."
+                onRetry={() => geo.refetch()}
+              />
             )}
             {geo.data && (
               <ChoroplethMap
@@ -150,8 +168,24 @@ export function RegionMap({
             )}
           </div>
           {legend !== 'none' && (
-            <div className={cn('flex shrink-0 gap-6', legend === 'side' ? 'sm:flex-col' : 'flex-row items-end justify-between')}>
-              {classes.length > 0 && <MapLegend buckets={classes} title={metric === "checklists" ? "Checklists" : metric === "species" ? "Species" : "eBirders"} />}
+            <div
+              className={cn(
+                'flex shrink-0 gap-6',
+                legend === 'side' ? 'sm:flex-col' : 'flex-row items-end justify-between',
+              )}
+            >
+              {classes.length > 0 && (
+                <MapLegend
+                  buckets={classes}
+                  title={
+                    metric === 'checklists'
+                      ? 'Checklists'
+                      : metric === 'species'
+                        ? 'Species'
+                        : 'eBirders'
+                  }
+                />
+              )}
               {aside}
             </div>
           )}

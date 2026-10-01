@@ -12,15 +12,36 @@ import { KingfisherCharacter } from '@/components/collage/birds';
 import { Binoculars, Feather, PinDoodle } from '@/components/collage/doodles';
 
 const STEPS = [
-  { icon: PinDoodle, title: 'Pick a place', body: 'Your balcony, a campus, a lake, a forest trail. Any spot works.' },
-  { icon: Binoculars, title: 'Count the birds', body: 'Watch for at least 15 minutes and note every bird you see or hear.' },
-  { icon: Feather, title: 'Share your list', body: 'Upload a complete checklist to eBird. Every list adds to the picture.' },
+  {
+    icon: PinDoodle,
+    title: 'Pick a place',
+    body: 'Your balcony, a campus, a lake, a forest trail. Any spot works.',
+  },
+  {
+    icon: Binoculars,
+    title: 'Count the birds',
+    body: 'Watch for at least 15 minutes and note every bird you see or hear.',
+  },
+  {
+    icon: Feather,
+    title: 'Share your list',
+    body: 'Upload a complete checklist to eBird. Every list adds to the picture.',
+  },
 ];
 
 const CATEGORIES = {
-  main: { title: 'Main events', body: 'Nationwide counts open to everyone, such as the Great Backyard Bird Count.' },
-  regional: { title: 'Regional events', body: 'Counts tied to a state or festival, from Onam in Kerala to Bihu in Assam.' },
-  partner: { title: 'Partner events', body: 'Counts run with partner groups, such as the Himalayan Bird Count.' },
+  main: {
+    title: 'Main events',
+    body: 'Nationwide counts open to everyone, such as the Great Backyard Bird Count.',
+  },
+  regional: {
+    title: 'Regional events',
+    body: 'Counts tied to a state or festival, from Onam in Kerala to Bihu in Assam.',
+  },
+  partner: {
+    title: 'Partner events',
+    body: 'Counts run with partner groups, such as the Himalayan Bird Count.',
+  },
 } as const;
 
 export default function AboutPage() {
@@ -41,13 +62,13 @@ export default function AboutPage() {
         <div>
           <SectionHeading level={1} size="lg" title="About Bird Count India" />
           <p className="mt-5 text-lg leading-relaxed">
-            Bird Count India is a collaborative partnership of organisations and groups working to increase our collective
-            knowledge of the distribution and population of Indian birds.
+            Bird Count India is a collaborative partnership of organisations and groups working to
+            increase our collective knowledge of the distribution and population of Indian birds.
           </p>
           <p className="mt-4 leading-relaxed text-muted">
-            We do this through bird counts: simple, repeatable events where anyone can watch birds for a while and share what
-            they saw. Thousands of these lists, collected year after year, tell us where birds are, how many there are, and how
-            that is changing.
+            We do this through bird counts: simple, repeatable events where anyone can watch birds
+            for a while and share what they saw. Thousands of these lists, collected year after
+            year, tell us where birds are, how many there are, and how that is changing.
           </p>
           <p className="mt-6">
             <Highlighter className="text-2xl">Real people. Real birds. Real impact.</Highlighter>
@@ -92,14 +113,25 @@ export default function AboutPage() {
       </section>
 
       <section aria-labelledby="partners-title">
-        <SectionHeading id="partners-title" title="Partners and collaborators" sparks className="mb-6" />
-        {partners.isPending ? <Skeleton className="h-40 w-full" /> : <PartnerGrid partners={partners.data ?? []} />}
+        <SectionHeading
+          id="partners-title"
+          title="Partners and collaborators"
+          sparks
+          className="mb-6"
+        />
+        {partners.isPending ? (
+          <Skeleton className="h-40 w-full" />
+        ) : (
+          <PartnerGrid partners={partners.data ?? []} />
+        )}
       </section>
 
       <section className="flex flex-col items-start gap-4 border-2 border-line bg-promo p-6 text-promo-ink sm:flex-row sm:items-center sm:justify-between">
         <div>
           <p className="font-display text-3xl">Join the next count</p>
-          <p className="mt-1 text-sm">No experience needed. Beginners are welcome at every event.</p>
+          <p className="mt-1 text-sm">
+            No experience needed. Beginners are welcome at every event.
+          </p>
         </div>
         <ButtonLink to="/events?status=upcoming" variant="primary" arrow>
           See upcoming counts

@@ -8,7 +8,11 @@ import tseslint from 'typescript-eslint';
 export default tseslint.config(
   { ignores: ['dist', 'coverage', 'playwright-report', 'test-results', 'design-reference'] },
   {
-    extends: [js.configs.recommended, ...tseslint.configs.recommended, jsxA11y.flatConfigs.recommended],
+    extends: [
+      js.configs.recommended,
+      ...tseslint.configs.recommended,
+      jsxA11y.flatConfigs.recommended,
+    ],
     files: ['**/*.{ts,tsx}'],
     languageOptions: { ecmaVersion: 2022, globals: { ...globals.browser, ...globals.node } },
     plugins: { 'react-hooks': reactHooks, 'react-refresh': reactRefresh },
@@ -20,7 +24,12 @@ export default tseslint.config(
   },
   {
     // Route/layout registries and tests aren't component modules; Fast Refresh rules don't apply.
-    files: ['src/app/router.tsx', 'src/features/event-detail/layouts.tsx', '**/*.test.{ts,tsx}', 'e2e/**'],
+    files: [
+      'src/app/router.tsx',
+      'src/features/event-detail/layouts.tsx',
+      '**/*.test.{ts,tsx}',
+      'e2e/**',
+    ],
     rules: { 'react-refresh/only-export-components': 'off' },
   },
 );

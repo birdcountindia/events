@@ -13,11 +13,17 @@ export function JoinCta() {
       className="relative h-full overflow-hidden bg-promo px-6 pt-7 pb-8 text-promo-ink"
       style={{ clipPath: TORN }}
     >
-      <BirdSilhouette kind="flying" aria-hidden className="absolute top-3 right-4 h-14 w-20 -scale-x-100 text-current/85" />
+      <BirdSilhouette
+        kind="flying"
+        aria-hidden
+        className="absolute top-3 right-4 h-14 w-20 -scale-x-100 text-current/85"
+      />
       <h2 id="join-title" className="max-w-[12ch] font-display text-[1.9rem] !leading-[0.95]">
         Be a part of the next count
       </h2>
-      <p className="mt-3 max-w-[24ch] text-sm">Join an event near you and help us record India’s birds.</p>
+      <p className="mt-3 max-w-[24ch] text-sm">
+        Join an event near you and help us record India’s birds.
+      </p>
       <div className="mt-6 flex items-end justify-between gap-3">
         <ButtonLink to="/events?status=upcoming" variant="primary" size="sm" arrow>
           Explore events
@@ -26,7 +32,10 @@ export function JoinCta() {
           {'Birds need\npeople\nlike you!'}
         </HandNote>
       </div>
-      <Binoculars aria-hidden className="absolute bottom-2 left-1/2 hidden h-6 w-9 text-current/60 xl:block" />
+      <Binoculars
+        aria-hidden
+        className="absolute bottom-2 left-1/2 hidden h-6 w-9 text-current/60 xl:block"
+      />
     </section>
   );
 }

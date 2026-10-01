@@ -27,7 +27,10 @@ export interface DownloadFile {
   content: string;
 }
 
-export const DOWNLOAD_INFO: Record<DownloadKind, { title: string; description: string; format: string }> = {
+export const DOWNLOAD_INFO: Record<
+  DownloadKind,
+  { title: string; description: string; format: string }
+> = {
   summary: {
     title: 'Current summary',
     description: 'Headline numbers with their source and update time.',
@@ -45,7 +48,10 @@ export const DOWNLOAD_INFO: Record<DownloadKind, { title: string; description: s
   },
 };
 
-export function summaryFile(event: BCIEvent, results: EventResults | null | undefined): DownloadFile | null {
+export function summaryFile(
+  event: BCIEvent,
+  results: EventResults | null | undefined,
+): DownloadFile | null {
   const kpis = results?.kpis ?? event.stats;
   if (!kpis.some((k) => k.value !== null)) return null;
   const stage = DATA_STAGE_LABEL[results?.dataStage ?? event.dataStage];
@@ -65,7 +71,10 @@ export function summaryFile(event: BCIEvent, results: EventResults | null | unde
   };
 }
 
-export function timelineFile(event: BCIEvent, results: EventResults | null | undefined): DownloadFile | null {
+export function timelineFile(
+  event: BCIEvent,
+  results: EventResults | null | undefined,
+): DownloadFile | null {
   const history = results?.history ?? [];
   if (history.length === 0) return null;
   const rows: Cell[][] = [...history]
@@ -78,8 +87,16 @@ export function timelineFile(event: BCIEvent, results: EventResults | null | und
   };
 }
 
-export function rawFile(event: BCIEvent, results: EventResults | null | undefined): DownloadFile | null {
-  if (!results || (results.regions.length === 0 && results.topSpecies.length === 0 && results.campuses.length === 0)) {
+export function rawFile(
+  event: BCIEvent,
+  results: EventResults | null | undefined,
+): DownloadFile | null {
+  if (
+    !results ||
+    (results.regions.length === 0 &&
+      results.topSpecies.length === 0 &&
+      results.campuses.length === 0)
+  ) {
     return null;
   }
   const payload = {
@@ -115,7 +132,9 @@ export const GENERATORS: Record<DownloadKind, typeof summaryFile> = {
 
 /** Triggers a browser download. BOM added to CSV so Excel reads UTF-8 names correctly. */
 export function saveFile(file: DownloadFile): void {
-  const content = file.mime.startsWith('text/csv') ? `${String.fromCharCode(0xfeff)}${file.content}` : file.content;
+  const content = file.mime.startsWith('text/csv')
+    ? `${String.fromCharCode(0xfeff)}${file.content}`
+    : file.content;
   const url = URL.createObjectURL(new Blob([content], { type: file.mime }));
   const a = document.createElement('a');
   a.href = url;

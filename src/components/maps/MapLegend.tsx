@@ -1,6 +1,6 @@
 import { cn } from '@/lib/cn';
 import type { Bucket } from '@/lib/buckets';
-import { bucketFill } from "./mapScale";
+import { bucketFill } from './mapScale';
 
 interface MapLegendProps {
   buckets: Bucket[];
@@ -30,7 +30,11 @@ export function MapLegend({ buckets, title, className, descending = true }: MapL
           </li>
         ))}
         <li className="flex items-center gap-2">
-          <span aria-hidden className="size-3.5 shrink-0 border border-hairline" style={{ background: HATCH }} />
+          <span
+            aria-hidden
+            className="size-3.5 shrink-0 border border-hairline"
+            style={{ background: HATCH }}
+          />
           <span>No data</span>
         </li>
       </ul>

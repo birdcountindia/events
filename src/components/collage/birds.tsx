@@ -14,18 +14,48 @@ const hidden = { 'aria-hidden': true, focusable: false } as const;
 export function KingfisherCharacter(p: Props) {
   return (
     <svg viewBox="0 0 220 200" {...hidden} {...p}>
-      <path d="M6 176c40-10 92-18 150-22 22-2 40-6 58-14" stroke="#5a4632" strokeWidth="7" strokeLinecap="round" fill="none" />
-      <path d="M150 156c8-6 18-8 28-6" stroke="#5a4632" strokeWidth="4" strokeLinecap="round" fill="none" />
+      <path
+        d="M6 176c40-10 92-18 150-22 22-2 40-6 58-14"
+        stroke="#5a4632"
+        strokeWidth="7"
+        strokeLinecap="round"
+        fill="none"
+      />
+      <path
+        d="M150 156c8-6 18-8 28-6"
+        stroke="#5a4632"
+        strokeWidth="4"
+        strokeLinecap="round"
+        fill="none"
+      />
       {/* tail */}
       <path d="M62 140 34 190l14 4 30-46Z" fill="#1f5f8f" />
       {/* belly */}
-      <path d="M78 96c-14 18-16 46-2 62 12 12 32 10 44-4 14-16 14-44 2-62-12-14-32-14-44 4Z" fill="#e8832a" />
+      <path
+        d="M78 96c-14 18-16 46-2 62 12 12 32 10 44-4 14-16 14-44 2-62-12-14-32-14-44 4Z"
+        fill="#e8832a"
+      />
       {/* back + wing */}
-      <path d="M96 52c-26 6-42 34-40 66 2 22 10 36 22 42 2-28 14-56 36-76 8-8 6-26-18-32Z" fill="#2f7fb8" />
-      <path d="M70 92c8 4 16 4 24 0M66 106c9 4 18 4 27 0M66 120c8 3 16 3 24 0" stroke="#4fb0e0" strokeWidth="3" strokeLinecap="round" fill="none" />
+      <path
+        d="M96 52c-26 6-42 34-40 66 2 22 10 36 22 42 2-28 14-56 36-76 8-8 6-26-18-32Z"
+        fill="#2f7fb8"
+      />
+      <path
+        d="M70 92c8 4 16 4 24 0M66 106c9 4 18 4 27 0M66 120c8 3 16 3 24 0"
+        stroke="#4fb0e0"
+        strokeWidth="3"
+        strokeLinecap="round"
+        fill="none"
+      />
       {/* head */}
       <circle cx="112" cy="58" r="30" fill="#2f7fb8" />
-      <path d="M90 44c8-10 22-14 34-10M92 54c8-8 20-10 30-8" stroke="#4fb0e0" strokeWidth="3" strokeLinecap="round" fill="none" />
+      <path
+        d="M90 44c8-10 22-14 34-10M92 54c8-8 20-10 30-8"
+        stroke="#4fb0e0"
+        strokeWidth="3"
+        strokeLinecap="round"
+        fill="none"
+      />
       <ellipse cx="124" cy="68" rx="13" ry="8" fill="#e8832a" />
       <ellipse cx="114" cy="84" rx="9" ry="6" fill="#f8f3e6" />
       {/* eye */}
@@ -47,27 +77,49 @@ export function MagpieRobinCharacter({ className, ...p }: Props) {
       viewBox="0 0 200 180"
       {...hidden}
       {...p}
-      className={cn("dark:drop-shadow-[0_0_1.5px_rgba(239,231,211,0.85)]", className)}
+      className={cn('dark:drop-shadow-[0_0_1.5px_rgba(239,231,211,0.85)]', className)}
     >
-      <path d="M20 170h160" stroke="currentColor" strokeWidth="2" strokeLinecap="round" opacity="0.4" />
+      <path
+        d="M20 170h160"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        opacity="0.4"
+      />
       {/* tail */}
       <path d="M54 102 8 52l10-6 50 44Z" fill="#1a1a17" />
       <path d="M14 52 8 52l4 6Z" fill="#f8f3e6" />
       {/* body */}
-      <path d="M58 92c10-20 40-30 66-22 22 6 32 22 30 40-2 20-22 34-48 34-30 0-56-22-48-52Z" fill="#f4f0e6" />
-      <path d="M58 92c10-20 40-30 66-22 10 3 18 8 22 14-24-4-50 4-66 24-8-4-16-10-22-16Z" fill="#1a1a17" />
-      <path d="M74 98c18-4 38-4 56 2" stroke="#f8f3e6" strokeWidth="5" strokeLinecap="round" fill="none" />
+      <path
+        d="M58 92c10-20 40-30 66-22 22 6 32 22 30 40-2 20-22 34-48 34-30 0-56-22-48-52Z"
+        fill="#f4f0e6"
+      />
+      <path
+        d="M58 92c10-20 40-30 66-22 10 3 18 8 22 14-24-4-50 4-66 24-8-4-16-10-22-16Z"
+        fill="#1a1a17"
+      />
+      <path
+        d="M74 98c18-4 38-4 56 2"
+        stroke="#f8f3e6"
+        strokeWidth="5"
+        strokeLinecap="round"
+        fill="none"
+      />
       {/* head */}
       <circle cx="140" cy="62" r="22" fill="#1a1a17" />
       <circle cx="148" cy="56" r="3.5" fill="#f8f3e6" />
       <circle cx="148.6" cy="56" r="1.8" fill="#1a1a17" />
       <path d="M160 60 186 66l-26 6Z" fill="#1a1a17" />
       {/* legs */}
-      <path d="M100 142v26M116 140v28M94 168h12M110 168h12" stroke="#5e5a4e" strokeWidth="3" strokeLinecap="round" />
+      <path
+        d="M100 142v26M116 140v28M94 168h12M110 168h12"
+        stroke="#5e5a4e"
+        strokeWidth="3"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }
-
 
 /** Each silhouette: a filled body path plus optional stroked details (legs, perch, crest). */
 const SILHOUETTES: Record<SilhouetteKind, { body: string; detail?: string }> = {
@@ -102,7 +154,13 @@ export function BirdSilhouette({ kind = 'perched', ...p }: Props & { kind?: Silh
     <svg viewBox="0 0 100 100" {...hidden} {...p}>
       <path d={body} fill="currentColor" />
       {detail && (
-        <path d={detail} stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+        <path
+          d={detail}
+          stroke="currentColor"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+          fill="none"
+        />
       )}
     </svg>
   );

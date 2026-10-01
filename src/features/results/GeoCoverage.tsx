@@ -6,7 +6,9 @@ import { cn } from '@/lib/cn';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 
-const RegionMap = lazy(() => import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })));
+const RegionMap = lazy(() =>
+  import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })),
+);
 
 const LEVEL_NOUN = { state: 'states & UTs', district: 'districts', country: 'countries' } as const;
 
@@ -34,19 +36,27 @@ export function GeoCoverage({ event, results }: { event: BCIEvent; results: Even
                   type="button"
                   onClick={() => select(r.id)}
                   aria-pressed={r.id === selectedId}
-                  className={cn('grid w-full grid-cols-[8rem_1fr_auto] items-center gap-3 px-1 py-0.5 text-left', r.id === selectedId && 'bg-surface-2 font-semibold')}
+                  className={cn(
+                    'grid w-full grid-cols-[8rem_1fr_auto] items-center gap-3 px-1 py-0.5 text-left',
+                    r.id === selectedId && 'bg-surface-2 font-semibold',
+                  )}
                 >
                   <span className="truncate">{r.name}</span>
                   {/* Simple ranked bar: one series, one colour */}
                   <span aria-hidden className="h-2.5 bg-hairline">
-                    <span className="block h-full bg-[var(--chart-1)]" style={{ width: `${((r.checklists ?? 0) / max) * 100}%` }} />
+                    <span
+                      className="block h-full bg-[var(--chart-1)]"
+                      style={{ width: `${((r.checklists ?? 0) / max) * 100}%` }}
+                    />
                   </span>
                   <span className="tabular">{formatNumber(r.checklists)}</span>
                 </button>
               </li>
             ))}
         </ol>
-        <p className="text-xs text-muted">Top {noun} by checklists. Select one to highlight it on the map.</p>
+        <p className="text-xs text-muted">
+          Top {noun} by checklists. Select one to highlight it on the map.
+        </p>
       </div>
       {results.regionLevel !== 'country' && (
         <Suspense fallback={<Skeleton className="aspect-[9/10] w-full" />}>

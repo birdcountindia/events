@@ -8,16 +8,28 @@ import { BirdImage } from '@/components/media/BirdImage';
 import { Chip } from '@/components/ui/Chip';
 import { StatusChip } from './StatusChip';
 
-const CATEGORY_LABEL = { main: 'Main event', regional: 'Regional', partner: 'Partner event' } as const;
+const CATEGORY_LABEL = {
+  main: 'Main event',
+  regional: 'Regional',
+  partner: 'Partner event',
+} as const;
 
 /** Wireframe page 1 row: title, description and dates, status, "View →". */
-export function EventListItem({ event, parentName }: { event: EventWithStatus; parentName?: string }) {
+export function EventListItem({
+  event,
+  parentName,
+}: {
+  event: EventWithStatus;
+  parentName?: string;
+}) {
   const highlighted = event.status !== 'past';
   return (
     <article
       className={cn(
         'group relative grid grid-cols-[4.5rem_1fr] gap-4 border-2 bg-surface p-3 transition-[transform,box-shadow] sm:grid-cols-[7rem_1fr_auto] sm:p-4',
-        highlighted ? 'border-line shadow-brut-sm hover:-translate-y-0.5 hover:shadow-brut' : 'border-hairline hover:border-line',
+        highlighted
+          ? 'border-line shadow-brut-sm hover:-translate-y-0.5 hover:shadow-brut'
+          : 'border-hairline hover:border-line',
       )}
     >
       <BirdImage
@@ -31,11 +43,18 @@ export function EventListItem({ event, parentName }: { event: EventWithStatus; p
         <div className="mb-1.5 flex flex-wrap items-center gap-1.5">
           <StatusChip status={event.status} isNext={event.isNext} wording="long" />
           <Chip tone="neutral">{CATEGORY_LABEL[event.category]}</Chip>
-          {event.dataStage !== 'none' && <Chip tone="outline" className="border-hairline">{DATA_STAGE_LABEL[event.dataStage]}</Chip>}
+          {event.dataStage !== 'none' && (
+            <Chip tone="outline" className="border-hairline">
+              {DATA_STAGE_LABEL[event.dataStage]}
+            </Chip>
+          )}
         </div>
         <h3 className="font-display text-xl !leading-tight sm:text-2xl">
           {/* The whole row is clickable via the stretched link. */}
-          <Link to={`/events/${event.slug}`} className="break-words after:absolute after:inset-0 hover:underline focus-visible:outline-none">
+          <Link
+            to={`/events/${event.slug}`}
+            className="break-words after:absolute after:inset-0 hover:underline focus-visible:outline-none"
+          >
             {event.name}
           </Link>
         </h3>

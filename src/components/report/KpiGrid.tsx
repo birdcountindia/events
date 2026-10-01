@@ -34,10 +34,10 @@ export function KpiGrid({ kpis, previous }: { kpis: StatItem[]; previous?: YearP
   return (
     <dl
       className={cn(
-        "grid grid-cols-2 gap-px border-2 border-line bg-line",
-        kpis.length === 3 ? "sm:grid-cols-3" : kpis.length >= 4 ? "md:grid-cols-4" : "",
+        'grid grid-cols-2 gap-px border-2 border-line bg-line',
+        kpis.length === 3 ? 'sm:grid-cols-3' : kpis.length >= 4 ? 'md:grid-cols-4' : '',
         // Odd counts on two columns: let the last tile span the row.
-        "[&>*:last-child:nth-child(odd)]:col-span-2 sm:[&>*:last-child:nth-child(odd)]:col-span-1",
+        '[&>*:last-child:nth-child(odd)]:col-span-2 sm:[&>*:last-child:nth-child(odd)]:col-span-1',
       )}
     >
       {kpis.map((k) => {

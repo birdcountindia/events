@@ -1,10 +1,4 @@
-import type {
-  BCIEvent,
-  EventResults,
-  RegionStat,
-  SpeciesSummary,
-  StatKey,
-} from '@/api/types';
+import type { BCIEvent, EventResults, RegionStat, SpeciesSummary, StatKey } from '@/api/types';
 import { INDIA_STATES, stateById, COUNTRIES, type BroadRegion } from '@/api/reference/states';
 import { normalizeCampusRows } from '@/api/normalize';
 import { buildCampusSheet } from './campusSheet';
@@ -44,7 +38,10 @@ function regionStats(
     species:
       totalSpecies === null
         ? null
-        : Math.min(totalSpecies, Math.round(totalSpecies * Math.min(0.92, 0.1 + Math.pow(p.share, 0.42)))),
+        : Math.min(
+            totalSpecies,
+            Math.round(totalSpecies * Math.min(0.92, 0.1 + Math.pow(p.share, 0.42))),
+          ),
     eBirders: Math.max(1, Math.round(p.value / (5 + rand() * 7))),
   }));
 }
@@ -61,7 +58,11 @@ function buildRegions(event: BCIEvent, rand: () => number): EventResults['region
       weight: [7, 2, 1][i] ?? 1,
     }));
     return regionStats(
-      distribute(countries, checklists, rand).map((d) => ({ ...d.item, share: d.share, value: d.value })),
+      distribute(countries, checklists, rand).map((d) => ({
+        ...d.item,
+        share: d.share,
+        value: d.value,
+      })),
       species,
       rand,
     );
@@ -73,7 +74,11 @@ function buildRegions(event: BCIEvent, rand: () => number): EventResults['region
     const reporting = statValue(event, 'districts') ?? all.length;
     const withData = all.slice(0, Math.min(all.length, reporting));
     const stats = regionStats(
-      distribute(withData, checklists, rand).map((d) => ({ ...d.item, share: d.share, value: d.value })),
+      distribute(withData, checklists, rand).map((d) => ({
+        ...d.item,
+        share: d.share,
+        value: d.value,
+      })),
       species,
       rand,
     );
@@ -87,9 +92,17 @@ function buildRegions(event: BCIEvent, rand: () => number): EventResults['region
     return [...stats, ...missing];
   }
 
-  const states = INDIA_STATES.map((s) => ({ id: s.id, name: s.name, weight: STATE_WEIGHTS[s.id] ?? 0.3 }));
+  const states = INDIA_STATES.map((s) => ({
+    id: s.id,
+    name: s.name,
+    weight: STATE_WEIGHTS[s.id] ?? 0.3,
+  }));
   return regionStats(
-    distribute(states, checklists, rand).map((d) => ({ ...d.item, share: d.share, value: d.value })),
+    distribute(states, checklists, rand).map((d) => ({
+      ...d.item,
+      share: d.share,
+      value: d.value,
+    })),
     species,
     rand,
   ).map((r) => ({ ...r, districtsCovered: Math.max(1, Math.round((r.checklists ?? 0) / 90)) }));
@@ -172,10 +185,15 @@ export function buildEventResults(event: BCIEvent): EventResults {
     history,
     regions,
     regionLevel:
-      event.layoutType === 'multi-country' ? 'country' : event.scope.level === 'state' ? 'district' : 'state',
+      event.layoutType === 'multi-country'
+        ? 'country'
+        : event.scope.level === 'state'
+          ? 'district'
+          : 'state',
     campuses: event.seriesId === 'cbc' ? normalizeCampusRows(buildCampusSheet()) : [],
     topSpecies: buildTopSpecies(event, rand),
-    speciesByRegion: national && event.dataStage === 'final' ? buildSpeciesByRegion(rand) : undefined,
+    speciesByRegion:
+      national && event.dataStage === 'final' ? buildSpeciesByRegion(rand) : undefined,
     notes: NOTES[event.slug] ?? [],
     gallery: GALLERY[event.slug] ?? [],
     caveat: CAVEATS[event.dataStage],

@@ -14,12 +14,21 @@ interface StatusBannerProps {
 
 const CONFIG: Record<DataStage, { title: string; tone: string; Icon: typeof CheckIcon }> = {
   live: { title: 'Live summary', tone: 'bg-coral text-on-accent', Icon: LiveIcon },
-  preliminary: { title: 'Preliminary results available', tone: 'bg-mustard text-on-accent', Icon: ClipboardIcon },
+  preliminary: {
+    title: 'Preliminary results available',
+    tone: 'bg-mustard text-on-accent',
+    Icon: ClipboardIcon,
+  },
   final: { title: 'Final results', tone: 'bg-panel text-panel-ink', Icon: CheckIcon },
   none: { title: 'Results not yet available', tone: 'bg-surface-2 text-ink', Icon: CalendarIcon },
 };
 
-function message(stage: DataStage, status: EventStatus, asOf: string | null | undefined, range: string): string {
+function message(
+  stage: DataStage,
+  status: EventStatus,
+  asOf: string | null | undefined,
+  range: string,
+): string {
   switch (stage) {
     case 'live':
       return `The count is on (${range}). Numbers update as checklists come in${asOf ? `; last refreshed ${formatTimestampDate(asOf)}` : ''}.`;
@@ -38,13 +47,18 @@ function message(stage: DataStage, status: EventStatus, asOf: string | null | un
 export function StatusBanner({ stage, status, asOf, startDate, endDate }: StatusBannerProps) {
   const { title, tone, Icon } = CONFIG[stage];
   return (
-    <div role="status" className="flex items-center gap-4 border-2 border-line bg-surface p-4 shadow-brut sm:p-5">
+    <div
+      role="status"
+      className="flex items-center gap-4 border-2 border-line bg-surface p-4 shadow-brut sm:p-5"
+    >
       <span className={cn('grid size-14 shrink-0 place-items-center border-2 border-line', tone)}>
         <Icon className={cn('size-7', stage === 'live' && 'motion-safe:animate-pulse')} />
       </span>
       <div>
         <p className="font-display text-2xl !leading-tight sm:text-3xl">{title}</p>
-        <p className="mt-1 text-sm text-muted">{message(stage, status, asOf, formatDateRange(startDate, endDate))}</p>
+        <p className="mt-1 text-sm text-muted">
+          {message(stage, status, asOf, formatDateRange(startDate, endDate))}
+        </p>
       </div>
     </div>
   );

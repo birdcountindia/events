@@ -43,7 +43,8 @@ const PATTERNS = [
 
 const QUIRKS: RawCampusRow[] = [
   {
-    'Campus Name': 'St. Josephâ€™s College of Arts and Science for Women (Autonomous), Affiliated to the State University',
+    'Campus Name':
+      'St. Josephâ€™s College of Arts and Science for Women (Autonomous), Affiliated to the State University',
     City: 'Coimbatore',
     State: 'Tamil Nadu',
     '# Total Species': '74',
@@ -75,7 +76,8 @@ const QUIRKS: RawCampusRow[] = [
     'Most Common Species Reported': '',
   },
   {
-    'Campus Name': 'Krishi Vigyan Kendra – Research Farm & Hostel Grounds (North Block / South Block)',
+    'Campus Name':
+      'Krishi Vigyan Kendra – Research Farm & Hostel Grounds (North Block / South Block)',
     City: 'Jorhat',
     State: 'Assam',
     '# Total Species': '1,02',
@@ -96,7 +98,9 @@ export function buildCampusSheet(total = 420): RawCampusRow[] {
     const city = pick(rand, CITIES[state.id] ?? [state.name.split(' ')[0] ?? state.name]);
     const base = pick(rand, PATTERNS)(city);
     // Duplicates are introduced deliberately via QUIRKS only.
-    const name = seen.has(`${base}|${state.id}`) ? base.replace(', ', ` (Unit ${(i % 9) + 2}), `) : base;
+    const name = seen.has(`${base}|${state.id}`)
+      ? base.replace(', ', ` (Unit ${(i % 9) + 2}), `)
+      : base;
     if (seen.has(`${name}|${state.id}`)) continue;
     seen.add(`${name}|${state.id}`);
     const species = randInt(rand, 18, 160);

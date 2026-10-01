@@ -22,7 +22,10 @@ export function NotificationsMenu() {
         .slice(0, 5)
         .map((e) => ({
           slug: e.slug,
-          title: e.status === 'ongoing' ? `${e.shortName ?? e.name} is happening now` : `${e.shortName ?? e.name} is coming up`,
+          title:
+            e.status === 'ongoing'
+              ? `${e.shortName ?? e.name} is happening now`
+              : `${e.shortName ?? e.name} is coming up`,
           when: formatDateRange(e.startDate, e.endDate),
           ongoing: e.status === 'ongoing',
         })),
@@ -41,7 +44,10 @@ export function NotificationsMenu() {
       >
         <BellIcon className="size-5" />
         {items.length > 0 && (
-          <span aria-hidden className="absolute top-2 right-2 size-2 rounded-full bg-coral ring-2 ring-bg" />
+          <span
+            aria-hidden
+            className="absolute top-2 right-2 size-2 rounded-full bg-coral ring-2 ring-bg"
+          />
         )}
       </button>
       {open && (
@@ -51,7 +57,9 @@ export function NotificationsMenu() {
         >
           <p className="border-b border-hairline px-4 py-2.5 font-display text-base">Updates</p>
           {items.length === 0 ? (
-            <p className="px-4 py-4 text-sm text-muted">No counts are on right now. Check back soon!</p>
+            <p className="px-4 py-4 text-sm text-muted">
+              No counts are on right now. Check back soon!
+            </p>
           ) : (
             <ul>
               {items.map((item) => (
@@ -63,7 +71,10 @@ export function NotificationsMenu() {
                   >
                     <span
                       aria-hidden
-                      className={cn('mt-1.5 size-2 shrink-0 rounded-full', item.ongoing ? 'bg-forest-text' : 'bg-orange')}
+                      className={cn(
+                        'mt-1.5 size-2 shrink-0 rounded-full',
+                        item.ongoing ? 'bg-forest-text' : 'bg-orange',
+                      )}
                     />
                     <span>
                       <span className="block text-sm font-semibold">{item.title}</span>

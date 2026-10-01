@@ -42,40 +42,47 @@ export function TrendsPanel({ history, year }: { history: YearPoint[]; year: num
   const label = METRICS.find((m) => m.key === metric)?.label ?? metric;
   return (
     <div className="@container">
-    <div className="grid grid-cols-1 gap-8 @4xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
-      <Tabs
-        label="Trend metric"
-        className="min-w-0"
-        items={available.map((m) => ({ key: m.key, label: m.label }))}
-        value={available.some((m) => m.key === metric) ? metric : (available[0]?.key ?? 'checklists')}
-        onChange={setMetric}
-      >
-        {(active) => (
-          <Suspense fallback={<Skeleton className="h-[240px] w-full" />}>
-            <TrendLineChart
-              data={sorted.map((p) => ({ year: p.year, value: (p[active] as number | null | undefined) ?? null }))}
-              valueLabel={label}
-              title={`${label} per year`}
-              highlightYear={year}
-            />
-            <p className="mt-2 text-xs text-muted">
-              {sorted[0]?.year}–{sorted[sorted.length - 1]?.year}. Gaps mean no figure was recorded that year. Highlighted
-              point: this edition.
+      <div className="grid grid-cols-1 gap-8 @4xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
+        <Tabs
+          label="Trend metric"
+          className="min-w-0"
+          items={available.map((m) => ({ key: m.key, label: m.label }))}
+          value={
+            available.some((m) => m.key === metric) ? metric : (available[0]?.key ?? 'checklists')
+          }
+          onChange={setMetric}
+        >
+          {(active) => (
+            <Suspense fallback={<Skeleton className="h-[240px] w-full" />}>
+              <TrendLineChart
+                data={sorted.map((p) => ({
+                  year: p.year,
+                  value: (p[active] as number | null | undefined) ?? null,
+                }))}
+                valueLabel={label}
+                title={`${label} per year`}
+                highlightYear={year}
+              />
+              <p className="mt-2 text-xs text-muted">
+                {sorted[0]?.year}–{sorted[sorted.length - 1]?.year}. Gaps mean no figure was
+                recorded that year. Highlighted point: this edition.
+              </p>
+            </Suspense>
+          )}
+        </Tabs>
+        <div>
+          <h3 className="mb-3 font-display text-lg">Year-wise comparison</h3>
+          {current && previous ? (
+            <YearComparison current={current} previous={previous} />
+          ) : (
+            <p className="text-sm text-muted">
+              {current
+                ? 'No figures from last year to compare with.'
+                : 'This edition’s figures aren’t in yet.'}
             </p>
-          </Suspense>
-        )}
-      </Tabs>
-      <div>
-        <h3 className="mb-3 font-display text-lg">Year-wise comparison</h3>
-        {current && previous ? (
-          <YearComparison current={current} previous={previous} />
-        ) : (
-          <p className="text-sm text-muted">
-            {current ? 'No figures from last year to compare with.' : 'This edition’s figures aren’t in yet.'}
-          </p>
-        )}
+          )}
+        </div>
       </div>
-    </div>
     </div>
   );
 }

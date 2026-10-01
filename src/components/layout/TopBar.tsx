@@ -36,8 +36,15 @@ export function TopBar({ onOpenMenu, menuOpen }: TopBarProps) {
           aria-label="People, birds, better tomorrows"
         >
           <span className="shrink-0">
-            People <span aria-hidden className="mx-1.5">/</span> Birds{' '}
-            <span aria-hidden className="mx-1.5">/</span> Better tomorrows
+            People{' '}
+            <span aria-hidden className="mx-1.5">
+              /
+            </span>{' '}
+            Birds{' '}
+            <span aria-hidden className="mx-1.5">
+              /
+            </span>{' '}
+            Better tomorrows
           </span>
           <span aria-hidden className="h-px max-w-80 flex-1 bg-ink/70" />
         </p>

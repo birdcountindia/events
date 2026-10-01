@@ -69,9 +69,7 @@ describe('dates', () => {
   it('collapses shared parts of a range', () => {
     expect(formatDateRange('2026-01-15', '2026-01-17')).toBe('15–17 January 2026');
     expect(formatDateRange('2026-10-30', '2026-11-02')).toBe('30 October – 2 November 2026');
-    expect(formatDateRange('2026-12-28', '2027-01-03')).toBe(
-      '28 December 2026 – 3 January 2027',
-    );
+    expect(formatDateRange('2026-12-28', '2027-01-03')).toBe('28 December 2026 – 3 January 2027');
     expect(formatDateRange('2026-10-10', '2026-10-10')).toBe('10 October 2026');
     expect(formatDateRange('2026-10-10', null)).toBe('10 October 2026');
   });

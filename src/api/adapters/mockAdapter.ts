@@ -1,4 +1,11 @@
-import type { BCIEvent, EventResults, HomeSummary, Partner, RegionStat, SpeciesSummary } from '../types';
+import type {
+  BCIEvent,
+  EventResults,
+  HomeSummary,
+  Partner,
+  RegionStat,
+  SpeciesSummary,
+} from '../types';
 import { MOCK_EVENTS } from '@/mocks/events';
 import { SERIES_HISTORY } from '@/mocks/history';
 import { buildEventResults } from '@/mocks/results';
@@ -61,7 +68,8 @@ function buildHomeSummary(): HomeSummary {
   for (const series of Object.keys(SERIES_HISTORY)) {
     if (series.startsWith('bihu-')) continue; // sub-events are already in the bihu total
     for (const point of SERIES_HISTORY[series] ?? []) {
-      if (point.eBirders !== null) years.set(point.year, (years.get(point.year) ?? 0) + point.eBirders);
+      if (point.eBirders !== null)
+        years.set(point.year, (years.get(point.year) ?? 0) + point.eBirders);
     }
   }
   const latestYear = Math.max(...years.keys());
@@ -143,7 +151,11 @@ export const mockAdapter: DataAdapter = {
         commonName: sp.commonName,
         scientificName: sp.scientificName,
         checklists: counts.get(sp.code) ?? null,
-        image: { src: sp.photo, alt: sp.commonName, placeholder: { silhouette: sp.silhouette, tone: sp.tone } },
+        image: {
+          src: sp.photo,
+          alt: sp.commonName,
+          placeholder: { silhouette: sp.silhouette, tone: sp.tone },
+        },
       }));
     }),
   listPartners: () =>

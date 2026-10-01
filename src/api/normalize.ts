@@ -39,7 +39,8 @@ export function optionalText(value: string | null | undefined): string | null {
 
 /** Parses a count cell. Placeholders and garbage become null, never NaN. */
 export function parseCount(value: string | number | null | undefined): number | null {
-  if (typeof value === 'number') return Number.isFinite(value) && value >= 0 ? Math.round(value) : null;
+  if (typeof value === 'number')
+    return Number.isFinite(value) && value >= 0 ? Math.round(value) : null;
   const text = optionalText(value ?? '');
   if (text === null) return null;
   const digits = text.replace(/[,\s_]/g, '');

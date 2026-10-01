@@ -14,7 +14,9 @@ const checklists = (e: E) => e.stats.find((s) => s.key === 'checklists')?.value 
  */
 export function pickFeatured(events: E[], count = 3): E[] {
   const pool = events.filter((e) => !e.parentSlug || e.layoutType !== 'state-district-map');
-  const ongoing = [...pool.filter((e) => e.status === 'ongoing')].sort((a, b) => checklists(b) - checklists(a))[0];
+  const ongoing = [...pool.filter((e) => e.status === 'ongoing')].sort(
+    (a, b) => checklists(b) - checklists(a),
+  )[0];
   const next = pool.find((e) => e.status === 'upcoming');
   const recent = pool.find((e) => e.status === 'past' && e.dataStage !== 'none');
 

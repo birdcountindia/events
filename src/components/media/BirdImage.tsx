@@ -97,7 +97,12 @@ export function BirdImage({
 
   return (
     <div
-      className={cn('relative overflow-hidden bg-surface-2', aspect, torn && 'torn-bottom', className)}
+      className={cn(
+        'relative overflow-hidden bg-surface-2',
+        aspect,
+        torn && 'torn-bottom',
+        className,
+      )}
       style={style}
     >
       {showPlaceholder ? (

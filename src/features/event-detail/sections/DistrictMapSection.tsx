@@ -7,7 +7,9 @@ import { Skeleton } from '@/components/ui/Skeleton';
 import { HandNote } from '@/components/collage/HandNote';
 import { Section, WithResults, type ResultsQuery } from './Section';
 
-const RegionMap = lazy(() => import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })));
+const RegionMap = lazy(() =>
+  import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })),
+);
 
 /** State-level events: district map with hover stats, plus data and report links (wireframe 5). */
 export function DistrictMapSection({ event, query }: { event: BCIEvent; query: ResultsQuery }) {
@@ -38,8 +40,8 @@ export function DistrictMapSection({ event, query }: { event: BCIEvent; query: R
               </Suspense>
               <div className="space-y-5">
                 <p className="text-sm text-muted">
-                  {results.regions.filter((r) => r.checklists).length} of {results.regions.length} districts have
-                  submitted checklists
+                  {results.regions.filter((r) => r.checklists).length} of {results.regions.length}{' '}
+                  districts have submitted checklists
                   {event.dataStage === 'live' ? ' so far.' : '.'}
                 </p>
                 <div className="flex flex-wrap gap-3">
