@@ -41,7 +41,8 @@ export function TrendsPanel({ history, year }: { history: YearPoint[]; year: num
 
   const label = METRICS.find((m) => m.key === metric)?.label ?? metric;
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
+    <div className="@container">
+    <div className="grid gap-8 @4xl:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
       <Tabs
         label="Trend metric"
         items={available.map((m) => ({ key: m.key, label: m.label }))}
@@ -73,6 +74,7 @@ export function TrendsPanel({ history, year }: { history: YearPoint[]; year: num
           </p>
         )}
       </div>
+    </div>
     </div>
   );
 }
