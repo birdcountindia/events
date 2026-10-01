@@ -1,0 +1,8 @@
+dist
+node_modules
+coverage
+playwright-report
+test-results
+src/assets/geo
+docs/screenshots
+design-reference

@@ -1,0 +1,142 @@
+/*
+ * Design tokens. Every colour in the UI resolves to one of these variables,
+ * so re-theming means editing this file only. Tailwind utilities map to them
+ * in index.css (@theme inline), e.g. bg-surface, text-muted, border-ink.
+ */
+:root {
+  color-scheme: light;
+
+  /* Paper */
+  --bg: #f4eddc;
+  --surface: #f8f3e6;
+  --surface-2: #ece3cc;
+  --ink: #1a1a17;
+  --muted: #5e5a4e;
+  --line: #1a1a17;
+  --hairline: rgb(26 26 23 / 0.18);
+  --shadow: #1a1a17;
+
+  /* Accents */
+  --mustard: #e9c032;
+  --mustard-soft: #f1d778;
+  --forest: #1f4b3a;
+  --blue: #4f86a6;
+  --orange: #e8832a;
+  --coral: #d9553f;
+  /* Text-safe accent variants (AA on --bg / --surface) */
+  --forest-text: #1f4b3a;
+  --blue-text: #2f5f7c;
+  --coral-text: #a8361f;
+  --orange-text: #8f4a0e;
+
+  /* Roles */
+  --on-accent: #1a1a17; /* text on mustard / soft chips */
+  --panel: #1f4b3a; /* big stat panels */
+  --panel-ink: #f4eddc;
+  --panel-muted: #c9d3c4;
+  --panel-line: rgb(244 237 220 / 0.25);
+  --cta: #1a1a17; /* card buttons */
+  --cta-ink: #f8f3e6;
+  --cta-alt: #1a1a17;
+  --cta-alt-ink: #f8f3e6;
+  --promo: #a9c7dc; /* "Be a part" block */
+  --promo-ink: #1a1a17;
+  --focus: #2f5f7c;
+
+  /* Status chips */
+  --chip-ongoing: #cfe2c2;
+  --chip-ongoing-ink: #1d4a2c;
+  --chip-upcoming: #e8735a;
+  --chip-upcoming-ink: #1a1a17;
+  --chip-past: #a9c7dc;
+  --chip-past-ink: #1a1a17;
+  --chip-date: #e9c032;
+
+  /* Map/data scale (5 steps, low → high checklist density) */
+  --scale-1: #a7c49a;
+  --scale-2: #e8832a;
+  --scale-3: #e9c032;
+  --scale-4: #d9553f;
+  --scale-5: #2f6b4a;
+  --map-empty: #e7dfca;
+  --map-stroke: #f8f3e6;
+
+  /* Charts */
+  --chart-1: #8fae7c;
+  --chart-2: #e9c032;
+  --chart-3: #e8832a;
+  --chart-4: #4f86a6;
+  --chart-5: #2f6b4a;
+  --grid: rgb(26 26 23 / 0.12);
+
+  --tape: rgb(233 192 50 / 0.55);
+  --tape-alt: rgb(79 134 166 / 0.45);
+  --scrap: #efe4c6;
+  --grain-opacity: 0.35;
+}
+
+:root.dark {
+  color-scheme: dark;
+
+  /* Chalkboard */
+  --bg: #121211;
+  --surface: #1b1b19;
+  --surface-2: #252521;
+  --ink: #efe7d3;
+  --muted: #a39e8e;
+  --line: #d9d1bd;
+  --hairline: rgb(239 231 211 / 0.18);
+  --shadow: rgb(239 231 211 / 0.16);
+
+  --mustard: #f2c53d;
+  --mustard-soft: #c9a43a;
+  --forest: #1d3a2d;
+  --blue: #6fa3c2;
+  --orange: #f0943f;
+  --coral: #e86a52;
+  --forest-text: #9fcfb0;
+  --blue-text: #9cc4dc;
+  --coral-text: #f59a86;
+  --orange-text: #f6b06f;
+
+  --on-accent: #121211;
+  --panel: #1c3a2c;
+  --panel-ink: #efe7d3;
+  --panel-muted: #b8c4b6;
+  --panel-line: rgb(239 231 211 / 0.22);
+  --cta: #f2c53d;
+  --cta-ink: #121211;
+  --cta-alt: #5f9fa6;
+  --cta-alt-ink: #0e1414;
+  --promo: #2f5b70;
+  --promo-ink: #efe7d3;
+  --focus: #f2c53d;
+
+  --chip-ongoing: #5d9b6c;
+  --chip-ongoing-ink: #0d1a10;
+  --chip-upcoming: #e8735a;
+  --chip-upcoming-ink: #121211;
+  --chip-past: #8db7d0;
+  --chip-past-ink: #121211;
+  --chip-date: #f2c53d;
+
+  --scale-1: #8fb98a;
+  --scale-2: #f0943f;
+  --scale-3: #f2c53d;
+  --scale-4: #e86a52;
+  --scale-5: #4f9a68;
+  --map-empty: #2a2a26;
+  --map-stroke: #121211;
+
+  --chart-1: #4f9a68;
+  --chart-2: #f2c53d;
+  --chart-3: #f0943f;
+  --chart-4: #6fa3c2;
+  --chart-5: #8fb98a;
+  --grid: rgb(239 231 211 / 0.12);
+
+  --tape: rgb(242 197 61 / 0.5);
+  --tape-alt: rgb(95 159 166 / 0.55);
+  --scrap: #d8cdb0;
+  --grain-opacity: 0.5;
+}
