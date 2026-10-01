@@ -19,8 +19,8 @@ export default tseslint.config(
     },
   },
   {
-    // Route table and tests aren't component modules; Fast Refresh rules don't apply.
-    files: ['src/app/router.tsx', '**/*.test.{ts,tsx}', 'e2e/**'],
+    // Route/layout registries and tests aren't component modules; Fast Refresh rules don't apply.
+    files: ['src/app/router.tsx', 'src/features/event-detail/layouts.tsx', '**/*.test.{ts,tsx}', 'e2e/**'],
     rules: { 'react-refresh/only-export-components': 'off' },
   },
 );

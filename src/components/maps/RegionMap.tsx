@@ -7,7 +7,8 @@ import { formatNumber } from '@/lib/format';
 import { Skeleton, LoadingRegion } from '@/components/ui/Skeleton';
 import { ErrorState } from '@/components/ui/ErrorState';
 import { MapIcon } from '@/components/icons';
-import { ChoroplethMap, type MapMetric } from './ChoroplethMap';
+import { ChoroplethMap } from "./ChoroplethMap";
+import type { MapMetric } from "./mapScale";
 import { MapLegend } from './MapLegend';
 import { hasGeoLayer, loadGeoLayer } from './geoData';
 

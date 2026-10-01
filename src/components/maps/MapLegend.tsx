@@ -1,6 +1,6 @@
 import { cn } from '@/lib/cn';
 import type { Bucket } from '@/lib/buckets';
-import { bucketFill } from './ChoroplethMap';
+import { bucketFill } from "./mapScale";
 
 interface MapLegendProps {
   buckets: Bucket[];

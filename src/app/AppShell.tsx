@@ -8,12 +8,25 @@ import { PageSkeleton } from '@/components/ui/PageSkeleton';
 export function AppShell() {
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = useCallback(() => setMenuOpen(false), []);
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
-  // New page: start at the top.
+  // New page: start at the top, or at #section once it has rendered (sections
+  // appear after their data loads, so poll briefly).
   useEffect(() => {
-    window.scrollTo({ top: 0 });
-  }, [pathname]);
+    if (!hash) {
+      window.scrollTo({ top: 0 });
+      return;
+    }
+    let tries = 0;
+    const id = window.setInterval(() => {
+      const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+      if (target || ++tries > 30) {
+        window.clearInterval(id);
+        target?.scrollIntoView({ block: 'start' });
+      }
+    }, 100);
+    return () => window.clearInterval(id);
+  }, [pathname, hash]);
 
   return (
     <div className="flex min-h-dvh">

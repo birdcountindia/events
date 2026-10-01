@@ -12,7 +12,7 @@ function niceCeil(value: number): number {
   if (value <= 10) return Math.max(1, Math.ceil(value));
   const magnitude = 10 ** Math.floor(Math.log10(value));
   const n = value / magnitude;
-  const step = n <= 1 ? 1 : n <= 2 ? 2 : n <= 2.5 ? 2.5 : n <= 5 ? 5 : 10;
+  const step = [1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find((s) => n <= s) ?? 10;
   return step * magnitude;
 }
 

@@ -3,15 +3,8 @@ import type { RegionStat } from '@/api/types';
 import { cn } from '@/lib/cn';
 import { bucketFor, type Bucket } from '@/lib/buckets';
 import { formatNumber } from '@/lib/format';
-import type { GeoLayer } from './geoData';
-
-export type MapMetric = 'checklists' | 'species' | 'eBirders';
-
-export const METRIC_LABEL: Record<MapMetric, string> = {
-  checklists: 'checklists',
-  species: 'species',
-  eBirders: 'eBirders',
-};
+import type { GeoLayer } from "./geoData";
+import { bucketFill, METRIC_LABEL, type MapMetric } from "./mapScale";
 
 interface ChoroplethMapProps {
   layer: GeoLayer;
@@ -24,17 +17,12 @@ interface ChoroplethMapProps {
   className?: string;
 }
 
-/** Fill for a bucket, spreading fewer classes across the 5-step ramp. */
-export function bucketFill(bucket: Bucket | null, total: number, hatchId: string): string {
-  if (!bucket) return `url(#${hatchId})`;
-  const step = total <= 1 ? 3 : Math.round((bucket.index / (total - 1)) * 4) + 1;
-  return `var(--scale-${step})`;
-}
-
 interface Hover {
   id: string;
   x: number;
   y: number;
+  /** Tooltip opens to the left near the right edge. */
+  flip: boolean;
 }
 
 /**
@@ -75,13 +63,15 @@ export function ChoroplethMap({
     const box = wrapper.current?.getBoundingClientRect();
     if (!shape || !box) return;
     const scale = box.width / layer.width;
-    setHover({ id, x: shape.centroid[0] * scale, y: shape.centroid[1] * scale });
+    const x = shape.centroid[0] * scale;
+    setHover({ id, x, y: shape.centroid[1] * scale, flip: x > box.width * 0.6 });
   };
 
   const onPointerMove = (e: PointerEvent, id: string) => {
     const box = wrapper.current?.getBoundingClientRect();
     if (!box) return;
-    setHover({ id, x: e.clientX - box.left, y: e.clientY - box.top });
+    const x = e.clientX - box.left;
+    setHover({ id, x, y: e.clientY - box.top, flip: x > box.width * 0.6 });
   };
 
   const onKeyDown = (e: KeyboardEvent, id: string) => {
@@ -107,7 +97,6 @@ export function ChoroplethMap({
 
   const hovered = hover ? layer.shapes.find((s) => s.id === hover.id) : undefined;
   const hoveredStats = hover ? byId.get(hover.id) : undefined;
-  const flipX = hover && wrapper.current ? hover.x > wrapper.current.clientWidth * 0.6 : false;
   // Draw the selected shape last so its outline sits on top.
   const shapes = useMemo(
     () => [...layer.shapes].sort((a, b) => Number(a.id === selectedId) - Number(b.id === selectedId)),
@@ -176,7 +165,7 @@ export function ChoroplethMap({
           style={{
             left: hover.x,
             top: hover.y,
-            transform: `translate(${flipX ? 'calc(-100% - 12px)' : '12px'}, -50%)`,
+            transform: `translate(${hover.flip ? 'calc(-100% - 12px)' : '12px'}, -50%)`,
           }}
         >
           <p className="mb-1 text-sm font-bold">{hovered.name}</p>

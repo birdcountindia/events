@@ -1,3 +1,7 @@
+import { usePageTitle } from '@/hooks/usePageTitle';
+import { NotFoundContent } from './NotFoundContent';
+
 export default function NotFoundPage() {
-  return <h1 className="font-display text-4xl">Not found</h1>;
+  usePageTitle('Page not found');
+  return <NotFoundContent />;
 }
