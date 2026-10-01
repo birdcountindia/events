@@ -1,9 +1,9 @@
 import { useState, type CSSProperties } from 'react';
 import { cn } from '@/lib/cn';
 import { Skeleton } from '@/components/ui/Skeleton';
-import { BirdSilhouette, type SilhouetteKind } from '@/components/collage/birds';
+import { BirdSilhouette } from '@/components/collage/birds';
 
-export type ImageTone = 'forest' | 'sky' | 'mustard' | 'coral' | 'wetland' | 'dusk';
+import type { ImageTone, SilhouetteKind as Silhouette } from '@/api/types';
 
 export interface BirdImageProps {
   /** Image URL. Missing or failing URLs fall back to an illustrated placeholder. */
@@ -12,7 +12,7 @@ export interface BirdImageProps {
   /** Shown on the placeholder only (e.g. species name). */
   caption?: string;
   tone?: ImageTone;
-  silhouette?: SilhouetteKind;
+  silhouette?: Silhouette;
   /** Tailwind aspect utility, e.g. "aspect-[4/3]". Omit to fill the parent. */
   aspect?: string;
   treatment?: 'none' | 'duotone';
@@ -49,7 +49,7 @@ function Placeholder({
 }: {
   caption?: string;
   tone: ImageTone;
-  silhouette: SilhouetteKind;
+  silhouette: Silhouette;
 }) {
   return (
     <div className="absolute inset-0 overflow-hidden" style={{ background: GRADIENTS[tone] }}>

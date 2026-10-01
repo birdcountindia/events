@@ -1,4 +1,5 @@
 import type { SVGProps } from 'react';
+import type { SilhouetteKind } from '@/api/types';
 
 /**
  * Original flat bird illustrations (no third-party artwork). Characters are
@@ -60,7 +61,6 @@ export function MagpieRobinCharacter(p: Props) {
   );
 }
 
-export type SilhouetteKind = 'perched' | 'kingfisher' | 'wader' | 'peacock' | 'crow' | 'flying';
 
 /** Each silhouette: a filled body path plus optional stroked details (legs, perch, crest). */
 const SILHOUETTES: Record<SilhouetteKind, { body: string; detail?: string }> = {

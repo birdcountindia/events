@@ -18,4 +18,9 @@ export default tseslint.config(
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
     },
   },
+  {
+    // Route table and tests aren't component modules; Fast Refresh rules don't apply.
+    files: ['src/app/router.tsx', '**/*.test.{ts,tsx}', 'e2e/**'],
+    rules: { 'react-refresh/only-export-components': 'off' },
+  },
 );
