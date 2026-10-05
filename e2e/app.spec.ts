@@ -8,9 +8,7 @@ test.describe('home', () => {
       await expect(
         page.getByRole('heading', { level: 1, name: /count birds. share lists/i }),
       ).toBeVisible();
-      await expect(
-        page.getByRole('img', { name: /indian roller standing on grassland/i }),
-      ).toBeVisible();
+      await expect(page.getByRole('img', { name: /two asian green bee-eaters/i })).toBeVisible();
       await expect(page.getByRole('link', { name: /explore events/i }).first()).toBeVisible();
       await expect(page.locator('html')).toHaveClass(theme === 'dark' ? /dark/ : /^(?!.*dark).*$/);
       await expect(page.getByRole('heading', { name: /featured events/i })).toBeVisible();

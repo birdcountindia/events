@@ -13,6 +13,7 @@ export function PhotoCredit({ photo, className }: { photo: CreditedPhoto; classN
       <a href={photo.licenseUrl} target="_blank" rel="noreferrer noopener" className="underline">
         {photo.license}
       </a>
+      {photo.modified && ` (${photo.modified})`}
     </p>
   );
 }

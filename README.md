@@ -191,9 +191,9 @@ Only use photos you have the rights to, and fill in `credit`.
 
 - State and district boundaries are from [DataMeet `maps`](https://github.com/datameet/maps), **CC BY 4.0** (© DataMeet contributors). They were simplified with mapshaper and follow India's official boundary depiction.
 - Map boundaries are credited directly under every map, as the licence requires.
-- Photos (Wikimedia Commons, **CC BY 4.0**, credited next to each photo):
-  - Indian Roller, Bandhavgarh National Park, by [Bernard Gagnon](https://commons.wikimedia.org/wiki/File:Indian_roller_in_Bandhavgarh_National_Park_02.jpg)
-  - Great Hornbill, Valparai (Western Ghats), by [Rohitjahnavi](<https://commons.wikimedia.org/wiki/File:Great_Hornbill_(Buceros_bicornis)_Valparai_Spondias_pinnata_DSCN3999,_Western_Ghats,_Tamil_Nadu,_India_01.jpg>)
+- Photos (Wikimedia Commons, credited next to each photo):
+  - Asian Green Bee-eaters, Singur (West Bengal), by [Tisha Mukherjee](https://commons.wikimedia.org/wiki/File:Asian_green_bee-eater_in_Singur_October_2024_by_Tisha_Mukherjee_01.jpg), **CC BY-SA 4.0** (cropped; the cropped file is shared under the same licence)
+  - Great Hornbill, Valparai (Western Ghats), **CC BY 4.0**, by [Rohitjahnavi](<https://commons.wikimedia.org/wiki/File:Great_Hornbill_(Buceros_bicornis)_Valparai_Spondias_pinnata_DSCN3999,_Western_Ghats,_Tamil_Nadu,_India_01.jpg>)
 - Fonts are under the SIL Open Font License, via @fontsource.
 - All bird illustrations and silhouettes are original to this project.
 

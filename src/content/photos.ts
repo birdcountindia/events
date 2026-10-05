@@ -12,21 +12,24 @@ export interface CreditedPhoto {
   license: string;
   licenseUrl: string;
   sourceUrl: string;
+  /** How the file differs from the original, if at all (licences ask for this). */
+  modified?: string;
   width: number;
   height: number;
 }
 
 export const HOME_BANNER_PHOTO: CreditedPhoto = {
-  src: '/images/indian-roller-bandhavgarh.webp',
-  alt: 'An Indian Roller standing on grassland, its turquoise and lilac plumage catching the light',
-  caption: 'Indian Roller, Bandhavgarh National Park',
-  author: 'Bernard Gagnon',
-  license: 'CC BY 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
+  src: '/images/green-bee-eaters-singur.webp',
+  alt: 'Two Asian Green Bee-eaters perched one above the other on a thin stem, against a soft golden-green background',
+  caption: 'Asian Green Bee-eaters, Singur, West Bengal',
+  author: 'Tisha Mukherjee',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
   sourceUrl:
-    'https://commons.wikimedia.org/wiki/File:Indian_roller_in_Bandhavgarh_National_Park_02.jpg',
-  width: 1400,
-  height: 933,
+    'https://commons.wikimedia.org/wiki/File:Asian_green_bee-eater_in_Singur_October_2024_by_Tisha_Mukherjee_01.jpg',
+  modified: 'cropped',
+  width: 1200,
+  height: 1050,
 };
 
 export const HORNBILL_PHOTO: CreditedPhoto = {
