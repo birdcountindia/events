@@ -19,7 +19,7 @@ import { LoadingRegion, Skeleton } from '@/components/ui/Skeleton';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { EventListItem } from '@/components/events/EventListItem';
 import { EventCard } from '@/components/events/EventCard';
-import { HandNote } from '@/components/collage/HandNote';
+import { BrandLine } from '@/components/layout/BrandLine';
 import { EventFiltersBar } from './EventFiltersBar';
 
 const GROUPS: { status: EventStatus; title: string }[] = [
@@ -103,21 +103,14 @@ export default function EventsPage() {
   return (
     <div className="mx-auto max-w-6xl">
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Events' }]} className="mb-4" />
-      <div className="relative mb-8">
+      <div className="mb-8">
         <SectionHeading
           level={1}
           size="lg"
           title="Bird counts around the year"
           description="Explore bird counting events arranged by date, with ongoing and upcoming events highlighted."
         />
-        <HandNote
-          className="absolute -top-2 right-0 hidden text-xl xl:flex"
-          arrow="down-left"
-          arrowPlacement="below"
-          rotate={6}
-        >
-          {'Pick a count,\nany count!'}
-        </HandNote>
+        <BrandLine size="sm" className="mt-5 max-w-4xl border-t border-hairline pt-4" />
       </div>
 
       <EventFiltersBar filters={filters} onChange={update} onClear={clear} />

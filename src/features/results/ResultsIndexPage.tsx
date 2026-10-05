@@ -127,16 +127,20 @@ export default function ResultsIndexPage() {
       )}
 
       {awaiting.length > 0 && (
-        <section aria-labelledby="awaiting-title" className="border-t-2 border-line pt-8">
-          <h2 id="awaiting-title" className="mb-4 font-display text-2xl">
-            Awaiting results
+        <section aria-labelledby="awaiting-title">
+          <h2 id="awaiting-title" className="mb-3 font-display text-xl">
+            Awaiting results{' '}
+            <span className="font-sans text-sm font-normal text-muted normal-case">
+              ({awaiting.length})
+            </span>
           </h2>
-          <ul className="grid gap-3 sm:grid-cols-2">
+          {/* A single divided list: compact and gap-free whatever the number of events. */}
+          <ul className="divide-y divide-hairline border-2 border-dashed border-hairline bg-surface">
             {awaiting.map((e) => (
               <li key={e.slug}>
                 <Link
                   to={`/events/${e.slug}`}
-                  className="flex items-center justify-between gap-3 border-2 border-dashed border-hairline p-4 hover:border-line"
+                  className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 px-4 py-2.5 hover:bg-surface-2"
                 >
                   <span className="min-w-0">
                     <span className="block font-semibold break-words">{e.name}</span>

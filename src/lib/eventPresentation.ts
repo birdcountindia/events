@@ -1,3 +1,4 @@
+import { COUNTRIES, stateName } from '@/api/reference/states';
 import type { BCIEvent, DataStage, StatItem } from '@/api/types';
 import type { ButtonVariant } from '@/components/ui/buttonStyles';
 import type { EventStatus } from './status';
@@ -45,4 +46,12 @@ export function headlineStats(stats: StatItem[], count = 3): StatItem[] {
 
 export function displayName(event: Pick<BCIEvent, 'name' | 'shortName'>, short = false): string {
   return short ? (event.shortName ?? event.name) : event.name;
+}
+
+/** Where an event happens, for compact display: "Across India", "Kerala", "India · Nepal · Bhutan". */
+export function eventLocation(event: Pick<BCIEvent, 'scope'>): string {
+  const { level, stateCode, countries } = event.scope;
+  if (level === 'multi-country') return (countries ?? []).map((c) => COUNTRIES[c] ?? c).join(' · ');
+  if (level === 'state') return stateName(stateCode, 'India');
+  return 'Across India';
 }

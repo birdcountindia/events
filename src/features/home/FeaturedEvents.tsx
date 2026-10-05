@@ -23,7 +23,7 @@ export function FeaturedEvents() {
       {isError ? (
         <ErrorState onRetry={() => refetch()} retrying={isRefetching} />
       ) : isPending ? (
-        <LoadingRegion label="Loading events" className="grid gap-5 sm:grid-cols-2 2xl:grid-cols-3">
+        <LoadingRegion label="Loading events" className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {Array.from({ length: 3 }, (_, i) => (
             <EventCardSkeleton key={i} />
           ))}
@@ -31,7 +31,7 @@ export function FeaturedEvents() {
       ) : featured.length === 0 ? (
         <EmptyState>No events are listed yet. Check back soon!</EmptyState>
       ) : (
-        <div className="grid gap-5 sm:grid-cols-2 2xl:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((event, i) => (
             <EventCard
               key={event.slug}

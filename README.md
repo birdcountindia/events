@@ -67,7 +67,7 @@ src/
                           ErrorState, Tabs, Select, SearchInput, Breadcrumbs, DataTable…
     collage/              Tape, PaperScrap, HandNote, Highlighter, doodles, bird illustrations
     media/                BirdImage (skeleton, placeholder, duotone, torn edge)
-    layout/               Sidebar / rail / drawer, TopBar, GlobalSearch, Footer
+    layout/               TopBar (☰, logo, Home | Events), Sidebar (slide-over), GlobalSearch, BrandLine, Footer
     maps/                 RegionMap, ChoroplethMap, MapLegend, geo loaders
     charts/               YearBarChart, TrendLineChart
     events/ species/ report/ data/   domain components shared by pages
@@ -81,17 +81,17 @@ docs/                     BACKEND_CONTRACT.md, DECISIONS.md, screenshots/
 
 ## Routes
 
-| Route                   | Page                                                                                       |
-| ----------------------- | ------------------------------------------------------------------------------------------ |
-| `/`                     | Home: hero, totals, featured events, map, participation chart, top species, CTA            |
-| `/events`               | Events explorer: search, type, month and status filters, list/grid (all synced to the URL) |
-| `/events/:slug`         | Event detail: one template with four layout variants                                       |
-| `/events/:slug/results` | Results: stage banner, KPIs, trends, coverage, species, tables, notes, gallery, downloads  |
-| `/results`              | Results from every event, grouped by stage                                                 |
-| `/species`              | Species explorer                                                                           |
-| `/explore-data`         | Download hub and data-source explainer                                                     |
-| `/about`                | About BCI                                                                                  |
-| `*`                     | 404                                                                                        |
+| Route                   | Page                                                                                                        |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `/`                     | Home: photo banner + Explore Events, event carousel, featured events, participation chart, top species, CTA |
+| `/events`               | Events explorer: search, type, month and status filters, list/grid (all synced to the URL)                  |
+| `/events/:slug`         | Event detail: one template with four layout variants                                                        |
+| `/events/:slug/results` | Results: stage banner, KPIs, trends, coverage, species, tables, notes, gallery, downloads                   |
+| `/results`              | Results from every event, grouped by stage                                                                  |
+| `/species`              | Species explorer                                                                                            |
+| `/explore-data`         | Download hub and data-source explainer                                                                      |
+| `/about`                | About BCI                                                                                                   |
+| `*`                     | 404                                                                                                         |
 
 ### Layout variants (`event.layoutType`)
 
@@ -111,7 +111,7 @@ All colours are CSS variables in [`src/styles/tokens.css`](src/styles/tokens.css
 - **To change a colour**, edit the token in both blocks. Keep text pairs at WCAG AA (4.5:1). The current pairs were checked and are all at least 5.3:1.
 - **Text-safe accents** (`--forest-text`, `--coral-text`, …) exist because the raw accents (for example mustard on ivory) aren't readable as text.
 - **The map scale** (`--scale-1` … `--scale-5`) is a single-hue sequential ramp. In dark mode it reverses lightness.
-- **Fonts:** Archivo (variable width, display), DM Sans (body) and Caveat (hand notes only), self-hosted via `@fontsource`. To swap a font, change `--font-display`, `--font-sans` or `--font-hand` in `index.css`.
+- **Fonts:** Plus Jakarta Sans (all bold text: headings, buttons, labels, cards, numbers), DM Sans (body) and Caveat (hand notes only), self-hosted via `@fontsource`. Bold text is set centrally: `--font-display` in `index.css` defines the family, and one base rule applies it to `b`, `strong`, `th`, `label`, `button` and every `font-semibold`/`font-bold` element. To swap a font, change `--font-display`, `--font-sans` or `--font-hand`.
 - **The theme toggle** stores the choice in `localStorage` (`bci-theme`) and follows the OS until the user picks one. An inline script in `index.html` applies the theme before first paint, so there's no flash on reload.
 
 ## Real photos
@@ -120,13 +120,13 @@ Every image goes through `BirdImage`, which shows a skeleton while loading and a
 
 - **Event photos:** `image.src` in [`src/mocks/events.ts`](src/mocks/events.ts) (or `hero_image_url` from EPE later)
 - **Species photos:** `photo` in [`src/mocks/species.ts`](src/mocks/species.ts)
-- **Home hero:** `HERO_IMAGE.src` in [`src/features/home/content.ts`](src/features/home/content.ts). A transparent cut-out works best.
+- **Credited site photos** (home banner, About page hornbill): [`src/content/photos.ts`](src/content/photos.ts) holds each file path with its author, licence and source link; `PhotoCredit` renders the attribution wherever the photo appears.
 
 Only use photos you have the rights to, and fill in `credit`.
 
 ## Connecting the real backends
 
-1. **Build the backend layer** described in [docs/BACKEND_CONTRACT.md](docs/BACKEND_CONTRACT.md). It reads EPE DB, eBird and Google Sheets, merges them, and serves `/events`, `/events/:slug`, `/events/:slug/results`, `/summary`, `/species` and `/partners`.
+1. **Build the backend layer** described in [docs/BACKEND_CONTRACT.md](docs/BACKEND_CONTRACT.md). It reads EPE DB, eBird and Google Sheets, merges them, and serves `/events`, `/events/:slug`, `/events/:slug/results`, `/summary` and `/species`.
    - Reuse the mapping functions in `src/api/adapters/{epeDb,ebird,googleSheets}Adapter.ts` and `src/api/normalize.ts`. They are pure TypeScript with no secrets, so they can run in a Node backend.
 2. **Keep every credential in the backend.** That means the eBird API token, the Google service-account key and the database password. Anything prefixed `VITE_` ends up in the public bundle.
 3. **Point the frontend at it:**
@@ -154,28 +154,33 @@ Only use photos you have the rights to, and fill in `credit`.
 
 ## Testing
 
-- **Unit and component tests** (`npm test`, 93 tests) cover:
+- **Unit and component tests** (`npm test`, 100 tests) cover:
   - status derivation, including inclusive dates, year boundaries, concurrent events and "no upcoming event"
   - en-IN number and date formatting
   - filter and search logic and URL round-tripping
   - map buckets and featured-event selection
-  - CSV/JSON download generators (escaping, formula injection, null handling)
+  - CSV/JSON download generators (escaping, formula injection, null handling), including the all-events raw CSV
+  - species sorting (most reported, least reported, A–Z; unknown counts last)
   - `normalize.ts` with messy data
   - `EventCard` states
   - theme persistence
   - `DataTable` sorting and pagination
   - the `EventDetailPage` layout switch for all four variants and the not-found page
-- **End-to-end tests** (`npm run e2e`, 17 tests) cover:
+- **End-to-end tests** (`npm run e2e`, 32 tests) cover:
   - the home page in both themes, theme persistence, and the `/` search shortcut
   - the search + filter flow and its empty state
   - all four event variants, map state selection, and Bihu sub-event navigation
   - a CSV download, disabled downloads, and keyboard use of the lightbox
   - the 404 page, and the mobile drawer with an overflow check
+  - removed UI stays removed on every general page (tagline, Updates, profile, general partners, footer disclaimer)
+  - header nav, footer nav, sidebar toggle/highlight/Esc, one-line BCI branding
+  - carousel arrows, Least Reported sort, About page CSV download and hornbill credit, partners kept on event pages
 
 ## Accessibility and performance
 
 - Semantic landmarks, a skip link, visible focus rings in both themes, and keyboard access throughout:
-  - the drawer and lightbox trap focus and close on Esc
+  - the sidebar and lightbox trap focus, close on Esc and return focus to their trigger
+  - the event carousel has labelled previous/next buttons and a focusable track you can scroll with ←/→
   - the map is one Tab stop, navigated with the arrow keys
   - tabs and the search combobox follow WAI-ARIA patterns
 - Colour is never the only signal: status chips have text and a glyph, the map legend has labels and a hatched "no data" pattern, every map and chart has a table view, and partial years are textured.
@@ -185,6 +190,10 @@ Only use photos you have the rights to, and fill in `credit`.
 ## Map data and licences
 
 - State and district boundaries are from [DataMeet `maps`](https://github.com/datameet/maps), **CC BY 4.0** (© DataMeet contributors). They were simplified with mapshaper and follow India's official boundary depiction.
+- Map boundaries are credited directly under every map, as the licence requires.
+- Photos (Wikimedia Commons, **CC BY 4.0**, credited next to each photo):
+  - Indian Roller, Bandhavgarh National Park, by [Bernard Gagnon](https://commons.wikimedia.org/wiki/File:Indian_roller_in_Bandhavgarh_National_Park_02.jpg)
+  - Great Hornbill, Valparai (Western Ghats), by [Rohitjahnavi](<https://commons.wikimedia.org/wiki/File:Great_Hornbill_(Buceros_bicornis)_Valparai_Spondias_pinnata_DSCN3999,_Western_Ghats,_Tamil_Nadu,_India_01.jpg>)
 - Fonts are under the SIL Open Font License, via @fontsource.
 - All bird illustrations and silhouettes are original to this project.
 
@@ -192,8 +201,7 @@ Only use photos you have the rights to, and fill in `credit`.
 
 - Mock data only. Partner groups other than BCI, eBird India and NCF, and all photographer names, are fictional placeholders. eBird species codes are illustrative.
 - Only Kerala has a district boundary file. Other state-level events show a labelled placeholder and a district table.
-- There are no real photographs yet; every image slot shows the illustrated placeholder.
-- Sign-in and notifications are placeholders (the bell lists ongoing and upcoming events from the data).
+- Apart from the home banner and the About page hornbill, image slots (events, species, gallery) still show illustrated placeholders.
 - Search and filtering run in the browser. That's fine for hundreds of events; the backend should paginate if the catalogue grows far beyond that.
 
 See [docs/DECISIONS.md](docs/DECISIONS.md) for every judgement call and deviation from the brief.

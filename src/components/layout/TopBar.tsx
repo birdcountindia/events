@@ -1,62 +1,71 @@
+import { NavLink, useLocation } from 'react-router-dom';
+import { cn } from '@/lib/cn';
 import { MenuIcon } from '@/components/icons';
 import { Logo } from './Logo';
 import { ThemeToggle } from './ThemeToggle';
 import { GlobalSearch } from './GlobalSearch';
-import { NotificationsMenu } from './NotificationsMenu';
-import { ProfileMenu } from './ProfileMenu';
+import { isNavActive, PRIMARY_NAV } from './navItems';
+import { SIDEBAR_ID } from './Sidebar';
 
 interface TopBarProps {
   onOpenMenu: () => void;
   menuOpen: boolean;
 }
 
+/** Header: sidebar toggle, BCI logo, primary nav (Home | Events), search, theme. */
 export function TopBar({ onOpenMenu, menuOpen }: TopBarProps) {
+  const { pathname } = useLocation();
   return (
-    <header className="relative z-30 px-4 pt-4 sm:px-6 lg:px-8 lg:pt-5">
-      <div className="flex items-center gap-3 sm:gap-4">
+    <header className="relative z-30 border-b border-hairline px-4 py-3 sm:px-6 lg:px-8">
+      <div className="flex items-center gap-3 lg:gap-5">
         <button
           type="button"
           onClick={onOpenMenu}
-          className="grid size-10 shrink-0 place-items-center border-2 border-line bg-surface md:hidden"
+          className="grid size-10 shrink-0 place-items-center border-2 border-line bg-surface transition-colors hover:bg-surface-2"
           aria-label="Open navigation"
           aria-expanded={menuOpen}
-          aria-controls="mobile-nav"
+          aria-controls={SIDEBAR_ID}
         >
           <MenuIcon className="size-5" />
         </button>
-        <div className="sm:hidden">
+        <div className="xs:hidden">
           <Logo compact />
         </div>
-        <div className="hidden sm:block md:hidden">
-          <Logo className="[&_span]:text-lg" />
+        <div className="hidden xs:block">
+          <Logo />
         </div>
 
-        <p
-          className="hidden min-w-0 flex-1 items-center gap-4 text-[0.8rem] font-medium tracking-[0.08em] uppercase xl:flex"
-          aria-label="People, birds, better tomorrows"
-        >
-          <span className="shrink-0">
-            People{' '}
-            <span aria-hidden className="mx-1.5">
-              /
-            </span>{' '}
-            Birds{' '}
-            <span aria-hidden className="mx-1.5">
-              /
-            </span>{' '}
-            Better tomorrows
-          </span>
-          <span aria-hidden className="h-px max-w-80 flex-1 bg-ink/70" />
-        </p>
+        <nav aria-label="Primary" className="hidden sm:block">
+          <ul className="flex items-center gap-1 text-sm">
+            {PRIMARY_NAV.map(({ to, label }, i) => {
+              const active = isNavActive(to, pathname);
+              return (
+                <li key={to} className="flex items-center gap-1">
+                  {i > 0 && (
+                    <span aria-hidden className="text-muted">
+                      |
+                    </span>
+                  )}
+                  <NavLink
+                    to={to}
+                    aria-current={active ? 'page' : undefined}
+                    className={cn(
+                      'px-2 py-1.5 font-semibold underline-offset-[6px] hover:underline',
+                      active && 'underline decoration-mustard decoration-[3px]',
+                    )}
+                  >
+                    {label}
+                  </NavLink>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
 
         <div className="ml-auto flex items-center gap-2 sm:gap-3">
           <GlobalSearch />
           <span aria-hidden className="hidden h-7 w-px bg-hairline sm:block" />
           <ThemeToggle />
-          <NotificationsMenu />
-          <div className="hidden sm:block">
-            <ProfileMenu />
-          </div>
         </div>
       </div>
     </header>

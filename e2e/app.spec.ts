@@ -6,13 +6,19 @@ test.describe('home', () => {
       await page.addInitScript((t) => localStorage.setItem('bci-theme', t), theme);
       await page.goto('/');
       await expect(
-        page.getByRole('heading', { level: 1, name: /bird counts around the year/i }),
+        page.getByRole('heading', { level: 1, name: /count birds. share lists/i }),
       ).toBeVisible();
+      await expect(
+        page.getByRole('img', { name: /indian roller standing on grassland/i }),
+      ).toBeVisible();
+      await expect(page.getByRole('link', { name: /explore events/i }).first()).toBeVisible();
       await expect(page.locator('html')).toHaveClass(theme === 'dark' ? /dark/ : /^(?!.*dark).*$/);
       await expect(page.getByRole('heading', { name: /featured events/i })).toBeVisible();
-      await expect(page.locator('article').filter({ hasText: 'Wild Bird Day 2026' })).toBeVisible();
-      await expect(page.getByRole('heading', { name: /where did people bird/i })).toBeVisible();
-      await expect(page.locator('[data-region="IN-KL"]')).toBeVisible();
+      await expect(
+        page
+          .locator('section[aria-labelledby="featured-title"] article')
+          .filter({ hasText: 'Wild Bird Day 2026' }),
+      ).toBeVisible();
     });
   }
 

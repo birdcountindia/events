@@ -191,6 +191,16 @@ export function RegionMap({
           )}
         </div>
       )}
+      {/* Required by the CC BY 4.0 licence of the boundary data. */}
+      {available && !showTable && (
+        <p className="mt-2 text-[0.7rem] text-muted">
+          Boundaries ©{' '}
+          <a className="underline" href="https://github.com/datameet/maps">
+            DataMeet
+          </a>{' '}
+          contributors, CC BY 4.0
+        </p>
+      )}
     </div>
   );
 }

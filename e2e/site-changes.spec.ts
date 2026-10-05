@@ -1,0 +1,152 @@
+import { readFileSync } from 'node:fs';
+import { expect, test } from '@playwright/test';
+
+const GENERAL_PAGES = ['/', '/events', '/results', '/species', '/explore-data', '/about'];
+
+test.describe('removed everywhere', () => {
+  for (const path of GENERAL_PAGES) {
+    test(`no removed UI on ${path}`, async ({ page }) => {
+      await page.goto(path);
+      await expect(page.locator('main h1').first()).toBeVisible();
+      const text = await page.locator('body').innerText();
+      expect(text).not.toMatch(/better tomorrows/i);
+      expect(text).not.toMatch(/hello, birder/i);
+      expect(text).not.toMatch(/partners (and|&) collaborators/i);
+      expect(text).not.toMatch(/Checklist data via eBird/i);
+      await expect(page.getByRole('button', { name: /^notifications/i })).toHaveCount(0);
+      await expect(page.getByRole('button', { name: /^profile$/i })).toHaveCount(0);
+    });
+  }
+
+  test('home no longer has the map, totals panel or updates', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.getByRole('heading', { name: /events through the year/i })).toBeVisible();
+    const text = await page.locator('body').innerText();
+    expect(text).not.toMatch(/where did people bird/i);
+    expect(text).not.toMatch(/total events \(all years\)/i);
+    expect(text).not.toMatch(/^updates$/im);
+  });
+
+  test('explore data no longer explains where the numbers come from', async ({ page }) => {
+    await page.goto('/explore-data');
+    await expect(page.getByRole('heading', { name: /how results mature/i })).toBeVisible();
+    await expect(page.getByRole('heading', { name: /where the numbers come from/i })).toHaveCount(
+      0,
+    );
+  });
+});
+
+test.describe('navigation', () => {
+  test('header has Home | Events and a footer with all sections', async ({ page }) => {
+    await page.goto('/events');
+    const primary = page.getByRole('navigation', { name: 'Primary' });
+    await expect(primary.getByRole('link')).toHaveText(['Home', 'Events']);
+    await expect(primary.getByRole('link', { name: 'Events' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    );
+    const footer = page.getByRole('navigation', { name: 'Footer' });
+    await expect(footer.getByRole('link')).toHaveText([
+      'Events',
+      'Species',
+      'Results',
+      'Explore Data',
+      'About BCI',
+    ]);
+  });
+
+  test('sidebar toggles, highlights the current page and closes on Escape', async ({ page }) => {
+    await page.goto('/results');
+    const toggle = page.getByRole('button', { name: 'Open navigation' });
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await toggle.click();
+    const sidebar = page.getByRole('dialog', { name: 'Navigation' });
+    await expect(sidebar).toBeVisible();
+    await expect(sidebar.getByRole('navigation', { name: 'Main' }).getByRole('link')).toHaveText([
+      'Home',
+      'Events',
+      'Species',
+      'Results',
+      'Explore Data',
+      'About BCI',
+    ]);
+    await expect(sidebar.getByRole('link', { name: 'Results' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    );
+    await page.keyboard.press('Escape');
+    await expect(sidebar).toBeHidden();
+    await expect(toggle).toBeFocused();
+  });
+
+  test('BCI branding sits on one line: logo, name and short info', async ({ page }) => {
+    await page.goto('/events');
+    const line = page.locator('main p').filter({ hasText: /^Bird Count India\s*—/ });
+    await expect(line).toBeVisible();
+    const [name, info] = [
+      line.getByText('Bird Count India', { exact: true }),
+      line.getByText(/collaborative partnership/),
+    ];
+    const a = await name.boundingBox();
+    const b = await info.boundingBox();
+    // Same first line: the info starts level with the name, not below it.
+    expect(Math.abs((a?.y ?? 0) - (b?.y ?? 100))).toBeLessThan(6);
+  });
+});
+
+test.describe('home carousel', () => {
+  test('arrows page through event cards', async ({ page }) => {
+    await page.goto('/');
+    const track = page.locator('#event-carousel-track');
+    await expect(track.getByRole('group').first()).toBeVisible();
+    const prev = page.getByRole('button', { name: 'Previous events' });
+    const next = page.getByRole('button', { name: 'Next events' });
+    await expect(prev).toBeDisabled();
+    await next.click();
+    await expect.poll(() => track.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
+    await expect(prev).toBeEnabled();
+    const card = track.getByRole('group').first();
+    await expect(card.getByRole('link', { name: /view event/i })).toBeVisible();
+  });
+});
+
+test.describe('page features', () => {
+  test('species can be sorted by least reported', async ({ page }) => {
+    await page.goto('/species');
+    const counts = () =>
+      page
+        .locator('main figcaption')
+        .evaluateAll((els) =>
+          els.map((e) =>
+            Number((e.lastElementChild?.firstChild?.textContent ?? '').replace(/,/g, '')),
+          ),
+        );
+    await expect(page.locator('main figcaption').first()).toBeVisible();
+    await page.getByLabel('Sort by').selectOption('least');
+    await expect(page).toHaveURL(/sort=least/);
+    const values = (await counts()).filter((n) => !Number.isNaN(n) && n > 0);
+    expect(values.length).toBeGreaterThan(5);
+    expect([...values].sort((a, b) => a - b)).toEqual(values);
+  });
+
+  test('About BCI downloads raw data as CSV and shows the credited hornbill', async ({ page }) => {
+    await page.goto('/about');
+    await expect(page.getByRole('img', { name: /great hornbill/i })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Rohitjahnavi' })).toBeVisible();
+    const [download] = await Promise.all([
+      page.waitForEvent('download'),
+      page.getByRole('button', { name: 'Download Raw Data (CSV)' }).click(),
+    ]);
+    expect(download.suggestedFilename()).toBe('bci-raw-data.csv');
+    const csv = readFileSync(await download.path(), 'utf8');
+    expect(csv).toContain('Event,Slug,Category');
+    expect(csv).toContain('Great Backyard Bird Count 2026,gbbc-2026,main');
+    expect(csv.split('\r\n').length).toBeGreaterThan(100);
+  });
+
+  test('individual event pages keep Partners and Collaborators', async ({ page }) => {
+    await page.goto('/events/onam-bird-count-2026');
+    await expect(page.getByRole('heading', { name: /partners and collaborators/i })).toBeVisible();
+    await expect(page.locator('#partners').getByText('Kerala Birders Collective')).toBeVisible();
+  });
+});

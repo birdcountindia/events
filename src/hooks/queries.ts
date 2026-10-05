@@ -12,7 +12,6 @@ export const queryKeys = {
   results: (slug: string) => ['events', slug, 'results'] as const,
   summary: ['summary'] as const,
   species: ['species'] as const,
-  partners: ['partners'] as const,
 };
 
 export type EventWithStatus = WithStatus<BCIEvent>;
@@ -67,8 +66,4 @@ export function useHomeSummary() {
 
 export function useSpecies() {
   return useQuery({ queryKey: queryKeys.species, queryFn: api.listSpecies });
-}
-
-export function usePartners() {
-  return useQuery({ queryKey: queryKeys.partners, queryFn: api.listPartners });
 }

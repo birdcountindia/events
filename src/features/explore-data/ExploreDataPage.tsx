@@ -10,26 +10,8 @@ import { Select } from '@/components/ui/Select';
 import { ErrorState } from '@/components/ui/ErrorState';
 import { LoadingRegion, Skeleton } from '@/components/ui/Skeleton';
 import { DownloadPanel } from '@/components/data/DownloadPanel';
-import { ArrowRight, ChecklistIcon, ClipboardIcon, GlobeIcon } from '@/components/icons';
+import { ArrowRight } from '@/components/icons';
 import { PaperScrap } from '@/components/collage/PaperScrap';
-
-const SOURCES = [
-  {
-    icon: GlobeIcon,
-    title: 'eBird',
-    body: 'Checklists, species and participant counts come from eBird, where every participant uploads their lists.',
-  },
-  {
-    icon: ChecklistIcon,
-    title: 'EPE database',
-    body: 'The event catalogue, reviewed final figures and regional breakdowns are kept in EPE’s internal database.',
-  },
-  {
-    icon: ClipboardIcon,
-    title: 'Coordinator sheets',
-    body: 'Registered campuses, walk locations and organiser notes are collected in Google Sheets by coordinators.',
-  },
-];
 
 const STAGES = [
   { stage: 'live', text: 'While a count is on, numbers update from eBird every few hours.' },
@@ -122,24 +104,6 @@ export default function ExploreDataPage() {
             )}
           </div>
         )}
-      </section>
-
-      <section aria-labelledby="sources-title">
-        <SectionHeading
-          id="sources-title"
-          title="Where the numbers come from"
-          sparks
-          className="mb-5"
-        />
-        <ul className="grid gap-4 md:grid-cols-3">
-          {SOURCES.map(({ icon: Icon, title, body }) => (
-            <li key={title} className="border-2 border-hairline bg-surface p-5">
-              <Icon className="mb-3 size-7" />
-              <p className="font-display text-xl">{title}</p>
-              <p className="mt-1 text-sm text-muted">{body}</p>
-            </li>
-          ))}
-        </ul>
       </section>
 
       <section aria-labelledby="stages-title">

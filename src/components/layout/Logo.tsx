@@ -26,12 +26,10 @@ export function Logo({ compact, className, onNavigate }: LogoProps) {
       className={cn('inline-flex items-center gap-2.5 text-ink', className)}
       aria-label="Bird Count India, home"
     >
-      <LogoMark className="h-9 w-10 shrink-0" />
+      <LogoMark className="h-8 w-9 shrink-0" />
       {!compact && (
-        <span className="font-display text-[1.45rem] !leading-[0.9]">
-          Bird Count
-          <br />
-          India
+        <span className="font-display text-[1.05rem] whitespace-nowrap !leading-none">
+          Bird Count India
         </span>
       )}
     </Link>

@@ -22,18 +22,3 @@ export function Highlighter({ children, className, as: Tag = 'span' }: Highlight
     </Tag>
   );
 }
-
-/** A full-width torn mustard banner (as under the summary panel's tagline). */
-export function MarkerBanner({ children, className }: { children: ReactNode; className?: string }) {
-  return (
-    <div
-      className={cn('bg-mustard px-6 py-2.5 text-center text-on-accent font-display', className)}
-      style={{
-        clipPath:
-          'polygon(1% 18%, 8% 6%, 30% 10%, 55% 2%, 78% 8%, 97% 0, 100% 40%, 98% 78%, 92% 96%, 70% 90%, 46% 100%, 22% 92%, 4% 100%, 0 62%)',
-      }}
-    >
-      {children}
-    </div>
-  );
-}

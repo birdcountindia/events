@@ -52,21 +52,6 @@ export const PinDoodle = (p: DoodleProps) => (
   </svg>
 );
 
-/** North arrow for maps (placed in the frame, outside the map regions). */
-export const NorthArrow = (p: DoodleProps) => (
-  <svg viewBox="0 0 24 40" strokeWidth={2} {...base} {...p}>
-    <path d="M7 14V4l10 10V4" />
-    <path d="M12 38V20M6 28l6-8 6 8" />
-  </svg>
-);
-
-/** A loose star / cross scribble. */
-export const Scribble = (p: DoodleProps) => (
-  <svg viewBox="0 0 40 40" strokeWidth={2} {...base} {...p}>
-    <path d="M8 30 32 8M12 8l20 26M6 20c8-2 18-1 28 1" />
-  </svg>
-);
-
 export type ArrowDirection = 'down-left' | 'down-right' | 'up-right' | 'right' | 'left' | 'down';
 
 const ARROWS: Record<ArrowDirection, { d: string; head: string }> = {

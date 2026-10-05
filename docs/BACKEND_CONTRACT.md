@@ -181,11 +181,10 @@ The IDs must match the `id` property in the TopoJSON files under `src/assets/geo
 
 ### `GET /summary`
 
-`HomeSummary`: totals across all events, eBirders per year, top five species, and checklist density by state.
+`HomeSummary`: eBirders per year across all events, and the top five species.
 
 ```json
 {
-  "totals": { "events": 18, "eBirders": 54382, "species": 1204, "checklists": 148932 },
   "participationByYear": [{ "year": 2025, "eBirders": 21480 }],
   "topSpecies": [
     {
@@ -195,22 +194,13 @@ The IDs must match the `id` property in the TopoJSON files under `src/assets/geo
       "checklists": 2843
     }
   ],
-  "stateDensity": [
-    { "id": "IN-KL", "name": "Kerala", "checklists": 12804, "species": null, "eBirders": 2210 }
-  ],
   "asOf": "2026-10-01T07:30:00+05:30"
 }
 ```
 
-`totals.species` should be the **number of unique species** across events, computed in EPE. It is not the sum of each event's species count.
-
 ### `GET /species`
 
 `SpeciesSummary[]`, with `checklists` = number of checklists reporting the species across all events.
-
-### `GET /partners`
-
-`Partner[]` (de-duplicated across events).
 
 ## Where each field comes from
 

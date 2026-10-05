@@ -1,16 +1,8 @@
-import type {
-  BCIEvent,
-  EventResults,
-  HomeSummary,
-  Partner,
-  RegionStat,
-  SpeciesSummary,
-} from '../types';
+import type { BCIEvent, EventResults, HomeSummary, SpeciesSummary } from '../types';
 import { MOCK_EVENTS } from '@/mocks/events';
 import { SERIES_HISTORY } from '@/mocks/history';
 import { buildEventResults } from '@/mocks/results';
 import { MOCK_SPECIES } from '@/mocks/species';
-import { stateName } from '../reference/states';
 import { DataSourceError, type DataAdapter } from './DataAdapter';
 
 /**
@@ -54,16 +46,7 @@ function resultsFor(event: BCIEvent): EventResults {
   return results;
 }
 
-/** Unique species recorded across all BCI events (would come from EPE). */
-const ALL_TIME_SPECIES = 1163;
-
 function buildHomeSummary(): HomeSummary {
-  const statSum = (key: 'eBirders' | 'checklists') =>
-    MOCK_EVENTS.filter((e) => !e.parentSlug).reduce(
-      (acc, e) => acc + (e.stats.find((s) => s.key === key)?.value ?? 0),
-      0,
-    );
-
   const years = new Map<number, number>();
   for (const series of Object.keys(SERIES_HISTORY)) {
     if (series.startsWith('bihu-')) continue; // sub-events are already in the bihu total
@@ -79,7 +62,6 @@ function buildHomeSummary(): HomeSummary {
     .map(([year, eBirders]) => ({ year, eBirders }));
 
   const speciesTotals = new Map<string, SpeciesSummary>();
-  const density = new Map<string, RegionStat>();
   for (const event of MOCK_EVENTS.filter((e) => !e.parentSlug || e.seriesId.startsWith('bihu-'))) {
     if (event.layoutType === 'parent-with-subevents') continue;
     const results = resultsFor(event);
@@ -91,39 +73,13 @@ function buildHomeSummary(): HomeSummary {
         checklists: (current?.checklists ?? 0) + (sp.checklists ?? 0),
       });
     }
-    const addToState = (id: string, name: string, r: RegionStat) => {
-      const current = density.get(id) ?? { id, name, checklists: 0, species: null, eBirders: 0 };
-      current.checklists = (current.checklists ?? 0) + (r.checklists ?? 0);
-      current.eBirders = (current.eBirders ?? 0) + (r.eBirders ?? 0);
-      density.set(id, current);
-    };
-    if (results.regionLevel === 'state') {
-      results.regions.forEach((r) => addToState(r.id, r.name, r));
-    } else if (results.regionLevel === 'district' && event.scope.stateCode) {
-      const total = results.regions.reduce<RegionStat>(
-        (acc, r) => ({
-          ...acc,
-          checklists: (acc.checklists ?? 0) + (r.checklists ?? 0),
-          eBirders: (acc.eBirders ?? 0) + (r.eBirders ?? 0),
-        }),
-        { id: event.scope.stateCode, name: '', checklists: 0, species: null, eBirders: 0 },
-      );
-      addToState(event.scope.stateCode, stateName(event.scope.stateCode), total);
-    }
   }
 
   return {
-    totals: {
-      events: MOCK_EVENTS.length,
-      eBirders: statSum('eBirders'),
-      species: ALL_TIME_SPECIES,
-      checklists: statSum('checklists'),
-    },
     participationByYear,
     topSpecies: [...speciesTotals.values()]
       .sort((a, b) => (b.checklists ?? 0) - (a.checklists ?? 0))
       .slice(0, 5),
-    stateDensity: [...density.values()],
     asOf: '2026-10-01T07:30:00+05:30',
   };
 }
@@ -157,11 +113,5 @@ export const mockAdapter: DataAdapter = {
           placeholder: { silhouette: sp.silhouette, tone: sp.tone },
         },
       }));
-    }),
-  listPartners: () =>
-    respond(() => {
-      const seen = new Map<string, Partner>();
-      for (const e of MOCK_EVENTS) for (const p of e.partners) seen.set(p.id, p);
-      return [...seen.values()];
     }),
 };

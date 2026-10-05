@@ -15,7 +15,7 @@ import { LoadingRegion } from '@/components/ui/Skeleton';
 import { SpeciesTile, SpeciesTileSkeleton } from '@/components/species/SpeciesTile';
 import { HandNote } from '@/components/collage/HandNote';
 
-type Sort = 'reported' | 'az';
+import { parseSpeciesSort, sortSpecies, SPECIES_SORT_OPTIONS } from '@/lib/speciesSort';
 
 /** Species explorer: every species in the catalogue, searchable, with photo tiles. */
 export default function SpeciesPage() {
@@ -30,7 +30,7 @@ export default function SpeciesPage() {
     setSyncedQ(urlQ);
     if (urlQ !== debounced.trim()) setQuery(urlQ);
   }
-  const sort: Sort = params.get('sort') === 'az' ? 'az' : 'reported';
+  const sort = parseSpeciesSort(params.get('sort'));
   const { data, isPending, isError, refetch, isRefetching } = useSpecies();
 
   // Keep ?q= in sync so searches can be shared (and global search can link here).
@@ -45,11 +45,7 @@ export default function SpeciesPage() {
     const hits = (data ?? []).filter((s) =>
       matchesQuery(debounced, s.commonName, s.scientificName),
     );
-    return hits.sort((a, b) =>
-      sort === 'az'
-        ? a.commonName.localeCompare(b.commonName)
-        : (b.checklists ?? -1) - (a.checklists ?? -1),
-    );
+    return sortSpecies(hits, sort);
   }, [data, debounced, sort]);
 
   return (
@@ -84,14 +80,11 @@ export default function SpeciesPage() {
           label="Sort by"
           className="w-48"
           value={sort}
-          options={[
-            { value: 'reported', label: 'Most reported' },
-            { value: 'az', label: 'Name (A–Z)' },
-          ]}
+          options={SPECIES_SORT_OPTIONS}
           onChange={(v) => {
             const next = new URLSearchParams(params);
-            if (v === 'az') next.set('sort', 'az');
-            else next.delete('sort');
+            if (v === 'reported') next.delete('sort');
+            else next.set('sort', v);
             setParams(next, { replace: true });
           }}
         />

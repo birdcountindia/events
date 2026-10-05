@@ -1,4 +1,4 @@
-import type { BCIEvent, EventResults, HomeSummary, Partner, SpeciesSummary } from '../types';
+import type { BCIEvent, EventResults, HomeSummary, SpeciesSummary } from '../types';
 
 /**
  * Contract every data source implements. The UI never talks to an adapter
@@ -16,7 +16,6 @@ export interface DataAdapter {
   getEventResults(slug: string): Promise<EventResults | null>;
   getHomeSummary(): Promise<HomeSummary>;
   listSpecies(): Promise<SpeciesSummary[]>;
-  listPartners(): Promise<Partner[]>;
 }
 
 export class DataSourceError extends Error {

@@ -3,73 +3,31 @@ import { cn } from '@/lib/cn';
 import { CloseIcon } from '@/components/icons';
 import { KingfisherCharacter } from '@/components/collage/birds';
 import { HandNote } from '@/components/collage/HandNote';
-import { Tape } from '@/components/collage/Tape';
 import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { Logo } from './Logo';
 import { SidebarNav } from './SidebarNav';
 
-/** Full sidebar (≥1024px) and icon rail (768–1023px). */
-export function Sidebar() {
-  return (
-    <aside className="sticky top-0 hidden h-dvh shrink-0 flex-col border-r border-hairline md:flex md:w-[76px] lg:w-[228px]">
-      <div className="flex h-full flex-col overflow-y-auto px-3 py-6 lg:px-5">
-        <div className="mb-10 flex justify-center lg:justify-start lg:pl-1">
-          <div className="hidden lg:block">
-            <Logo />
-          </div>
-          <div className="lg:hidden">
-            <Logo compact />
-          </div>
-        </div>
-        <div className="hidden lg:block">
-          <SidebarNav />
-        </div>
-        <div className="lg:hidden">
-          <SidebarNav rail />
-        </div>
-        <SidebarCharacter />
-      </div>
-    </aside>
-  );
-}
-
-function SidebarCharacter() {
-  return (
-    <div
-      className="relative mt-auto hidden pt-10 lg:block [@media(max-height:760px)]:!hidden"
-      aria-hidden
-    >
-      <div className="relative -ml-5 h-44">
-        <KingfisherCharacter className="absolute bottom-3 left-0 h-36 -rotate-3" />
-        <Tape className="bottom-0 left-6" rotate={-8} />
-        <HandNote
-          className="absolute top-0 right-0 text-[1.1rem]"
-          rotate={-10}
-          arrow="down-left"
-          arrowPlacement="below"
-        >
-          {'More birds\nMore data\nBetter\nconservation'}
-        </HandNote>
-      </div>
-    </div>
-  );
-}
-
-interface MobileDrawerProps {
+interface SidebarProps {
   open: boolean;
   onClose: () => void;
 }
 
-/** Slide-over navigation for small screens. */
-export function MobileDrawer({ open, onClose }: MobileDrawerProps) {
+export const SIDEBAR_ID = 'site-sidebar';
+
+/**
+ * Slide-over sidebar, toggled from the header's ☰ button on every screen size.
+ * Collapsed by default, so it never takes space from the page. Focus is
+ * trapped while open; Esc, the backdrop or the close button dismiss it.
+ */
+export function Sidebar({ open, onClose }: SidebarProps) {
   const panel = useRef<HTMLDivElement>(null);
   useFocusTrap(panel, open, onClose);
 
   return (
-    // `invisible` (applied after the slide-out) removes the closed drawer from the tab order.
+    // `invisible` (applied after the slide-out) removes the closed sidebar from the tab order.
     <div
       className={cn(
-        'fixed inset-0 z-50 transition-[visibility] duration-250 md:hidden',
+        'fixed inset-0 z-50 transition-[visibility] duration-300',
         open ? 'visible' : 'pointer-events-none invisible',
       )}
     >
@@ -78,35 +36,49 @@ export function MobileDrawer({ open, onClose }: MobileDrawerProps) {
         tabIndex={-1}
         aria-label="Close navigation"
         className={cn(
-          'absolute inset-0 cursor-default bg-black/45 transition-opacity duration-200',
+          'absolute inset-0 cursor-default bg-black/40 transition-opacity duration-300',
           open ? 'opacity-100' : 'opacity-0',
         )}
         onClick={onClose}
       />
       <div
         ref={panel}
-        id="mobile-nav"
+        id={SIDEBAR_ID}
         role="dialog"
         aria-modal="true"
         aria-label="Navigation"
         tabIndex={-1}
         className={cn(
-          'absolute inset-y-0 left-0 flex w-[min(300px,85vw)] flex-col border-r-2 border-line bg-bg px-5 py-5 transition-transform duration-250 ease-out',
+          'absolute inset-y-0 left-0 flex w-[min(300px,85vw)] flex-col overflow-y-auto border-r-2 border-line bg-bg px-5 py-5 shadow-brut-lg transition-transform duration-300 ease-out',
           open ? 'translate-x-0' : '-translate-x-full',
         )}
       >
-        <div className="mb-8 flex items-center justify-between">
+        <div className="mb-8 flex items-center justify-between gap-3">
           <Logo onNavigate={onClose} />
           <button
             type="button"
             onClick={onClose}
-            className="grid size-10 place-items-center border-2 border-line bg-surface"
+            className="grid size-10 shrink-0 place-items-center border-2 border-line bg-surface"
             aria-label="Close navigation"
           >
             <CloseIcon className="size-5" />
           </button>
         </div>
         <SidebarNav onNavigate={onClose} />
+        <div
+          aria-hidden
+          className="relative mt-auto hidden h-40 pt-8 [@media(min-height:640px)]:block"
+        >
+          <KingfisherCharacter className="absolute bottom-0 -left-3 h-32 -rotate-3" />
+          <HandNote
+            className="absolute top-4 right-0 text-[1.05rem]"
+            rotate={-10}
+            arrow="down-left"
+            arrowPlacement="below"
+          >
+            {'More birds\nMore data\nBetter\nconservation'}
+          </HandNote>
+        </div>
       </div>
     </div>
   );

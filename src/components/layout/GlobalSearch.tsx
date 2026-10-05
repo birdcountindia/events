@@ -111,7 +111,7 @@ export function GlobalSearch() {
 
       <div
         className={cn(
-          'sm:relative sm:inset-auto sm:z-auto sm:block sm:w-64 lg:w-80',
+          'sm:relative sm:inset-auto sm:z-auto sm:block sm:w-44 lg:w-64 xl:w-80',
           mobileOpen ? 'fixed inset-x-4 top-[4.25rem] z-40 block' : 'hidden',
         )}
       >

@@ -34,7 +34,10 @@
   --color-promo-ink: var(--promo-ink);
   --color-scrap: var(--scrap);
 
-  --font-display: 'Archivo Variable', 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  /* One family for everything bold: headings, buttons, labels, cards, numbers. */
+  --font-display:
+    'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto,
+    sans-serif;
   --font-sans:
     'DM Sans Variable', 'DM Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-hand: 'Caveat', 'Segoe Print', 'Comic Sans MS', cursive;
@@ -49,6 +52,10 @@
 }
 
 @layer base {
+  :root {
+    /* The family for all bold text (set once; see the rule below). */
+    --bold-family: var(--font-display);
+  }
   html {
     -webkit-text-size-adjust: 100%;
     scroll-behavior: smooth;
@@ -93,17 +100,28 @@
   h4 {
     text-wrap: balance;
   }
+  /* Bold text everywhere uses the bold family (set once, here). */
+  b,
+  strong,
+  th,
+  label,
+  button,
+  .font-semibold,
+  .font-bold,
+  .font-extrabold,
+  .font-black {
+    font-family: var(--bold-family);
+  }
 }
 
 @layer components {
-  /* Display type: heavy, condensed, uppercase. */
+  /* Display type: heavy, uppercase, tight. */
   .font-display {
     font-family: var(--font-display);
-    font-weight: 850;
-    font-stretch: 72%;
+    font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: -0.005em;
-    line-height: 0.95;
+    letter-spacing: -0.02em;
+    line-height: 1;
   }
   .brut-border {
     border: 2px solid var(--line);

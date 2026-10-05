@@ -34,7 +34,6 @@ export const api = {
   getEventResults: call((a) => a.getEventResults),
   getHomeSummary: call((a) => a.getHomeSummary),
   listSpecies: call((a) => a.listSpecies),
-  listPartners: call((a) => a.listPartners),
 };
 
 /** Lowercase, accent- and punctuation-insensitive form used for matching. */

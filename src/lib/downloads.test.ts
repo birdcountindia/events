@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { MOCK_EVENTS } from '@/mocks/events';
 import { buildEventResults } from '@/mocks/results';
-import { rawFile, summaryFile, timelineFile, toCsv } from './downloads';
+import { allEventsRawFile, rawFile, summaryFile, timelineFile, toCsv } from './downloads';
 
 const event = (slug: string) => {
   const e = MOCK_EVENTS.find((x) => x.slug === slug);
@@ -81,5 +81,33 @@ describe('rawFile', () => {
   it('returns null when there is no detailed data', () => {
     const e = event('wild-bird-day-2026');
     expect(rawFile(e, buildEventResults(e))).toBeNull();
+  });
+});
+
+describe('allEventsRawFile', () => {
+  it('writes one row per region, and an event-level row when there are no regions', () => {
+    const gbbc = event('gbbc-2026');
+    const wbd = event('wild-bird-day-2026');
+    const file = allEventsRawFile(
+      [gbbc, wbd],
+      new Map([
+        [gbbc.slug, buildEventResults(gbbc)],
+        [wbd.slug, buildEventResults(wbd)],
+      ]),
+    );
+    const lines = file?.content.trim().split('\r\n') ?? [];
+    expect(file?.filename).toBe('bci-raw-data.csv');
+    expect(lines[0]).toBe(
+      'Event,Slug,Category,Start date,End date,Data stage,Region level,Region ID,Region,Checklists,Species,eBirders',
+    );
+    expect(lines.filter((l) => l.includes(',gbbc-2026,'))).toHaveLength(36);
+    expect(lines.filter((l) => l.includes(',wild-bird-day-2026,'))).toEqual([
+      'Wild Bird Day 2026,wild-bird-day-2026,main,2026-10-10,2026-10-10,Results not yet available,event,,,,,',
+    ]);
+    expect(file?.content).not.toMatch(/NaN|undefined|null/);
+  });
+
+  it('returns null with no events', () => {
+    expect(allEventsRawFile([], new Map())).toBeNull();
   });
 });

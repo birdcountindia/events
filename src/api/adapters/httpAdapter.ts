@@ -1,4 +1,4 @@
-import type { BCIEvent, EventResults, HomeSummary, Partner, SpeciesSummary } from '../types';
+import type { BCIEvent, EventResults, HomeSummary, SpeciesSummary } from '../types';
 import { DataSourceError, type DataAdapter } from './DataAdapter';
 
 /**
@@ -30,6 +30,5 @@ export function createHttpAdapter(baseUrl: string): DataAdapter {
       get<EventResults>(`/events/${encodeURIComponent(slug)}/results`, { allow404: true }),
     getHomeSummary: () => required<HomeSummary>('/summary'),
     listSpecies: () => required<SpeciesSummary[]>('/species'),
-    listPartners: () => required<Partner[]>('/partners'),
   };
 }

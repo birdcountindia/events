@@ -39,7 +39,7 @@ Choices made where the brief, wireframes and mockups were ambiguous or in tensio
 
 ## Imagery and decoration
 
-21. **No third-party bird photos.** Every image slot uses `BirdImage`, which shows an original duotone placeholder: a gradient, one of six bird silhouettes, and a caption. Adding a real photo is a one-line change (`image.src` in `mocks/events.ts`, `photo` in `mocks/species.ts`, `HERO_IMAGE.src` in `features/home/content.ts`).
+21. **Image slots use placeholders until photos are supplied.** Every event, species and gallery image goes through `BirdImage`, which shows an original duotone placeholder (a gradient, one of six bird silhouettes, and a caption). Adding a photo is a one-line change (`image.src` in `mocks/events.ts`, `photo` in `mocks/species.ts`). Openly licensed site photos with credits are listed in `src/content/photos.ts` (see entry 42).
 22. **The hero bird is an original flat illustration** (a kingfisher on the mustard circle), used until a cut-out photo is supplied.
 23. **Decorations stay at the edges.** Hand notes, tape and doodles sit outside maps, charts and numbers, and are `aria-hidden`. Hand notes never carry essential information.
 
@@ -60,3 +60,22 @@ Choices made where the brief, wireframes and mockups were ambiguous or in tensio
 
 31. **Versions.** The brief asks for React 18, which is pinned. Everything else uses current stable versions (Vite 8, TypeScript 6, Tailwind 4, Vitest 5, React Router 7). ESLint is held at 9 because `eslint-plugin-jsx-a11y` doesn't support 10 yet.
 32. **`tailwind-merge` inside `cn()`**, so a class passed in (such as `hidden`) reliably overrides a component's default class (such as `flex`).
+
+## UI/UX revision (October 2026)
+
+33. **Navigation.** The "People / Birds / Better Tomorrows" strip and the permanent sidebar/rail are gone. The header has a ☰ toggle, the one-line logo and a primary nav (**Home | Events**). The ☰ toggle opens a slide-over sidebar on every screen size with Home, Events, Species, Results, Explore Data and About BCI. The sidebar is closed by default, highlights the current page, traps focus, and closes on Esc, the backdrop or after navigating. On phones the Home | Events links move into the sidebar to save space.
+34. **Updates and Hello Birder are deleted**, together with the notifications bell, the profile avatar and their components.
+35. **Species icon.** The bird icon was redrawn as a clear perched songbird and is used wherever species appear (sidebar, search suggestions, links), so the icon set stays consistent.
+36. **Bold font: Plus Jakarta Sans** (open licence, variable 200–800), set once in `index.css` for headings, buttons, labels, table headers and all `font-semibold`/`font-bold` text. Body text stays DM Sans. Headings keep their existing uppercase style; only the typeface changed. Archivo was removed.
+37. **One-line BCI branding** (`BrandLine`: logo, **Bird Count India**, a dash, then the short description) is used in the footer on every page, at the top of the Events page and on About BCI. On narrow screens the description wraps, but the name is never stacked above it.
+38. **Partners and Collaborators** now appear only on individual event pages. The footer partners strip and the About page section were removed, along with the `/partners` endpoint and the hook they used.
+39. **Footer disclaimer removed.** The DataMeet licence (CC BY 4.0) still requires credit, so every map now shows "Boundaries © DataMeet contributors, CC BY 4.0" directly beneath it. The homepage has no map, so nothing appears at the bottom of the homepage.
+40. **Homepage.**
+    - The "Bird counts around the year" hero is replaced by a photo banner (Indian Roller, CC BY 4.0, credited) with short copy and the Explore Events button.
+    - The static totals panel is replaced by an event carousel. It has arrows, touch/trackpad scrolling, and a keyboard-scrollable track. Each card shows the image, name, dates, location, short description, status and a View event button.
+    - "Where did people bird?" is removed.
+    - Featured events, the participation chart, top species and the join CTA are kept, as they weren't in the removal list.
+41. **"Where the Numbers Come From" and "How Results Mature"** live on the Explore Data page, not on About BCI. The first was removed there and the second kept. About BCI gained the **Download Raw Data (CSV)** button: one row per event and region, with event-level rows for events without a regional breakdown. Per-event downloads remain on Explore Data and the results pages.
+42. **Hornbill photo.** A real Great Hornbill photograph from Valparai (Western Ghats, India) by Rohitjahnavi, CC BY 4.0 from Wikimedia Commons. It is resized to WebP, stored locally (not hotlinked) and credited under the image.
+43. **Least reported** is the exact inverse of Most reported for species with a count. Species without a count are listed last in both orders, so they don't crowd the top of "Least reported".
+44. **Awaiting results** on `/results` is now a single compact divided list instead of a two-column grid of tall cards, which left an empty half-row whenever the count was odd.

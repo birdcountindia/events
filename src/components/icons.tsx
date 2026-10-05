@@ -69,10 +69,20 @@ export const ChartIcon = (p: IconProps) => (
     <path d="M4 20h16M6.5 17v-5M10.5 17V8M14.5 17v-7M18.5 17V5" />
   </Icon>
 );
+/** Perched songbird: used for species everywhere (sidebar, search, links). */
 export const BirdIcon = (p: IconProps) => (
   <Icon {...p}>
-    <path d="M3 18c4.5-.5 7.5-3 9-7 .8-2.3 2.6-4 5-4l3 1.5-3 1c-.4 4.6-3.7 8.5-8.5 8.5H3Z" />
-    <path d="M12 11 8.5 6.5M12 11l-5.5-1.5M16.6 8.6h.01M10 18l-1.5 3M13 17.5l.5 3.5" />
+    <circle cx="15" cy="7" r="2.6" />
+    <path d="M17.5 6.4 20.5 7l-3 1.1" />
+    <path d="M13 8.9c-4 .6-7 3.6-8 8.1h6.5c3.3 0 5.6-2.6 5.6-5.9V9.2" />
+    <path d="M5 17 2.5 19.5M9.5 17v3.5M12.5 17v3.5M6.5 20.5h9" />
+    <path d="M15.2 6.7h.01" strokeWidth={2.6} />
+  </Icon>
+);
+export const HomeIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="m3.5 11 8.5-7 8.5 7" />
+    <path d="M5.5 9.5V20h5v-5.5h3V20h5V9.5" />
   </Icon>
 );
 export const MapIcon = (p: IconProps) => (
@@ -102,25 +112,6 @@ export const SunIcon = (p: IconProps) => (
 export const MoonIcon = (p: IconProps) => (
   <Icon {...p}>
     <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" />
-  </Icon>
-);
-export const BellIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <path d="M6 16.5V11a6 6 0 1 1 12 0v5.5l1.5 2h-15ZM10 20.5a2 2 0 0 0 4 0" />
-  </Icon>
-);
-export const UsersIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <circle cx="9" cy="8.5" r="3.2" />
-    <path d="M3 19.5c.6-3.3 3-5.2 6-5.2s5.4 1.9 6 5.2" />
-    <circle cx="17" cy="9" r="2.5" />
-    <path d="M16.5 14.3c2.4.1 4 1.7 4.5 4.7" />
-  </Icon>
-);
-export const ChecklistIcon = (p: IconProps) => (
-  <Icon {...p}>
-    <rect x="4" y="4" width="16" height="16" rx="1" />
-    <path d="m8 12 2.8 2.8L16.5 9" />
   </Icon>
 );
 export const DownloadIcon = (p: IconProps) => (
@@ -212,4 +203,3 @@ export const LiveIcon = (p: IconProps) => (
     <path d="M7.5 7.5a6.4 6.4 0 0 0 0 9M16.5 7.5a6.4 6.4 0 0 1 0 9M4.6 4.6a10.5 10.5 0 0 0 0 14.8M19.4 4.6a10.5 10.5 0 0 1 0 14.8" />
   </Icon>
 );
-export const HotspotIcon = PinIcon;

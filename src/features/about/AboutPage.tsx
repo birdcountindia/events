@@ -1,14 +1,15 @@
 import { useMemo } from 'react';
-import { useEvents, usePartners } from '@/hooks/queries';
+import { Link } from 'react-router-dom';
+import { useEvents } from '@/hooks/queries';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ButtonLink } from '@/components/ui/Button';
-import { Skeleton } from '@/components/ui/Skeleton';
-import { PartnerGrid } from '@/components/report/PartnerGrid';
+import { BrandLine } from '@/components/layout/BrandLine';
+import { PhotoCredit } from '@/components/media/PhotoCredit';
+import { RawDataCsvButton } from '@/components/data/RawDataCsvButton';
+import { HORNBILL_PHOTO } from '@/content/photos';
 import { Highlighter } from '@/components/collage/Highlighter';
-import { HandNote } from '@/components/collage/HandNote';
-import { KingfisherCharacter } from '@/components/collage/birds';
 import { Binoculars, Feather, PinDoodle } from '@/components/collage/doodles';
 
 const STEPS = [
@@ -47,7 +48,6 @@ const CATEGORIES = {
 export default function AboutPage() {
   usePageTitle('About BCI');
   const { data: events } = useEvents();
-  const partners = usePartners();
   const counts = useMemo(() => {
     const c = { main: 0, regional: 0, partner: 0 };
     for (const e of events ?? []) c[e.category] += 1;
@@ -61,10 +61,7 @@ export default function AboutPage() {
       <section className="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-center">
         <div>
           <SectionHeading level={1} size="lg" title="About Bird Count India" />
-          <p className="mt-5 text-lg leading-relaxed">
-            Bird Count India is a collaborative partnership of organisations and groups working to
-            increase our collective knowledge of the distribution and population of Indian birds.
-          </p>
+          <BrandLine className="mt-5" />
           <p className="mt-4 leading-relaxed text-muted">
             We do this through bird counts: simple, repeatable events where anyone can watch birds
             for a while and share what they saw. Thousands of these lists, collected year after
@@ -74,13 +71,20 @@ export default function AboutPage() {
             <Highlighter className="text-2xl">Real people. Real birds. Real impact.</Highlighter>
           </p>
         </div>
-        <div className="relative mx-auto w-full max-w-xs">
-          <span aria-hidden className="absolute inset-[8%] rounded-full bg-mustard" />
-          <KingfisherCharacter className="relative" />
-          <HandNote className="absolute -bottom-12 left-0 text-xl" rotate={-8}>
-            {'citizen science\nat its best'}
-          </HandNote>
-        </div>
+        <figure className="m-0 mx-auto w-full max-w-md">
+          <img
+            src={HORNBILL_PHOTO.src}
+            alt={HORNBILL_PHOTO.alt}
+            width={HORNBILL_PHOTO.width}
+            height={HORNBILL_PHOTO.height}
+            loading="lazy"
+            decoding="async"
+            className="aspect-[4/3] w-full border-2 border-line object-cover shadow-brut"
+          />
+          <figcaption>
+            <PhotoCredit photo={HORNBILL_PHOTO} className="mt-2" />
+          </figcaption>
+        </figure>
       </section>
 
       <section aria-labelledby="how-title">
@@ -112,18 +116,24 @@ export default function AboutPage() {
         </ul>
       </section>
 
-      <section aria-labelledby="partners-title">
-        <SectionHeading
-          id="partners-title"
-          title="Partners and collaborators"
-          sparks
-          className="mb-6"
-        />
-        {partners.isPending ? (
-          <Skeleton className="h-40 w-full" />
-        ) : (
-          <PartnerGrid partners={partners.data ?? []} />
-        )}
+      <section
+        aria-labelledby="data-title"
+        className="flex flex-col gap-5 border-2 border-line bg-surface p-6 shadow-brut-sm md:flex-row md:items-center md:justify-between"
+      >
+        <div className="max-w-xl">
+          <h2 id="data-title" className="font-display text-2xl">
+            Raw data
+          </h2>
+          <p className="mt-2 text-sm text-muted">
+            Download checklists, species and eBirder counts for every event and region as a
+            spreadsheet-ready CSV file. Per-event summaries and timelines are on{' '}
+            <Link to="/explore-data" className="font-semibold underline">
+              Explore Data
+            </Link>
+            .
+          </p>
+        </div>
+        <RawDataCsvButton />
       </section>
 
       <section className="flex flex-col items-start gap-4 border-2 border-line bg-promo p-6 text-promo-ink sm:flex-row sm:items-center sm:justify-between">

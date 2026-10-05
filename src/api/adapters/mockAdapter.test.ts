@@ -91,10 +91,8 @@ describe('mock results', () => {
     expect(onam?.regions).toHaveLength(14);
   });
 
-  it('builds a home summary with totals and five top species', async () => {
+  it('builds a home summary with yearly participation and five top species', async () => {
     const summary = await mockAdapter.getHomeSummary();
-    expect(summary.totals.events).toBeGreaterThanOrEqual(10);
-    expect(summary.totals.checklists).toBeGreaterThan(0);
     expect(summary.topSpecies).toHaveLength(5);
     expect(summary.participationByYear.length).toBeGreaterThanOrEqual(5);
   });

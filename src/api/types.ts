@@ -183,10 +183,8 @@ export interface EventResults {
 }
 
 export interface HomeSummary {
-  totals: { events: number; eBirders: number; species: number; checklists: number };
   participationByYear: { year: number; eBirders: number }[];
   topSpecies: SpeciesSummary[];
-  stateDensity: RegionStat[];
   asOf: ISOTimestamp;
 }
 
