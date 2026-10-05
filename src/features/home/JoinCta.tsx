@@ -1,14 +1,62 @@
+import { Link } from 'react-router-dom';
+import { cn } from '@/lib/cn';
+import { formatDateRange } from '@/lib/format';
+import { eventLocation } from '@/lib/eventPresentation';
+import { useEvents } from '@/hooks/queries';
 import { ButtonLink } from '@/components/ui/Button';
+import { Skeleton } from '@/components/ui/Skeleton';
 import { HandNote } from '@/components/collage/HandNote';
+import { Tape } from '@/components/collage/Tape';
+import { FlyingBirds } from '@/components/collage/doodles';
 import { HORNBILLS_ILLUSTRATION as art } from '@/content/photos';
 
 const TORN =
   'polygon(0 3%, 12% 0, 30% 2%, 52% 0, 74% 3%, 100% 0, 99% 30%, 100% 62%, 98% 100%, 70% 97%, 44% 100%, 18% 97%, 0 100%, 2% 66%, 0 34%)';
 
+const TILT = ['-rotate-2', 'rotate-1', '-rotate-1'];
+
+/** Tilted ticket stubs for the next few counts. */
+function ComingUp() {
+  const { data, isPending } = useEvents();
+  const next = (data ?? []).filter((e) => e.status === 'upcoming').slice(0, 3);
+  if (!isPending && next.length === 0) return null;
+  return (
+    <div>
+      <p className="mb-3 font-hand text-2xl leading-none">Coming up next…</p>
+      <ul className="space-y-3">
+        {isPending
+          ? Array.from({ length: 3 }, (_, i) => (
+              <li key={i}>
+                <Skeleton className="h-14 w-full !bg-white/40" />
+              </li>
+            ))
+          : next.map((e, i) => (
+              <li key={e.slug} className={cn('transition-transform hover:rotate-0', TILT[i])}>
+                <Link
+                  to={`/events/${e.slug}`}
+                  className="flex items-stretch border-2 border-line bg-surface text-ink shadow-brut-sm hover:shadow-brut"
+                >
+                  <span className="grid w-16 shrink-0 place-items-center border-r-2 border-dashed border-line bg-mustard px-1 text-center text-[0.7rem] leading-tight font-bold text-on-accent uppercase">
+                    {formatDateRange(e.startDate, e.endDate).replace(/ \d{4}$/, '')}
+                  </span>
+                  <span className="min-w-0 px-3 py-2">
+                    <span className="block truncate text-sm font-bold">
+                      {e.shortName ?? e.name}
+                    </span>
+                    <span className="block truncate text-xs text-muted">{eventLocation(e)}</span>
+                  </span>
+                </Link>
+              </li>
+            ))}
+      </ul>
+    </div>
+  );
+}
+
 /**
- * "Be a part of the next count", with the hornbill illustration. Laid out by
- * its own width: illustration beside the text when the card is wide (full-width
- * row on tablets), below the button when it's a narrow column (large screens).
+ * "Be a part of the next count": copy, upcoming-count tickets and the hornbill
+ * illustration rising from the bottom edge on a mustard sun. Lays itself out
+ * by its own width (wide row on tablets, narrow column on large screens).
  */
 export function JoinCta() {
   return (
@@ -17,24 +65,43 @@ export function JoinCta() {
       className="@container relative h-full overflow-hidden bg-promo text-promo-ink"
       style={{ clipPath: TORN }}
     >
-      <div className="grid h-full gap-6 px-6 pt-7 pb-6 @2xl:grid-cols-[auto_minmax(0,1fr)] @2xl:items-center @2xl:gap-10 @2xl:px-10">
-        <div>
-          <h2 id="join-title" className="max-w-[12ch] font-display text-[1.9rem] !leading-[0.95]">
+      <FlyingBirds aria-hidden className="absolute top-5 right-6 h-8 w-16 text-current/70" />
+      <div
+        className={cn(
+          'grid h-full gap-x-8 gap-y-7 px-6 pt-8',
+          "[grid-template-areas:'text'_'tags'_'art']",
+          "@2xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] @2xl:px-10 @2xl:[grid-template-areas:'text_art'_'tags_art']",
+          "@5xl:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)_minmax(0,1.1fr)] @5xl:[grid-template-areas:'text_tags_art']",
+        )}
+      >
+        <div className="self-center [grid-area:text] @5xl:pb-10">
+          <h2
+            id="join-title"
+            className="max-w-[12ch] font-display text-[1.9rem] !leading-[0.95] @2xl:text-[2.4rem]"
+          >
             Be a part of the next count
           </h2>
-          <p className="mt-3 max-w-[24ch] text-sm">
-            Join an event near you and help us record India’s birds.
+          <p className="mt-3 max-w-[28ch] text-sm @2xl:text-base">
+            Join an event near you and help us record India’s birds. No experience needed.
           </p>
-          <div className="mt-6 flex items-end gap-6">
-            <ButtonLink to="/events?status=upcoming" variant="primary" size="sm" arrow>
+          <div className="mt-6">
+            <ButtonLink to="/events?status=upcoming" variant="primary" arrow>
               Explore events
             </ButtonLink>
-            <HandNote rotate={-12} className="hidden text-lg text-current @md:flex">
-              {'Birds need\npeople\nlike you!'}
-            </HandNote>
           </div>
         </div>
-        <figure className="m-0 flex flex-col items-center">
+
+        <div className="self-center [grid-area:tags] @2xl:pb-10">
+          <ComingUp />
+        </div>
+
+        {/* Illustration sits on the bottom edge, as if rising out of the card. */}
+        <figure className="relative m-0 flex min-h-72 items-end justify-center self-stretch [grid-area:art] @2xl:min-h-[24rem]">
+          <span
+            aria-hidden
+            className="absolute bottom-[-18%] left-1/2 aspect-square w-[min(100%,24rem)] -translate-x-1/2 rounded-full bg-mustard @2xl:w-[min(100%,28rem)]"
+          />
+          <Tape className="top-10 right-[14%] z-10" rotate={12} tone="blue" />
           <img
             src={art.src}
             alt={art.alt}
@@ -42,9 +109,17 @@ export function JoinCta() {
             height={art.height}
             loading="lazy"
             decoding="async"
-            className="h-64 w-auto drop-shadow-[3px_4px_0_rgb(0_0_0/0.15)] @2xl:h-80"
+            // The artwork is cropped straight at the sides; fade those edges into the sun.
+            className="relative h-72 w-auto [mask-image:linear-gradient(to_right,transparent,black_14%,black_86%,transparent)] @2xl:h-[24rem]"
           />
-          <figcaption className="mt-1 text-[0.7rem] opacity-80">
+          <HandNote
+            arrow="down-right"
+            rotate={-10}
+            className="absolute top-2 -left-2 z-10 text-xl text-current @2xl:-left-6 @2xl:text-2xl @5xl:-left-20"
+          >
+            {'Birds need\npeople like you!'}
+          </HandNote>
+          <figcaption className="absolute right-0 bottom-3 z-10 bg-surface/85 px-2 py-0.5 text-[0.68rem] text-ink">
             Illustration: {art.author}
           </figcaption>
         </figure>
