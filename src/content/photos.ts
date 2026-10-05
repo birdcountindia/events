@@ -44,3 +44,20 @@ export const HORNBILL_PHOTO: CreditedPhoto = {
   width: 960,
   height: 720,
 };
+
+/** Commissioned/supplied artwork (credited, used with the artist's permission). */
+export interface CreditedArtwork {
+  src: string;
+  alt: string;
+  author: string;
+  width: number;
+  height: number;
+}
+
+export const HORNBILLS_ILLUSTRATION: CreditedArtwork = {
+  src: '/images/hornbills-illustration-saumitra-deshmukh.webp',
+  alt: 'Illustration of two Oriental Pied Hornbills perched among leaves and orange fig fruit, one holding a fig in its bill',
+  author: 'Saumitra Deshmukh',
+  width: 666,
+  height: 900,
+};
