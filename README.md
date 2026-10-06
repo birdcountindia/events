@@ -102,7 +102,7 @@ docs/                     BACKEND_CONTRACT.md, DECISIONS.md, screenshots/
 | `state-district-map`    | Onam Bird Count         | 5         | District map with hover stats, "Birding data" and "Reports" buttons                |
 | `parent-with-subevents` | Bihu Bird Count         | 6         | Sub-event list, cumulative-results card                                            |
 
-All variants share the hero, "The Count at a Glance", "Stories from the Count", "Looking Back", "Explore the Data" and "Partners and Collaborators" sections.
+All variants share the hero, "The Count at a Glance", "Stories from the Count" and "Looking Back", and every event page ends with that event's own "Partners and Collaborators". Downloads for an event live on its Results page and on Explore Data.
 
 ## Theming
 

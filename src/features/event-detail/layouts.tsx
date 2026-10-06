@@ -8,12 +8,7 @@ import { DistrictMapSection } from './sections/DistrictMapSection';
 import { CountriesSection } from './sections/CountriesSection';
 import { SubEventsSection } from './sections/SubEventsSection';
 import { SpeciesHighlights } from './sections/SpeciesHighlights';
-import {
-  ExploreDataSection,
-  LookingBackSection,
-  PartnersSection,
-  StoriesSection,
-} from './sections/CommonSections';
+import { LookingBackSection, PartnersSection, StoriesSection } from './sections/CommonSections';
 import type { ResultsQuery } from './sections/Section';
 
 export interface LayoutProps {
@@ -31,7 +26,6 @@ function NationalStateMapLayout({ event, results }: LayoutProps) {
       <LookingBackSection event={event} query={results} title="Trends" />
       <SpeciesHighlights event={event} query={results} />
       <StoriesSection query={results} />
-      <ExploreDataSection event={event} query={results} />
       <PartnersSection event={event} />
     </>
   );
@@ -47,7 +41,6 @@ function MultiCountryLayout({ event, results }: LayoutProps) {
       <SpeciesHighlights event={event} query={results} />
       <StoriesSection query={results} />
       <LookingBackSection event={event} query={results} />
-      <ExploreDataSection event={event} query={results} />
       <PartnersSection event={event} />
     </>
   );
@@ -63,7 +56,6 @@ function StateDistrictMapLayout({ event, results }: LayoutProps) {
       <SpeciesHighlights event={event} query={results} />
       <StoriesSection query={results} />
       <LookingBackSection event={event} query={results} />
-      <ExploreDataSection event={event} query={results} />
       <PartnersSection event={event} />
     </>
   );
@@ -78,7 +70,6 @@ function ParentWithSubeventsLayout({ event, results }: LayoutProps) {
       <CountAtAGlance event={event} query={results} />
       <LookingBackSection event={event} query={results} />
       <StoriesSection query={results} />
-      <ExploreDataSection event={event} query={results} />
       <PartnersSection event={event} />
     </>
   );

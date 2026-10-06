@@ -12,8 +12,7 @@ import { StatusChip } from '@/components/events/StatusChip';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Tape } from '@/components/collage/Tape';
 import { HandNote } from '@/components/collage/HandNote';
-import { ArrowDown, ArrowLeft, CalendarIcon } from '@/components/icons';
-import { buttonClasses } from '@/components/ui/buttonStyles';
+import { ArrowLeft, CalendarIcon } from '@/components/icons';
 
 const CATEGORY_LABEL = {
   main: 'Main event',
@@ -127,17 +126,13 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
             </div>
           )}
 
-          <div className="mt-7 flex flex-wrap gap-3">
-            {hasResults && (
+          {hasResults && (
+            <div className="mt-7">
               <ButtonLink to={`/events/${event.slug}/results`} variant="primary" arrow>
                 View results
               </ButtonLink>
-            )}
-            <a href="#explore-data" className={buttonClasses({ variant: 'outline' })}>
-              <span>Explore the data</span>
-              <ArrowDown className="size-[1.15em]" />
-            </a>
-          </div>
+            </div>
+          )}
         </div>
         <div className="relative mx-auto w-full max-w-md lg:max-w-none">
           <BirdImage

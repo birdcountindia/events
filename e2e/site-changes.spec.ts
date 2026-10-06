@@ -153,6 +153,23 @@ test.describe('page features', () => {
     await expect(page.locator('#partners').getByText('Kerala Birders Collective')).toBeVisible();
   });
 
+  test('event pages end with their own partners and have no Explore the data section', async ({
+    page,
+  }) => {
+    for (const slug of [
+      'onam-bird-count-2026',
+      'gbbc-2026',
+      'himalayan-bird-count-2026',
+      'bihu-bird-count-2026',
+    ]) {
+      await page.goto('/events/' + slug);
+      await expect(page.locator('#partners')).toBeVisible();
+      await expect(page.locator('#explore-data')).toHaveCount(0);
+      await expect(page.getByRole('heading', { name: /explore the data/i })).toHaveCount(0);
+      expect(await page.locator('article section').last().getAttribute('id')).toBe('partners');
+    }
+  });
+
   test('event pages reserve logo space, even when no partners are listed yet', async ({ page }) => {
     await page.goto('/events/pongal-bird-count-2026');
     const section = page.locator('#partners');

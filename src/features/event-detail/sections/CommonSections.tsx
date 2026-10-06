@@ -2,7 +2,6 @@ import type { BCIEvent } from '@/api/types';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PartnerGrid } from '@/components/report/PartnerGrid';
 import { TrendsPanel } from '@/components/report/TrendsPanel';
-import { DownloadPanel } from '@/components/data/DownloadPanel';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { Section, WithResults, type ResultsQuery } from './Section';
 
@@ -38,26 +37,12 @@ export function LookingBackSection({
   );
 }
 
-export function ExploreDataSection({ event, query }: { event: BCIEvent; query: ResultsQuery }) {
-  return (
-    <Section
-      id="explore-data"
-      title="Explore the data"
-      description="Download this count’s figures. Files are generated in your browser."
-    >
-      <WithResults query={query} skeleton={<Skeleton className="h-28 w-full" />}>
-        {(results) => <DownloadPanel event={event} results={results} />}
-      </WithResults>
-    </Section>
-  );
-}
-
 export function PartnersSection({ event }: { event: BCIEvent }) {
   return (
     <Section
       id="partners"
       title="Partners and collaborators"
-      description="Organisations associated with this event."
+      description="Organisations partnering on this count."
     >
       <PartnerGrid partners={event.partners} />
     </Section>
