@@ -47,8 +47,18 @@ export function Logo({ className, imageClassName = 'h-10', onNavigate, href }: L
   const classes = cn('inline-flex shrink-0 items-center', className);
   if (href) {
     return (
-      <a href={href} onClick={onNavigate} className={classes} title="Go to birdcount.in">
-        <LogoImage alt="Bird Count India, go to birdcount.in" className={imageClassName} />
+      <a
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        onClick={onNavigate}
+        className={classes}
+        title="Open birdcount.in in a new tab"
+      >
+        <LogoImage
+          alt="Bird Count India, opens birdcount.in in a new tab"
+          className={imageClassName}
+        />
       </a>
     );
   }

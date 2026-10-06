@@ -106,8 +106,12 @@ test.describe('navigation', () => {
 
 test('header logo links to birdcount.in; sidebar logo stays on the dashboard', async ({ page }) => {
   await page.goto('/events');
-  const headerLogo = page.getByRole('banner').getByRole('link', { name: /go to birdcount.in/i });
+  const headerLogo = page
+    .getByRole('banner')
+    .getByRole('link', { name: /opens birdcount.in in a new tab/i });
   await expect(headerLogo).toHaveAttribute('href', 'https://birdcount.in/');
+  await expect(headerLogo).toHaveAttribute('target', '_blank');
+  await expect(headerLogo).toHaveAttribute('rel', /noopener/);
   await page.getByRole('button', { name: 'Open navigation' }).click();
   const sidebarLogo = page
     .getByRole('dialog', { name: 'Navigation' })
