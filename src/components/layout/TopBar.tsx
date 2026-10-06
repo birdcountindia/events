@@ -1,7 +1,7 @@
 import { NavLink, useLocation } from 'react-router-dom';
 import { cn } from '@/lib/cn';
 import { MenuIcon } from '@/components/icons';
-import { Logo } from './Logo';
+import { BCI_WEBSITE, Logo } from './Logo';
 import { ThemeToggle } from './ThemeToggle';
 import { GlobalSearch } from './GlobalSearch';
 import { isNavActive, PRIMARY_NAV } from './navItems';
@@ -32,7 +32,8 @@ export function TopBar({ onOpenMenu, menuOpen }: TopBarProps) {
         >
           <MenuIcon className="size-5" />
         </button>
-        <Logo imageClassName="h-10 sm:h-12" />
+        {/* Header logo goes to the main BCI website. */}
+        <Logo href={BCI_WEBSITE} imageClassName="h-10 sm:h-12" />
 
         <nav
           aria-label="Primary"

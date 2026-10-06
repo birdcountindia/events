@@ -92,7 +92,7 @@ test.describe('navigation', () => {
       await page.goto(path);
       await expect(page.locator('main h1').first()).toBeVisible();
       await expect(
-        page.getByRole('banner').getByRole('img', { name: 'Bird Count India, home' }),
+        page.getByRole('banner').getByRole('img', { name: /^Bird Count India/ }),
       ).toBeVisible();
       await expect(
         page.locator('main').getByRole('img', { name: /^Bird Count India/ }),
@@ -102,6 +102,17 @@ test.describe('navigation', () => {
       await expect(footer.getByText(/collaborative partnership/)).toBeVisible();
     }
   });
+});
+
+test('header logo links to birdcount.in; sidebar logo stays on the dashboard', async ({ page }) => {
+  await page.goto('/events');
+  const headerLogo = page.getByRole('banner').getByRole('link', { name: /go to birdcount.in/i });
+  await expect(headerLogo).toHaveAttribute('href', 'https://birdcount.in/');
+  await page.getByRole('button', { name: 'Open navigation' }).click();
+  const sidebarLogo = page
+    .getByRole('dialog', { name: 'Navigation' })
+    .getByRole('link', { name: 'Bird Count India, home' });
+  await expect(sidebarLogo).toHaveAttribute('href', '/');
 });
 
 test.describe('home carousel', () => {

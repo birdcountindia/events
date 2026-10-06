@@ -39,21 +39,30 @@ export function LogoImage({
   );
 }
 
+/** The main Bird Count India website. */
+export const BCI_WEBSITE = 'https://birdcount.in/';
+
 interface LogoProps {
   className?: string;
   /** Height utility for the logo image. */
   imageClassName?: string;
   onNavigate?: () => void;
+  /** Link to an external site (e.g. birdcount.in) instead of the dashboard home. */
+  href?: string;
 }
 
-/** Logo linking home (header, sidebar). */
-export function Logo({ className, imageClassName = 'h-10', onNavigate }: LogoProps) {
+/** Logo link: dashboard home by default, or an external site when href is given. */
+export function Logo({ className, imageClassName = 'h-10', onNavigate, href }: LogoProps) {
+  const classes = cn('inline-flex shrink-0 items-center', className);
+  if (href) {
+    return (
+      <a href={href} onClick={onNavigate} className={classes} title="Go to birdcount.in">
+        <LogoImage alt="Bird Count India, go to birdcount.in" className={imageClassName} />
+      </a>
+    );
+  }
   return (
-    <Link
-      to="/"
-      onClick={onNavigate}
-      className={cn('inline-flex shrink-0 items-center', className)}
-    >
+    <Link to="/" onClick={onNavigate} className={classes}>
       <LogoImage alt="Bird Count India, home" className={imageClassName} />
     </Link>
   );
