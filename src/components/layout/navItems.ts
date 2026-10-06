@@ -14,11 +14,9 @@ const RESULTS: NavItem = { to: '/results', label: 'Results', icon: ChartIcon };
 const EXPLORE: NavItem = { to: '/explore-data', label: 'Explore Data', icon: MapIcon };
 const ABOUT: NavItem = { to: '/about', label: 'About BCI', icon: InfoIcon };
 
-/** Header links, always visible. */
-export const PRIMARY_NAV: NavItem[] = [HOME, EVENTS];
-
-/** Sidebar (opened with the ☰ toggle). */
+/** Every section: shown in the header on all pages and in the sidebar (☰). */
 export const SIDEBAR_NAV: NavItem[] = [HOME, EVENTS, SPECIES, RESULTS, EXPLORE, ABOUT];
+export const PRIMARY_NAV: NavItem[] = SIDEBAR_NAV;
 
 /** Footer links. */
 export const FOOTER_NAV: NavItem[] = [EVENTS, SPECIES, RESULTS, EXPLORE, ABOUT];

@@ -38,10 +38,17 @@ test.describe('removed everywhere', () => {
 });
 
 test.describe('navigation', () => {
-  test('header has Home | Events and a footer with all sections', async ({ page }) => {
+  test('header and footer both list every section', async ({ page }) => {
     await page.goto('/events');
     const primary = page.getByRole('navigation', { name: 'Primary' });
-    await expect(primary.getByRole('link')).toHaveText(['Home', 'Events']);
+    await expect(primary.getByRole('link')).toHaveText([
+      'Home',
+      'Events',
+      'Species',
+      'Results',
+      'Explore Data',
+      'About BCI',
+    ]);
     await expect(primary.getByRole('link', { name: 'Events' })).toHaveAttribute(
       'aria-current',
       'page',

@@ -67,7 +67,7 @@ src/
                           ErrorState, Tabs, Select, SearchInput, Breadcrumbs, DataTable…
     collage/              Tape, PaperScrap, HandNote, Highlighter, doodles, bird illustrations
     media/                BirdImage (skeleton, placeholder, duotone, torn edge)
-    layout/               TopBar (☰, logo, Home | Events), Sidebar (slide-over), GlobalSearch, BrandLine, Footer
+    layout/               TopBar (☰, logo, all sections), Sidebar (slide-over), GlobalSearch, BrandLine, Footer
     maps/                 RegionMap, ChoroplethMap, MapLegend, geo loaders
     charts/               YearBarChart, TrendLineChart
     events/ species/ report/ data/   domain components shared by pages
