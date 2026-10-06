@@ -19,7 +19,6 @@ import { LoadingRegion, Skeleton } from '@/components/ui/Skeleton';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { EventListItem } from '@/components/events/EventListItem';
 import { EventCard } from '@/components/events/EventCard';
-import { BrandLine } from '@/components/layout/BrandLine';
 import { EventFiltersBar } from './EventFiltersBar';
 
 const GROUPS: { status: EventStatus; title: string }[] = [
@@ -110,7 +109,6 @@ export default function EventsPage() {
           title="Bird counts around the year"
           description="Explore bird counting events arranged by date, with ongoing and upcoming events highlighted."
         />
-        <BrandLine size="sm" className="mt-5 max-w-4xl border-t border-hairline pt-4" />
       </div>
 
       <EventFiltersBar filters={filters} onChange={update} onClear={clear} />

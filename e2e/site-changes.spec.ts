@@ -80,20 +80,20 @@ test.describe('navigation', () => {
     await expect(toggle).toBeFocused();
   });
 
-  test('official BCI logo is used in the header and beside the short info', async ({ page }) => {
-    await page.goto('/events');
-    const header = page.getByRole('banner');
-    await expect(header.getByRole('img', { name: 'Bird Count India, home' })).toBeVisible();
-    const logo = page.locator('main').getByRole('img', { name: 'Bird Count India' });
-    const info = page.locator('main').getByText(/collaborative partnership/);
-    await expect(logo).toBeVisible();
-    const a = await logo.boundingBox();
-    const b = await info.boundingBox();
-    // Logo and info sit side by side on one row, not stacked.
-    expect(b?.x ?? 0).toBeGreaterThan((a?.x ?? 0) + (a?.width ?? 0));
-    expect(
-      Math.abs((a?.y ?? 0) + (a?.height ?? 0) / 2 - ((b?.y ?? 0) + (b?.height ?? 0) / 2)),
-    ).toBeLessThan(30);
+  test('BCI logo + info appear only in the header and footer, not mid-page', async ({ page }) => {
+    for (const path of ['/events', '/about']) {
+      await page.goto(path);
+      await expect(page.locator('main h1').first()).toBeVisible();
+      await expect(
+        page.getByRole('banner').getByRole('img', { name: 'Bird Count India, home' }),
+      ).toBeVisible();
+      await expect(
+        page.locator('main').getByRole('img', { name: /^Bird Count India/ }),
+      ).toHaveCount(0);
+      const footer = page.getByRole('contentinfo');
+      await expect(footer.getByRole('img', { name: 'Bird Count India' })).toBeVisible();
+      await expect(footer.getByText(/collaborative partnership/)).toBeVisible();
+    }
   });
 });
 

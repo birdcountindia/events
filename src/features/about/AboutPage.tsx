@@ -5,7 +5,6 @@ import { usePageTitle } from '@/hooks/usePageTitle';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ButtonLink } from '@/components/ui/Button';
-import { BrandLine } from '@/components/layout/BrandLine';
 import { PhotoCredit } from '@/components/media/PhotoCredit';
 import { RawDataCsvButton } from '@/components/data/RawDataCsvButton';
 import { HORNBILL_PHOTO } from '@/content/photos';
@@ -71,11 +70,11 @@ export default function AboutPage() {
       <section className="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-center">
         <div>
           <SectionHeading level={1} size="lg" title="About Bird Count India" />
-          <BrandLine className="mt-5" />
-          <p className="mt-4 leading-relaxed text-muted">
-            We do this through bird counts: simple, repeatable events where anyone can watch birds
-            for a while and share what they saw. Thousands of these lists, collected year after
-            year, tell us where birds are, how many there are, and how that is changing.
+          <p className="mt-5 text-lg leading-relaxed">
+            Bird Count India brings people together through bird counts: simple, repeatable events
+            where anyone can watch birds for a while and share what they saw. Thousands of these
+            lists, collected year after year, tell us where birds are, how many there are, and how
+            that is changing.
           </p>
           <p className="mt-6">
             <Highlighter className="text-2xl">Real people. Real birds. Real impact.</Highlighter>
