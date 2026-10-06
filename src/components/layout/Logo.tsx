@@ -1,17 +1,13 @@
 import { Link } from 'react-router-dom';
 import { cn } from '@/lib/cn';
 
-const LOGO = {
-  light: '/images/bci-logo.webp',
-  dark: '/images/bci-logo-dark.webp',
-  width: 1200,
-  height: 370,
-};
+const LOGO = { src: '/images/bci-logo.webp', width: 1200, height: 370 };
 
 /**
- * The official Bird Count India logo (birds + wordmark). Two files: the original
- * for the light theme, and one with the grey recoloured to off-white for the
- * dark theme (orange unchanged). Size it with a height class; width follows.
+ * The official Bird Count India logo, always in its original colours. It sits
+ * on a light "paper" plate in both themes (blending into the page in light
+ * mode), so the dark grey and orange stay legible on the dark theme too.
+ * Size it with a height class on the image; width follows.
  */
 export function LogoImage({
   className,
@@ -20,22 +16,17 @@ export function LogoImage({
   className?: string;
   alt?: string;
 }) {
-  const common = {
-    width: LOGO.width,
-    height: LOGO.height,
-    decoding: 'async' as const,
-    className: cn('w-auto max-w-none', className),
-  };
   return (
-    <>
-      <img src={LOGO.light} alt={alt} {...common} className={cn(common.className, 'dark:hidden')} />
+    <span className="inline-flex shrink-0 rounded-md bg-[#F4EDDC] px-2 py-1 dark:shadow-[0_0_0_1px_rgb(239_231_211/0.25)]">
       <img
-        src={LOGO.dark}
+        src={LOGO.src}
         alt={alt}
-        {...common}
-        className={cn(common.className, 'hidden dark:block')}
+        width={LOGO.width}
+        height={LOGO.height}
+        decoding="async"
+        className={cn('w-auto max-w-none', className)}
       />
-    </>
+    </span>
   );
 }
 
