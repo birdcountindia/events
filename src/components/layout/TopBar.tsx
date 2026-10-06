@@ -28,12 +28,7 @@ export function TopBar({ onOpenMenu, menuOpen }: TopBarProps) {
         >
           <MenuIcon className="size-5" />
         </button>
-        <div className="xs:hidden">
-          <Logo compact />
-        </div>
-        <div className="hidden xs:block">
-          <Logo />
-        </div>
+        <Logo imageClassName="h-10 sm:h-12" />
 
         <nav aria-label="Primary" className="hidden sm:block">
           <ul className="flex items-center gap-1 text-sm">

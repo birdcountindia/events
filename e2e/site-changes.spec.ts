@@ -79,18 +79,20 @@ test.describe('navigation', () => {
     await expect(toggle).toBeFocused();
   });
 
-  test('BCI branding sits on one line: logo, name and short info', async ({ page }) => {
+  test('official BCI logo is used in the header and beside the short info', async ({ page }) => {
     await page.goto('/events');
-    const line = page.locator('main p').filter({ hasText: /^Bird Count India\s*—/ });
-    await expect(line).toBeVisible();
-    const [name, info] = [
-      line.getByText('Bird Count India', { exact: true }),
-      line.getByText(/collaborative partnership/),
-    ];
-    const a = await name.boundingBox();
+    const header = page.getByRole('banner');
+    await expect(header.getByRole('img', { name: 'Bird Count India, home' })).toBeVisible();
+    const logo = page.locator('main').getByRole('img', { name: 'Bird Count India' });
+    const info = page.locator('main').getByText(/collaborative partnership/);
+    await expect(logo).toBeVisible();
+    const a = await logo.boundingBox();
     const b = await info.boundingBox();
-    // Same first line: the info starts level with the name, not below it.
-    expect(Math.abs((a?.y ?? 0) - (b?.y ?? 100))).toBeLessThan(6);
+    // Logo and info sit side by side on one row, not stacked.
+    expect(b?.x ?? 0).toBeGreaterThan((a?.x ?? 0) + (a?.width ?? 0));
+    expect(
+      Math.abs((a?.y ?? 0) + (a?.height ?? 0) / 2 - ((b?.y ?? 0) + (b?.height ?? 0) / 2)),
+    ).toBeLessThan(30);
   });
 });
 

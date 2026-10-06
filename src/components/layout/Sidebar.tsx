@@ -54,7 +54,7 @@ export function Sidebar({ open, onClose }: SidebarProps) {
         )}
       >
         <div className="mb-8 flex items-center justify-between gap-3">
-          <Logo onNavigate={onClose} />
+          <Logo onNavigate={onClose} imageClassName="h-12" />
           <button
             type="button"
             onClick={onClose}

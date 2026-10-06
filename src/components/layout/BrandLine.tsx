@@ -1,31 +1,26 @@
 import { cn } from '@/lib/cn';
-import { LogoMark } from './Logo';
+import { LogoImage } from './Logo';
 
 export const BCI_SHORT_INFO =
   'A collaborative partnership of organisations and groups working to increase our collective knowledge of the distribution and population of Indian birds.';
 
 /**
- * BCI identity on one horizontal line:
- * [logo]  Bird Count India — short information about BCI
- * (text wraps naturally on narrow screens; it never stacks the name above it).
+ * BCI identity on one horizontal line: [official logo] — short information about
+ * BCI. The logo already carries the "Bird Count India" name. On narrow screens
+ * the description wraps beside the logo; nothing stacks above it.
  */
 export function BrandLine({ className, size = 'md' }: { className?: string; size?: 'sm' | 'md' }) {
   return (
-    <p
+    <div
       className={cn(
-        'flex items-start gap-3',
+        'flex items-center gap-4',
         size === 'sm' ? 'text-sm' : 'text-[0.95rem]',
         className,
       )}
     >
-      <LogoMark className={cn('shrink-0 text-ink', size === 'sm' ? 'mt-0.5 h-6 w-7' : 'h-7 w-8')} />
-      <span className="min-w-0 leading-relaxed">
-        <strong className="text-ink">Bird Count India</strong>
-        <span aria-hidden className="mx-2 text-muted">
-          —
-        </span>
-        <span className="text-muted">{BCI_SHORT_INFO}</span>
-      </span>
-    </p>
+      <LogoImage className={cn('shrink-0', size === 'sm' ? 'h-9 sm:h-11' : 'h-11 sm:h-14')} />
+      <span aria-hidden className="h-10 w-px shrink-0 bg-hairline" />
+      <p className="min-w-0 leading-relaxed text-muted">{BCI_SHORT_INFO}</p>
+    </div>
   );
 }

@@ -1,37 +1,60 @@
 import { Link } from 'react-router-dom';
 import { cn } from '@/lib/cn';
 
-export function LogoMark({ className }: { className?: string }) {
+const LOGO = {
+  light: '/images/bci-logo.webp',
+  dark: '/images/bci-logo-dark.webp',
+  width: 1200,
+  height: 370,
+};
+
+/**
+ * The official Bird Count India logo (birds + wordmark). Two files: the original
+ * for the light theme, and one with the grey recoloured to off-white for the
+ * dark theme (orange unchanged). Size it with a height class; width follows.
+ */
+export function LogoImage({
+  className,
+  alt = 'Bird Count India',
+}: {
+  className?: string;
+  alt?: string;
+}) {
+  const common = {
+    width: LOGO.width,
+    height: LOGO.height,
+    decoding: 'async' as const,
+    className: cn('w-auto max-w-none', className),
+  };
   return (
-    <svg viewBox="0 0 48 40" aria-hidden focusable="false" className={className}>
-      <path
-        fill="currentColor"
-        d="M2 22c7 1 13-1 18-6 1-6 0-11-3-15 6 2 10 7 11 13l3-2c3-2 7-2 9 0l5 1-5 2c-1 6-5 11-11 14l-4 9-3-1 1-6c-3 1-7 1-10-1l-5 5-1-3 3-4c-3-1-6-3-8-6Z"
+    <>
+      <img src={LOGO.light} alt={alt} {...common} className={cn(common.className, 'dark:hidden')} />
+      <img
+        src={LOGO.dark}
+        alt={alt}
+        {...common}
+        className={cn(common.className, 'hidden dark:block')}
       />
-    </svg>
+    </>
   );
 }
 
 interface LogoProps {
-  compact?: boolean;
   className?: string;
+  /** Height utility for the logo image. */
+  imageClassName?: string;
   onNavigate?: () => void;
 }
 
-export function Logo({ compact, className, onNavigate }: LogoProps) {
+/** Logo linking home (header, sidebar). */
+export function Logo({ className, imageClassName = 'h-10', onNavigate }: LogoProps) {
   return (
     <Link
       to="/"
       onClick={onNavigate}
-      className={cn('inline-flex items-center gap-2.5 text-ink', className)}
-      aria-label="Bird Count India, home"
+      className={cn('inline-flex shrink-0 items-center', className)}
     >
-      <LogoMark className="h-8 w-9 shrink-0" />
-      {!compact && (
-        <span className="font-display text-[1.05rem] whitespace-nowrap !leading-none">
-          Bird Count India
-        </span>
-      )}
+      <LogoImage alt="Bird Count India, home" className={imageClassName} />
     </Link>
   );
 }
