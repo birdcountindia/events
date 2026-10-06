@@ -11,7 +11,8 @@ test.describe('removed everywhere', () => {
       const text = await page.locator('body').innerText();
       expect(text).not.toMatch(/better tomorrows/i);
       expect(text).not.toMatch(/hello, birder/i);
-      expect(text).not.toMatch(/partners (and|&) collaborators/i);
+      // About BCI is the one general page that lists all partners.
+      if (path !== '/about') expect(text).not.toMatch(/partners (and|&) collaborators/i);
       expect(text).not.toMatch(/Checklist data via eBird/i);
       await expect(page.getByRole('button', { name: /^notifications/i })).toHaveCount(0);
       await expect(page.getByRole('button', { name: /^profile$/i })).toHaveCount(0);
@@ -150,5 +151,31 @@ test.describe('page features', () => {
     await page.goto('/events/onam-bird-count-2026');
     await expect(page.getByRole('heading', { name: /partners and collaborators/i })).toBeVisible();
     await expect(page.locator('#partners').getByText('Kerala Birders Collective')).toBeVisible();
+  });
+
+  test('event pages reserve logo space, even when no partners are listed yet', async ({ page }) => {
+    await page.goto('/events/pongal-bird-count-2026');
+    const section = page.locator('#partners');
+    await expect(section.getByText(/haven’t been listed yet/)).toBeVisible();
+    await expect(section.getByText('Partner logo')).toHaveCount(5);
+  });
+
+  test('About BCI ends with all partners and collaborators', async ({ page }) => {
+    await page.goto('/about');
+    const heading = page.getByRole('heading', { name: /partners and collaborators/i });
+    await expect(heading).toBeVisible();
+    const section = page.locator('section[aria-labelledby="partners-title"]');
+    for (const name of [
+      'Bird Count India',
+      'Kerala Birders Collective',
+      'Himalayan Birding Network',
+      'Women in Birding India',
+    ]) {
+      await expect(section.getByText(name, { exact: true })).toBeVisible();
+    }
+    // It is the last section on the page.
+    expect(await page.locator('main section').last().getAttribute('aria-labelledby')).toBe(
+      'partners-title',
+    );
   });
 });
