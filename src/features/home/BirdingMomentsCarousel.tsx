@@ -10,6 +10,31 @@ import { ButtonLink } from '@/components/ui/Button';
 import { PhotoCredit } from '@/components/media/PhotoCredit';
 import { StatusChip } from '@/components/events/StatusChip';
 import { CalendarIcon, ChevronLeft, ChevronRight, PinIcon } from '@/components/icons';
+import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
+
+/** Time each photo stays up while auto-rotating. */
+export const ROTATE_MS = 6000;
+
+function PlayPause({ playing, onToggle }: { playing: boolean; onToggle: () => void }) {
+  return (
+    <button
+      type="button"
+      onClick={onToggle}
+      aria-controls="moments-slide"
+      aria-label={playing ? 'Pause slideshow' : 'Play slideshow'}
+      title={playing ? 'Pause slideshow' : 'Play slideshow'}
+      className="grid size-11 place-items-center border-2 border-line bg-surface shadow-brut-sm transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-brut active:translate-y-0.5 active:shadow-none"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden className="size-4" fill="currentColor">
+        {playing ? (
+          <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" />
+        ) : (
+          <path d="M8 5.5v13l10.5-6.5z" />
+        )}
+      </svg>
+    </button>
+  );
+}
 
 const pad = (n: number) => String(n).padStart(2, '0');
 
@@ -33,10 +58,20 @@ function Arrow({ dir, onClick }: { dir: -1 | 1; onClick: () => void }) {
  * associated event, a short story and the photo credit. Navigate with the
  * arrows (top on desktop, bottom on phones), the filmstrip of event
  * thumbnails, swiping, or ←/→ when the carousel has focus.
+ *
+ * Auto-rotates every ROTATE_MS, pausing on hover, keyboard focus, a hidden
+ * tab or the pause button; off by default for reduced-motion users.
  */
 export function BirdingMomentsCarousel() {
   const [index, setIndex] = useState(0);
   const { data: events } = useEvents();
+  // Auto-rotate unless the visitor prefers reduced motion; they can still press play.
+  const reducedMotion = usePrefersReducedMotion();
+  const [playing, setPlaying] = useState(!reducedMotion);
+  const [hovered, setHovered] = useState(false);
+  const [focusWithin, setFocusWithin] = useState(false);
+  const [tabHidden, setTabHidden] = useState(false);
+  const paused = !playing || hovered || focusWithin || tabHidden;
   const filmstrip = useRef<HTMLOListElement>(null);
   const swipeStart = useRef<number | null>(null);
   const slideRef = useRef<HTMLDivElement>(null);
@@ -64,6 +99,20 @@ export function BirdingMomentsCarousel() {
     return () => el.removeEventListener('keydown', onKey);
   }, [go, index]);
 
+  // Advance after ROTATE_MS; any change of slide (manual or automatic) restarts the timer.
+  useEffect(() => {
+    if (paused) return;
+    const t = window.setTimeout(() => go(index + 1), ROTATE_MS);
+    return () => window.clearTimeout(t);
+  }, [paused, index, go]);
+
+  // Pause while the browser tab is in the background.
+  useEffect(() => {
+    const onVisibility = () => setTabHidden(document.hidden);
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => document.removeEventListener('visibilitychange', onVisibility);
+  }, []);
+
   const moment = MOMENTS[index] ?? MOMENTS[0];
   if (!moment) return null;
 
@@ -82,7 +131,17 @@ export function BirdingMomentsCarousel() {
   };
 
   return (
-    <section aria-labelledby="moments-title" aria-roledescription="carousel">
+    <section
+      aria-labelledby="moments-title"
+      aria-roledescription="carousel"
+      // Hovering or using the carousel pauses rotation, so people can read and act.
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+      onFocus={() => setFocusWithin(true)}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocusWithin(false);
+      }}
+    >
       <SectionHeading
         id="moments-title"
         title="Out in the field"
@@ -93,6 +152,7 @@ export function BirdingMomentsCarousel() {
           <span className="mr-2 font-display text-sm tabular" aria-hidden>
             {pad(index + 1)} / {pad(total)}
           </span>
+          <PlayPause playing={playing} onToggle={() => setPlaying((p) => !p)} />
           <Arrow dir={-1} onClick={() => go(index - 1)} />
           <Arrow dir={1} onClick={() => go(index + 1)} />
         </div>
@@ -106,7 +166,8 @@ export function BirdingMomentsCarousel() {
         tabIndex={0}
         aria-roledescription="slide"
         aria-label={`${index + 1} of ${total}: ${moment.title}`}
-        aria-live="polite"
+        // Announce changes only when the visitor is driving the carousel.
+        aria-live={playing ? 'off' : 'polite'}
         className="grid touch-pan-y overflow-hidden border-2 border-line bg-surface shadow-brut md:grid-cols-[minmax(0,1.45fr)_minmax(0,1fr)]"
         onPointerDown={onPointerDown}
         onPointerUp={onPointerUp}
@@ -171,9 +232,12 @@ export function BirdingMomentsCarousel() {
       {/* Phones: arrows below the slide. */}
       <div className="mt-4 flex items-center justify-between md:hidden">
         <Arrow dir={-1} onClick={() => go(index - 1)} />
-        <span className="font-display text-sm tabular" aria-hidden>
-          {pad(index + 1)} / {pad(total)}
-        </span>
+        <div className="flex items-center gap-3">
+          <PlayPause playing={playing} onToggle={() => setPlaying((p) => !p)} />
+          <span className="font-display text-sm tabular" aria-hidden>
+            {pad(index + 1)} / {pad(total)}
+          </span>
+        </div>
         <Arrow dir={1} onClick={() => go(index + 1)} />
       </div>
 
@@ -195,7 +259,7 @@ export function BirdingMomentsCarousel() {
                 aria-current={active ? 'true' : undefined}
                 aria-label={`Show photo ${i + 1}: ${name}`}
                 className={cn(
-                  'flex w-44 items-center gap-2.5 border-2 p-1.5 pr-3 text-left transition-[transform,box-shadow,border-color]',
+                  'relative flex w-44 items-center gap-2.5 overflow-hidden border-2 p-1.5 pr-3 text-left transition-[transform,box-shadow,border-color]',
                   active
                     ? 'border-line bg-mustard text-on-accent shadow-brut-sm'
                     : 'border-hairline bg-surface hover:-translate-y-0.5 hover:border-line',
@@ -215,6 +279,18 @@ export function BirdingMomentsCarousel() {
                   </span>
                   <span className="line-clamp-2 text-xs leading-tight font-semibold">{name}</span>
                 </span>
+                {/* Progress until the next photo while auto-rotating. */}
+                {active && playing && (
+                  <span
+                    key={index}
+                    aria-hidden
+                    className="absolute inset-x-0 bottom-0 h-1 origin-left bg-ink/70"
+                    style={{
+                      animation: `carousel-progress ${ROTATE_MS}ms linear forwards`,
+                      animationPlayState: paused ? 'paused' : 'running',
+                    }}
+                  />
+                )}
               </button>
             </li>
           );
