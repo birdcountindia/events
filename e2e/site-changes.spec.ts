@@ -98,13 +98,15 @@ test.describe('navigation', () => {
         page.locator('main').getByRole('img', { name: /^Bird Count India/ }),
       ).toHaveCount(0);
       const footer = page.getByRole('contentinfo');
-      await expect(footer.getByRole('img', { name: 'Bird Count India' })).toBeVisible();
+      await expect(footer.getByRole('img', { name: /^Bird Count India/ })).toBeVisible();
       await expect(footer.getByText(/collaborative partnership/)).toBeVisible();
     }
   });
 });
 
-test('header logo links to birdcount.in; sidebar logo stays on the dashboard', async ({ page }) => {
+test('header and footer logos link to birdcount.in; sidebar logo stays on the dashboard', async ({
+  page,
+}) => {
   await page.goto('/events');
   const headerLogo = page
     .getByRole('banner')
@@ -112,6 +114,11 @@ test('header logo links to birdcount.in; sidebar logo stays on the dashboard', a
   await expect(headerLogo).toHaveAttribute('href', 'https://birdcount.in/');
   await expect(headerLogo).toHaveAttribute('target', '_blank');
   await expect(headerLogo).toHaveAttribute('rel', /noopener/);
+  const footerLogo = page
+    .getByRole('contentinfo')
+    .getByRole('link', { name: /opens birdcount.in in a new tab/i });
+  await expect(footerLogo).toHaveAttribute('href', 'https://birdcount.in/');
+  await expect(footerLogo).toHaveAttribute('target', '_blank');
   await page.getByRole('button', { name: 'Open navigation' }).click();
   const sidebarLogo = page
     .getByRole('dialog', { name: 'Navigation' })

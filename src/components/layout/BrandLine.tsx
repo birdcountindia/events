@@ -1,5 +1,5 @@
 import { cn } from '@/lib/cn';
-import { LogoImage } from './Logo';
+import { BCI_WEBSITE, Logo } from './Logo';
 
 export const BCI_SHORT_INFO =
   'A collaborative partnership of organisations and groups working to increase our collective knowledge of the distribution and population of Indian birds.';
@@ -18,7 +18,8 @@ export function BrandLine({ className, size = 'md' }: { className?: string; size
         className,
       )}
     >
-      <LogoImage className={cn('shrink-0', size === 'sm' ? 'h-9 sm:h-11' : 'h-11 sm:h-14')} />
+      {/* Like the header logo, this opens birdcount.in in a new tab. */}
+      <Logo href={BCI_WEBSITE} imageClassName={size === 'sm' ? 'h-9 sm:h-11' : 'h-11 sm:h-14'} />
       <span aria-hidden className="h-10 w-px shrink-0 bg-hairline" />
       <p className="min-w-0 leading-relaxed text-muted">{BCI_SHORT_INFO}</p>
     </div>
