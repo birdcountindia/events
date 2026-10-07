@@ -23,7 +23,12 @@ function PlayPause({ playing, onToggle }: { playing: boolean; onToggle: () => vo
       aria-controls="moments-slide"
       aria-label={playing ? 'Pause slideshow' : 'Play slideshow'}
       title={playing ? 'Pause slideshow' : 'Play slideshow'}
-      className="grid size-11 place-items-center border-2 border-line bg-surface shadow-brut-sm transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-brut active:translate-y-0.5 active:shadow-none"
+      aria-pressed={!playing}
+      className={cn(
+        'inline-flex h-11 items-center gap-2 border-2 border-line px-3.5 text-sm font-bold shadow-brut-sm transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-brut active:translate-y-0.5 active:shadow-none',
+        // Mustard while paused, so the stopped state is obvious.
+        playing ? 'bg-surface' : 'bg-mustard text-on-accent',
+      )}
     >
       <svg viewBox="0 0 24 24" aria-hidden className="size-4" fill="currentColor">
         {playing ? (
@@ -32,6 +37,7 @@ function PlayPause({ playing, onToggle }: { playing: boolean; onToggle: () => vo
           <path d="M8 5.5v13l10.5-6.5z" />
         )}
       </svg>
+      <span aria-hidden>{playing ? 'Pause' : 'Play'}</span>
     </button>
   );
 }
@@ -187,6 +193,7 @@ export function BirdingMomentsCarousel() {
           />
           <span className="absolute top-3 left-3 bg-ink/80 px-2 py-1 font-display text-xs text-bg tabular">
             {pad(index + 1)} / {pad(total)}
+            {!playing && ' · Paused'}
           </span>
         </div>
 
