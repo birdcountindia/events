@@ -142,6 +142,10 @@ test.describe('Out in the field carousel', () => {
     await expect(slide).toHaveAttribute('aria-label', /^2 of 7/);
     await page.getByRole('button', { name: /Show photo 3: Onam/ }).click();
     await expect(slide).toHaveAttribute('aria-label', /^3 of 7/);
+    // The active card is now the pause control, so it names the slideshow.
+    await expect(
+      page.getByRole('button', { name: /^(Pause|Play) slideshow \(showing photo 3: Onam/ }),
+    ).toBeVisible();
     await expect(slide.getByRole('link', { name: 'View event' })).toHaveAttribute(
       'href',
       '/events/onam-bird-count-2026',
@@ -172,12 +176,12 @@ test.describe('Out in the field carousel', () => {
     await page.clock.runFor(6100);
     await expect(slide).toHaveAttribute('aria-label', /^3 of 7/);
     // The pause button stops rotation until play is pressed.
-    await page.getByRole('button', { name: 'Pause slideshow' }).first().click();
+    await page.getByRole('button', { name: /^Pause slideshow/ }).click();
     await page.mouse.move(5, 5);
     await page.locator('body').click({ position: { x: 5, y: 5 } });
     await page.clock.runFor(13000);
     await expect(slide).toHaveAttribute('aria-label', /^3 of 7/);
-    await page.getByRole('button', { name: 'Play slideshow' }).first().click();
+    await page.getByRole('button', { name: /^Play slideshow/ }).click();
     await page.mouse.move(5, 5);
     await page.locator('body').click({ position: { x: 5, y: 5 } });
     await page.clock.runFor(6100);
@@ -190,7 +194,7 @@ test.describe('Out in the field carousel', () => {
     await page.goto('/');
     await page.clock.runFor(20000);
     await expect(page.locator('#moments-slide')).toHaveAttribute('aria-label', /^1 of 7/);
-    await expect(page.getByRole('button', { name: 'Play slideshow' }).first()).toBeVisible();
+    await expect(page.getByRole('button', { name: /^Play slideshow/ })).toBeVisible();
   });
 
   test('arrows sit at the bottom on phones', async ({ browser }) => {

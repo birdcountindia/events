@@ -15,30 +15,12 @@ import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
 /** Time each photo stays up while auto-rotating. */
 export const ROTATE_MS = 6000;
 
-function PlayPause({ playing, onToggle }: { playing: boolean; onToggle: () => void }) {
+/** Pause (two bars) or play (triangle) symbol. */
+function PlayPauseGlyph({ playing, className }: { playing: boolean; className?: string }) {
   return (
-    <button
-      type="button"
-      onClick={onToggle}
-      aria-controls="moments-slide"
-      aria-label={playing ? 'Pause slideshow' : 'Play slideshow'}
-      title={playing ? 'Pause slideshow' : 'Play slideshow'}
-      aria-pressed={!playing}
-      className={cn(
-        'inline-flex h-11 items-center gap-2 border-2 border-line px-3.5 text-sm font-bold shadow-brut-sm transition-[transform,box-shadow] hover:-translate-y-0.5 hover:shadow-brut active:translate-y-0.5 active:shadow-none',
-        // Mustard while paused, so the stopped state is obvious.
-        playing ? 'bg-surface' : 'bg-mustard text-on-accent',
-      )}
-    >
-      <svg viewBox="0 0 24 24" aria-hidden className="size-4" fill="currentColor">
-        {playing ? (
-          <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" />
-        ) : (
-          <path d="M8 5.5v13l10.5-6.5z" />
-        )}
-      </svg>
-      <span aria-hidden>{playing ? 'Pause' : 'Play'}</span>
-    </button>
+    <svg viewBox="0 0 24 24" aria-hidden className={className} fill="currentColor">
+      {playing ? <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" /> : <path d="M8 5.5v13l10.5-6.5z" />}
+    </svg>
   );
 }
 
@@ -158,7 +140,6 @@ export function BirdingMomentsCarousel() {
           <span className="mr-2 font-display text-sm tabular" aria-hidden>
             {pad(index + 1)} / {pad(total)}
           </span>
-          <PlayPause playing={playing} onToggle={() => setPlaying((p) => !p)} />
           <Arrow dir={-1} onClick={() => go(index - 1)} />
           <Arrow dir={1} onClick={() => go(index + 1)} />
         </div>
@@ -239,16 +220,14 @@ export function BirdingMomentsCarousel() {
       {/* Phones: arrows below the slide. */}
       <div className="mt-4 flex items-center justify-between md:hidden">
         <Arrow dir={-1} onClick={() => go(index - 1)} />
-        <div className="flex items-center gap-3">
-          <PlayPause playing={playing} onToggle={() => setPlaying((p) => !p)} />
-          <span className="font-display text-sm tabular" aria-hidden>
-            {pad(index + 1)} / {pad(total)}
-          </span>
-        </div>
+        <span className="font-display text-sm tabular" aria-hidden>
+          {pad(index + 1)} / {pad(total)}
+        </span>
         <Arrow dir={1} onClick={() => go(index + 1)} />
       </div>
 
-      {/* Filmstrip instead of dots: each thumbnail names its event and jumps to it. */}
+      {/* Filmstrip instead of dots: each card names its event and jumps to it; the
+          active card is the pause/play control for the auto-rotation. */}
       <ol
         ref={filmstrip}
         aria-label="Choose a photo"
@@ -262,9 +241,15 @@ export function BirdingMomentsCarousel() {
             <li key={m.id} className="shrink-0">
               <button
                 type="button"
-                onClick={() => go(i)}
+                onClick={() => (active ? setPlaying((p) => !p) : go(i))}
                 aria-current={active ? 'true' : undefined}
-                aria-label={`Show photo ${i + 1}: ${name}`}
+                aria-pressed={active ? !playing : undefined}
+                aria-label={
+                  active
+                    ? `${playing ? 'Pause' : 'Play'} slideshow (showing photo ${i + 1}: ${name})`
+                    : `Show photo ${i + 1}: ${name}`
+                }
+                title={active ? (playing ? 'Pause' : 'Play') : undefined}
                 className={cn(
                   'relative flex w-44 items-center gap-2.5 overflow-hidden border-2 p-1.5 pr-3 text-left transition-[transform,box-shadow,border-color]',
                   active
@@ -280,6 +265,16 @@ export function BirdingMomentsCarousel() {
                   loading="lazy"
                   className={cn('h-10 w-14 shrink-0 object-cover', !active && 'opacity-80')}
                 />
+                {active && (
+                  <span
+                    aria-hidden
+                    className="absolute top-1.5 left-1.5 grid h-10 w-14 place-items-center bg-ink/45 text-white"
+                  >
+                    <span className="grid size-7 place-items-center rounded-full bg-black/60">
+                      <PlayPauseGlyph playing={playing} className="size-3.5" />
+                    </span>
+                  </span>
+                )}
                 <span className="min-w-0">
                   <span className="block text-[0.65rem] font-bold tabular opacity-70">
                     {pad(i + 1)}
