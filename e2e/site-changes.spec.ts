@@ -184,6 +184,37 @@ test.describe('Out in the field carousel', () => {
     await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
   });
 
+  test('rotating never scrolls the page', async ({ browser }) => {
+    for (const viewport of [
+      { width: 1440, height: 900 },
+      { width: 375, height: 800 },
+    ]) {
+      const page = await browser.newPage({ viewport });
+      await page.clock.install();
+      await page.goto('/');
+      await expect(page.locator('#moments-slide')).toBeVisible();
+      await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+      const before = await page.evaluate(() => window.scrollY);
+      expect(before).toBeGreaterThan(500);
+      await page.clock.runFor(7100 * 6);
+      await expect(page.locator('#moments-slide')).toHaveAttribute('aria-label', /^7 of 7/);
+      expect(await page.evaluate(() => window.scrollY)).toBe(before);
+      await page.close();
+    }
+  });
+
+  test('the filmstrip row follows the active card on phones', async ({ browser }) => {
+    const page = await browser.newPage({ viewport: { width: 375, height: 800 } });
+    await page.clock.install();
+    await page.goto('/');
+    const strip = page.getByRole('list', { name: 'Choose a photo' });
+    await expect(strip).toBeVisible();
+    await page.clock.runFor(7100 * 5);
+    await expect(page.locator('#moments-slide')).toHaveAttribute('aria-label', /^6 of 7/);
+    await expect.poll(() => strip.evaluate((el) => el.scrollLeft)).toBeGreaterThan(100);
+    await page.close();
+  });
+
   test('the active card pauses and resumes the rotation', async ({ page }) => {
     await page.clock.install();
     await page.goto('/');

@@ -4,7 +4,7 @@ import { cn } from '@/lib/cn';
 import { formatDateRange } from '@/lib/format';
 import { eventLocation } from '@/lib/eventPresentation';
 import { useEvents, type EventWithStatus } from '@/hooks/queries';
-import { BIRDING_MOMENTS as MOMENTS } from '@/content/birdingMoments';
+import { BIRDING_MOMENTS as MOMENTS, type BirdingMoment } from '@/content/birdingMoments';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ButtonLink } from '@/components/ui/Button';
 import { PhotoCredit } from '@/components/media/PhotoCredit';
@@ -20,6 +20,49 @@ function PlayPauseGlyph({ playing, className }: { playing: boolean; className?: 
     <svg viewBox="0 0 24 24" aria-hidden className={className} fill="currentColor">
       {playing ? <path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" /> : <path d="M8 5.5v13l10.5-6.5z" />}
     </svg>
+  );
+}
+
+/** Text side of a slide: associated event, story, link and photo credit. */
+function SlideText({ moment, event }: { moment: BirdingMoment; event?: EventWithStatus }) {
+  return (
+    <>
+      <div className="flex flex-wrap items-center gap-2">
+        {event && <StatusChip status={event.status} isNext={event.isNext} wording="long" />}
+        <span className="text-xs font-bold tracking-wider text-muted uppercase">
+          Associated event
+        </span>
+      </div>
+      <p className="font-display text-xl leading-tight">
+        {event ? (
+          <Link to={`/events/${event.slug}`} className="hover:underline">
+            {event.shortName ?? event.name}
+          </Link>
+        ) : (
+          'BCI event'
+        )}
+      </p>
+      {event && (
+        <p className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium text-muted">
+          <span className="inline-flex items-center gap-1.5">
+            <CalendarIcon className="size-3.5" />
+            {formatDateRange(event.startDate, event.endDate)}
+          </span>
+          <span className="inline-flex items-center gap-1.5">
+            <PinIcon className="size-3.5" />
+            {eventLocation(event)}
+          </span>
+        </p>
+      )}
+      <h3 className="mt-2 text-2xl leading-tight font-bold">{moment.title}</h3>
+      <p className="leading-relaxed text-ink/85">{moment.description}</p>
+      <div className="mt-2">
+        <ButtonLink to={`/events/${moment.eventSlug}`} variant="primary" size="sm" arrow>
+          View event
+        </ButtonLink>
+      </div>
+      <PhotoCredit photo={moment.photo} className="mt-auto border-t border-hairline pt-3" />
+    </>
   );
 }
 
@@ -67,8 +110,18 @@ export function BirdingMomentsCarousel() {
     (next: number) => {
       const i = (next + total) % total;
       setIndex(i);
-      // Keep the active thumbnail in view on narrow screens.
-      filmstrip.current?.children[i]?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      // Keep the active thumbnail in view by scrolling the filmstrip row only.
+      // (scrollIntoView would also scroll the page, yanking the reader back up
+      // on every auto-rotation.)
+      const strip = filmstrip.current;
+      const card = strip?.children[i] as HTMLElement | undefined;
+      if (strip && card) {
+        const left = card.offsetLeft - strip.offsetLeft;
+        const right = left + card.offsetWidth;
+        if (left < strip.scrollLeft || right > strip.scrollLeft + strip.clientWidth) {
+          strip.scrollTo({ left: Math.max(0, left - 8), behavior: 'smooth' });
+        }
+      }
     },
     [total],
   );
@@ -104,7 +157,6 @@ export function BirdingMomentsCarousel() {
 
   const eventFor = (slug: string): EventWithStatus | undefined =>
     events?.find((e) => e.slug === slug);
-  const event = eventFor(moment.eventSlug);
 
   const onPointerDown = (e: PointerEvent) => {
     if (e.pointerType !== 'mouse') swipeStart.current = e.clientX;
@@ -173,42 +225,25 @@ export function BirdingMomentsCarousel() {
           </span>
         </div>
 
-        <div key={moment.id} className="flex animate-rise flex-col gap-3 p-5 sm:p-7">
-          <div className="flex flex-wrap items-center gap-2">
-            {event && <StatusChip status={event.status} isNext={event.isNext} wording="long" />}
-            <span className="text-xs font-bold tracking-wider text-muted uppercase">
-              Associated event
-            </span>
-          </div>
-          <p className="font-display text-xl leading-tight">
-            {event ? (
-              <Link to={`/events/${event.slug}`} className="hover:underline">
-                {event.shortName ?? event.name}
-              </Link>
-            ) : (
-              'BCI event'
-            )}
-          </p>
-          {event && (
-            <p className="flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium text-muted">
-              <span className="inline-flex items-center gap-1.5">
-                <CalendarIcon className="size-3.5" />
-                {formatDateRange(event.startDate, event.endDate)}
-              </span>
-              <span className="inline-flex items-center gap-1.5">
-                <PinIcon className="size-3.5" />
-                {eventLocation(event)}
-              </span>
-            </p>
-          )}
-          <h3 className="mt-2 text-2xl leading-tight font-bold">{moment.title}</h3>
-          <p className="leading-relaxed text-ink/85">{moment.description}</p>
-          <div className="mt-2">
-            <ButtonLink to={`/events/${moment.eventSlug}`} variant="primary" size="sm" arrow>
-              View event
-            </ButtonLink>
-          </div>
-          <PhotoCredit photo={moment.photo} className="mt-auto border-t border-hairline pt-3" />
+        {/* Every slide's text is laid out in the same grid cell; only the active one
+            is visible. The panel is therefore always as tall as the longest slide,
+            so content below the carousel never shifts as it rotates. */}
+        <div className="grid">
+          {MOMENTS.map((m) => {
+            const active = m.id === moment.id;
+            return (
+              <div
+                key={m.id}
+                aria-hidden={!active}
+                className={cn(
+                  'col-start-1 row-start-1 flex flex-col gap-3 p-5 sm:p-7',
+                  active ? 'animate-rise' : 'invisible',
+                )}
+              >
+                <SlideText moment={m} event={eventFor(m.eventSlug)} />
+              </div>
+            );
+          })}
         </div>
       </div>
 
