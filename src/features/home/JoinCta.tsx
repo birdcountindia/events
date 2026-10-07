@@ -5,13 +5,36 @@ import { eventLocation } from '@/lib/eventPresentation';
 import { useEvents } from '@/hooks/queries';
 import { ButtonLink } from '@/components/ui/Button';
 import { Skeleton } from '@/components/ui/Skeleton';
-import { HandNote } from '@/components/collage/HandNote';
 import { Tape } from '@/components/collage/Tape';
 import { FlyingBirds } from '@/components/collage/doodles';
 import { HORNBILLS_ILLUSTRATION as art } from '@/content/photos';
 
 const TORN =
   'polygon(0 3%, 12% 0, 30% 2%, 52% 0, 74% 3%, 100% 0, 99% 30%, 100% 62%, 98% 100%, 70% 97%, 44% 100%, 18% 97%, 0 100%, 2% 66%, 0 34%)';
+
+/**
+ * Irregular, leafy canopy silhouette behind the hornbills: a lumpy crown that
+ * runs off the bottom of the card, so the birds sit in foliage rather than on
+ * a geometric circle.
+ */
+function CanopyShape({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 400 380" preserveAspectRatio="none" aria-hidden className={className}>
+      <path
+        fill="currentColor"
+        d="M14 380 C2 334 6 292 26 262 C4 234 12 190 46 176 C36 136 66 108 100 116 C104 78 140 56 172 70 C190 34 234 26 258 52 C290 32 332 46 338 84 C374 88 398 122 384 156 C404 180 400 220 378 238 C398 268 392 314 368 334 C380 352 380 368 376 380 Z"
+      />
+      {/* A few loose leaf clumps break up the outline. */}
+      <g fill="currentColor">
+        <ellipse cx="66" cy="132" rx="26" ry="17" transform="rotate(-30 66 132)" />
+        <ellipse cx="326" cy="70" rx="24" ry="15" transform="rotate(25 326 70)" />
+        <ellipse cx="22" cy="228" rx="18" ry="12" transform="rotate(-60 22 228)" />
+        <ellipse cx="390" cy="200" rx="16" ry="11" transform="rotate(70 390 200)" />
+        <ellipse cx="206" cy="40" rx="22" ry="13" transform="rotate(-8 206 40)" />
+      </g>
+    </svg>
+  );
+}
 
 const TILT = ['-rotate-2', 'rotate-1', '-rotate-1'];
 
@@ -55,7 +78,7 @@ function ComingUp() {
 
 /**
  * "Be a part of the next count": copy, upcoming-count tickets and the hornbill
- * illustration rising from the bottom edge on a mustard sun. Lays itself out
+ * illustration rising from the bottom edge on a leafy canopy shape. Lays itself out
  * by its own width (wide row on tablets, narrow column on large screens).
  */
 export function JoinCta() {
@@ -97,10 +120,7 @@ export function JoinCta() {
 
         {/* Illustration sits on the bottom edge, as if rising out of the card. */}
         <figure className="relative m-0 flex min-h-72 items-end justify-center self-stretch [grid-area:art] @2xl:min-h-[24rem]">
-          <span
-            aria-hidden
-            className="absolute bottom-[-18%] left-1/2 aspect-square w-[min(100%,24rem)] -translate-x-1/2 rounded-full bg-mustard @2xl:w-[min(100%,28rem)]"
-          />
+          <CanopyShape className="absolute bottom-0 left-1/2 h-[90%] w-[min(100%,26rem)] -translate-x-1/2 text-mustard @2xl:w-[min(100%,30rem)]" />
           <Tape className="top-10 right-[14%] z-10" rotate={12} tone="blue" />
           <img
             src={art.src}
@@ -109,16 +129,9 @@ export function JoinCta() {
             height={art.height}
             loading="lazy"
             decoding="async"
-            // The artwork is cropped straight at the sides; fade those edges into the sun.
+            // The artwork is cropped straight at the sides; fade those edges into the canopy.
             className="relative h-72 w-auto [mask-image:linear-gradient(to_right,transparent,black_14%,black_86%,transparent)] @2xl:h-[24rem]"
           />
-          <HandNote
-            arrow="down-right"
-            rotate={-10}
-            className="absolute top-2 -left-2 z-10 text-xl text-current @2xl:-left-6 @2xl:text-2xl @5xl:-left-20"
-          >
-            {'Birds need\npeople like you!'}
-          </HandNote>
           <figcaption className="absolute right-0 bottom-3 z-10 bg-surface/85 px-2 py-0.5 text-[0.68rem] text-ink">
             Illustration: {art.author}
           </figcaption>
