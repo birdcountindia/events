@@ -9,6 +9,8 @@ interface SpeciesTileProps {
   rank?: number;
   /** Label for the count, e.g. "checklists". */
   countLabel?: string;
+  /** Show the scientific name under the common name (default true). */
+  showScientific?: boolean;
   className?: string;
 }
 
@@ -17,6 +19,7 @@ export function SpeciesTile({
   species,
   rank,
   countLabel = 'checklists',
+  showScientific = true,
   className,
 }: SpeciesTileProps) {
   return (
@@ -43,9 +46,11 @@ export function SpeciesTile({
         >
           {species.commonName}
         </span>
-        <span className="mt-0.5 line-clamp-2 text-[0.7rem] leading-tight text-muted italic">
-          ({species.scientificName})
-        </span>
+        {showScientific && (
+          <span className="mt-0.5 line-clamp-2 text-[0.7rem] leading-tight text-muted italic">
+            ({species.scientificName})
+          </span>
+        )}
         <span className="mt-1 block font-display text-lg tabular !leading-none">
           {formatNumber(species.checklists)}
           <span className="sr-only"> {countLabel}</span>
