@@ -10,10 +10,9 @@ import { ButtonLink } from '@/components/ui/Button';
 import { PhotoCredit } from '@/components/media/PhotoCredit';
 import { StatusChip } from '@/components/events/StatusChip';
 import { CalendarIcon, ChevronLeft, ChevronRight, PinIcon } from '@/components/icons';
-import { usePrefersReducedMotion } from '@/hooks/usePrefersReducedMotion';
 
 /** Time each photo stays up while auto-rotating. */
-export const ROTATE_MS = 6000;
+export const ROTATE_MS = 7000;
 
 /** Pause (two bars) or play (triangle) symbol. */
 function PlayPauseGlyph({ playing, className }: { playing: boolean; className?: string }) {
@@ -47,19 +46,18 @@ function Arrow({ dir, onClick }: { dir: -1 | 1; onClick: () => void }) {
  * arrows (top on desktop, bottom on phones), the filmstrip of event
  * thumbnails, swiping, or ←/→ when the carousel has focus.
  *
- * Auto-rotates every ROTATE_MS, pausing on hover, keyboard focus, a hidden
- * tab or the pause button; off by default for reduced-motion users.
+ * Auto-rotates every ROTATE_MS. Pauses via the active filmstrip card, while a
+ * keyboard user is inside the carousel, and while the tab is hidden.
  */
 export function BirdingMomentsCarousel() {
   const [index, setIndex] = useState(0);
   const { data: events } = useEvents();
-  // Auto-rotate unless the visitor prefers reduced motion; they can still press play.
-  const reducedMotion = usePrefersReducedMotion();
-  const [playing, setPlaying] = useState(!reducedMotion);
-  const [hovered, setHovered] = useState(false);
-  const [focusWithin, setFocusWithin] = useState(false);
+  // Rotates for everyone; the active filmstrip card is the pause control.
+  const [playing, setPlaying] = useState(true);
+  // Paused only while a keyboard user is inside the carousel (not after mouse clicks).
+  const [keyboardFocus, setKeyboardFocus] = useState(false);
   const [tabHidden, setTabHidden] = useState(false);
-  const paused = !playing || hovered || focusWithin || tabHidden;
+  const paused = !playing || keyboardFocus || tabHidden;
   const filmstrip = useRef<HTMLOListElement>(null);
   const swipeStart = useRef<number | null>(null);
   const slideRef = useRef<HTMLDivElement>(null);
@@ -122,12 +120,9 @@ export function BirdingMomentsCarousel() {
     <section
       aria-labelledby="moments-title"
       aria-roledescription="carousel"
-      // Hovering or using the carousel pauses rotation, so people can read and act.
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
-      onFocus={() => setFocusWithin(true)}
+      onFocus={(e) => setKeyboardFocus(e.target.matches(':focus-visible'))}
       onBlur={(e) => {
-        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocusWithin(false);
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setKeyboardFocus(false);
       }}
     >
       <SectionHeading

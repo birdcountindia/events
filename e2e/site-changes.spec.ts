@@ -133,6 +133,8 @@ test.describe('Out in the field carousel', () => {
   test('arrows and the filmstrip change the photo, with event and credit shown', async ({
     page,
   }) => {
+    // Freeze time so auto-rotation cannot move the slide mid-test.
+    await page.clock.install();
     await page.goto('/');
     const slide = page.locator('#moments-slide');
     await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
@@ -156,45 +158,42 @@ test.describe('Out in the field carousel', () => {
     await expect(slide).toHaveAttribute('aria-label', /^7 of 7/);
   });
 
-  test('auto-rotates every 6 seconds, pauses on hover and with the pause button', async ({
-    browser,
+  test('auto-rotates through every photo every 7 seconds, even on hover and after clicks', async ({
+    page,
   }) => {
-    const context = await browser.newContext({ reducedMotion: 'no-preference' });
-    const page = await context.newPage();
     await page.clock.install();
     await page.goto('/');
     const slide = page.locator('#moments-slide');
     await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
-    await page.mouse.move(5, 5);
-    await page.clock.runFor(6100);
+    // Still on photo 1 well before 7 s (margin for real page-load time), then advances.
+    await page.clock.runFor(5000);
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
+    await page.clock.runFor(2200);
     await expect(slide).toHaveAttribute('aria-label', /^2 of 7/);
-    // Hovering pauses.
+    // Hovering does not stop it.
     await slide.hover();
-    await page.clock.runFor(13000);
-    await expect(slide).toHaveAttribute('aria-label', /^2 of 7/);
-    await page.mouse.move(5, 5);
-    await page.clock.runFor(6100);
+    await page.clock.runFor(7100);
     await expect(slide).toHaveAttribute('aria-label', /^3 of 7/);
-    // The pause button stops rotation until play is pressed.
-    await page.getByRole('button', { name: /^Pause slideshow/ }).click();
-    await page.mouse.move(5, 5);
-    await page.locator('body').click({ position: { x: 5, y: 5 } });
-    await page.clock.runFor(13000);
-    await expect(slide).toHaveAttribute('aria-label', /^3 of 7/);
-    await page.getByRole('button', { name: /^Play slideshow/ }).click();
-    await page.mouse.move(5, 5);
-    await page.locator('body').click({ position: { x: 5, y: 5 } });
-    await page.clock.runFor(6100);
+    // Clicking an arrow restarts the timer but keeps rotating.
+    await page.getByRole('button', { name: 'Next photo' }).filter({ visible: true }).click();
     await expect(slide).toHaveAttribute('aria-label', /^4 of 7/);
-    await context.close();
+    await page.clock.runFor(7100);
+    await expect(slide).toHaveAttribute('aria-label', /^5 of 7/);
+    // Cycles through all seven and wraps round.
+    await page.clock.runFor(7100 * 3);
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
   });
 
-  test('does not auto-rotate for reduced-motion users', async ({ page }) => {
+  test('the active card pauses and resumes the rotation', async ({ page }) => {
     await page.clock.install();
     await page.goto('/');
-    await page.clock.runFor(20000);
-    await expect(page.locator('#moments-slide')).toHaveAttribute('aria-label', /^1 of 7/);
-    await expect(page.getByRole('button', { name: /^Play slideshow/ })).toBeVisible();
+    const slide = page.locator('#moments-slide');
+    await page.getByRole('button', { name: /^Pause slideshow/ }).click();
+    await page.clock.runFor(30000);
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
+    await page.getByRole('button', { name: /^Play slideshow/ }).click();
+    await page.clock.runFor(7100);
+    await expect(slide).toHaveAttribute('aria-label', /^2 of 7/);
   });
 
   test('arrows sit at the bottom on phones', async ({ browser }) => {
