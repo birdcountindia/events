@@ -119,6 +119,51 @@ test('header logo links to birdcount.in; sidebar logo stays on the dashboard', a
   await expect(sidebarLogo).toHaveAttribute('href', '/');
 });
 
+test.describe('Out in the field carousel', () => {
+  test('sits above Featured events, which sits above Events through the year', async ({ page }) => {
+    await page.goto('/');
+    await expect(page.getByRole('heading', { name: /events through the year/i })).toBeVisible();
+    const headings = await page.locator('main h2').allInnerTexts();
+    const at = (re: RegExp) => headings.findIndex((h) => re.test(h));
+    expect(at(/out in the field/i)).toBeGreaterThanOrEqual(0);
+    expect(at(/out in the field/i)).toBeLessThan(at(/featured events/i));
+    expect(at(/featured events/i)).toBeLessThan(at(/events through the year/i));
+  });
+
+  test('arrows and the filmstrip change the photo, with event and credit shown', async ({
+    page,
+  }) => {
+    await page.goto('/');
+    const slide = page.locator('#moments-slide');
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
+    await expect(slide.getByRole('link', { name: 'GBBC 2026' })).toBeVisible();
+    await expect(slide.getByRole('link', { name: 'P. Jeganathan' })).toBeVisible();
+    await page.getByRole('button', { name: 'Next photo' }).first().click();
+    await expect(slide).toHaveAttribute('aria-label', /^2 of 7/);
+    await page.getByRole('button', { name: /Show photo 3: Onam/ }).click();
+    await expect(slide).toHaveAttribute('aria-label', /^3 of 7/);
+    await expect(slide.getByRole('link', { name: 'View event' })).toHaveAttribute(
+      'href',
+      '/events/onam-bird-count-2026',
+    );
+    await page.getByRole('button', { name: 'Previous photo' }).first().click();
+    await page.getByRole('button', { name: 'Previous photo' }).first().click();
+    await page.getByRole('button', { name: 'Previous photo' }).first().click();
+    await expect(slide).toHaveAttribute('aria-label', /^7 of 7/);
+  });
+
+  test('arrows sit at the bottom on phones', async ({ browser }) => {
+    const page = await browser.newPage({ viewport: { width: 375, height: 800 } });
+    await page.goto('/');
+    const next = page.getByRole('button', { name: 'Next photo' }).filter({ visible: true });
+    await expect(next).toHaveCount(1);
+    const slideBox = await page.locator('#moments-slide').boundingBox();
+    const arrowBox = await next.boundingBox();
+    expect(arrowBox?.y ?? 0).toBeGreaterThan((slideBox?.y ?? 0) + (slideBox?.height ?? 0));
+    await page.close();
+  });
+});
+
 test.describe('home carousel', () => {
   test('arrows page through event cards', async ({ page }) => {
     await page.goto('/');

@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react';
 import { LoadingRegion, Skeleton } from '@/components/ui/Skeleton';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PhotoBanner } from './PhotoBanner';
+import { BirdingMomentsCarousel } from './BirdingMomentsCarousel';
 import { EventCarousel } from './EventCarousel';
 import { FeaturedEvents } from './FeaturedEvents';
 import { TopSpeciesPanel } from './TopSpeciesPanel';
@@ -15,8 +16,9 @@ export default function HomePage() {
   return (
     <div className="space-y-12">
       <PhotoBanner />
-      <EventCarousel />
+      <BirdingMomentsCarousel />
       <FeaturedEvents />
+      <EventCarousel />
       <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-[1fr_1.25fr_0.8fr]">
         <Suspense
           fallback={

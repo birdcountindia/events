@@ -81,17 +81,17 @@ docs/                     BACKEND_CONTRACT.md, DECISIONS.md, screenshots/
 
 ## Routes
 
-| Route                   | Page                                                                                                        |
-| ----------------------- | ----------------------------------------------------------------------------------------------------------- |
-| `/`                     | Home: photo banner + Explore Events, event carousel, featured events, participation chart, top species, CTA |
-| `/events`               | Events explorer: search, type, month and status filters, list/grid (all synced to the URL)                  |
-| `/events/:slug`         | Event detail: one template with four layout variants                                                        |
-| `/events/:slug/results` | Results: stage banner, KPIs, trends, coverage, species, tables, notes, gallery, downloads                   |
-| `/results`              | Results from every event, grouped by stage                                                                  |
-| `/species`              | Species explorer                                                                                            |
-| `/explore-data`         | Download hub and data-source explainer                                                                      |
-| `/about`                | About BCI                                                                                                   |
-| `*`                     | 404                                                                                                         |
+| Route                   | Page                                                                                                                                                             |
+| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                     | Home: photo banner + Explore Events, "Out in the field" photo carousel, featured events, events-through-the-year carousel, participation chart, top species, CTA |
+| `/events`               | Events explorer: search, type, month and status filters, list/grid (all synced to the URL)                                                                       |
+| `/events/:slug`         | Event detail: one template with four layout variants                                                                                                             |
+| `/events/:slug/results` | Results: stage banner, KPIs, trends, coverage, species, tables, notes, gallery, downloads                                                                        |
+| `/results`              | Results from every event, grouped by stage                                                                                                                       |
+| `/species`              | Species explorer                                                                                                                                                 |
+| `/explore-data`         | Download hub and data-source explainer                                                                                                                           |
+| `/about`                | About BCI                                                                                                                                                        |
+| `*`                     | 404                                                                                                                                                              |
 
 ### Layout variants (`event.layoutType`)
 
