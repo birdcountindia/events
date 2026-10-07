@@ -2,7 +2,7 @@ import type { BCIEvent, EventResults, HomeSummary, SpeciesSummary } from '../typ
 import { MOCK_EVENTS } from '@/mocks/events';
 import { SERIES_HISTORY } from '@/mocks/history';
 import { buildEventResults } from '@/mocks/results';
-import { MOCK_SPECIES } from '@/mocks/species';
+import { MOCK_SPECIES, SPECIES_STATUS } from '@/mocks/species';
 import { DataSourceError, type DataAdapter } from './DataAdapter';
 
 /**
@@ -97,9 +97,11 @@ export const mockAdapter: DataAdapter = {
   listSpecies: () =>
     respond(() => {
       const counts = new Map<string, number>();
+      const seenAt = new Map<string, string[]>();
       for (const event of MOCK_EVENTS) {
         for (const sp of resultsFor(event).topSpecies) {
           counts.set(sp.code, (counts.get(sp.code) ?? 0) + (sp.checklists ?? 0));
+          seenAt.set(sp.code, [...(seenAt.get(sp.code) ?? []), event.slug]);
         }
       }
       return MOCK_SPECIES.map<SpeciesSummary>((sp) => ({
@@ -107,6 +109,8 @@ export const mockAdapter: DataAdapter = {
         commonName: sp.commonName,
         scientificName: sp.scientificName,
         checklists: counts.get(sp.code) ?? null,
+        status: SPECIES_STATUS[sp.code],
+        eventSlugs: seenAt.get(sp.code) ?? [],
         image: {
           src: sp.photo,
           alt: sp.commonName,

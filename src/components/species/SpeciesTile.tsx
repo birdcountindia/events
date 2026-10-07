@@ -11,6 +11,8 @@ interface SpeciesTileProps {
   countLabel?: string;
   /** Show the scientific name under the common name (default true). */
   showScientific?: boolean;
+  /** Small status label under the name (e.g. "IUCN: VU"). */
+  badge?: string | null;
   className?: string;
 }
 
@@ -20,6 +22,7 @@ export function SpeciesTile({
   rank,
   countLabel = 'checklists',
   showScientific = true,
+  badge,
   className,
 }: SpeciesTileProps) {
   return (
@@ -49,6 +52,11 @@ export function SpeciesTile({
         {showScientific && (
           <span className="mt-0.5 line-clamp-2 text-[0.7rem] leading-tight text-muted italic">
             ({species.scientificName})
+          </span>
+        )}
+        {badge && (
+          <span className="mt-1 inline-block border border-hairline bg-surface-2 px-1.5 py-0.5 text-[0.65rem] font-bold tracking-wide uppercase">
+            {badge}
           </span>
         )}
         <span className="mt-1 block font-display text-lg tabular !leading-none">

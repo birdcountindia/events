@@ -281,6 +281,34 @@ test.describe('page features', () => {
     expect([...values].sort((a, b) => a - b)).toEqual(values);
   });
 
+  test('species can be searched by event name and sorted by status', async ({ page }) => {
+    await page.goto('/species');
+    await expect(page.locator('main figcaption').first()).toBeVisible();
+    await page.getByRole('searchbox', { name: /search species/i }).fill('Himalayan');
+    await expect(
+      page.getByRole('status').filter({ hasText: /recorded at HBC 2026/ }),
+    ).toBeVisible();
+    await expect(page.locator('main').getByText('Himalayan Monal', { exact: true })).toBeVisible();
+    await page.getByRole('searchbox', { name: /search species/i }).fill('');
+    const select = page.getByLabel('Sort by');
+    await expect(select.locator('option')).toHaveText([
+      'Most reported',
+      'Least reported',
+      'Name (A–Z)',
+      'Endemic',
+      'SoIB priority',
+      'IUCN Red List',
+      'Migratory',
+    ]);
+    await select.selectOption('iucn');
+    await expect(page).toHaveURL(/sort=iucn/);
+    const first = page.locator('main figcaption').first();
+    await expect(first).toContainText('Greater Adjutant');
+    await expect(first).toContainText('IUCN: EN');
+    await select.selectOption('endemic');
+    await expect(page.locator('main figcaption').first()).toContainText('Endemic to India');
+  });
+
   test('About BCI downloads raw data as CSV and shows the credited hornbill', async ({ page }) => {
     await page.goto('/about');
     await expect(page.getByRole('img', { name: /great hornbill/i })).toBeVisible();

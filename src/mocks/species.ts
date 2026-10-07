@@ -1,4 +1,4 @@
-import type { ImageTone, SilhouetteKind } from '@/api/types';
+import type { ImageTone, SilhouetteKind, SpeciesStatus } from '@/api/types';
 
 /**
  * Common Indian species used across mock events. Codes follow eBird's style but
@@ -95,3 +95,65 @@ export const MOCK_SPECIES: MockSpecies[] = [
 export function speciesByCode(code: string): MockSpecies | undefined {
   return MOCK_SPECIES.find((sp) => sp.code === code);
 }
+
+/**
+ * Indicative conservation and distribution status for the mock species
+ * (IUCN Red List category, State of India's Birds priority, endemism and
+ * migratory status). These are approximate, for UI development only; real
+ * values should come from the backend (IUCN / SoIB datasets via EPE).
+ */
+const S = (
+  iucn: SpeciesStatus['iucn'],
+  soib: SpeciesStatus['soib'],
+  migratory: SpeciesStatus['migratory'],
+  endemic: SpeciesStatus['endemic'] = null,
+): SpeciesStatus => ({ iucn, soib, migratory, endemic });
+
+export const SPECIES_STATUS: Record<string, SpeciesStatus> = {
+  inpeaf1: S('LC', 'Low', 'Resident', 'subcontinent'),
+  rewlap1: S('LC', 'Low', 'Resident'),
+  houcro1: S('LC', 'Low', 'Resident'),
+  commyn: S('LC', 'Low', 'Resident'),
+  labcro1: S('LC', 'Low', 'Resident'),
+  rocpig: S('LC', 'Low', 'Resident'),
+  blakit1: S('LC', 'Low', 'Resident'),
+  revbul: S('LC', 'Low', 'Resident'),
+  whtkin2: S('LC', 'Low', 'Resident'),
+  rorpar: S('LC', 'Low', 'Resident'),
+  asikoe2: S('LC', 'Low', 'Resident'),
+  magrob: S('LC', 'Low', 'Resident'),
+  bladro1: S('LC', 'Low', 'Resident'),
+  spodov: S('LC', 'Low', 'Resident'),
+  pursun3: S('LC', 'Low', 'Resident'),
+  categr: S('LC', 'Low', 'Local migrant'),
+  inpher1: S('LC', 'Low', 'Resident'),
+  grnbee1: S('LC', 'Low', 'Resident'),
+  whbwat1: S('LC', 'Low', 'Resident'),
+  ashpri1: S('LC', 'Low', 'Resident', 'subcontinent'),
+  litegr: S('LC', 'Low', 'Local migrant'),
+  copbar1: S('LC', 'Low', 'Resident'),
+  grecou1: S('LC', 'Low', 'Resident'),
+  junbab2: S('LC', 'Low', 'Resident', 'subcontinent'),
+  comtai1: S('LC', 'Low', 'Resident'),
+  shikra1: S('LC', 'Low', 'Resident'),
+  brakit1: S('LC', 'Moderate', 'Resident'),
+  indrob1: S('LC', 'Low', 'Resident', 'subcontinent'),
+  comkin1: S('LC', 'Low', 'Resident'),
+  bkhori1: S('LC', 'Low', 'Resident'),
+  indrol2: S('LC', 'Moderate', 'Resident'),
+  rewbul: S('LC', 'Low', 'Resident'),
+  inghor2: S('LC', 'Low', 'Resident', 'subcontinent'),
+  paisto1: S('NT', 'Moderate', 'Local migrant'),
+  comsan: S('LC', 'Moderate', 'Winter visitor'),
+  woosan: S('LC', 'Moderate', 'Winter visitor'),
+  bkrfla1: S('LC', 'Low', 'Resident', 'subcontinent'),
+  inpafl1: S('LC', 'Low', 'Local migrant'),
+  maghor2: S('LC', 'Moderate', 'Resident', 'india'),
+  blwthr1: S('LC', 'Low', 'Altitudinal migrant'),
+  wcrred1: S('LC', 'Low', 'Altitudinal migrant'),
+  sarcra1: S('VU', 'High', 'Resident'),
+  bahgoo: S('LC', 'Moderate', 'Winter visitor'),
+  grehor1: S('VU', 'High', 'Resident'),
+  greadj1: S('EN', 'High', 'Resident'),
+  himmon1: S('LC', 'Low', 'Altitudinal migrant'),
+};

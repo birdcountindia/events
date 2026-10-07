@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { matchesQuery } from '@/api/client';
-import { useSpecies } from '@/hooks/queries';
+import { useEvents, useSpecies } from '@/hooks/queries';
 import { useDebouncedValue } from '@/hooks/useDebouncedValue';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -15,7 +15,12 @@ import { LoadingRegion } from '@/components/ui/Skeleton';
 import { SpeciesTile, SpeciesTileSkeleton } from '@/components/species/SpeciesTile';
 import { HandNote } from '@/components/collage/HandNote';
 
-import { parseSpeciesSort, sortSpecies, SPECIES_SORT_OPTIONS } from '@/lib/speciesSort';
+import {
+  parseSpeciesSort,
+  sortSpecies,
+  SPECIES_SORT_OPTIONS,
+  statusBadge,
+} from '@/lib/speciesSort';
 
 /** Species explorer: every species in the catalogue, searchable, with photo tiles. */
 export default function SpeciesPage() {
@@ -32,6 +37,7 @@ export default function SpeciesPage() {
   }
   const sort = parseSpeciesSort(params.get('sort'));
   const { data, isPending, isError, refetch, isRefetching } = useSpecies();
+  const { data: events } = useEvents();
 
   // Keep ?q= in sync so searches can be shared (and global search can link here).
   useEffect(() => {
@@ -41,12 +47,24 @@ export default function SpeciesPage() {
     if (next.toString() !== params.toString()) setParams(next, { replace: true });
   }, [debounced, params, setParams]);
 
+  // Events whose name matches the search: their species are included too.
+  const matchedEvents = useMemo(
+    () =>
+      debounced.trim()
+        ? (events ?? []).filter((e) => matchesQuery(debounced, e.name, e.shortName))
+        : [],
+    [events, debounced],
+  );
+
   const species = useMemo(() => {
-    const hits = (data ?? []).filter((s) =>
-      matchesQuery(debounced, s.commonName, s.scientificName),
+    const eventSlugs = new Set(matchedEvents.map((e) => e.slug));
+    const hits = (data ?? []).filter(
+      (s) =>
+        matchesQuery(debounced, s.commonName, s.scientificName) ||
+        (s.eventSlugs ?? []).some((slug) => eventSlugs.has(slug)),
     );
     return sortSpecies(hits, sort);
-  }, [data, debounced, sort]);
+  }, [data, debounced, sort, matchedEvents]);
 
   return (
     <div className="mx-auto max-w-6xl space-y-8">
@@ -70,7 +88,7 @@ export default function SpeciesPage() {
       <div className="flex flex-wrap items-end gap-3">
         <SearchInput
           label="Search species"
-          placeholder="Search by common or scientific name…"
+          placeholder="Search by species or event name (e.g. Onam, GBBC)…"
           value={query}
           onChange={setQuery}
           onClear={() => setQuery('')}
@@ -78,7 +96,7 @@ export default function SpeciesPage() {
         />
         <Select
           label="Sort by"
-          className="w-48"
+          className="w-52"
           value={sort}
           options={SPECIES_SORT_OPTIONS}
           onChange={(v) => {
@@ -91,7 +109,16 @@ export default function SpeciesPage() {
       </div>
 
       <p role="status" aria-live="polite" className="text-sm text-muted">
-        {isPending ? 'Loading species…' : `${species.length} species`}
+        {isPending
+          ? 'Loading species…'
+          : `${species.length} species${
+              matchedEvents.length
+                ? ` · including species recorded at ${matchedEvents
+                    .slice(0, 3)
+                    .map((e) => e.shortName ?? e.name)
+                    .join(', ')}${matchedEvents.length > 3 ? ' and more' : ''}`
+                : ''
+            }`}
       </p>
 
       {isError ? (
@@ -107,14 +134,14 @@ export default function SpeciesPage() {
         </LoadingRegion>
       ) : species.length === 0 ? (
         <EmptyState
-          title="No birds by that name"
+          title="No birds found"
           action={
             <Button variant="primary" size="sm" onClick={() => setQuery('')}>
               Show all species
             </Button>
           }
         >
-          Try a different spelling, or search by scientific name.
+          Try a different spelling, a scientific name, or an event name such as “Onam”.
         </EmptyState>
       ) : (
         <ul className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
@@ -123,6 +150,7 @@ export default function SpeciesPage() {
               <SpeciesTile
                 species={s}
                 rank={sort === 'reported' && !debounced ? i + 1 : undefined}
+                badge={statusBadge(s, sort)}
               />
             </li>
           ))}

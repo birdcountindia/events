@@ -89,6 +89,26 @@ export interface SpeciesSummary {
   /** % of checklists reporting it. */
   frequency?: number | null;
   image?: ImageRef;
+  /** Conservation and distribution status, when known. */
+  status?: SpeciesStatus;
+  /** Slugs of events where the species was recorded. */
+  eventSlugs?: string[];
+}
+
+/** IUCN Red List categories relevant to Indian birds, most threatened first. */
+export type IucnCategory = 'CR' | 'EN' | 'VU' | 'NT' | 'LC';
+/** State of India's Birds (SoIB) conservation priority. */
+export type SoibPriority = 'High' | 'Moderate' | 'Low';
+export type Endemism = 'india' | 'subcontinent' | null;
+export type MigratoryStatus =
+  'Resident' | 'Winter visitor' | 'Local migrant' | 'Altitudinal migrant';
+
+export interface SpeciesStatus {
+  iucn: IucnCategory;
+  soib: SoibPriority;
+  /** Endemic to India, to the Indian subcontinent, or not endemic. */
+  endemic: Endemism;
+  migratory: MigratoryStatus;
 }
 
 export interface YearPoint {
