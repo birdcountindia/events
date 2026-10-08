@@ -33,16 +33,15 @@ export const HOME_BANNER_PHOTO: CreditedPhoto = {
 };
 
 export const HORNBILL_PHOTO: CreditedPhoto = {
-  src: '/images/great-hornbill-valparai.webp',
-  alt: 'A Great Hornbill with its yellow-and-orange casque, perched in a tree at Valparai',
-  caption: 'Great Hornbill, Valparai, Western Ghats (Tamil Nadu)',
-  author: 'Rohitjahnavi',
-  license: 'CC BY 4.0',
-  licenseUrl: 'https://creativecommons.org/licenses/by/4.0/',
-  sourceUrl:
-    'https://commons.wikimedia.org/wiki/File:Great_Hornbill_(Buceros_bicornis)_Valparai_Spondias_pinnata_DSCN3999,_Western_Ghats,_Tamil_Nadu,_India_01.jpg',
-  width: 960,
-  height: 720,
+  src: '/images/great-hornbill-pakke.webp',
+  alt: 'A Great Hornbill perched against a mossy tree trunk in the forest, showing its yellow casque, golden neck and black-and-white tail',
+  caption: 'Great Hornbill, Pakke Tiger Reserve, Arunachal Pradesh',
+  author: 'Malyasri Bhattacharya',
+  license: 'CC BY-SA 4.0',
+  licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+  sourceUrl: 'https://commons.wikimedia.org/wiki/File:Great_Hornbill_(Buceros_bicornis).jpg',
+  width: 1200,
+  height: 795,
 };
 
 /** Commissioned/supplied artwork (credited, used with the artist's permission). */

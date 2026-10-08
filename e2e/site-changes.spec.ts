@@ -312,7 +312,7 @@ test.describe('page features', () => {
   test('About BCI downloads raw data as CSV and shows the credited hornbill', async ({ page }) => {
     await page.goto('/about');
     await expect(page.getByRole('img', { name: /great hornbill/i })).toBeVisible();
-    await expect(page.getByRole('link', { name: 'Rohitjahnavi' })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Malyasri Bhattacharya' })).toBeVisible();
     const [download] = await Promise.all([
       page.waitForEvent('download'),
       page.getByRole('button', { name: 'Download Raw Data (CSV)' }).click(),
