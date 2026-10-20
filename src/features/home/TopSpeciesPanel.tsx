@@ -43,9 +43,9 @@ export function TopSpeciesPanel() {
           <EmptyState compact>No species reported yet.</EmptyState>
         ) : (
           <ol className="grid grid-cols-2 gap-3 @xs:grid-cols-3 @lg:grid-cols-5">
-            {data.topSpecies.map((sp, i) => (
+            {data.topSpecies.map((sp) => (
               <li key={sp.code}>
-                <SpeciesTile species={sp} rank={i + 1} showScientific={false} />
+                <SpeciesTile species={sp} showScientific={false} />
               </li>
             ))}
           </ol>

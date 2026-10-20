@@ -34,9 +34,9 @@ export function SpeciesHighlights({ event, query }: { event: BCIEvent; query: Re
           ) : (
             <div className="space-y-10">
               <ol className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
-                {results.topSpecies.slice(0, 10).map((sp, i) => (
+                {results.topSpecies.slice(0, 10).map((sp) => (
                   <li key={sp.code}>
-                    <SpeciesTile species={sp} rank={i + 1} />
+                    <SpeciesTile species={sp} />
                   </li>
                 ))}
               </ol>

@@ -189,17 +189,12 @@ export default function SpeciesPage() {
       ) : (
         <>
           <ul className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
-            {shown.map((s, i) => {
+            {shown.map((s) => {
               const photoIndex = withPhoto.indexOf(s);
               return (
                 <li key={s.code}>
                   <SpeciesTile
                     species={s}
-                    rank={
-                      sort === 'reported' && !debounced && s.checklists != null
-                        ? start + i + 1
-                        : undefined
-                    }
                     badge={statusBadge(s, sort)}
                     imageAspect={TILE_ASPECT}
                     hideMissingCount

@@ -6,7 +6,6 @@ import { Skeleton } from '@/components/ui/Skeleton';
 
 interface SpeciesTileProps {
   species: SpeciesSummary;
-  rank?: number;
   /** Label for the count, e.g. "checklists". */
   countLabel?: string;
   /** Show the scientific name under the common name (default true). */
@@ -24,10 +23,9 @@ interface SpeciesTileProps {
   className?: string;
 }
 
-/** Ranked photo tile: image, common name, scientific name, count. */
+/** Photo tile: image, common name, scientific name, count. */
 export function SpeciesTile({
   species,
-  rank,
   countLabel = 'checklists',
   showScientific = true,
   badge,
@@ -61,12 +59,6 @@ export function SpeciesTile({
           </button>
         ) : (
           image
-        )}
-        {rank !== undefined && (
-          <span className="absolute top-1.5 left-1.5 grid size-6 place-items-center rounded-full border-2 border-line bg-surface text-xs font-bold">
-            <span className="sr-only">Rank </span>
-            {rank}
-          </span>
         )}
       </div>
       <figcaption className="mt-2">

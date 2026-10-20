@@ -42,7 +42,7 @@ export function SpeciesResults({ results }: { results: EventResults }) {
       <ol className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
         {ranked.slice(0, 5).map((sp) => (
           <li key={sp.code}>
-            <SpeciesTile species={sp} rank={sp.rank} />
+            <SpeciesTile species={sp} />
           </li>
         ))}
       </ol>
