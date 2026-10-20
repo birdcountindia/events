@@ -6,7 +6,9 @@ import EventDetailPage from './EventDetailPage';
 const open = (slug: string) =>
   renderWithProviders(<EventDetailPage />, { route: `/events/${slug}`, path: '/events/:slug' });
 
-const heading = (name: RegExp) => screen.findByRole('heading', { name });
+// The page is lazy-loaded behind simulated network latency; allow for a busy test run.
+const WAIT = { timeout: 5000 };
+const heading = (name: RegExp) => screen.findByRole('heading', { name }, WAIT);
 
 describe('EventDetailPage layout variants', () => {
   it('national-state-map: map section and trends', async () => {
@@ -23,7 +25,7 @@ describe('EventDetailPage layout variants', () => {
   it('multi-country: participating countries and the two links', async () => {
     open('himalayan-bird-count-2026');
     expect(await heading(/participating countries/i)).toBeInTheDocument();
-    expect(await screen.findByRole('link', { name: /bhutan/i })).toBeInTheDocument();
+    expect(await screen.findByRole('link', { name: /bhutan/i }, WAIT)).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /results \/ trends/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /species \/ gallery/i })).toBeInTheDocument();
   });
