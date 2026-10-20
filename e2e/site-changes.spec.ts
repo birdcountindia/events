@@ -317,7 +317,8 @@ test.describe('page features', () => {
       .innerText();
     await tile.click();
     const dialog = page.getByRole('dialog', { name: new RegExp(`^Photo .*: ${name}$`) });
-    await expect(dialog.locator('img')).toHaveAttribute(
+    // (The thumbnail may sit behind it, unnamed, until the large file arrives.)
+    await expect(dialog.getByRole('img', { name, exact: true })).toHaveAttribute(
       'src',
       thumbSrc.replace('cropped_480x320/cropped_480x320', 'cropped_960x640/cropped_960x640'),
     );

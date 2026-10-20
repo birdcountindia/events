@@ -17,3 +17,10 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Species photos: filenames aren't hashed, so cache for a week and revalidate
+# after that (a returning visitor doesn't re-download what they've seen).
+[[headers]]
+  for = "/images/cropped_*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, stale-while-revalidate=86400"

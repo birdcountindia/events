@@ -63,6 +63,8 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
         <BirdImage
           // Close-up view: the larger file when there is one (thumbnails stay small).
           src={photo.image.fullSrc ?? photo.image.src}
+          // The (already downloaded) thumbnail stands in until the large file arrives.
+          placeholderSrc={photo.image.fullSrc ? photo.image.src : undefined}
           alt={photo.image.alt}
           caption={photo.image.src ? undefined : photo.speciesName}
           silhouette={photo.image.placeholder?.silhouette}

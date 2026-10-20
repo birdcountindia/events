@@ -18,6 +18,8 @@ interface SpeciesTileProps {
   credit?: string | null;
   /** Leave out the count line when the count is unknown (instead of showing "—"). */
   hideMissingCount?: boolean;
+  /** Long grids: fetch the photo only when it nears the viewport (see BirdImage). */
+  loadWhenNear?: boolean;
   /** Makes the photo a button that opens a closer look (e.g. a lightbox). */
   onOpen?: () => void;
   className?: string;
@@ -32,6 +34,7 @@ export function SpeciesTile({
   imageAspect = 'aspect-[5/4]',
   hideMissingCount,
   credit,
+  loadWhenNear,
   onOpen,
   className,
 }: SpeciesTileProps) {
@@ -42,7 +45,10 @@ export function SpeciesTile({
       silhouette={species.image?.placeholder?.silhouette}
       tone={species.image?.placeholder?.tone}
       aspect={imageAspect}
-      imgClassName={onOpen ? 'transition-transform duration-300 group-hover:scale-105' : undefined}
+      loadWhenNear={loadWhenNear}
+      imgClassName={
+        onOpen ? 'transition-[opacity,transform] duration-300 group-hover:scale-105' : undefined
+      }
     />
   );
   return (

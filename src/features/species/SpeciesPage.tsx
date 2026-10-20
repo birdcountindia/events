@@ -96,12 +96,14 @@ export default function SpeciesPage() {
   }));
 
   const goToPage = (next: number) => {
+    // Jump (not smooth-scroll) to the grid top before the new page renders, so
+    // only its first rows count as near the viewport and start loading.
+    gridTop.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
     const nextParams = new URLSearchParams(params);
     if (next <= 1) nextParams.delete('page');
     else nextParams.set('page', String(next));
     setParams(nextParams);
     setOpenPhoto(null);
-    gridTop.current?.scrollIntoView({ block: 'start' });
   };
 
   return (
@@ -198,6 +200,7 @@ export default function SpeciesPage() {
                     badge={statusBadge(s, sort)}
                     imageAspect={TILE_ASPECT}
                     hideMissingCount
+                    loadWhenNear
                     credit={s.image?.src ? photoCredit(s.image.credit) : undefined}
                     onOpen={photoIndex >= 0 ? () => setOpenPhoto(photoIndex) : undefined}
                   />

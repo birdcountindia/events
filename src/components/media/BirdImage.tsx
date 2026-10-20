@@ -2,6 +2,7 @@ import { useState, type CSSProperties } from 'react';
 import { cn } from '@/lib/cn';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { BirdSilhouette } from '@/components/collage/birds';
+import { useNearViewport } from '@/hooks/useNearViewport';
 
 import type { ImageTone, SilhouetteKind as Silhouette } from '@/api/types';
 
@@ -19,6 +20,13 @@ export interface BirdImageProps {
   torn?: boolean;
   /** Eager-load above-the-fold images. */
   priority?: boolean;
+  /**
+   * For long grids: request the image only when it comes within a few rows of
+   * the viewport, and wait on a plain (non-shimmering) background meanwhile.
+   */
+  loadWhenNear?: boolean;
+  /** Already-loaded smaller image to show while `src` loads (e.g. a thumbnail). */
+  placeholderSrc?: string | null;
   className?: string;
   imgClassName?: string;
   style?: CSSProperties;
@@ -83,20 +91,28 @@ export function BirdImage({
   treatment = 'none',
   torn,
   priority,
+  loadWhenNear,
+  placeholderSrc,
   className,
   imgClassName,
   style,
 }: BirdImageProps) {
-  const [state, setState] = useState<'loading' | 'loaded' | 'error'>(src ? 'loading' : 'error');
+  // 'cached': the file was already in the browser cache, so it shows without a fade.
+  const [state, setState] = useState<'loading' | 'loaded' | 'cached' | 'error'>(
+    src ? 'loading' : 'error',
+  );
+  const [nearRef, near] = useNearViewport<HTMLDivElement>(Boolean(loadWhenNear) && !priority);
   const [prevSrc, setPrevSrc] = useState(src);
   if (src !== prevSrc) {
     setPrevSrc(src);
     setState(src ? 'loading' : 'error');
   }
   const showPlaceholder = !src || state === 'error';
+  const shown = state === 'loaded' || state === 'cached';
 
   return (
     <div
+      ref={nearRef}
       className={cn(
         'relative overflow-hidden bg-surface-2',
         aspect,
@@ -112,21 +128,42 @@ export function BirdImage({
         </>
       ) : (
         <>
-          {state === 'loading' && <Skeleton className="absolute inset-0" />}
-          <img
-            src={src}
-            alt={alt}
-            loading={priority ? 'eager' : 'lazy'}
-            decoding="async"
-            onLoad={() => setState('loaded')}
-            onError={() => setState('error')}
-            className={cn(
-              'absolute inset-0 h-full w-full object-cover transition-opacity duration-500',
-              state === 'loaded' ? 'opacity-100' : 'opacity-0',
-              treatment === 'duotone' && 'grayscale contrast-125',
-              imgClassName,
-            )}
-          />
+          {!shown &&
+            (placeholderSrc ? (
+              <img
+                src={placeholderSrc}
+                alt=""
+                aria-hidden
+                className={cn('absolute inset-0 h-full w-full object-cover', imgClassName)}
+              />
+            ) : (
+              !loadWhenNear && <Skeleton className="absolute inset-0" />
+            ))}
+          {near && (
+            <img
+              ref={(el) => {
+                if (el?.complete && el.naturalWidth > 0) {
+                  setState((s) => (s === 'loading' ? 'cached' : s));
+                }
+              }}
+              src={src}
+              alt={alt}
+              loading={priority ? 'eager' : 'lazy'}
+              decoding="async"
+              onLoad={() => setState((s) => (s === 'cached' ? s : 'loaded'))}
+              onError={() => setState('error')}
+              className={cn(
+                'absolute inset-0 h-full w-full object-cover',
+                state !== 'cached' &&
+                  (loadWhenNear
+                    ? 'transition-opacity duration-200'
+                    : 'transition-opacity duration-500'),
+                shown ? 'opacity-100' : 'opacity-0',
+                treatment === 'duotone' && 'grayscale contrast-125',
+                imgClassName,
+              )}
+            />
+          )}
           {treatment === 'duotone' && (
             <span
               aria-hidden
