@@ -281,6 +281,54 @@ test.describe('page features', () => {
     expect([...values].sort((a, b) => a - b)).toEqual(values);
   });
 
+  test('species gallery: 50 small thumbnails per page, full size only when opened', async ({
+    page,
+  }) => {
+    const photoRequests: string[] = [];
+    page.on('request', (r) => {
+      if (r.url().includes('/images/cropped_')) photoRequests.push(decodeURIComponent(r.url()));
+    });
+    await page.goto('/species');
+    const tiles = page.locator('main ul > li figure');
+    await expect(tiles).toHaveCount(50);
+    await expect(page.getByRole('status')).toContainText('showing 1–50');
+
+    const thumb = page.getByRole('button', { name: /^Enlarge photo:/ }).first();
+    await expect(thumb.locator('img')).toHaveAttribute('src', /cropped_480x320\/.+\.jpg$/);
+    expect(photoRequests.some((u) => u.includes('960x640'))).toBe(false);
+
+    const pages = page.getByRole('navigation', { name: 'Species pages' });
+    await pages.getByRole('button', { name: 'Page 2', exact: true }).click();
+    await expect(page).toHaveURL(/page=2/);
+    await expect(page.getByRole('status')).toContainText('showing 51–100');
+    await expect(pages.getByRole('button', { name: 'Page 2', exact: true })).toHaveAttribute(
+      'aria-current',
+      'page',
+    );
+
+    // Opening a photo loads the matching 960x640 file (same filename).
+    const tile = page.getByRole('button', { name: /^Enlarge photo:/ }).nth(1);
+    const name = (await tile.getAttribute('aria-label'))!.replace('Enlarge photo: ', '');
+    const thumbSrc = (await tile.locator('img').getAttribute('src'))!;
+    await tile.click();
+    const dialog = page.getByRole('dialog', { name: new RegExp(`^Photo .*: ${name}$`) });
+    await expect(dialog.locator('img')).toHaveAttribute(
+      'src',
+      thumbSrc.replace('cropped_480x320/cropped_480x320', 'cropped_960x640/cropped_960x640'),
+    );
+    await page.keyboard.press('Escape');
+    await expect(dialog).toBeHidden();
+
+    // A new search goes back to page 1; names with hyphens resolve to their files.
+    await page.getByRole('searchbox', { name: /search species/i }).fill('Fairy-Fantail');
+    await expect(page).not.toHaveURL(/page=/);
+    await expect(
+      page
+        .getByRole('button', { name: 'Enlarge photo: Yellow-bellied Fairy-Fantail' })
+        .locator('img'),
+    ).toHaveAttribute('src', /Yellow-bellied%20Fairy-Fantail\.jpg$/);
+  });
+
   test('species can be searched by event name and sorted by status', async ({ page }) => {
     await page.goto('/species');
     await expect(page.locator('main figcaption').first()).toBeVisible();

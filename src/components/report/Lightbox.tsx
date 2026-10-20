@@ -5,8 +5,12 @@ import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { BirdImage } from '@/components/media/BirdImage';
 import { ChevronLeft, ChevronRight, CloseIcon } from '@/components/icons';
 
+/** What the viewer needs; event gallery photos and species photos both fit. */
+export type LightboxPhoto = Pick<GalleryPhoto, 'speciesName' | 'image'> &
+  Partial<Pick<GalleryPhoto, 'photographer' | 'location'>>;
+
 interface LightboxProps {
-  photos: GalleryPhoto[];
+  photos: LightboxPhoto[];
   index: number | null;
   onChange: (index: number | null) => void;
 }
@@ -54,7 +58,8 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
         className="relative w-full max-w-4xl border-2 border-line bg-surface shadow-brut-lg"
       >
         <BirdImage
-          src={photo.image.src}
+          // Close-up view: the larger file when there is one (thumbnails stay small).
+          src={photo.image.fullSrc ?? photo.image.src}
           alt={photo.image.alt}
           caption={photo.image.src ? undefined : photo.speciesName}
           silhouette={photo.image.placeholder?.silhouette}
@@ -66,10 +71,13 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
         <div className="flex flex-wrap items-center justify-between gap-3 p-4">
           <div>
             <p className="font-display text-xl">{photo.speciesName}</p>
-            <p className="text-sm text-muted">
-              © {photo.photographer}
-              {photo.location ? ` · ${photo.location}` : ''}
-            </p>
+            {(photo.photographer || photo.location) && (
+              <p className="text-sm text-muted">
+                {[photo.photographer && `© ${photo.photographer}`, photo.location]
+                  .filter(Boolean)
+                  .join(' · ')}
+              </p>
+            )}
           </div>
           <div className="flex items-center gap-2">
             <span className="mr-2 text-sm text-muted tabular" aria-live="polite">

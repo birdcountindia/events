@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { matchesQuery } from '@/api/client';
 import { useEvents, useSpecies } from '@/hooks/queries';
@@ -14,6 +14,10 @@ import { Button } from '@/components/ui/Button';
 import { LoadingRegion } from '@/components/ui/Skeleton';
 import { SpeciesTile, SpeciesTileSkeleton } from '@/components/species/SpeciesTile';
 import { HandNote } from '@/components/collage/HandNote';
+import { Pagination } from '@/components/ui/Pagination';
+import { Lightbox, type LightboxPhoto } from '@/components/report/Lightbox';
+import { withSpeciesPhotos } from '@/content/speciesPhotos';
+import { pageCount, parsePage } from '@/lib/pagination';
 
 import {
   parseSpeciesSort,
@@ -22,7 +26,15 @@ import {
   statusBadge,
 } from '@/lib/speciesSort';
 
-/** Species explorer: every species in the catalogue, searchable, with photo tiles. */
+/** Species shown per page; only the current page's thumbnails are rendered. */
+export const SPECIES_PER_PAGE = 50;
+const TILE_ASPECT = 'aspect-[3/2]'; // matches the 480x320 / 960x640 photos
+
+/**
+ * Species explorer: every species in the catalogue plus the local photo
+ * library, searchable, 50 per page. Tiles use the small thumbnail; opening one
+ * loads the larger photo in a lightbox.
+ */
 export default function SpeciesPage() {
   usePageTitle('Species');
   const [params, setParams] = useSearchParams();
@@ -37,6 +49,9 @@ export default function SpeciesPage() {
   }
   const sort = parseSpeciesSort(params.get('sort'));
   const { data, isPending, isError, refetch, isRefetching } = useSpecies();
+  const catalogue = useMemo(() => (data ? withSpeciesPhotos(data) : undefined), [data]);
+  const gridTop = useRef<HTMLParagraphElement>(null);
+  const [openPhoto, setOpenPhoto] = useState<number | null>(null);
   const { data: events } = useEvents();
 
   // Keep ?q= in sync so searches can be shared (and global search can link here).
@@ -44,6 +59,8 @@ export default function SpeciesPage() {
     const next = new URLSearchParams(params);
     if (debounced.trim()) next.set('q', debounced.trim());
     else next.delete('q');
+    // A new search starts again from page 1.
+    if ((next.get('q') ?? '') !== (params.get('q') ?? '')) next.delete('page');
     if (next.toString() !== params.toString()) setParams(next, { replace: true });
   }, [debounced, params, setParams]);
 
@@ -58,13 +75,33 @@ export default function SpeciesPage() {
 
   const species = useMemo(() => {
     const eventSlugs = new Set(matchedEvents.map((e) => e.slug));
-    const hits = (data ?? []).filter(
+    const hits = (catalogue ?? []).filter(
       (s) =>
         matchesQuery(debounced, s.commonName, s.scientificName) ||
         (s.eventSlugs ?? []).some((slug) => eventSlugs.has(slug)),
     );
     return sortSpecies(hits, sort);
-  }, [data, debounced, sort, matchedEvents]);
+  }, [catalogue, debounced, sort, matchedEvents]);
+
+  const pages = pageCount(species.length, SPECIES_PER_PAGE);
+  const page = parsePage(params.get('page'), pages);
+  const start = (page - 1) * SPECIES_PER_PAGE;
+  const shown = species.slice(start, start + SPECIES_PER_PAGE);
+  // Photos on this page, for the lightbox (species without a photo are skipped).
+  const withPhoto = shown.filter((s) => s.image?.src);
+  const photos: LightboxPhoto[] = withPhoto.map((s) => ({
+    speciesName: s.commonName,
+    image: s.image!,
+  }));
+
+  const goToPage = (next: number) => {
+    const nextParams = new URLSearchParams(params);
+    if (next <= 1) nextParams.delete('page');
+    else nextParams.set('page', String(next));
+    setParams(nextParams);
+    setOpenPhoto(null);
+    gridTop.current?.scrollIntoView({ block: 'start' });
+  };
 
   return (
     <div className="mx-auto max-w-6xl space-y-8">
@@ -74,7 +111,7 @@ export default function SpeciesPage() {
           level={1}
           size="lg"
           title="Species"
-          description="Birds recorded across BCI counts, with the number of checklists that reported each one."
+          description="Birds recorded across BCI counts, with the number of checklists that reported each one. Select a photo for a closer look."
         />
         <HandNote
           className="absolute top-0 right-0 hidden text-xl xl:flex"
@@ -103,15 +140,20 @@ export default function SpeciesPage() {
             const next = new URLSearchParams(params);
             if (v === 'reported') next.delete('sort');
             else next.set('sort', v);
+            next.delete('page');
             setParams(next, { replace: true });
           }}
         />
       </div>
 
-      <p role="status" aria-live="polite" className="text-sm text-muted">
+      <p ref={gridTop} role="status" aria-live="polite" className="scroll-mt-4 text-sm text-muted">
         {isPending
           ? 'Loading species…'
-          : `${species.length} species${
+          : `${species.length.toLocaleString('en-IN')} species${
+              pages > 1
+                ? ` · showing ${start + 1}–${start + shown.length} (page ${page} of ${pages})`
+                : ''
+            }${
               matchedEvents.length
                 ? ` · including species recorded at ${matchedEvents
                     .slice(0, 3)
@@ -129,7 +171,7 @@ export default function SpeciesPage() {
           className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5"
         >
           {Array.from({ length: 10 }, (_, i) => (
-            <SpeciesTileSkeleton key={i} />
+            <SpeciesTileSkeleton key={i} imageAspect={TILE_ASPECT} />
           ))}
         </LoadingRegion>
       ) : species.length === 0 ? (
@@ -144,17 +186,37 @@ export default function SpeciesPage() {
           Try a different spelling, a scientific name, or an event name such as “Onam”.
         </EmptyState>
       ) : (
-        <ul className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
-          {species.map((s, i) => (
-            <li key={s.code}>
-              <SpeciesTile
-                species={s}
-                rank={sort === 'reported' && !debounced ? i + 1 : undefined}
-                badge={statusBadge(s, sort)}
-              />
-            </li>
-          ))}
-        </ul>
+        <>
+          <ul className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5">
+            {shown.map((s, i) => {
+              const photoIndex = withPhoto.indexOf(s);
+              return (
+                <li key={s.code}>
+                  <SpeciesTile
+                    species={s}
+                    rank={
+                      sort === 'reported' && !debounced && s.checklists != null
+                        ? start + i + 1
+                        : undefined
+                    }
+                    badge={statusBadge(s, sort)}
+                    imageAspect={TILE_ASPECT}
+                    hideMissingCount
+                    onOpen={photoIndex >= 0 ? () => setOpenPhoto(photoIndex) : undefined}
+                  />
+                </li>
+              );
+            })}
+          </ul>
+          <Pagination
+            label="Species pages"
+            page={page}
+            pages={pages}
+            onChange={goToPage}
+            className="pt-2"
+          />
+          <Lightbox photos={photos} index={openPhoto} onChange={setOpenPhoto} />
+        </>
       )}
     </div>
   );

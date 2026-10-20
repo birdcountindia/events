@@ -48,6 +48,8 @@ export type ImageTone = 'forest' | 'sky' | 'mustard' | 'coral' | 'wetland' | 'du
 export interface ImageRef {
   /** Photo URL. Leave null to show the illustrated placeholder. */
   src: string | null;
+  /** Larger version for close-up viewing (lightbox); `src` stays the thumbnail. */
+  fullSrc?: string | null;
   alt: string;
   credit?: string;
   /** Art direction for the placeholder shown until a photo exists. */

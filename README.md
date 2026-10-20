@@ -119,10 +119,21 @@ All colours are CSS variables in [`src/styles/tokens.css`](src/styles/tokens.css
 Every image goes through `BirdImage`, which shows a skeleton while loading and an illustrated placeholder when there's no photo. Adding a real photo is a one-line change:
 
 - **Event photos:** `image.src` in [`src/mocks/events.ts`](src/mocks/events.ts) (or `hero_image_url` from EPE later)
-- **Species photos:** `photo` in [`src/mocks/species.ts`](src/mocks/species.ts)
+- **Species photos:** `photo` in [`src/mocks/species.ts`](src/mocks/species.ts), or drop a file into the species photo library (below)
 - **Credited site photos** (home banner, About page hornbill): [`src/content/photos.ts`](src/content/photos.ts) holds each file path with its author, licence and source link; `PhotoCredit` renders the attribution wherever the photo appears.
 
 Only use photos you have the rights to, and fill in `credit`.
+
+### Species photo library (Species page)
+
+The Species page reads photos straight from two folders, matched by filename:
+
+- `public/images/cropped_480x320/cropped_480x320/` holds the thumbnails, used in the grid.
+- `public/images/cropped_960x640/cropped_960x640/` holds the close-ups. One loads only when someone opens that photo.
+
+Name each file after the species' common name, for example `Yellow-bellied Fairy-Fantail.jpg`, and put the same file in both folders. A Vite plugin in [`vite.config.ts`](vite.config.ts) lists the files at dev and build time, so nothing is imported by hand; restart `npm run dev` after adding photos.
+
+[`src/content/speciesPhotos.ts`](src/content/speciesPhotos.ts) matches photos to species by name, ignoring case, spaces and hyphens. Photographed species the data source doesn't list yet are added without counts. The page shows 50 species at a time, with Previous / page number / Next controls; the current page is kept in `?page=`.
 
 ## Connecting the real backends
 
