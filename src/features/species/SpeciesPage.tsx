@@ -16,7 +16,7 @@ import { SpeciesTile, SpeciesTileSkeleton } from '@/components/species/SpeciesTi
 import { HandNote } from '@/components/collage/HandNote';
 import { Pagination } from '@/components/ui/Pagination';
 import { Lightbox, type LightboxPhoto } from '@/components/report/Lightbox';
-import { withSpeciesPhotos } from '@/content/speciesPhotos';
+import { photoCredit, withSpeciesPhotos } from '@/content/speciesPhotos';
 import { pageCount, parsePage } from '@/lib/pagination';
 
 import {
@@ -92,6 +92,7 @@ export default function SpeciesPage() {
   const photos: LightboxPhoto[] = withPhoto.map((s) => ({
     speciesName: s.commonName,
     image: s.image!,
+    credit: photoCredit(s.image?.credit),
   }));
 
   const goToPage = (next: number) => {
@@ -202,6 +203,7 @@ export default function SpeciesPage() {
                     badge={statusBadge(s, sort)}
                     imageAspect={TILE_ASPECT}
                     hideMissingCount
+                    credit={s.image?.src ? photoCredit(s.image.credit) : undefined}
                     onOpen={photoIndex >= 0 ? () => setOpenPhoto(photoIndex) : undefined}
                   />
                 </li>

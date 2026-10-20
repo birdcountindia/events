@@ -7,7 +7,10 @@ import { ChevronLeft, ChevronRight, CloseIcon } from '@/components/icons';
 
 /** What the viewer needs; event gallery photos and species photos both fit. */
 export type LightboxPhoto = Pick<GalleryPhoto, 'speciesName' | 'image'> &
-  Partial<Pick<GalleryPhoto, 'photographer' | 'location'>>;
+  Partial<Pick<GalleryPhoto, 'photographer' | 'location'>> & {
+    /** Ready-made credit line (e.g. "Photo: Marco Valentini"); replaces "© photographer". */
+    credit?: string;
+  };
 
 interface LightboxProps {
   photos: LightboxPhoto[];
@@ -71,9 +74,9 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
         <div className="flex flex-wrap items-center justify-between gap-3 p-4">
           <div>
             <p className="font-display text-xl">{photo.speciesName}</p>
-            {(photo.photographer || photo.location) && (
+            {(photo.credit || photo.photographer || photo.location) && (
               <p className="text-sm text-muted">
-                {[photo.photographer && `© ${photo.photographer}`, photo.location]
+                {[photo.credit ?? (photo.photographer && `© ${photo.photographer}`), photo.location]
                   .filter(Boolean)
                   .join(' · ')}
               </p>

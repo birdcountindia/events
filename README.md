@@ -131,9 +131,11 @@ The Species page reads photos straight from two folders, matched by filename:
 - `public/images/cropped_480x320/cropped_480x320/` holds the thumbnails, used in the grid.
 - `public/images/cropped_960x640/cropped_960x640/` holds the close-ups. One loads only when someone opens that photo.
 
-Name each file after the species' common name, for example `Yellow-bellied Fairy-Fantail.jpg`, and put the same file in both folders. A Vite plugin in [`vite.config.ts`](vite.config.ts) lists the files at dev and build time, so nothing is imported by hand; restart `npm run dev` after adding photos.
+Name each file after the species' common name, for example `Yellow-bellied Fairy-Fantail.jpg`, and put the same file in both folders. A Vite plugin ([`build/speciesPhotosPlugin.ts`](build/speciesPhotosPlugin.ts)) lists the files at dev and build time, so nothing is imported by hand.
 
-[`src/content/speciesPhotos.ts`](src/content/speciesPhotos.ts) matches photos to species by name, ignoring case, spaces and hyphens. Photographed species the data source doesn't list yet are added without counts. The page shows 50 species at a time, with Previous / page number / Next controls; the current page is kept in `?page=`.
+Photo credits come from [`public/data/image-contributors.xlsx`](public/data/image-contributors.xlsx), which has the columns `COMMON.NAME`, `SCIENTIFIC.NAME` and `contributor`. The same plugin reads it at build time, so the browser never downloads the spreadsheet. Columns are found by name (ignoring case, spaces and punctuation), and extra spaces inside names are tidied. Each tile and the enlarged view show “Photo: *name*”; a photo with no matching row shows “Contributor information unavailable.” Saving the spreadsheet, or adding or removing a photo, reloads the page in `npm run dev`.
+
+[`src/content/speciesPhotos.ts`](src/content/speciesPhotos.ts) matches photos and credits to species, by scientific name first and then by common name. Name matching ignores case, accents, spaces, punctuation and Grey/Gray spelling. Photographed species the data source doesn't list yet are added without counts. The page shows 50 species at a time, with Previous / page number / Next controls; the current page is kept in `?page=`.
 
 ## Connecting the real backends
 

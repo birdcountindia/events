@@ -310,12 +310,18 @@ test.describe('page features', () => {
     const tile = page.getByRole('button', { name: /^Enlarge photo:/ }).nth(1);
     const name = (await tile.getAttribute('aria-label'))!.replace('Enlarge photo: ', '');
     const thumbSrc = (await tile.locator('img').getAttribute('src'))!;
+    // Each tile carries its photographer credit from the contributor sheet.
+    const credit = await tile
+      .locator('xpath=ancestor::figure')
+      .getByText(/^Photo: /)
+      .innerText();
     await tile.click();
     const dialog = page.getByRole('dialog', { name: new RegExp(`^Photo .*: ${name}$`) });
     await expect(dialog.locator('img')).toHaveAttribute(
       'src',
       thumbSrc.replace('cropped_480x320/cropped_480x320', 'cropped_960x640/cropped_960x640'),
     );
+    await expect(dialog.getByText(credit, { exact: true })).toBeVisible();
     await page.keyboard.press('Escape');
     await expect(dialog).toBeHidden();
 
@@ -327,6 +333,8 @@ test.describe('page features', () => {
         .getByRole('button', { name: 'Enlarge photo: Yellow-bellied Fairy-Fantail' })
         .locator('img'),
     ).toHaveAttribute('src', /Yellow-bellied%20Fairy-Fantail\.jpg$/);
+    await expect(page.locator('main figcaption').first()).toContainText('Photo: Rajkumar Das');
+    await expect(page.locator('main')).not.toContainText(/undefined|null/);
   });
 
   test('species can be searched by event name and sorted by status', async ({ page }) => {

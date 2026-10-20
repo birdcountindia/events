@@ -15,6 +15,8 @@ interface SpeciesTileProps {
   badge?: string | null;
   /** Tailwind aspect utility for the photo (default 5:4). */
   imageAspect?: string;
+  /** Photo credit line under the names, e.g. "Photo: Marco Valentini". */
+  credit?: string | null;
   /** Leave out the count line when the count is unknown (instead of showing "—"). */
   hideMissingCount?: boolean;
   /** Makes the photo a button that opens a closer look (e.g. a lightbox). */
@@ -31,6 +33,7 @@ export function SpeciesTile({
   badge,
   imageAspect = 'aspect-[5/4]',
   hideMissingCount,
+  credit,
   onOpen,
   className,
 }: SpeciesTileProps) {
@@ -76,6 +79,14 @@ export function SpeciesTile({
         {showScientific && species.scientificName && (
           <span className="mt-0.5 line-clamp-2 text-[0.7rem] leading-tight text-muted italic">
             ({species.scientificName})
+          </span>
+        )}
+        {credit && (
+          <span
+            className="mt-1 block truncate text-[0.68rem] leading-tight text-muted"
+            title={credit}
+          >
+            {credit}
           </span>
         )}
         {badge && (
