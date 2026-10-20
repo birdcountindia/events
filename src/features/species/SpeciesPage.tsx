@@ -114,7 +114,7 @@ export default function SpeciesPage() {
           level={1}
           size="lg"
           title="Species"
-          description="Birds recorded across BCI counts, with the number of checklists that reported each one. Select a photo for a closer look."
+          description="Birds recorded across BCI counts. Select a photo for a closer look."
         />
         <HandNote
           className="absolute top-0 right-0 hidden text-xl xl:flex"
@@ -199,7 +199,6 @@ export default function SpeciesPage() {
                     species={s}
                     badge={statusBadge(s, sort)}
                     imageAspect={TILE_ASPECT}
-                    hideMissingCount
                     loadWhenNear
                     credit={s.image?.src ? photoCredit(s.image.credit) : undefined}
                     onOpen={photoIndex >= 0 ? () => setOpenPhoto(photoIndex) : undefined}

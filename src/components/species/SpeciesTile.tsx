@@ -1,13 +1,10 @@
 import type { SpeciesSummary } from '@/api/types';
 import { cn } from '@/lib/cn';
-import { formatNumber } from '@/lib/format';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Skeleton } from '@/components/ui/Skeleton';
 
 interface SpeciesTileProps {
   species: SpeciesSummary;
-  /** Label for the count, e.g. "checklists". */
-  countLabel?: string;
   /** Show the scientific name under the common name (default true). */
   showScientific?: boolean;
   /** Small status label under the name (e.g. "IUCN: VU"). */
@@ -16,8 +13,6 @@ interface SpeciesTileProps {
   imageAspect?: string;
   /** Photo credit line under the names, e.g. "Photo: Marco Valentini". */
   credit?: string | null;
-  /** Leave out the count line when the count is unknown (instead of showing "—"). */
-  hideMissingCount?: boolean;
   /** Long grids: fetch the photo only when it nears the viewport (see BirdImage). */
   loadWhenNear?: boolean;
   /** Makes the photo a button that opens a closer look (e.g. a lightbox). */
@@ -25,14 +20,12 @@ interface SpeciesTileProps {
   className?: string;
 }
 
-/** Photo tile: image, common name, scientific name, count. */
+/** Photo tile: image, common name, scientific name and photo credit. */
 export function SpeciesTile({
   species,
-  countLabel = 'checklists',
   showScientific = true,
   badge,
   imageAspect = 'aspect-[5/4]',
-  hideMissingCount,
   credit,
   loadWhenNear,
   onOpen,
@@ -92,12 +85,6 @@ export function SpeciesTile({
             {badge}
           </span>
         )}
-        {!(hideMissingCount && species.checklists == null) && (
-          <span className="mt-1 block font-display text-lg tabular !leading-none">
-            {formatNumber(species.checklists)}
-            <span className="sr-only"> {countLabel}</span>
-          </span>
-        )}
       </figcaption>
     </figure>
   );
@@ -109,7 +96,6 @@ export function SpeciesTileSkeleton({ imageAspect = 'aspect-[5/4]' }: { imageAsp
       <Skeleton className={cn(imageAspect, 'w-full')} />
       <Skeleton className="mt-2 h-3 w-3/4" />
       <Skeleton className="mt-1 h-3 w-1/2" />
-      <Skeleton className="mt-2 h-5 w-12" />
     </div>
   );
 }

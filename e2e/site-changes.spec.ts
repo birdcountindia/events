@@ -265,20 +265,24 @@ test.describe('home carousel', () => {
 test.describe('page features', () => {
   test('species can be sorted by least reported', async ({ page }) => {
     await page.goto('/species');
-    const counts = () =>
-      page
-        .locator('main figcaption')
-        .evaluateAll((els) =>
-          els.map((e) =>
-            Number((e.lastElementChild?.firstChild?.textContent ?? '').replace(/,/g, '')),
-          ),
-        );
+    const names = () => page.locator('main ul > li figcaption > span:first-child').allInnerTexts();
     await expect(page.locator('main figcaption').first()).toBeVisible();
+    const most = await names();
     await page.getByLabel('Sort by').selectOption('least');
     await expect(page).toHaveURL(/sort=least/);
-    const values = (await counts()).filter((n) => !Number.isNaN(n) && n > 0);
-    expect(values.length).toBeGreaterThan(5);
-    expect([...values].sort((a, b) => a - b)).toEqual(values);
+    await expect(page.locator('main figcaption').first()).not.toHaveText(most[0]!);
+    const least = await names();
+    // Counted species lead both orders, one the reverse of the other; uncounted follow.
+    let counted = most.length;
+    while (
+      counted > 0 &&
+      least.slice(0, counted).join('|') !== most.slice(0, counted).reverse().join('|')
+    ) {
+      counted -= 1;
+    }
+    expect(counted).toBeGreaterThan(5);
+    // Tiles no longer show a checklist count.
+    await expect(page.locator('main figcaption').first()).not.toContainText(/\d{2,}/);
   });
 
   test('species gallery: 50 small thumbnails per page, full size only when opened', async ({
