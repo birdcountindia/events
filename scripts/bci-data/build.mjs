@@ -648,9 +648,17 @@ async function national(code, year, dir) {
       daily,
       regions,
       regionLevel: 'state',
-      topSpecies: [...common]
-        .sort((a, b) => b['REP.FREQ'] - a['REP.FREQ'])
-        .map((r) => speciesEntry(r['COMMON.NAME'], r['REP.FREQ'])),
+      // The full species list (_speclist), with reporting frequency from
+      // "Overall common species" where it has one (otherwise null, not 0).
+      topSpecies: (() => {
+        const freq = new Map(common.map((r) => [r['COMMON.NAME'], r['REP.FREQ']]));
+        const names = existsSync(p('speclist.json'))
+          ? (readJson(p('speclist.json'))['Species list'] ?? []).map((r) => r['COMMON.NAME'])
+          : common.map((r) => r['COMMON.NAME']);
+        return names
+          .map((n) => speciesEntry(n, freq.get(n) ?? null))
+          .sort((a, b) => (b.frequency ?? -1) - (a.frequency ?? -1));
+      })(),
       speciesByRegion: [...broadCommon].map(([region, rows]) => ({
         region,
         species: rows

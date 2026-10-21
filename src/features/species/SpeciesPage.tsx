@@ -27,6 +27,9 @@ import {
   statusBadge,
 } from '@/lib/speciesSort';
 
+/** Series shown when nothing is searched: the latest Great Backyard Bird Count. */
+const DEFAULT_SERIES = 'gbbc';
+
 /** Species shown per page; only the current page's thumbnails are rendered. */
 export const SPECIES_PER_PAGE = 50;
 const TILE_ASPECT = 'aspect-[3/2]'; // matches the 480x320 / 960x640 photos
@@ -74,15 +77,29 @@ export default function SpeciesPage() {
     [events, debounced],
   );
 
+  // With no search, show the latest Great Backyard Bird Count's species.
+  const defaultEvent = useMemo(
+    () =>
+      [...(events ?? [])]
+        .filter((e) => e.seriesId === DEFAULT_SERIES && e.hasResults !== false)
+        .sort((a, b) => b.startDate.localeCompare(a.startDate))[0],
+    [events],
+  );
+  const searching = debounced.trim() !== '';
+
   const species = useMemo(() => {
-    const eventSlugs = new Set(matchedEvents.map((e) => e.slug));
-    const hits = (catalogue ?? []).filter(
-      (s) =>
-        matchesQuery(debounced, s.commonName, s.scientificName) ||
-        (s.eventSlugs ?? []).some((slug) => eventSlugs.has(slug)),
+    const eventSlugs = new Set(
+      searching ? matchedEvents.map((e) => e.slug) : defaultEvent ? [defaultEvent.slug] : [],
+    );
+    const hits = (catalogue ?? []).filter((s) =>
+      searching
+        ? matchesQuery(debounced, s.commonName, s.scientificName) ||
+          (s.eventSlugs ?? []).some((slug) => eventSlugs.has(slug))
+        : // Until the events load, nothing is filtered rather than everything hidden.
+          !defaultEvent || (s.eventSlugs ?? []).includes(defaultEvent.slug),
     );
     return sortSpecies(hits, sort);
-  }, [catalogue, debounced, sort, matchedEvents]);
+  }, [catalogue, debounced, sort, matchedEvents, searching, defaultEvent]);
 
   const pages = pageCount(species.length, SPECIES_PER_PAGE);
   const page = parsePage(params.get('page'), pages);
@@ -154,6 +171,10 @@ export default function SpeciesPage() {
         {isPending
           ? 'Loading species…'
           : `${species.length.toLocaleString('en-IN')} species${
+              !searching && defaultEvent
+                ? ` recorded at ${defaultEvent.shortName ?? defaultEvent.name}`
+                : ''
+            }${
               pages > 1
                 ? ` · showing ${start + 1}–${start + shown.length} (page ${page} of ${pages})`
                 : ''
@@ -164,7 +185,7 @@ export default function SpeciesPage() {
                     .map((e) => e.shortName ?? e.name)
                     .join(', ')}${matchedEvents.length > 3 ? ' and more' : ''}`
                 : ''
-            }`}
+            }${!searching && defaultEvent ? ' · search to see other events and species' : ''}`}
       </p>
       {isClassificationSort(sort) && (
         <p className="-mt-6 text-xs text-muted">

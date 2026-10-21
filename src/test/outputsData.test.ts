@@ -147,7 +147,7 @@ describe('dashboard data matches the R outputs', () => {
       status?: Record<string, unknown>;
     }[];
     const recorded = species.filter((s) => s.eventSlugs.length);
-    expect(recorded.filter((s) => s.status)).toHaveLength(1140);
+    expect(recorded.filter((s) => s.status)).toHaveLength(1145);
     // Not on the India checklist: left unclassified, not guessed.
     expect(
       recorded
