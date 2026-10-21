@@ -67,7 +67,7 @@ export default function AboutPage() {
     <div className="mx-auto max-w-6xl space-y-14">
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'About BCI' }]} />
 
-      <section className="grid gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-center">
+      <section className="grid grid-cols-1 gap-8 lg:grid-cols-[1.4fr_1fr] lg:items-center">
         <div>
           <SectionHeading level={1} size="lg" title="About Bird Count India" />
           <p className="mt-5 text-lg leading-relaxed">

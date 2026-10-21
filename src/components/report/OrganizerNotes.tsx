@@ -13,7 +13,7 @@ export function OrganizerNotes({ notes }: { notes: OrganizerNote[] }) {
       </EmptyState>
     );
   }
-  const sorted = [...notes].sort((a, b) => b.date.localeCompare(a.date));
+  const sorted = [...notes].sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
   return (
     <ol className="space-y-5">
       {sorted.map((n, i) => (
@@ -24,10 +24,14 @@ export function OrganizerNotes({ notes }: { notes: OrganizerNote[] }) {
               <ClipboardIcon className="size-4 text-ink" />
               <span className="font-semibold text-ink">{n.author}</span>
               {n.role && <span>{n.role}</span>}
-              <time dateTime={n.date}>{formatDate(n.date)}</time>
+              {n.date && <time dateTime={n.date}>{formatDate(n.date)}</time>}
             </header>
             {n.title && <h3 className="mb-1.5 font-display text-xl">{n.title}</h3>}
-            <p className="leading-relaxed">{n.body}</p>
+            {n.body.split(/\n\s*\n/).map((paragraph, j) => (
+              <p key={j} className="leading-relaxed break-words [&+p]:mt-3">
+                {paragraph}
+              </p>
+            ))}
           </article>
         </li>
       ))}

@@ -2,11 +2,12 @@ import { Link } from 'react-router-dom';
 import type { BCIEvent } from '@/api/types';
 import { COUNTRIES } from '@/api/reference/states';
 import { formatNumber } from '@/lib/format';
-import { ArrowRight, BirdIcon, ChartIcon, GlobeIcon, ImageIcon } from '@/components/icons';
+import { ArrowRight, BirdIcon, ChartIcon, GlobeIcon } from '@/components/icons';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { Section, WithResults, type ResultsQuery } from './Section';
+import { GeneratedMaps } from './CommonSections';
 
-/** Multi-country events: one card per country, then Results/Trends and Species/Gallery links (wireframe 2). */
+/** Multi-country events: one card per country, then Results/Trends and Species links (wireframe 2). */
 export function CountriesSection({ event, query }: { event: BCIEvent; query: ResultsQuery }) {
   const countries = event.scope.countries ?? [];
   return (
@@ -58,6 +59,13 @@ export function CountriesSection({ event, query }: { event: BCIEvent; query: Res
                         eBirders
                       </span>
                     </span>
+                    {r?.statesCovered != null && (
+                      <span className="mt-3 text-xs text-muted">
+                        {formatNumber(r.statesCovered)}
+                        {r.statesTotal != null && <> of {formatNumber(r.statesTotal)}</>}{' '}
+                        states/provinces with checklists
+                      </span>
+                    )}
                     <span className="mt-auto flex items-center justify-end gap-1.5 pt-4 text-sm font-bold">
                       View{' '}
                       <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
@@ -80,17 +88,17 @@ export function CountriesSection({ event, query }: { event: BCIEvent; query: Res
           <ArrowRight className="size-5" />
         </Link>
         <Link
-          to={`/events/${event.slug}/results#gallery`}
+          to={`/events/${event.slug}/results#species-highlights`}
           className="flex items-center justify-between gap-3 border-2 border-line bg-surface p-4 font-display text-xl shadow-brut-sm hover:shadow-brut"
         >
           <span className="flex items-center gap-2">
             <BirdIcon className="size-6" />
-            Species / Gallery
-            <ImageIcon className="size-5" />
+            Species
           </span>
           <ArrowRight className="size-5" />
         </Link>
       </div>
+      <GeneratedMaps query={query} />
     </Section>
   );
 }

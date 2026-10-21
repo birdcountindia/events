@@ -28,7 +28,10 @@ export default function ExploreDataPage() {
   const [params, setParams] = useSearchParams();
   const { data: events, isPending, isError, refetch, isRefetching } = useEvents();
   const options = useMemo(
-    () => [...(events ?? [])].sort((a, b) => b.startDate.localeCompare(a.startDate)),
+    () =>
+      [...(events ?? [])]
+        .filter((e) => e.hasResults !== false)
+        .sort((a, b) => b.startDate.localeCompare(a.startDate)),
     [events],
   );
   const requested = params.get('event');
@@ -42,12 +45,12 @@ export default function ExploreDataPage() {
   return (
     <div className="mx-auto max-w-6xl space-y-10">
       <Breadcrumbs items={[{ label: 'Home', to: '/' }, { label: 'Explore data' }]} />
-      <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
         <SectionHeading
           level={1}
           size="lg"
           title="Explore the data"
-          description="Download figures for any count. Files are generated in your browser from the same data you see on the site."
+          description="Download any count’s output files, exactly as produced by the Bird Count India analysis pipeline. They are the source of every figure on this site."
         />
         <PaperScrap className="hidden w-56 lg:block" rotate={3}>
           Open data for open skies
@@ -118,8 +121,8 @@ export default function ExploreDataPage() {
           ))}
         </ol>
         <p className="mt-4 text-sm text-muted">
-          Each number on this site carries its source and the date it was last updated. Exports
-          include both, so you can always tell where a figure came from.
+          Every count currently on this site has final results from the analysis pipeline. Dates
+          shown as “Updated” are when those output files were produced.
         </p>
       </section>
     </div>

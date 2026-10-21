@@ -77,10 +77,10 @@ export const BIRDING_MOMENTS: BirdingMoment[] = [
   },
   {
     id: 'ukbc',
-    eventSlug: 'uttarakhand-bird-count-2026',
+    eventSlug: 'uttarakhand-bird-count-2025',
     title: 'From the foothills to the treeline',
     description:
-      'A birding group in Dehradun after a morning in the field. The Uttarakhand Bird Count follows autumn migration through the state’s Himalayan valleys.',
+      'A birding group in Dehradun after a morning in the field. The Uttarakhand Bird Count brings birders out across the state’s districts.',
     thumb: '/images/birding/ukbc-thumb.webp',
     photo: {
       ...BY_SA,
@@ -92,43 +92,11 @@ export const BIRDING_MOMENTS: BirdingMoment[] = [
     },
   },
   {
-    id: 'ibc',
-    eventSlug: 'india-bird-count-2025',
-    title: 'Wetlands on the move',
-    description:
-      'Two birders scan a wet meadow as migrants arrive. India Bird Count spends two autumn months following waders and waterbirds across the country.',
-    thumb: '/images/birding/ibc-thumb.webp',
-    photo: {
-      ...BY_SA,
-      src: '/images/birding/ibc.webp',
-      alt: 'Two birders with binoculars standing in a green wetland with a city skyline behind',
-      caption: 'Birdwatching on an urban wetland',
-      author: 'P. Jeganathan',
-      sourceUrl: commons('Birdwatching_India_07.JPG'),
-    },
-  },
-  {
-    id: 'migrant',
-    eventSlug: 'migrant-watch-2026',
-    title: 'Watching the mudflats',
-    description:
-      'A spotting scope trained on the tideline, where shorebirds stop to feed. Migrant Watch asks birders to log every passage migrant through October.',
-    thumb: '/images/birding/migrant-thumb.webp',
-    photo: {
-      ...BY_SA,
-      src: '/images/birding/migrant.webp',
-      alt: 'A birder bends to look through a spotting scope on a tripod across wide coastal mudflats',
-      caption: 'Scanning coastal mudflats with a spotting scope',
-      author: 'P. Jeganathan',
-      sourceUrl: commons('Birdwatching_India_04.JPG'),
-    },
-  },
-  {
     id: 'wbd',
-    eventSlug: 'wild-bird-day-2026',
+    eventSlug: 'wild-bird-day-2025',
     title: 'Note it, then share it',
     description:
-      'A field notebook, binoculars and a checklist app: everything you need. On Wild Bird Day, count for fifteen minutes or all day and share your list on eBird.',
+      'A field notebook, binoculars and a checklist app: everything you need. Wild Bird Day is a single day of birding across India, shared on eBird.',
     thumb: '/images/birding/wbd-thumb.webp',
     photo: {
       ...BY_SA,

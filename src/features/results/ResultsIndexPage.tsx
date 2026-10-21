@@ -71,11 +71,14 @@ export default function ResultsIndexPage() {
     : 'all';
   const { data: events, isPending, isError, refetch, isRefetching } = useEvents();
 
-  const withResults = useMemo(() => (events ?? []).filter((e) => e.dataStage !== 'none'), [events]);
+  const withResults = useMemo(
+    () => (events ?? []).filter((e) => e.dataStage !== 'none' && e.hasResults !== false),
+    [events],
+  );
   const shown = withResults
     .filter((e) => stage === 'all' || e.dataStage === stage)
     .sort((a, b) => b.endDate.localeCompare(a.endDate));
-  const awaiting = (events ?? []).filter((e) => e.dataStage === 'none');
+  const awaiting = (events ?? []).filter((e) => e.dataStage === 'none' && e.hasResults !== false);
   const count = (k: StageFilter) =>
     k === 'all' ? withResults.length : withResults.filter((e) => e.dataStage === k).length;
 

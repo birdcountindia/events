@@ -1,0 +1,233 @@
+{
+  "Summary per day": [
+    {
+      "DAY.M": 284,
+      "NO.LISTS": 4775,
+      "NO.BIRDERS": 1634
+    }
+  ],
+  "Summary per state-day": [
+    {
+      "STATE.NAME": "Andaman and Nicobar Islands",
+      "DAY.M": 284,
+      "NO.LISTS": 67,
+      "NO.BIRDERS": 15
+    },
+    {
+      "STATE.NAME": "Andhra Pradesh",
+      "DAY.M": 284,
+      "NO.LISTS": 114,
+      "NO.BIRDERS": 32
+    },
+    {
+      "STATE.NAME": "Arunachal Pradesh",
+      "DAY.M": 284,
+      "NO.LISTS": 10,
+      "NO.BIRDERS": 5
+    },
+    {
+      "STATE.NAME": "Assam",
+      "DAY.M": 284,
+      "NO.LISTS": 56,
+      "NO.BIRDERS": 26
+    },
+    {
+      "STATE.NAME": "Bihar",
+      "DAY.M": 284,
+      "NO.LISTS": 21,
+      "NO.BIRDERS": 14
+    },
+    {
+      "STATE.NAME": "Chandigarh",
+      "DAY.M": 284,
+      "NO.LISTS": 5,
+      "NO.BIRDERS": 3
+    },
+    {
+      "STATE.NAME": "Chhattisgarh",
+      "DAY.M": 284,
+      "NO.LISTS": 127,
+      "NO.BIRDERS": 39
+    },
+    {
+      "STATE.NAME": "Dadra and Nagar Haveli",
+      "DAY.M": 284,
+      "NO.LISTS": 0,
+      "NO.BIRDERS": 0
+    },
+    {
+      "STATE.NAME": "Daman and Diu",
+      "DAY.M": 284,
+      "NO.LISTS": 0,
+      "NO.BIRDERS": 0
+    },
+    {
+      "STATE.NAME": "Delhi",
+      "DAY.M": 284,
+      "NO.LISTS": 58,
+      "NO.BIRDERS": 39
+    },
+    {
+      "STATE.NAME": "Goa",
+      "DAY.M": 284,
+      "NO.LISTS": 70,
+      "NO.BIRDERS": 29
+    },
+    {
+      "STATE.NAME": "Gujarat",
+      "DAY.M": 284,
+      "NO.LISTS": 200,
+      "NO.BIRDERS": 88
+    },
+    {
+      "STATE.NAME": "Haryana",
+      "DAY.M": 284,
+      "NO.LISTS": 239,
+      "NO.BIRDERS": 44
+    },
+    {
+      "STATE.NAME": "Himachal Pradesh",
+      "DAY.M": 284,
+      "NO.LISTS": 44,
+      "NO.BIRDERS": 24
+    },
+    {
+      "STATE.NAME": "Jammu and Kashmir",
+      "DAY.M": 284,
+      "NO.LISTS": 9,
+      "NO.BIRDERS": 9
+    },
+    {
+      "STATE.NAME": "Jharkhand",
+      "DAY.M": 284,
+      "NO.LISTS": 8,
+      "NO.BIRDERS": 5
+    },
+    {
+      "STATE.NAME": "Karnataka",
+      "DAY.M": 284,
+      "NO.LISTS": 652,
+      "NO.BIRDERS": 208
+    },
+    {
+      "STATE.NAME": "Kerala",
+      "DAY.M": 284,
+      "NO.LISTS": 520,
+      "NO.BIRDERS": 164
+    },
+    {
+      "STATE.NAME": "Ladakh",
+      "DAY.M": 284,
+      "NO.LISTS": 15,
+      "NO.BIRDERS": 4
+    },
+    {
+      "STATE.NAME": "Lakshadweep",
+      "DAY.M": 284,
+      "NO.LISTS": 0,
+      "NO.BIRDERS": 0
+    },
+    {
+      "STATE.NAME": "Madhya Pradesh",
+      "DAY.M": 284,
+      "NO.LISTS": 154,
+      "NO.BIRDERS": 57
+    },
+    {
+      "STATE.NAME": "Maharashtra",
+      "DAY.M": 284,
+      "NO.LISTS": 588,
+      "NO.BIRDERS": 294
+    },
+    {
+      "STATE.NAME": "Manipur",
+      "DAY.M": 284,
+      "NO.LISTS": 0,
+      "NO.BIRDERS": 0
+    },
+    {
+      "STATE.NAME": "Meghalaya",
+      "DAY.M": 284,
+      "NO.LISTS": 19,
+      "NO.BIRDERS": 12
+    },
+    {
+      "STATE.NAME": "Mizoram",
+      "DAY.M": 284,
+      "NO.LISTS": 120,
+      "NO.BIRDERS": 9
+    },
+    {
+      "STATE.NAME": "Nagaland",
+      "DAY.M": 284,
+      "NO.LISTS": 2,
+      "NO.BIRDERS": 2
+    },
+    {
+      "STATE.NAME": "Odisha",
+      "DAY.M": 284,
+      "NO.LISTS": 234,
+      "NO.BIRDERS": 38
+    },
+    {
+      "STATE.NAME": "Puducherry",
+      "DAY.M": 284,
+      "NO.LISTS": 17,
+      "NO.BIRDERS": 5
+    },
+    {
+      "STATE.NAME": "Punjab",
+      "DAY.M": 284,
+      "NO.LISTS": 22,
+      "NO.BIRDERS": 10
+    },
+    {
+      "STATE.NAME": "Rajasthan",
+      "DAY.M": 284,
+      "NO.LISTS": 92,
+      "NO.BIRDERS": 44
+    },
+    {
+      "STATE.NAME": "Sikkim",
+      "DAY.M": 284,
+      "NO.LISTS": 70,
+      "NO.BIRDERS": 22
+    },
+    {
+      "STATE.NAME": "Tamil Nadu",
+      "DAY.M": 284,
+      "NO.LISTS": 597,
+      "NO.BIRDERS": 182
+    },
+    {
+      "STATE.NAME": "Telangana",
+      "DAY.M": 284,
+      "NO.LISTS": 83,
+      "NO.BIRDERS": 37
+    },
+    {
+      "STATE.NAME": "Tripura",
+      "DAY.M": 284,
+      "NO.LISTS": 56,
+      "NO.BIRDERS": 14
+    },
+    {
+      "STATE.NAME": "Uttar Pradesh",
+      "DAY.M": 284,
+      "NO.LISTS": 151,
+      "NO.BIRDERS": 40
+    },
+    {
+      "STATE.NAME": "Uttarakhand",
+      "DAY.M": 284,
+      "NO.LISTS": 130,
+      "NO.BIRDERS": 67
+    },
+    {
+      "STATE.NAME": "West Bengal",
+      "DAY.M": 284,
+      "NO.LISTS": 225,
+      "NO.BIRDERS": 78
+    }
+  ]
+}

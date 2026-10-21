@@ -6,6 +6,7 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { HandNote } from '@/components/collage/HandNote';
 import { Section, WithResults, type ResultsQuery } from './Section';
+import { GeneratedMaps } from './CommonSections';
 
 const RegionMap = lazy(() =>
   import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })),
@@ -29,7 +30,7 @@ export function DistrictMapSection({ event, query }: { event: BCIEvent; query: R
                 : 'District figures haven’t been compiled yet.'}
             </EmptyState>
           ) : (
-            <div className="grid gap-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-start">
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] lg:items-start">
               <Suspense fallback={<Skeleton className="aspect-[4/3] w-full" />}>
                 <RegionMap
                   layerKey={event.scope.stateCode ?? ''}
@@ -60,6 +61,7 @@ export function DistrictMapSection({ event, query }: { event: BCIEvent; query: R
           )
         }
       </WithResults>
+      <GeneratedMaps query={query} />
     </Section>
   );
 }

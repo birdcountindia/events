@@ -1,0 +1,612 @@
+{
+  "Participation (overall)": [
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 25,
+      "DAY2": 42,
+      "DAY3": 62,
+      "DAY4": 61,
+      "ALL.DAYS": 111
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 48,
+      "DAY2": 110,
+      "DAY3": 136,
+      "DAY4": 122,
+      "ALL.DAYS": 416
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "TOTAL": "SPECIES",
+      "DAY1": 99,
+      "DAY2": 138,
+      "DAY3": 146,
+      "DAY4": 162,
+      "ALL.DAYS": 221
+    }
+  ],
+  "Participation (subregions)": [
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 6,
+      "DAY2": 9,
+      "DAY3": 8,
+      "DAY4": 30,
+      "ALL.DAYS": 43
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 7,
+      "DAY2": 8,
+      "DAY3": 8,
+      "DAY4": 31,
+      "ALL.DAYS": 54
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "TOTAL": "SPECIES",
+      "DAY1": 12,
+      "DAY2": 9,
+      "DAY3": 16,
+      "DAY4": 17,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 6,
+      "DAY2": 6,
+      "DAY3": 5,
+      "DAY4": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 21,
+      "DAY2": 26,
+      "DAY3": 16,
+      "DAY4": 9,
+      "ALL.DAYS": 72
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "TOTAL": "SPECIES",
+      "DAY1": 54,
+      "DAY2": 76,
+      "DAY3": 45,
+      "DAY4": 50,
+      "ALL.DAYS": 90
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 6,
+      "DAY2": 8,
+      "DAY3": 21,
+      "DAY4": 16,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 9,
+      "DAY2": 24,
+      "DAY3": 35,
+      "DAY4": 65,
+      "ALL.DAYS": 133
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "TOTAL": "SPECIES",
+      "DAY1": 56,
+      "DAY2": 71,
+      "DAY3": 79,
+      "DAY4": 128,
+      "ALL.DAYS": 152
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 10,
+      "DAY3": 13,
+      "DAY4": 0,
+      "ALL.DAYS": 18
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 31,
+      "DAY3": 34,
+      "DAY4": 0,
+      "ALL.DAYS": 65
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 29,
+      "DAY3": 23,
+      "DAY4": 0,
+      "ALL.DAYS": 40
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 5,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 6,
+      "DAY3": 1,
+      "DAY4": 2,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "TOTAL": "SPECIES",
+      "DAY1": 1,
+      "DAY2": 29,
+      "DAY3": 2,
+      "DAY4": 8,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 2,
+      "DAY4": 7,
+      "ALL.DAYS": 8
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 4,
+      "DAY4": 8,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 29,
+      "DAY4": 26,
+      "ALL.DAYS": 45
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 3,
+      "DAY3": 11,
+      "DAY4": 2,
+      "ALL.DAYS": 11
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 6,
+      "DAY2": 10,
+      "DAY3": 23,
+      "DAY4": 3,
+      "ALL.DAYS": 42
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "TOTAL": "SPECIES",
+      "DAY1": 7,
+      "DAY2": 17,
+      "DAY3": 40,
+      "DAY4": 8,
+      "ALL.DAYS": 43
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 8,
+      "DAY4": 1,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 9,
+      "DAY4": 52,
+      "ALL.DAYS": 55
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 4,
+      "DAY3": 4,
+      "DAY4": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 3,
+      "DAY3": 5,
+      "DAY4": 3,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "TOTAL": "SPECIES",
+      "DAY1": 8,
+      "DAY2": 10,
+      "DAY3": 30,
+      "DAY4": 12,
+      "ALL.DAYS": 45
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 2,
+      "DAY3": 2,
+      "DAY4": 0,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "TOTAL": "SPECIES",
+      "DAY1": 3,
+      "DAY2": 8,
+      "DAY3": 20,
+      "DAY4": 0,
+      "ALL.DAYS": 26
+    }
+  ],
+  "Checklists per subregion": [
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "DAY1": 9,
+      "DAY2": 24,
+      "DAY3": 35,
+      "DAY4": 65,
+      "ALL.DAYS": 133
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "DAY1": 21,
+      "DAY2": 26,
+      "DAY3": 16,
+      "DAY4": 9,
+      "ALL.DAYS": 72
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "DAY1": 0,
+      "DAY2": 31,
+      "DAY3": 34,
+      "DAY4": 0,
+      "ALL.DAYS": 65
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "DAY1": 7,
+      "DAY2": 8,
+      "DAY3": 8,
+      "DAY4": 31,
+      "ALL.DAYS": 54
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "DAY1": 6,
+      "DAY2": 10,
+      "DAY3": 23,
+      "DAY4": 3,
+      "ALL.DAYS": 42
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "DAY1": 3,
+      "DAY2": 3,
+      "DAY3": 5,
+      "DAY4": 3,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 4,
+      "DAY4": 8,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "DAY1": 1,
+      "DAY2": 6,
+      "DAY3": 1,
+      "DAY4": 2,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 8,
+      "DAY4": 1,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "DAY1": 1,
+      "DAY2": 2,
+      "DAY3": 2,
+      "DAY4": 0,
+      "ALL.DAYS": 5
+    }
+  ],
+  "Species per subregion": [
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "DAY1": 56,
+      "DAY2": 71,
+      "DAY3": 79,
+      "DAY4": 128,
+      "ALL.DAYS": 152
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "DAY1": 54,
+      "DAY2": 76,
+      "DAY3": 45,
+      "DAY4": 50,
+      "ALL.DAYS": 90
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 9,
+      "DAY4": 52,
+      "ALL.DAYS": 55
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 29,
+      "DAY4": 26,
+      "ALL.DAYS": 45
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "DAY1": 8,
+      "DAY2": 10,
+      "DAY3": 30,
+      "DAY4": 12,
+      "ALL.DAYS": 45
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "DAY1": 7,
+      "DAY2": 17,
+      "DAY3": 40,
+      "DAY4": 8,
+      "ALL.DAYS": 43
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "DAY1": 0,
+      "DAY2": 29,
+      "DAY3": 23,
+      "DAY4": 0,
+      "ALL.DAYS": 40
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "DAY1": 1,
+      "DAY2": 29,
+      "DAY3": 2,
+      "DAY4": 8,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "DAY1": 12,
+      "DAY2": 9,
+      "DAY3": 16,
+      "DAY4": 17,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "DAY1": 3,
+      "DAY2": 8,
+      "DAY3": 20,
+      "DAY4": 0,
+      "ALL.DAYS": 26
+    }
+  ],
+  "Observers per subregion": [
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "DAY1": 6,
+      "DAY2": 9,
+      "DAY3": 8,
+      "DAY4": 30,
+      "ALL.DAYS": 43
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "DAY1": 6,
+      "DAY2": 8,
+      "DAY3": 21,
+      "DAY4": 16,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "DAY1": 0,
+      "DAY2": 10,
+      "DAY3": 13,
+      "DAY4": 0,
+      "ALL.DAYS": 18
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "DAY1": 2,
+      "DAY2": 3,
+      "DAY3": 11,
+      "DAY4": 2,
+      "ALL.DAYS": 11
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 2,
+      "DAY4": 7,
+      "ALL.DAYS": 8
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "DAY1": 6,
+      "DAY2": 6,
+      "DAY3": 5,
+      "DAY4": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "DAY1": 3,
+      "DAY2": 4,
+      "DAY3": 4,
+      "DAY4": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "DAY1": 1,
+      "DAY2": 5,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 0,
+      "ALL.DAYS": 2
+    }
+  ]
+}

@@ -69,6 +69,27 @@ export function speciesPhotosFrom(
 
 export const SPECIES_PHOTOS = speciesPhotosFrom(FILES, CONTRIBUTORS);
 
+const scientificIndex = (photos: Map<string, SpeciesPhoto>) => {
+  const index = new Map<string, string>();
+  for (const [key, photo] of photos) {
+    if (photo.scientificName) index.set(photoKey(photo.scientificName), key);
+  }
+  return index;
+};
+const DEFAULT_SCIENTIFIC = scientificIndex(SPECIES_PHOTOS);
+
+/** The library photo for a species: by scientific name first, then common name. */
+export function photoForSpecies(
+  species: Pick<SpeciesSummary, 'commonName' | 'scientificName'>,
+  photos: Map<string, SpeciesPhoto> = SPECIES_PHOTOS,
+): SpeciesPhoto | undefined {
+  const index = photos === SPECIES_PHOTOS ? DEFAULT_SCIENTIFIC : scientificIndex(photos);
+  const key =
+    (species.scientificName && index.get(photoKey(species.scientificName))) ||
+    photoKey(species.commonName);
+  return photos.get(key);
+}
+
 /**
  * Attaches local photos (with their credit) to species, and adds the
  * photographed species that the data source doesn't list yet (no counts or
@@ -79,10 +100,7 @@ export function withSpeciesPhotos(
   species: SpeciesSummary[],
   photos: Map<string, SpeciesPhoto> = SPECIES_PHOTOS,
 ): SpeciesSummary[] {
-  const byScientific = new Map<string, string>();
-  for (const [key, photo] of photos) {
-    if (photo.scientificName) byScientific.set(photoKey(photo.scientificName), key);
-  }
+  const byScientific = scientificIndex(photos);
   const used = new Set<string>();
 
   const listed = species.map((s) => {
@@ -94,6 +112,8 @@ export function withSpeciesPhotos(
     if (s.image?.src) return s; // a photo from the data source wins
     return {
       ...s,
+      // The outputs often give only the common name; the photo sheet has the scientific one.
+      scientificName: s.scientificName || photo.scientificName,
       image: {
         ...s.image,
         src: photo.thumb,

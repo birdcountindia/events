@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { MOCK_EVENTS } from '@/mocks/events';
+import { OUTPUT_EVENTS } from '@/test/outputsData';
 import {
   DEFAULT_FILTERS,
   filterEvents,
@@ -10,39 +10,41 @@ import {
 } from './eventFilters';
 import { withStatus } from './status';
 
-const events = withStatus(MOCK_EVENTS, '2026-10-01');
+const events = withStatus(OUTPUT_EVENTS, '2026-10-01');
 const run = (f: Partial<EventFilterState>) =>
   filterEvents(events, { ...DEFAULT_FILTERS, ...f }).map((e) => e.slug);
 
-describe('filterEvents', () => {
+describe('filterEvents (on the pipeline outputs)', () => {
   it('returns everything with default filters', () => {
-    expect(run({})).toHaveLength(MOCK_EVENTS.length);
+    expect(run({})).toHaveLength(OUTPUT_EVENTS.length);
   });
 
   it('searches names, short names and places', () => {
     expect(run({ q: 'gbbc' })).toContain('gbbc-2026');
-    expect(run({ q: 'Kerala' })).toEqual(['onam-bird-count-2026']);
-    expect(run({ q: 'bhutan' })).toEqual(['himalayan-bird-count-2026']);
-    expect(run({ q: 'BIHU' }).length).toBe(4);
+    expect(run({ q: 'onam' }).sort()).toEqual(['onam-bird-count-2025', 'onam-bird-count-2026']);
+    expect(run({ q: 'Kerala' }).sort()).toEqual(['onam-bird-count-2025', 'onam-bird-count-2026']);
+    expect(run({ q: 'BIHU' }).sort()).toEqual([
+      'bihu-bird-count-2026',
+      'bohag-bihu-bird-count-2026',
+      'magh-bihu-bird-count-2026',
+    ]);
   });
 
   it('filters by type, status and month', () => {
     expect(
       run({ type: 'partner' }).every(
-        (s) => MOCK_EVENTS.find((e) => e.slug === s)?.category === 'partner',
+        (s) => OUTPUT_EVENTS.find((e) => e.slug === s)?.category === 'partner',
       ),
     ).toBe(true);
-    expect(run({ status: 'upcoming' })).toContain('wild-bird-day-2026');
-    expect(run({ status: 'upcoming' })).not.toContain('gbbc-2026');
+    // Every edition in the outputs has already happened.
+    expect(run({ status: 'upcoming' })).toEqual([]);
     expect(run({ month: 1 })).toEqual(
       expect.arrayContaining(['gbbc-2026', 'campus-bird-count-2026']),
     );
   });
 
-  it('matches events that span months and year boundaries', () => {
-    // Karnataka Rajyotsava runs 30 Oct – 2 Nov: it belongs to both months.
-    expect(run({ month: 9 })).toContain('karnataka-rajyotsava-bird-count-2026');
-    expect(run({ month: 10 })).toContain('karnataka-rajyotsava-bird-count-2026');
+  it('matches events that span months (Bihu: January to April)', () => {
+    expect(run({ month: 2 })).toContain('bihu-bird-count-2026');
   });
 
   it('combines filters (AND) and can produce no matches', () => {

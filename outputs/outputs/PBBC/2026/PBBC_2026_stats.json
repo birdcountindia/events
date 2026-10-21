@@ -1,0 +1,1110 @@
+{
+  "Participation (overall)": [
+    {
+      "REGION": "IN-WB",
+      "REGION.NAME": "West Bengal",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 68,
+      "DAY2": 105,
+      "DAY3": 91,
+      "ALL.DAYS": 162
+    },
+    {
+      "REGION": "IN-WB",
+      "REGION.NAME": "West Bengal",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 86,
+      "DAY2": 196,
+      "DAY3": 155,
+      "ALL.DAYS": 437
+    },
+    {
+      "REGION": "IN-WB",
+      "REGION.NAME": "West Bengal",
+      "TOTAL": "SPECIES",
+      "DAY1": 241,
+      "DAY2": 330,
+      "DAY3": 308,
+      "ALL.DAYS": 409
+    }
+  ],
+  "Participation (subregions)": [
+    {
+      "REGION": "IN-WB-AL",
+      "REGION.NAME": "Alipurduar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-WB-AL",
+      "REGION.NAME": "Alipurduar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 2,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-AL",
+      "REGION.NAME": "Alipurduar",
+      "TOTAL": "SPECIES",
+      "DAY1": 44,
+      "DAY2": 0,
+      "DAY3": 27,
+      "ALL.DAYS": 50
+    },
+    {
+      "REGION": "IN-WB-BI",
+      "REGION.NAME": "Birbhum",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 4,
+      "DAY3": 5,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-WB-BI",
+      "REGION.NAME": "Birbhum",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 6,
+      "DAY2": 10,
+      "DAY3": 10,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-WB-BI",
+      "REGION.NAME": "Birbhum",
+      "TOTAL": "SPECIES",
+      "DAY1": 81,
+      "DAY2": 71,
+      "DAY3": 72,
+      "ALL.DAYS": 119
+    },
+    {
+      "REGION": "IN-WB-BN",
+      "REGION.NAME": "Bankura",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-BN",
+      "REGION.NAME": "Bankura",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 7,
+      "DAY3": 1,
+      "ALL.DAYS": 8
+    },
+    {
+      "REGION": "IN-WB-BN",
+      "REGION.NAME": "Bankura",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 63,
+      "DAY3": 31,
+      "ALL.DAYS": 70
+    },
+    {
+      "REGION": "IN-WB-DA",
+      "REGION.NAME": "Darjeeling",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 13,
+      "DAY2": 21,
+      "DAY3": 17,
+      "ALL.DAYS": 30
+    },
+    {
+      "REGION": "IN-WB-DA",
+      "REGION.NAME": "Darjeeling",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 21,
+      "DAY2": 33,
+      "DAY3": 40,
+      "ALL.DAYS": 94
+    },
+    {
+      "REGION": "IN-WB-DA",
+      "REGION.NAME": "Darjeeling",
+      "TOTAL": "SPECIES",
+      "DAY1": 119,
+      "DAY2": 144,
+      "DAY3": 159,
+      "ALL.DAYS": 224
+    },
+    {
+      "REGION": "IN-WB-HG",
+      "REGION.NAME": "Hooghly",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-WB-HG",
+      "REGION.NAME": "Hooghly",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 2,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-WB-HG",
+      "REGION.NAME": "Hooghly",
+      "TOTAL": "SPECIES",
+      "DAY1": 37,
+      "DAY2": 21,
+      "DAY3": 46,
+      "ALL.DAYS": 57
+    },
+    {
+      "REGION": "IN-WB-HR",
+      "REGION.NAME": "Howrah",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 4,
+      "DAY3": 3,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-WB-HR",
+      "REGION.NAME": "Howrah",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 5,
+      "DAY2": 4,
+      "DAY3": 3,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-WB-HR",
+      "REGION.NAME": "Howrah",
+      "TOTAL": "SPECIES",
+      "DAY1": 42,
+      "DAY2": 38,
+      "DAY3": 33,
+      "ALL.DAYS": 52
+    },
+    {
+      "REGION": "IN-WB-JA",
+      "REGION.NAME": "Jalpaiguri",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 4,
+      "DAY3": 2,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-WB-JA",
+      "REGION.NAME": "Jalpaiguri",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 2,
+      "DAY2": 6,
+      "DAY3": 5,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-WB-JA",
+      "REGION.NAME": "Jalpaiguri",
+      "TOTAL": "SPECIES",
+      "DAY1": 19,
+      "DAY2": 39,
+      "DAY3": 33,
+      "ALL.DAYS": 58
+    },
+    {
+      "REGION": "IN-WB-KA",
+      "REGION.NAME": "Kalimpong",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 6,
+      "DAY3": 2,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-WB-KA",
+      "REGION.NAME": "Kalimpong",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 5,
+      "DAY2": 6,
+      "DAY3": 2,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-WB-KA",
+      "REGION.NAME": "Kalimpong",
+      "TOTAL": "SPECIES",
+      "DAY1": 33,
+      "DAY2": 86,
+      "DAY3": 14,
+      "ALL.DAYS": 103
+    },
+    {
+      "REGION": "IN-WB-KB",
+      "REGION.NAME": "Cooch Behar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-WB-KB",
+      "REGION.NAME": "Cooch Behar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 3,
+      "DAY3": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-KB",
+      "REGION.NAME": "Cooch Behar",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 21,
+      "DAY3": 0,
+      "ALL.DAYS": 21
+    },
+    {
+      "REGION": "IN-WB-KO",
+      "REGION.NAME": "Kolkata",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 9,
+      "DAY2": 10,
+      "DAY3": 6,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-WB-KO",
+      "REGION.NAME": "Kolkata",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 10,
+      "DAY2": 13,
+      "DAY3": 6,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-WB-KO",
+      "REGION.NAME": "Kolkata",
+      "TOTAL": "SPECIES",
+      "DAY1": 46,
+      "DAY2": 52,
+      "DAY3": 45,
+      "ALL.DAYS": 63
+    },
+    {
+      "REGION": "IN-WB-MA",
+      "REGION.NAME": "Malda",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 3,
+      "DAY3": 3,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-WB-MA",
+      "REGION.NAME": "Malda",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 16,
+      "DAY3": 4,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-WB-MA",
+      "REGION.NAME": "Malda",
+      "TOTAL": "SPECIES",
+      "DAY1": 41,
+      "DAY2": 54,
+      "DAY3": 41,
+      "ALL.DAYS": 67
+    },
+    {
+      "REGION": "IN-WB-ME",
+      "REGION.NAME": "Purba Medinipur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-WB-ME",
+      "REGION.NAME": "Purba Medinipur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 3,
+      "DAY3": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-ME",
+      "REGION.NAME": "Purba Medinipur",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 31,
+      "DAY3": 0,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-WB-MU",
+      "REGION.NAME": "Murshidabad",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-WB-MU",
+      "REGION.NAME": "Murshidabad",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-WB-MU",
+      "REGION.NAME": "Murshidabad",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 9,
+      "DAY3": 0,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-WB-MW",
+      "REGION.NAME": "Paschim Medinipur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 2,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-WB-MW",
+      "REGION.NAME": "Paschim Medinipur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 7,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-WB-MW",
+      "REGION.NAME": "Paschim Medinipur",
+      "TOTAL": "SPECIES",
+      "DAY1": 22,
+      "DAY2": 20,
+      "DAY3": 31,
+      "ALL.DAYS": 34
+    },
+    {
+      "REGION": "IN-WB-NA",
+      "REGION.NAME": "Nadia",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 3,
+      "DAY3": 3,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-WB-NA",
+      "REGION.NAME": "Nadia",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 2,
+      "DAY2": 5,
+      "DAY3": 4,
+      "ALL.DAYS": 11
+    },
+    {
+      "REGION": "IN-WB-NA",
+      "REGION.NAME": "Nadia",
+      "TOTAL": "SPECIES",
+      "DAY1": 29,
+      "DAY2": 61,
+      "DAY3": 63,
+      "ALL.DAYS": 87
+    },
+    {
+      "REGION": "IN-WB-PA",
+      "REGION.NAME": "Paschim Bardhaman",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 3,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PA",
+      "REGION.NAME": "Paschim Bardhaman",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 5,
+      "DAY2": 6,
+      "DAY3": 5,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-WB-PA",
+      "REGION.NAME": "Paschim Bardhaman",
+      "TOTAL": "SPECIES",
+      "DAY1": 31,
+      "DAY2": 27,
+      "DAY3": 28,
+      "ALL.DAYS": 44
+    },
+    {
+      "REGION": "IN-WB-PB",
+      "REGION.NAME": "Purba Bardhaman",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PB",
+      "REGION.NAME": "Purba Bardhaman",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PB",
+      "REGION.NAME": "Purba Bardhaman",
+      "TOTAL": "SPECIES",
+      "DAY1": 11,
+      "DAY2": 13,
+      "DAY3": 14,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-WB-PN",
+      "REGION.NAME": "North 24 Parganas",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 9,
+      "DAY2": 11,
+      "DAY3": 13,
+      "ALL.DAYS": 25
+    },
+    {
+      "REGION": "IN-WB-PN",
+      "REGION.NAME": "North 24 Parganas",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 13,
+      "DAY2": 16,
+      "DAY3": 20,
+      "ALL.DAYS": 49
+    },
+    {
+      "REGION": "IN-WB-PN",
+      "REGION.NAME": "North 24 Parganas",
+      "TOTAL": "SPECIES",
+      "DAY1": 36,
+      "DAY2": 71,
+      "DAY3": 83,
+      "ALL.DAYS": 100
+    },
+    {
+      "REGION": "IN-WB-PS",
+      "REGION.NAME": "South 24 Parganas",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 7,
+      "DAY2": 31,
+      "DAY3": 28,
+      "ALL.DAYS": 49
+    },
+    {
+      "REGION": "IN-WB-PS",
+      "REGION.NAME": "South 24 Parganas",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 5,
+      "DAY2": 64,
+      "DAY3": 41,
+      "ALL.DAYS": 110
+    },
+    {
+      "REGION": "IN-WB-PS",
+      "REGION.NAME": "South 24 Parganas",
+      "TOTAL": "SPECIES",
+      "DAY1": 41,
+      "DAY2": 125,
+      "DAY3": 114,
+      "ALL.DAYS": 137
+    },
+    {
+      "REGION": "IN-WB-PU",
+      "REGION.NAME": "Purulia",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PU",
+      "REGION.NAME": "Purulia",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PU",
+      "REGION.NAME": "Purulia",
+      "TOTAL": "SPECIES",
+      "DAY1": 42,
+      "DAY2": 0,
+      "DAY3": 14,
+      "ALL.DAYS": 47
+    },
+    {
+      "REGION": "IN-WB-UD",
+      "REGION.NAME": "Uttar Dinajpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-WB-UD",
+      "REGION.NAME": "Uttar Dinajpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-WB-UD",
+      "REGION.NAME": "Uttar Dinajpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 7,
+      "DAY2": 0,
+      "DAY3": 19,
+      "ALL.DAYS": 22
+    }
+  ],
+  "Checklists per subregion": [
+    {
+      "REGION": "IN-WB-PS",
+      "REGION.NAME": "South 24 Parganas",
+      "DAY1": 5,
+      "DAY2": 64,
+      "DAY3": 41,
+      "ALL.DAYS": 110
+    },
+    {
+      "REGION": "IN-WB-DA",
+      "REGION.NAME": "Darjeeling",
+      "DAY1": 21,
+      "DAY2": 33,
+      "DAY3": 40,
+      "ALL.DAYS": 94
+    },
+    {
+      "REGION": "IN-WB-PN",
+      "REGION.NAME": "North 24 Parganas",
+      "DAY1": 13,
+      "DAY2": 16,
+      "DAY3": 20,
+      "ALL.DAYS": 49
+    },
+    {
+      "REGION": "IN-WB-KO",
+      "REGION.NAME": "Kolkata",
+      "DAY1": 10,
+      "DAY2": 13,
+      "DAY3": 6,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-WB-BI",
+      "REGION.NAME": "Birbhum",
+      "DAY1": 6,
+      "DAY2": 10,
+      "DAY3": 10,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-WB-MA",
+      "REGION.NAME": "Malda",
+      "DAY1": 3,
+      "DAY2": 16,
+      "DAY3": 4,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-WB-PA",
+      "REGION.NAME": "Paschim Bardhaman",
+      "DAY1": 5,
+      "DAY2": 6,
+      "DAY3": 5,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-WB-JA",
+      "REGION.NAME": "Jalpaiguri",
+      "DAY1": 2,
+      "DAY2": 6,
+      "DAY3": 5,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-WB-KA",
+      "REGION.NAME": "Kalimpong",
+      "DAY1": 5,
+      "DAY2": 6,
+      "DAY3": 2,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-WB-HR",
+      "REGION.NAME": "Howrah",
+      "DAY1": 5,
+      "DAY2": 4,
+      "DAY3": 3,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-WB-NA",
+      "REGION.NAME": "Nadia",
+      "DAY1": 2,
+      "DAY2": 5,
+      "DAY3": 4,
+      "ALL.DAYS": 11
+    },
+    {
+      "REGION": "IN-WB-MW",
+      "REGION.NAME": "Paschim Medinipur",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 7,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-WB-BN",
+      "REGION.NAME": "Bankura",
+      "DAY1": 0,
+      "DAY2": 7,
+      "DAY3": 1,
+      "ALL.DAYS": 8
+    },
+    {
+      "REGION": "IN-WB-HG",
+      "REGION.NAME": "Hooghly",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 2,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-WB-AL",
+      "REGION.NAME": "Alipurduar",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 2,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-KB",
+      "REGION.NAME": "Cooch Behar",
+      "DAY1": 0,
+      "DAY2": 3,
+      "DAY3": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-ME",
+      "REGION.NAME": "Purba Medinipur",
+      "DAY1": 0,
+      "DAY2": 3,
+      "DAY3": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PB",
+      "REGION.NAME": "Purba Bardhaman",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PU",
+      "REGION.NAME": "Purulia",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-UD",
+      "REGION.NAME": "Uttar Dinajpur",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-WB-MU",
+      "REGION.NAME": "Murshidabad",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    }
+  ],
+  "Species per subregion": [
+    {
+      "REGION": "IN-WB-DA",
+      "REGION.NAME": "Darjeeling",
+      "DAY1": 119,
+      "DAY2": 144,
+      "DAY3": 159,
+      "ALL.DAYS": 224
+    },
+    {
+      "REGION": "IN-WB-PS",
+      "REGION.NAME": "South 24 Parganas",
+      "DAY1": 41,
+      "DAY2": 125,
+      "DAY3": 114,
+      "ALL.DAYS": 137
+    },
+    {
+      "REGION": "IN-WB-BI",
+      "REGION.NAME": "Birbhum",
+      "DAY1": 81,
+      "DAY2": 71,
+      "DAY3": 72,
+      "ALL.DAYS": 119
+    },
+    {
+      "REGION": "IN-WB-KA",
+      "REGION.NAME": "Kalimpong",
+      "DAY1": 33,
+      "DAY2": 86,
+      "DAY3": 14,
+      "ALL.DAYS": 103
+    },
+    {
+      "REGION": "IN-WB-PN",
+      "REGION.NAME": "North 24 Parganas",
+      "DAY1": 36,
+      "DAY2": 71,
+      "DAY3": 83,
+      "ALL.DAYS": 100
+    },
+    {
+      "REGION": "IN-WB-NA",
+      "REGION.NAME": "Nadia",
+      "DAY1": 29,
+      "DAY2": 61,
+      "DAY3": 63,
+      "ALL.DAYS": 87
+    },
+    {
+      "REGION": "IN-WB-BN",
+      "REGION.NAME": "Bankura",
+      "DAY1": 0,
+      "DAY2": 63,
+      "DAY3": 31,
+      "ALL.DAYS": 70
+    },
+    {
+      "REGION": "IN-WB-MA",
+      "REGION.NAME": "Malda",
+      "DAY1": 41,
+      "DAY2": 54,
+      "DAY3": 41,
+      "ALL.DAYS": 67
+    },
+    {
+      "REGION": "IN-WB-KO",
+      "REGION.NAME": "Kolkata",
+      "DAY1": 46,
+      "DAY2": 52,
+      "DAY3": 45,
+      "ALL.DAYS": 63
+    },
+    {
+      "REGION": "IN-WB-JA",
+      "REGION.NAME": "Jalpaiguri",
+      "DAY1": 19,
+      "DAY2": 39,
+      "DAY3": 33,
+      "ALL.DAYS": 58
+    },
+    {
+      "REGION": "IN-WB-HG",
+      "REGION.NAME": "Hooghly",
+      "DAY1": 37,
+      "DAY2": 21,
+      "DAY3": 46,
+      "ALL.DAYS": 57
+    },
+    {
+      "REGION": "IN-WB-HR",
+      "REGION.NAME": "Howrah",
+      "DAY1": 42,
+      "DAY2": 38,
+      "DAY3": 33,
+      "ALL.DAYS": 52
+    },
+    {
+      "REGION": "IN-WB-AL",
+      "REGION.NAME": "Alipurduar",
+      "DAY1": 44,
+      "DAY2": 0,
+      "DAY3": 27,
+      "ALL.DAYS": 50
+    },
+    {
+      "REGION": "IN-WB-PU",
+      "REGION.NAME": "Purulia",
+      "DAY1": 42,
+      "DAY2": 0,
+      "DAY3": 14,
+      "ALL.DAYS": 47
+    },
+    {
+      "REGION": "IN-WB-PA",
+      "REGION.NAME": "Paschim Bardhaman",
+      "DAY1": 31,
+      "DAY2": 27,
+      "DAY3": 28,
+      "ALL.DAYS": 44
+    },
+    {
+      "REGION": "IN-WB-MW",
+      "REGION.NAME": "Paschim Medinipur",
+      "DAY1": 22,
+      "DAY2": 20,
+      "DAY3": 31,
+      "ALL.DAYS": 34
+    },
+    {
+      "REGION": "IN-WB-ME",
+      "REGION.NAME": "Purba Medinipur",
+      "DAY1": 0,
+      "DAY2": 31,
+      "DAY3": 0,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-WB-PB",
+      "REGION.NAME": "Purba Bardhaman",
+      "DAY1": 11,
+      "DAY2": 13,
+      "DAY3": 14,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-WB-UD",
+      "REGION.NAME": "Uttar Dinajpur",
+      "DAY1": 7,
+      "DAY2": 0,
+      "DAY3": 19,
+      "ALL.DAYS": 22
+    },
+    {
+      "REGION": "IN-WB-KB",
+      "REGION.NAME": "Cooch Behar",
+      "DAY1": 0,
+      "DAY2": 21,
+      "DAY3": 0,
+      "ALL.DAYS": 21
+    },
+    {
+      "REGION": "IN-WB-MU",
+      "REGION.NAME": "Murshidabad",
+      "DAY1": 0,
+      "DAY2": 9,
+      "DAY3": 0,
+      "ALL.DAYS": 9
+    }
+  ],
+  "Observers per subregion": [
+    {
+      "REGION": "IN-WB-PS",
+      "REGION.NAME": "South 24 Parganas",
+      "DAY1": 7,
+      "DAY2": 31,
+      "DAY3": 28,
+      "ALL.DAYS": 49
+    },
+    {
+      "REGION": "IN-WB-DA",
+      "REGION.NAME": "Darjeeling",
+      "DAY1": 13,
+      "DAY2": 21,
+      "DAY3": 17,
+      "ALL.DAYS": 30
+    },
+    {
+      "REGION": "IN-WB-PN",
+      "REGION.NAME": "North 24 Parganas",
+      "DAY1": 9,
+      "DAY2": 11,
+      "DAY3": 13,
+      "ALL.DAYS": 25
+    },
+    {
+      "REGION": "IN-WB-KO",
+      "REGION.NAME": "Kolkata",
+      "DAY1": 9,
+      "DAY2": 10,
+      "DAY3": 6,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-WB-HR",
+      "REGION.NAME": "Howrah",
+      "DAY1": 4,
+      "DAY2": 4,
+      "DAY3": 3,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-WB-KA",
+      "REGION.NAME": "Kalimpong",
+      "DAY1": 4,
+      "DAY2": 6,
+      "DAY3": 2,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-WB-JA",
+      "REGION.NAME": "Jalpaiguri",
+      "DAY1": 2,
+      "DAY2": 4,
+      "DAY3": 2,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-WB-MA",
+      "REGION.NAME": "Malda",
+      "DAY1": 4,
+      "DAY2": 3,
+      "DAY3": 3,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-WB-NA",
+      "REGION.NAME": "Nadia",
+      "DAY1": 2,
+      "DAY2": 3,
+      "DAY3": 3,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-WB-BI",
+      "REGION.NAME": "Birbhum",
+      "DAY1": 2,
+      "DAY2": 4,
+      "DAY3": 5,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-WB-AL",
+      "REGION.NAME": "Alipurduar",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-WB-HG",
+      "REGION.NAME": "Hooghly",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-WB-BN",
+      "REGION.NAME": "Bankura",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PA",
+      "REGION.NAME": "Paschim Bardhaman",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 3,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PB",
+      "REGION.NAME": "Purba Bardhaman",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-PU",
+      "REGION.NAME": "Purulia",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-WB-KB",
+      "REGION.NAME": "Cooch Behar",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-WB-ME",
+      "REGION.NAME": "Purba Medinipur",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-WB-MW",
+      "REGION.NAME": "Paschim Medinipur",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 2,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-WB-MU",
+      "REGION.NAME": "Murshidabad",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-WB-UD",
+      "REGION.NAME": "Uttar Dinajpur",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    }
+  ]
+}

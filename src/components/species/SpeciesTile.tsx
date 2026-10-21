@@ -2,6 +2,7 @@ import type { SpeciesSummary } from '@/api/types';
 import { cn } from '@/lib/cn';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Skeleton } from '@/components/ui/Skeleton';
+import { photoCredit, photoForSpecies } from '@/content/speciesPhotos';
 
 interface SpeciesTileProps {
   species: SpeciesSummary;
@@ -11,7 +12,10 @@ interface SpeciesTileProps {
   badge?: string | null;
   /** Tailwind aspect utility for the photo (default 5:4). */
   imageAspect?: string;
-  /** Photo credit line under the names, e.g. "Photo: Marco Valentini". */
+  /**
+   * Photo credit line under the names, e.g. "Photo: Marco Valentini". Tiles
+   * that fall back to the species photo library show its credit automatically.
+   */
   credit?: string | null;
   /** Long grids: fetch the photo only when it nears the viewport (see BirdImage). */
   loadWhenNear?: boolean;
@@ -31,9 +35,14 @@ export function SpeciesTile({
   onOpen,
   className,
 }: SpeciesTileProps) {
+  // No photo from the data: use the species photo library (with its credit).
+  const library = species.image?.src ? undefined : photoForSpecies(species);
+  const src = species.image?.src ?? library?.thumb;
+  const creditLine = credit ?? (library ? photoCredit(library.contributor) : undefined);
+  const scientificName = species.scientificName || library?.scientificName;
   const image = (
     <BirdImage
-      src={species.image?.src}
+      src={src}
       alt={species.image?.alt ?? species.commonName}
       silhouette={species.image?.placeholder?.silhouette}
       tone={species.image?.placeholder?.tone}
@@ -67,17 +76,17 @@ export function SpeciesTile({
         >
           {species.commonName}
         </span>
-        {showScientific && species.scientificName && (
+        {showScientific && scientificName && (
           <span className="mt-0.5 line-clamp-2 text-[0.7rem] leading-tight text-muted italic">
-            ({species.scientificName})
+            ({scientificName})
           </span>
         )}
-        {credit && (
+        {creditLine && (
           <span
             className="mt-1 block truncate text-[0.68rem] leading-tight text-muted"
-            title={credit}
+            title={creditLine}
           >
-            {credit}
+            {creditLine}
           </span>
         )}
         {badge && (

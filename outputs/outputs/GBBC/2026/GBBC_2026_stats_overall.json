@@ -1,0 +1,4342 @@
+{
+  "Overall stats": [
+    {
+      "Number of": "eBirders",
+      "Values": 7518
+    },
+    {
+      "Number of": "observations",
+      "Values": 806136
+    },
+    {
+      "Number of": "lists (all types)",
+      "Values": 62013
+    },
+    {
+      "Number of": "unique lists",
+      "Values": 39162
+    },
+    {
+      "Number of": "complete lists",
+      "Values": 59189
+    },
+    {
+      "Number of": "unique lists with media",
+      "Values": 2874
+    },
+    {
+      "Number of": "species",
+      "Values": 1082
+    },
+    {
+      "Number of": "locations",
+      "Values": 12814
+    },
+    {
+      "Number of": "person hours",
+      "Values": 34211.9833
+    }
+  ],
+  "Overall common species": [
+    {
+      "COMMON.NAME": "Red-vented Bulbul",
+      "REP.FREQ": 35.1554
+    },
+    {
+      "COMMON.NAME": "Common Myna",
+      "REP.FREQ": 34.6925
+    },
+    {
+      "COMMON.NAME": "House Crow",
+      "REP.FREQ": 29.784
+    },
+    {
+      "COMMON.NAME": "Rose-ringed Parakeet",
+      "REP.FREQ": 29.4687
+    },
+    {
+      "COMMON.NAME": "Common Tailorbird",
+      "REP.FREQ": 26.0517
+    },
+    {
+      "COMMON.NAME": "Black Kite",
+      "REP.FREQ": 24.1685
+    },
+    {
+      "COMMON.NAME": "Black Drongo",
+      "REP.FREQ": 24.0091
+    },
+    {
+      "COMMON.NAME": "Spotted Dove",
+      "REP.FREQ": 22.3276
+    },
+    {
+      "COMMON.NAME": "Purple Sunbird",
+      "REP.FREQ": 21.6899
+    },
+    {
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "REP.FREQ": 20.9706
+    },
+    {
+      "COMMON.NAME": "Red-wattled Lapwing",
+      "REP.FREQ": 19.6568
+    },
+    {
+      "COMMON.NAME": "White-throated Kingfisher",
+      "REP.FREQ": 19.6431
+    },
+    {
+      "COMMON.NAME": "Asian Koel",
+      "REP.FREQ": 16.9535
+    },
+    {
+      "COMMON.NAME": "Indian Pond-Heron",
+      "REP.FREQ": 16.4579
+    },
+    {
+      "COMMON.NAME": "Greater Coucal",
+      "REP.FREQ": 15.9269
+    },
+    {
+      "COMMON.NAME": "House Sparrow",
+      "REP.FREQ": 14.8645
+    },
+    {
+      "COMMON.NAME": "Jungle Babbler",
+      "REP.FREQ": 14.8473
+    },
+    {
+      "COMMON.NAME": "Large-billed Crow",
+      "REP.FREQ": 14.6361
+    },
+    {
+      "COMMON.NAME": "Coppersmith Barbet",
+      "REP.FREQ": 14.1755
+    },
+    {
+      "COMMON.NAME": "Asian Green Bee-eater",
+      "REP.FREQ": 13.5872
+    },
+    {
+      "COMMON.NAME": "Rufous Treepie",
+      "REP.FREQ": 13.52
+    },
+    {
+      "COMMON.NAME": "Eastern Cattle-Egret",
+      "REP.FREQ": 13.4802
+    },
+    {
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "REP.FREQ": 13.3526
+    },
+    {
+      "COMMON.NAME": "Eurasian Collared-Dove",
+      "REP.FREQ": 12.3093
+    },
+    {
+      "COMMON.NAME": "Little Cormorant",
+      "REP.FREQ": 11.614
+    },
+    {
+      "COMMON.NAME": "Ashy Prinia",
+      "REP.FREQ": 11.3296
+    },
+    {
+      "COMMON.NAME": "White-breasted Waterhen",
+      "REP.FREQ": 11.0691
+    },
+    {
+      "COMMON.NAME": "Little Egret",
+      "REP.FREQ": 10.8345
+    },
+    {
+      "COMMON.NAME": "Indian White-eye",
+      "REP.FREQ": 10.7129
+    },
+    {
+      "COMMON.NAME": "Laughing Dove",
+      "REP.FREQ": 10.1185
+    },
+    {
+      "COMMON.NAME": "Indian Pied Starling",
+      "REP.FREQ": 10.0927
+    },
+    {
+      "COMMON.NAME": "Indian Peafowl",
+      "REP.FREQ": 10.0522
+    },
+    {
+      "COMMON.NAME": "Indian Robin",
+      "REP.FREQ": 9.965
+    },
+    {
+      "COMMON.NAME": "Gray Francolin",
+      "REP.FREQ": 9.5859
+    },
+    {
+      "COMMON.NAME": "Blue-throated Barbet",
+      "REP.FREQ": 8.9495
+    },
+    {
+      "COMMON.NAME": "Purple-rumped Sunbird",
+      "REP.FREQ": 8.752
+    },
+    {
+      "COMMON.NAME": "Shikra",
+      "REP.FREQ": 8.7206
+    },
+    {
+      "COMMON.NAME": "White Wagtail",
+      "REP.FREQ": 8.7204
+    },
+    {
+      "COMMON.NAME": "Hume's Warbler",
+      "REP.FREQ": 8.5559
+    },
+    {
+      "COMMON.NAME": "Barn Swallow",
+      "REP.FREQ": 8.1508
+    },
+    {
+      "COMMON.NAME": "Brown-headed Barbet",
+      "REP.FREQ": 7.8675
+    },
+    {
+      "COMMON.NAME": "Eurasian Moorhen",
+      "REP.FREQ": 7.6773
+    },
+    {
+      "COMMON.NAME": "Indian Gray Hornbill",
+      "REP.FREQ": 7.6335
+    },
+    {
+      "COMMON.NAME": "Asian Tit",
+      "REP.FREQ": 6.9233
+    },
+    {
+      "COMMON.NAME": "Pale-billed Flowerpecker",
+      "REP.FREQ": 6.7761
+    },
+    {
+      "COMMON.NAME": "Black-hooded Oriole",
+      "REP.FREQ": 6.7557
+    },
+    {
+      "COMMON.NAME": "Asian Palm Swift",
+      "REP.FREQ": 6.7333
+    },
+    {
+      "COMMON.NAME": "Black-winged Stilt",
+      "REP.FREQ": 6.6944
+    },
+    {
+      "COMMON.NAME": "Common Sandpiper",
+      "REP.FREQ": 6.5972
+    },
+    {
+      "COMMON.NAME": "Great Egret",
+      "REP.FREQ": 6.5703
+    },
+    {
+      "COMMON.NAME": "Black-rumped Flameback",
+      "REP.FREQ": 6.4535
+    },
+    {
+      "COMMON.NAME": "Long-tailed Shrike",
+      "REP.FREQ": 6.4474
+    },
+    {
+      "COMMON.NAME": "Greenish Warbler",
+      "REP.FREQ": 6.4417
+    },
+    {
+      "COMMON.NAME": "Common Kingfisher",
+      "REP.FREQ": 6.4257
+    },
+    {
+      "COMMON.NAME": "Alexandrine Parakeet",
+      "REP.FREQ": 6.4188
+    },
+    {
+      "COMMON.NAME": "Gray Heron",
+      "REP.FREQ": 6.3696
+    },
+    {
+      "COMMON.NAME": "Plain Prinia",
+      "REP.FREQ": 5.9757
+    },
+    {
+      "COMMON.NAME": "Common Hoopoe",
+      "REP.FREQ": 5.8432
+    },
+    {
+      "COMMON.NAME": "Gray-headed Swamphen",
+      "REP.FREQ": 5.7536
+    },
+    {
+      "COMMON.NAME": "Medium Egret",
+      "REP.FREQ": 5.7531
+    },
+    {
+      "COMMON.NAME": "Paddyfield Pipit",
+      "REP.FREQ": 5.7314
+    },
+    {
+      "COMMON.NAME": "Great Cormorant",
+      "REP.FREQ": 5.5466
+    },
+    {
+      "COMMON.NAME": "Red-naped Ibis",
+      "REP.FREQ": 5.4097
+    },
+    {
+      "COMMON.NAME": "Himalayan Bulbul",
+      "REP.FREQ": 5.2371
+    },
+    {
+      "COMMON.NAME": "Indian Spot-billed Duck",
+      "REP.FREQ": 5.2145
+    },
+    {
+      "COMMON.NAME": "Spotted Owlet",
+      "REP.FREQ": 5.1862
+    },
+    {
+      "COMMON.NAME": "Asian Openbill",
+      "REP.FREQ": 5.149
+    },
+    {
+      "COMMON.NAME": "Eurasian Coot",
+      "REP.FREQ": 5.1258
+    },
+    {
+      "COMMON.NAME": "Ashy Drongo",
+      "REP.FREQ": 5.1244
+    },
+    {
+      "COMMON.NAME": "Common Hawk-Cuckoo",
+      "REP.FREQ": 5.1193
+    },
+    {
+      "COMMON.NAME": "Taiga Flycatcher",
+      "REP.FREQ": 5.1158
+    },
+    {
+      "COMMON.NAME": "Gray Wagtail",
+      "REP.FREQ": 5.1109
+    },
+    {
+      "COMMON.NAME": "Siberian Stonechat",
+      "REP.FREQ": 5.1038
+    },
+    {
+      "COMMON.NAME": "Lesser Whistling-Duck",
+      "REP.FREQ": 5.0186
+    },
+    {
+      "COMMON.NAME": "Yellow-footed Green-Pigeon",
+      "REP.FREQ": 4.9731
+    },
+    {
+      "COMMON.NAME": "Blue Whistling-Thrush",
+      "REP.FREQ": 4.8576
+    },
+    {
+      "COMMON.NAME": "Indian Golden Oriole",
+      "REP.FREQ": 4.839
+    },
+    {
+      "COMMON.NAME": "Common Iora",
+      "REP.FREQ": 4.6944
+    },
+    {
+      "COMMON.NAME": "Purple Heron",
+      "REP.FREQ": 4.6309
+    },
+    {
+      "COMMON.NAME": "Plum-headed Parakeet",
+      "REP.FREQ": 4.6136
+    },
+    {
+      "COMMON.NAME": "Green Sandpiper",
+      "REP.FREQ": 4.478
+    },
+    {
+      "COMMON.NAME": "White-browed Wagtail",
+      "REP.FREQ": 4.4771
+    },
+    {
+      "COMMON.NAME": "Blyth's Reed Warbler",
+      "REP.FREQ": 4.4758
+    },
+    {
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "REP.FREQ": 4.4637
+    },
+    {
+      "COMMON.NAME": "Little Grebe",
+      "REP.FREQ": 4.4553
+    },
+    {
+      "COMMON.NAME": "Little Swift",
+      "REP.FREQ": 4.4219
+    },
+    {
+      "COMMON.NAME": "Black-headed Ibis",
+      "REP.FREQ": 4.3545
+    },
+    {
+      "COMMON.NAME": "Brahminy Kite",
+      "REP.FREQ": 4.3192
+    },
+    {
+      "COMMON.NAME": "Jungle Myna",
+      "REP.FREQ": 4.3021
+    },
+    {
+      "COMMON.NAME": "White-cheeked Barbet",
+      "REP.FREQ": 4.2272
+    },
+    {
+      "COMMON.NAME": "Indian Roller",
+      "REP.FREQ": 4.2237
+    },
+    {
+      "COMMON.NAME": "Great Barbet",
+      "REP.FREQ": 4.1607
+    },
+    {
+      "COMMON.NAME": "Yellow-billed Babbler",
+      "REP.FREQ": 4.1108
+    },
+    {
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "REP.FREQ": 4.0967
+    },
+    {
+      "COMMON.NAME": "Black Bulbul",
+      "REP.FREQ": 4.0222
+    },
+    {
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "REP.FREQ": 3.9187
+    },
+    {
+      "COMMON.NAME": "Wood Sandpiper",
+      "REP.FREQ": 3.8784
+    },
+    {
+      "COMMON.NAME": "Pied Bushchat",
+      "REP.FREQ": 3.8277
+    },
+    {
+      "COMMON.NAME": "White-browed Bulbul",
+      "REP.FREQ": 3.7842
+    },
+    {
+      "COMMON.NAME": "Brown Shrike",
+      "REP.FREQ": 3.7795
+    },
+    {
+      "COMMON.NAME": "White-throated Fantail",
+      "REP.FREQ": 3.7228
+    },
+    {
+      "COMMON.NAME": "Glossy Ibis",
+      "REP.FREQ": 3.6783
+    },
+    {
+      "COMMON.NAME": "Eastern Red-rumped Swallow",
+      "REP.FREQ": 3.6698
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "REP.FREQ": 3.6342
+    },
+    {
+      "COMMON.NAME": "Chestnut-tailed Starling",
+      "REP.FREQ": 3.6135
+    },
+    {
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "REP.FREQ": 3.5158
+    },
+    {
+      "COMMON.NAME": "Pied Kingfisher",
+      "REP.FREQ": 3.4917
+    },
+    {
+      "COMMON.NAME": "Brown Rock Chat",
+      "REP.FREQ": 3.4462
+    },
+    {
+      "COMMON.NAME": "Black-winged Kite",
+      "REP.FREQ": 3.4192
+    },
+    {
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "REP.FREQ": 3.3672
+    },
+    {
+      "COMMON.NAME": "Brahminy Starling",
+      "REP.FREQ": 3.2699
+    },
+    {
+      "COMMON.NAME": "Painted Stork",
+      "REP.FREQ": 3.2663
+    },
+    {
+      "COMMON.NAME": "Citrine Wagtail",
+      "REP.FREQ": 3.2358
+    },
+    {
+      "COMMON.NAME": "Indian Silverbill",
+      "REP.FREQ": 3.1884
+    },
+    {
+      "COMMON.NAME": "Blue-tailed Bee-eater",
+      "REP.FREQ": 3.1772
+    },
+    {
+      "COMMON.NAME": "Bronze-winged Jacana",
+      "REP.FREQ": 3.1345
+    },
+    {
+      "COMMON.NAME": "Northern Shoveler",
+      "REP.FREQ": 3.047
+    },
+    {
+      "COMMON.NAME": "Rosy Starling",
+      "REP.FREQ": 3.0316
+    },
+    {
+      "COMMON.NAME": "Ruddy Shelduck",
+      "REP.FREQ": 2.9979
+    },
+    {
+      "COMMON.NAME": "Wire-tailed Swallow",
+      "REP.FREQ": 2.9577
+    },
+    {
+      "COMMON.NAME": "Lesser Whitethroat",
+      "REP.FREQ": 2.8928
+    },
+    {
+      "COMMON.NAME": "Black Redstart",
+      "REP.FREQ": 2.8124
+    },
+    {
+      "COMMON.NAME": "Northern Pintail",
+      "REP.FREQ": 2.7957
+    },
+    {
+      "COMMON.NAME": "Green-winged Teal",
+      "REP.FREQ": 2.7943
+    },
+    {
+      "COMMON.NAME": "Western Yellow Wagtail",
+      "REP.FREQ": 2.7412
+    },
+    {
+      "COMMON.NAME": "Gadwall",
+      "REP.FREQ": 2.6553
+    },
+    {
+      "COMMON.NAME": "Dusky Warbler",
+      "REP.FREQ": 2.6014
+    },
+    {
+      "COMMON.NAME": "Little Ringed Plover",
+      "REP.FREQ": 2.5947
+    },
+    {
+      "COMMON.NAME": "Small Minivet",
+      "REP.FREQ": 2.5807
+    },
+    {
+      "COMMON.NAME": "Indian Cormorant",
+      "REP.FREQ": 2.5792
+    },
+    {
+      "COMMON.NAME": "Oriental Darter",
+      "REP.FREQ": 2.5598
+    },
+    {
+      "COMMON.NAME": "Western Marsh Harrier",
+      "REP.FREQ": 2.5325
+    },
+    {
+      "COMMON.NAME": "Red Junglefowl",
+      "REP.FREQ": 2.5198
+    },
+    {
+      "COMMON.NAME": "Green-backed Tit",
+      "REP.FREQ": 2.492
+    },
+    {
+      "COMMON.NAME": "Large Gray Babbler",
+      "REP.FREQ": 2.4892
+    },
+    {
+      "COMMON.NAME": "Common Chiffchaff",
+      "REP.FREQ": 2.487
+    },
+    {
+      "COMMON.NAME": "Black-crested Bulbul",
+      "REP.FREQ": 2.484
+    },
+    {
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "REP.FREQ": 2.464
+    },
+    {
+      "COMMON.NAME": "Hair-crested Drongo",
+      "REP.FREQ": 2.4632
+    },
+    {
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "REP.FREQ": 2.4387
+    },
+    {
+      "COMMON.NAME": "Pacific Golden-Plover",
+      "REP.FREQ": 2.4197
+    },
+    {
+      "COMMON.NAME": "Indian Paradise-Flycatcher",
+      "REP.FREQ": 2.4112
+    },
+    {
+      "COMMON.NAME": "River Tern",
+      "REP.FREQ": 2.4108
+    },
+    {
+      "COMMON.NAME": "Common Snipe",
+      "REP.FREQ": 2.4044
+    },
+    {
+      "COMMON.NAME": "Bronzed Drongo",
+      "REP.FREQ": 2.3601
+    },
+    {
+      "COMMON.NAME": "Bank Myna",
+      "REP.FREQ": 2.3515
+    },
+    {
+      "COMMON.NAME": "Black-naped Monarch",
+      "REP.FREQ": 2.346
+    },
+    {
+      "COMMON.NAME": "Tibetan Sand-Plover",
+      "REP.FREQ": 2.3196
+    },
+    {
+      "COMMON.NAME": "Eurasian Whimbrel",
+      "REP.FREQ": 2.3139
+    },
+    {
+      "COMMON.NAME": "Gray Treepie",
+      "REP.FREQ": 2.2346
+    },
+    {
+      "COMMON.NAME": "Bluethroat",
+      "REP.FREQ": 2.2173
+    },
+    {
+      "COMMON.NAME": "Common Greenshank",
+      "REP.FREQ": 2.188
+    },
+    {
+      "COMMON.NAME": "Zitting Cisticola",
+      "REP.FREQ": 2.187
+    },
+    {
+      "COMMON.NAME": "Eurasian Wigeon",
+      "REP.FREQ": 2.1784
+    },
+    {
+      "COMMON.NAME": "Red-breasted Flycatcher",
+      "REP.FREQ": 2.1673
+    },
+    {
+      "COMMON.NAME": "Black-crowned Night Heron",
+      "REP.FREQ": 2.1362
+    },
+    {
+      "COMMON.NAME": "Olive-backed Pipit",
+      "REP.FREQ": 2.1077
+    },
+    {
+      "COMMON.NAME": "Mallard",
+      "REP.FREQ": 2.1066
+    },
+    {
+      "COMMON.NAME": "Greater Racket-tailed Drongo",
+      "REP.FREQ": 2.0975
+    },
+    {
+      "COMMON.NAME": "Great Myna",
+      "REP.FREQ": 2.0665
+    },
+    {
+      "COMMON.NAME": "Pheasant-tailed Jacana",
+      "REP.FREQ": 2.0623
+    },
+    {
+      "COMMON.NAME": "Asian Barred Owlet",
+      "REP.FREQ": 2.0569
+    },
+    {
+      "COMMON.NAME": "Red Collared-Dove",
+      "REP.FREQ": 1.9485
+    },
+    {
+      "COMMON.NAME": "Dusky Crag-Martin",
+      "REP.FREQ": 1.942
+    },
+    {
+      "COMMON.NAME": "Common Pochard",
+      "REP.FREQ": 1.9102
+    },
+    {
+      "COMMON.NAME": "Crimson Sunbird",
+      "REP.FREQ": 1.8983
+    },
+    {
+      "COMMON.NAME": "Lineated Barbet",
+      "REP.FREQ": 1.8413
+    },
+    {
+      "COMMON.NAME": "Graylag Goose",
+      "REP.FREQ": 1.8252
+    },
+    {
+      "COMMON.NAME": "Eurasian Magpie",
+      "REP.FREQ": 1.8059
+    },
+    {
+      "COMMON.NAME": "Tickell's Blue Flycatcher",
+      "REP.FREQ": 1.8051
+    },
+    {
+      "COMMON.NAME": "Yellow-wattled Lapwing",
+      "REP.FREQ": 1.8017
+    },
+    {
+      "COMMON.NAME": "Garganey",
+      "REP.FREQ": 1.775
+    },
+    {
+      "COMMON.NAME": "Knob-billed Duck",
+      "REP.FREQ": 1.7355
+    },
+    {
+      "COMMON.NAME": "Common Redshank",
+      "REP.FREQ": 1.6871
+    },
+    {
+      "COMMON.NAME": "Scarlet Minivet",
+      "REP.FREQ": 1.6801
+    },
+    {
+      "COMMON.NAME": "Streaked Laughingthrush",
+      "REP.FREQ": 1.6735
+    },
+    {
+      "COMMON.NAME": "Spot-breasted Fantail",
+      "REP.FREQ": 1.6692
+    },
+    {
+      "COMMON.NAME": "Bar-headed Goose",
+      "REP.FREQ": 1.6625
+    },
+    {
+      "COMMON.NAME": "Red-crested Pochard",
+      "REP.FREQ": 1.651
+    },
+    {
+      "COMMON.NAME": "Black-throated Tit",
+      "REP.FREQ": 1.6373
+    },
+    {
+      "COMMON.NAME": "Puff-throated Babbler",
+      "REP.FREQ": 1.6286
+    },
+    {
+      "COMMON.NAME": "Cotton Pygmy-Goose",
+      "REP.FREQ": 1.6218
+    },
+    {
+      "COMMON.NAME": "Yellow-bellied Prinia",
+      "REP.FREQ": 1.6214
+    },
+    {
+      "COMMON.NAME": "Gray Bushchat",
+      "REP.FREQ": 1.6166
+    },
+    {
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "REP.FREQ": 1.5902
+    },
+    {
+      "COMMON.NAME": "White-rumped Shama",
+      "REP.FREQ": 1.57
+    },
+    {
+      "COMMON.NAME": "White-capped Redstart",
+      "REP.FREQ": 1.5643
+    },
+    {
+      "COMMON.NAME": "Jungle Owlet",
+      "REP.FREQ": 1.557
+    },
+    {
+      "COMMON.NAME": "White-rumped Munia",
+      "REP.FREQ": 1.5339
+    },
+    {
+      "COMMON.NAME": "White-winged Redstart",
+      "REP.FREQ": 1.4921
+    },
+    {
+      "COMMON.NAME": "Common Woodshrike",
+      "REP.FREQ": 1.4887
+    },
+    {
+      "COMMON.NAME": "Booted Eagle",
+      "REP.FREQ": 1.485
+    },
+    {
+      "COMMON.NAME": "Red Avadavat",
+      "REP.FREQ": 1.4786
+    },
+    {
+      "COMMON.NAME": "Black-headed Gull",
+      "REP.FREQ": 1.4705
+    },
+    {
+      "COMMON.NAME": "Striated Grassbird",
+      "REP.FREQ": 1.4681
+    },
+    {
+      "COMMON.NAME": "Baya Weaver",
+      "REP.FREQ": 1.4593
+    },
+    {
+      "COMMON.NAME": "Stork-billed Kingfisher",
+      "REP.FREQ": 1.4561
+    },
+    {
+      "COMMON.NAME": "Lemon-rumped Warbler",
+      "REP.FREQ": 1.4347
+    },
+    {
+      "COMMON.NAME": "Loten's Sunbird",
+      "REP.FREQ": 1.4277
+    },
+    {
+      "COMMON.NAME": "Common Babbler",
+      "REP.FREQ": 1.4134
+    },
+    {
+      "COMMON.NAME": "Gray-backed Shrike",
+      "REP.FREQ": 1.4067
+    },
+    {
+      "COMMON.NAME": "Yellow-billed Blue-Magpie",
+      "REP.FREQ": 1.3862
+    },
+    {
+      "COMMON.NAME": "Russet Sparrow",
+      "REP.FREQ": 1.3675
+    },
+    {
+      "COMMON.NAME": "Asian Woolly-necked Stork",
+      "REP.FREQ": 1.3547
+    },
+    {
+      "COMMON.NAME": "Eurasian Kestrel",
+      "REP.FREQ": 1.3378
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Sparrow",
+      "REP.FREQ": 1.334
+    },
+    {
+      "COMMON.NAME": "Blue-fronted Redstart",
+      "REP.FREQ": 1.3201
+    },
+    {
+      "COMMON.NAME": "Eurasian Wren",
+      "REP.FREQ": 1.3127
+    },
+    {
+      "COMMON.NAME": "Ruddy Turnstone",
+      "REP.FREQ": 1.2967
+    },
+    {
+      "COMMON.NAME": "Ashy-crowned Sparrow-Lark",
+      "REP.FREQ": 1.2749
+    },
+    {
+      "COMMON.NAME": "Gray-throated Martin",
+      "REP.FREQ": 1.2684
+    },
+    {
+      "COMMON.NAME": "Tufted Duck",
+      "REP.FREQ": 1.2671
+    },
+    {
+      "COMMON.NAME": "Plumbeous Redstart",
+      "REP.FREQ": 1.2416
+    },
+    {
+      "COMMON.NAME": "Pin-striped Tit-Babbler",
+      "REP.FREQ": 1.2278
+    },
+    {
+      "COMMON.NAME": "Indian Thick-knee",
+      "REP.FREQ": 1.227
+    },
+    {
+      "COMMON.NAME": "Yellow-eyed Babbler",
+      "REP.FREQ": 1.2166
+    },
+    {
+      "COMMON.NAME": "Common Hill Myna",
+      "REP.FREQ": 1.2043
+    },
+    {
+      "COMMON.NAME": "Green Warbler",
+      "REP.FREQ": 1.1564
+    },
+    {
+      "COMMON.NAME": "Golden-fronted Leafbird",
+      "REP.FREQ": 1.1434
+    },
+    {
+      "COMMON.NAME": "Little Stint",
+      "REP.FREQ": 1.134
+    },
+    {
+      "COMMON.NAME": "Vernal Hanging-Parrot",
+      "REP.FREQ": 1.1333
+    },
+    {
+      "COMMON.NAME": "Fulvous-breasted Woodpecker",
+      "REP.FREQ": 1.1317
+    },
+    {
+      "COMMON.NAME": "Temminck's Stint",
+      "REP.FREQ": 1.1186
+    },
+    {
+      "COMMON.NAME": "Himalayan Buzzard",
+      "REP.FREQ": 1.1127
+    },
+    {
+      "COMMON.NAME": "White-eared Bulbul",
+      "REP.FREQ": 1.1094
+    },
+    {
+      "COMMON.NAME": "Rufous Sibia",
+      "REP.FREQ": 1.0915
+    },
+    {
+      "COMMON.NAME": "Oriental Skylark",
+      "REP.FREQ": 1.087
+    },
+    {
+      "COMMON.NAME": "Asian Emerald Dove",
+      "REP.FREQ": 1.075
+    },
+    {
+      "COMMON.NAME": "Black-throated Thrush",
+      "REP.FREQ": 1.0638
+    },
+    {
+      "COMMON.NAME": "Whiskered Yuhina",
+      "REP.FREQ": 1.0608
+    },
+    {
+      "COMMON.NAME": "Green-billed Malkoha",
+      "REP.FREQ": 1.0577
+    },
+    {
+      "COMMON.NAME": "Kalij Pheasant",
+      "REP.FREQ": 1.0563
+    },
+    {
+      "COMMON.NAME": "Ruff",
+      "REP.FREQ": 1.0483
+    },
+    {
+      "COMMON.NAME": "Orange-headed Thrush",
+      "REP.FREQ": 1.0468
+    },
+    {
+      "COMMON.NAME": "Ashy Woodswallow",
+      "REP.FREQ": 1.0439
+    },
+    {
+      "COMMON.NAME": "Yellow-bellied Fairy-Fantail",
+      "REP.FREQ": 1.041
+    },
+    {
+      "COMMON.NAME": "Egyptian Vulture",
+      "REP.FREQ": 1.0383
+    },
+    {
+      "COMMON.NAME": "Marsh Sandpiper",
+      "REP.FREQ": 1.0223
+    },
+    {
+      "COMMON.NAME": "Indian Cuckooshrike",
+      "REP.FREQ": 1.0197
+    },
+    {
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "REP.FREQ": 1.0184
+    },
+    {
+      "COMMON.NAME": "Peregrine Falcon",
+      "REP.FREQ": 1.0149
+    },
+    {
+      "COMMON.NAME": "Rock Pigeon",
+      "REP.FREQ": 1.0104
+    },
+    {
+      "COMMON.NAME": "Ferruginous Duck",
+      "REP.FREQ": 1.0088
+    },
+    {
+      "COMMON.NAME": "Verditer Flycatcher",
+      "REP.FREQ": 1.0062
+    },
+    {
+      "COMMON.NAME": "River Lapwing",
+      "REP.FREQ": 0.9894
+    },
+    {
+      "COMMON.NAME": "Green-tailed Sunbird",
+      "REP.FREQ": 0.9755
+    },
+    {
+      "COMMON.NAME": "Yellow Bittern",
+      "REP.FREQ": 0.9755
+    },
+    {
+      "COMMON.NAME": "Black-naped Oriole",
+      "REP.FREQ": 0.9694
+    },
+    {
+      "COMMON.NAME": "Booted Warbler",
+      "REP.FREQ": 0.9691
+    },
+    {
+      "COMMON.NAME": "Eastern Barn Owl",
+      "REP.FREQ": 0.9647
+    },
+    {
+      "COMMON.NAME": "Steppe Eagle",
+      "REP.FREQ": 0.9628
+    },
+    {
+      "COMMON.NAME": "Ashy Bulbul",
+      "REP.FREQ": 0.9606
+    },
+    {
+      "COMMON.NAME": "White-throated Bulbul",
+      "REP.FREQ": 0.9592
+    },
+    {
+      "COMMON.NAME": "Bay-backed Shrike",
+      "REP.FREQ": 0.9512
+    },
+    {
+      "COMMON.NAME": "Clamorous Reed Warbler",
+      "REP.FREQ": 0.9507
+    },
+    {
+      "COMMON.NAME": "Coal Tit",
+      "REP.FREQ": 0.9504
+    },
+    {
+      "COMMON.NAME": "Little Spiderhunter",
+      "REP.FREQ": 0.9488
+    },
+    {
+      "COMMON.NAME": "Himalayan Griffon",
+      "REP.FREQ": 0.9381
+    },
+    {
+      "COMMON.NAME": "Eurasian Sparrowhawk",
+      "REP.FREQ": 0.9322
+    },
+    {
+      "COMMON.NAME": "Streak-throated Swallow",
+      "REP.FREQ": 0.9287
+    },
+    {
+      "COMMON.NAME": "Brown-fronted Woodpecker",
+      "REP.FREQ": 0.9251
+    },
+    {
+      "COMMON.NAME": "Nepal Fulvetta",
+      "REP.FREQ": 0.9155
+    },
+    {
+      "COMMON.NAME": "Maroon Oriole",
+      "REP.FREQ": 0.9063
+    },
+    {
+      "COMMON.NAME": "Fire-fronted Serin",
+      "REP.FREQ": 0.906
+    },
+    {
+      "COMMON.NAME": "Whiskered Tern",
+      "REP.FREQ": 0.9002
+    },
+    {
+      "COMMON.NAME": "Streaked Spiderhunter",
+      "REP.FREQ": 0.8977
+    },
+    {
+      "COMMON.NAME": "Tree Pipit",
+      "REP.FREQ": 0.8953
+    },
+    {
+      "COMMON.NAME": "Rock Bunting",
+      "REP.FREQ": 0.8951
+    },
+    {
+      "COMMON.NAME": "Sanderling",
+      "REP.FREQ": 0.8926
+    },
+    {
+      "COMMON.NAME": "Black-tailed Godwit",
+      "REP.FREQ": 0.8905
+    },
+    {
+      "COMMON.NAME": "Osprey",
+      "REP.FREQ": 0.8887
+    },
+    {
+      "COMMON.NAME": "Brown Accentor",
+      "REP.FREQ": 0.8799
+    },
+    {
+      "COMMON.NAME": "Greater Spotted Eagle",
+      "REP.FREQ": 0.8603
+    },
+    {
+      "COMMON.NAME": "Himalayan Bluetail",
+      "REP.FREQ": 0.8474
+    },
+    {
+      "COMMON.NAME": "Gray-headed Lapwing",
+      "REP.FREQ": 0.8236
+    },
+    {
+      "COMMON.NAME": "Gray-headed Woodpecker",
+      "REP.FREQ": 0.8221
+    },
+    {
+      "COMMON.NAME": "Red-billed Blue-Magpie",
+      "REP.FREQ": 0.8214
+    },
+    {
+      "COMMON.NAME": "Velvet-fronted Nuthatch",
+      "REP.FREQ": 0.8185
+    },
+    {
+      "COMMON.NAME": "Brown-headed Gull",
+      "REP.FREQ": 0.8025
+    },
+    {
+      "COMMON.NAME": "Eastern Yellow Wagtail",
+      "REP.FREQ": 0.7933
+    },
+    {
+      "COMMON.NAME": "White-tailed Lapwing",
+      "REP.FREQ": 0.7928
+    },
+    {
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "REP.FREQ": 0.7899
+    },
+    {
+      "COMMON.NAME": "Buff-barred Warbler",
+      "REP.FREQ": 0.7887
+    },
+    {
+      "COMMON.NAME": "Red-breasted Parakeet",
+      "REP.FREQ": 0.7879
+    },
+    {
+      "COMMON.NAME": "Whistler's Warbler",
+      "REP.FREQ": 0.7868
+    },
+    {
+      "COMMON.NAME": "Bar-tailed Treecreeper",
+      "REP.FREQ": 0.7809
+    },
+    {
+      "COMMON.NAME": "Chestnut-headed Bee-eater",
+      "REP.FREQ": 0.7765
+    },
+    {
+      "COMMON.NAME": "Rosy Pipit",
+      "REP.FREQ": 0.7663
+    },
+    {
+      "COMMON.NAME": "White-bellied Drongo",
+      "REP.FREQ": 0.7476
+    },
+    {
+      "COMMON.NAME": "Brown-cheeked Fulvetta",
+      "REP.FREQ": 0.7456
+    },
+    {
+      "COMMON.NAME": "Asian Fairy-bluebird",
+      "REP.FREQ": 0.7411
+    },
+    {
+      "COMMON.NAME": "Blue Rock-Thrush",
+      "REP.FREQ": 0.736
+    },
+    {
+      "COMMON.NAME": "Eurasian Spoonbill",
+      "REP.FREQ": 0.7231
+    },
+    {
+      "COMMON.NAME": "Indian Bushlark",
+      "REP.FREQ": 0.7182
+    },
+    {
+      "COMMON.NAME": "White-crested Laughingthrush",
+      "REP.FREQ": 0.7069
+    },
+    {
+      "COMMON.NAME": "Brown Boobook",
+      "REP.FREQ": 0.7055
+    },
+    {
+      "COMMON.NAME": "Slaty-headed Parakeet",
+      "REP.FREQ": 0.6917
+    },
+    {
+      "COMMON.NAME": "Chestnut-crowned Laughingthrush",
+      "REP.FREQ": 0.6911
+    },
+    {
+      "COMMON.NAME": "Crested Lark",
+      "REP.FREQ": 0.691
+    },
+    {
+      "COMMON.NAME": "Speckled Piculet",
+      "REP.FREQ": 0.6804
+    },
+    {
+      "COMMON.NAME": "Orange-bellied Leafbird",
+      "REP.FREQ": 0.6791
+    },
+    {
+      "COMMON.NAME": "Variegated Laughingthrush",
+      "REP.FREQ": 0.6781
+    },
+    {
+      "COMMON.NAME": "Asian Brown Flycatcher",
+      "REP.FREQ": 0.6768
+    },
+    {
+      "COMMON.NAME": "White-browed Fantail",
+      "REP.FREQ": 0.6653
+    },
+    {
+      "COMMON.NAME": "Plaintive Cuckoo",
+      "REP.FREQ": 0.6653
+    },
+    {
+      "COMMON.NAME": "Siberian Rubythroat",
+      "REP.FREQ": 0.6653
+    },
+    {
+      "COMMON.NAME": "Rufous-necked Laughingthrush",
+      "REP.FREQ": 0.6629
+    },
+    {
+      "COMMON.NAME": "Blue-bearded Bee-eater",
+      "REP.FREQ": 0.6515
+    },
+    {
+      "COMMON.NAME": "Rusty-cheeked Scimitar-Babbler",
+      "REP.FREQ": 0.6495
+    },
+    {
+      "COMMON.NAME": "Ornate Sunbird",
+      "REP.FREQ": 0.6473
+    },
+    {
+      "COMMON.NAME": "Scarlet-backed Flowerpecker",
+      "REP.FREQ": 0.6462
+    },
+    {
+      "COMMON.NAME": "Chestnut-capped Babbler",
+      "REP.FREQ": 0.6437
+    },
+    {
+      "COMMON.NAME": "Plain Mountain Finch",
+      "REP.FREQ": 0.6415
+    },
+    {
+      "COMMON.NAME": "Chestnut-bellied Nuthatch",
+      "REP.FREQ": 0.6406
+    },
+    {
+      "COMMON.NAME": "House Swift",
+      "REP.FREQ": 0.6351
+    },
+    {
+      "COMMON.NAME": "Eurasian Wryneck",
+      "REP.FREQ": 0.6308
+    },
+    {
+      "COMMON.NAME": "Chukar",
+      "REP.FREQ": 0.6271
+    },
+    {
+      "COMMON.NAME": "Blue-faced Malkoha",
+      "REP.FREQ": 0.6201
+    },
+    {
+      "COMMON.NAME": "White-bellied Sea-Eagle",
+      "REP.FREQ": 0.6169
+    },
+    {
+      "COMMON.NAME": "Gray Junglefowl",
+      "REP.FREQ": 0.6147
+    },
+    {
+      "COMMON.NAME": "European Starling",
+      "REP.FREQ": 0.6136
+    },
+    {
+      "COMMON.NAME": "Great Crested Grebe",
+      "REP.FREQ": 0.6089
+    },
+    {
+      "COMMON.NAME": "Lesser Adjutant",
+      "REP.FREQ": 0.6077
+    },
+    {
+      "COMMON.NAME": "Collared Owlet",
+      "REP.FREQ": 0.606
+    },
+    {
+      "COMMON.NAME": "White-bellied Erpornis",
+      "REP.FREQ": 0.6055
+    },
+    {
+      "COMMON.NAME": "Gray Sibia",
+      "REP.FREQ": 0.605
+    },
+    {
+      "COMMON.NAME": "Blyth's Leaf Warbler",
+      "REP.FREQ": 0.6026
+    },
+    {
+      "COMMON.NAME": "Black Francolin",
+      "REP.FREQ": 0.6015
+    },
+    {
+      "COMMON.NAME": "Blue-capped Redstart",
+      "REP.FREQ": 0.5992
+    },
+    {
+      "COMMON.NAME": "Streak-breasted Scimitar-Babbler",
+      "REP.FREQ": 0.5991
+    },
+    {
+      "COMMON.NAME": "Brown Dipper",
+      "REP.FREQ": 0.5978
+    },
+    {
+      "COMMON.NAME": "Indian Scops-Owl",
+      "REP.FREQ": 0.5965
+    },
+    {
+      "COMMON.NAME": "Striated Laughingthrush",
+      "REP.FREQ": 0.5959
+    },
+    {
+      "COMMON.NAME": "Water Pipit",
+      "REP.FREQ": 0.595
+    },
+    {
+      "COMMON.NAME": "Rufous-gorgeted Flycatcher",
+      "REP.FREQ": 0.5911
+    },
+    {
+      "COMMON.NAME": "Crimson-backed Sunbird",
+      "REP.FREQ": 0.5896
+    },
+    {
+      "COMMON.NAME": "Green Imperial-Pigeon",
+      "REP.FREQ": 0.5879
+    },
+    {
+      "COMMON.NAME": "Small Pratincole",
+      "REP.FREQ": 0.5865
+    },
+    {
+      "COMMON.NAME": "Black-necked Stork",
+      "REP.FREQ": 0.584
+    },
+    {
+      "COMMON.NAME": "Long-tailed Minivet",
+      "REP.FREQ": 0.5817
+    },
+    {
+      "COMMON.NAME": "Jerdon's Bushlark",
+      "REP.FREQ": 0.5814
+    },
+    {
+      "COMMON.NAME": "Eurasian Jackdaw",
+      "REP.FREQ": 0.5807
+    },
+    {
+      "COMMON.NAME": "Stripe-throated Yuhina",
+      "REP.FREQ": 0.5774
+    },
+    {
+      "COMMON.NAME": "White-eyed Buzzard",
+      "REP.FREQ": 0.5679
+    },
+    {
+      "COMMON.NAME": "Rufous-tailed Lark",
+      "REP.FREQ": 0.5669
+    },
+    {
+      "COMMON.NAME": "Plume-toed Swiftlet",
+      "REP.FREQ": 0.5664
+    },
+    {
+      "COMMON.NAME": "Changeable Hawk-Eagle",
+      "REP.FREQ": 0.5657
+    },
+    {
+      "COMMON.NAME": "Bengal Bushlark",
+      "REP.FREQ": 0.5646
+    },
+    {
+      "COMMON.NAME": "Gray-capped Pygmy Woodpecker",
+      "REP.FREQ": 0.5631
+    },
+    {
+      "COMMON.NAME": "Little Heron",
+      "REP.FREQ": 0.5572
+    },
+    {
+      "COMMON.NAME": "Red-billed Chough",
+      "REP.FREQ": 0.5518
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Niltava",
+      "REP.FREQ": 0.5499
+    },
+    {
+      "COMMON.NAME": "Pied Avocet",
+      "REP.FREQ": 0.5488
+    },
+    {
+      "COMMON.NAME": "Northern Lapwing",
+      "REP.FREQ": 0.5487
+    },
+    {
+      "COMMON.NAME": "Common Rosefinch",
+      "REP.FREQ": 0.5484
+    },
+    {
+      "COMMON.NAME": "Gray-winged Blackbird",
+      "REP.FREQ": 0.5468
+    },
+    {
+      "COMMON.NAME": "Hume's Boobook",
+      "REP.FREQ": 0.5461
+    },
+    {
+      "COMMON.NAME": "Collared Scops-Owl",
+      "REP.FREQ": 0.5453
+    },
+    {
+      "COMMON.NAME": "Sykes's Warbler",
+      "REP.FREQ": 0.5443
+    },
+    {
+      "COMMON.NAME": "Oriental Pied-Hornbill",
+      "REP.FREQ": 0.5432
+    },
+    {
+      "COMMON.NAME": "Oriental Scops-Owl",
+      "REP.FREQ": 0.5431
+    },
+    {
+      "COMMON.NAME": "Ashy-throated Warbler",
+      "REP.FREQ": 0.5309
+    },
+    {
+      "COMMON.NAME": "Blue-eared Barbet",
+      "REP.FREQ": 0.5288
+    },
+    {
+      "COMMON.NAME": "Black-throated Sunbird",
+      "REP.FREQ": 0.5283
+    },
+    {
+      "COMMON.NAME": "Striated Babbler",
+      "REP.FREQ": 0.5197
+    },
+    {
+      "COMMON.NAME": "Delicate Prinia",
+      "REP.FREQ": 0.5159
+    },
+    {
+      "COMMON.NAME": "Imperial Eagle",
+      "REP.FREQ": 0.5126
+    },
+    {
+      "COMMON.NAME": "Red-billed Leiothrix",
+      "REP.FREQ": 0.5121
+    },
+    {
+      "COMMON.NAME": "Thick-billed Flowerpecker",
+      "REP.FREQ": 0.5119
+    },
+    {
+      "COMMON.NAME": "Plain Flowerpecker",
+      "REP.FREQ": 0.5098
+    },
+    {
+      "COMMON.NAME": "Jerdon's Leafbird",
+      "REP.FREQ": 0.4957
+    },
+    {
+      "COMMON.NAME": "Spotted Redshank",
+      "REP.FREQ": 0.495
+    },
+    {
+      "COMMON.NAME": "Gull-billed Tern",
+      "REP.FREQ": 0.4943
+    },
+    {
+      "COMMON.NAME": "Small Niltava",
+      "REP.FREQ": 0.4907
+    },
+    {
+      "COMMON.NAME": "Malabar Gray Hornbill",
+      "REP.FREQ": 0.49
+    },
+    {
+      "COMMON.NAME": "Sarus Crane",
+      "REP.FREQ": 0.4892
+    },
+    {
+      "COMMON.NAME": "Pallas's Gull",
+      "REP.FREQ": 0.4749
+    },
+    {
+      "COMMON.NAME": "Tawny Pipit",
+      "REP.FREQ": 0.4724
+    },
+    {
+      "COMMON.NAME": "Black-chinned Babbler",
+      "REP.FREQ": 0.4698
+    },
+    {
+      "COMMON.NAME": "Blue-winged Minla",
+      "REP.FREQ": 0.4697
+    },
+    {
+      "COMMON.NAME": "Spotted Forktail",
+      "REP.FREQ": 0.4696
+    },
+    {
+      "COMMON.NAME": "Common Green-Magpie",
+      "REP.FREQ": 0.4602
+    },
+    {
+      "COMMON.NAME": "Ruddy-breasted Crake",
+      "REP.FREQ": 0.4594
+    },
+    {
+      "COMMON.NAME": "Nilgiri Flowerpecker",
+      "REP.FREQ": 0.4584
+    },
+    {
+      "COMMON.NAME": "Indian Nightjar",
+      "REP.FREQ": 0.4568
+    },
+    {
+      "COMMON.NAME": "Pin-tailed Snipe",
+      "REP.FREQ": 0.4544
+    },
+    {
+      "COMMON.NAME": "Tickell's Leaf Warbler",
+      "REP.FREQ": 0.4539
+    },
+    {
+      "COMMON.NAME": "Sind Sparrow",
+      "REP.FREQ": 0.4453
+    },
+    {
+      "COMMON.NAME": "Mountain Scops-Owl",
+      "REP.FREQ": 0.444
+    },
+    {
+      "COMMON.NAME": "Golden Babbler",
+      "REP.FREQ": 0.4379
+    },
+    {
+      "COMMON.NAME": "White-tailed Nuthatch",
+      "REP.FREQ": 0.4281
+    },
+    {
+      "COMMON.NAME": "Greater Yellownape",
+      "REP.FREQ": 0.4277
+    },
+    {
+      "COMMON.NAME": "Himalayan Woodpecker",
+      "REP.FREQ": 0.4277
+    },
+    {
+      "COMMON.NAME": "Gray-throated Babbler",
+      "REP.FREQ": 0.4248
+    },
+    {
+      "COMMON.NAME": "Paddyfield Warbler",
+      "REP.FREQ": 0.4194
+    },
+    {
+      "COMMON.NAME": "Kentish Plover",
+      "REP.FREQ": 0.4184
+    },
+    {
+      "COMMON.NAME": "Striated Bulbul",
+      "REP.FREQ": 0.4137
+    },
+    {
+      "COMMON.NAME": "Gray-crowned Goldfinch",
+      "REP.FREQ": 0.409
+    },
+    {
+      "COMMON.NAME": "Yellow-crowned Woodpecker",
+      "REP.FREQ": 0.4043
+    },
+    {
+      "COMMON.NAME": "Indian Pitta",
+      "REP.FREQ": 0.4039
+    },
+    {
+      "COMMON.NAME": "Eurasian Curlew",
+      "REP.FREQ": 0.4039
+    },
+    {
+      "COMMON.NAME": "Pale-chinned Flycatcher",
+      "REP.FREQ": 0.393
+    },
+    {
+      "COMMON.NAME": "Robin Accentor",
+      "REP.FREQ": 0.392
+    },
+    {
+      "COMMON.NAME": "Jungle Prinia",
+      "REP.FREQ": 0.3918
+    },
+    {
+      "COMMON.NAME": "Little Pied Flycatcher",
+      "REP.FREQ": 0.3908
+    },
+    {
+      "COMMON.NAME": "Yellow-bellied Warbler",
+      "REP.FREQ": 0.3885
+    },
+    {
+      "COMMON.NAME": "Greater Flameback",
+      "REP.FREQ": 0.3883
+    },
+    {
+      "COMMON.NAME": "Black-headed Jay",
+      "REP.FREQ": 0.3863
+    },
+    {
+      "COMMON.NAME": "Indian Yellow Tit",
+      "REP.FREQ": 0.3851
+    },
+    {
+      "COMMON.NAME": "Rufous-capped Babbler",
+      "REP.FREQ": 0.3846
+    },
+    {
+      "COMMON.NAME": "Bay Woodpecker",
+      "REP.FREQ": 0.3801
+    },
+    {
+      "COMMON.NAME": "White-tailed Eagle",
+      "REP.FREQ": 0.3763
+    },
+    {
+      "COMMON.NAME": "Large-tailed Nightjar",
+      "REP.FREQ": 0.3687
+    },
+    {
+      "COMMON.NAME": "Black-headed Cuckooshrike",
+      "REP.FREQ": 0.3686
+    },
+    {
+      "COMMON.NAME": "Long-legged Buzzard",
+      "REP.FREQ": 0.3681
+    },
+    {
+      "COMMON.NAME": "Black-throated Accentor",
+      "REP.FREQ": 0.368
+    },
+    {
+      "COMMON.NAME": "Lesser Yellownape",
+      "REP.FREQ": 0.3635
+    },
+    {
+      "COMMON.NAME": "Water Rail",
+      "REP.FREQ": 0.3629
+    },
+    {
+      "COMMON.NAME": "Bar-winged Flycatcher-shrike",
+      "REP.FREQ": 0.3624
+    },
+    {
+      "COMMON.NAME": "Brown-capped Pygmy Woodpecker",
+      "REP.FREQ": 0.36
+    },
+    {
+      "COMMON.NAME": "Greater Painted-Snipe",
+      "REP.FREQ": 0.3591
+    },
+    {
+      "COMMON.NAME": "Andaman Coucal",
+      "REP.FREQ": 0.359
+    },
+    {
+      "COMMON.NAME": "Asian Glossy Starling",
+      "REP.FREQ": 0.359
+    },
+    {
+      "COMMON.NAME": "White-browed Shrike-Babbler",
+      "REP.FREQ": 0.3588
+    },
+    {
+      "COMMON.NAME": "Lesser Racket-tailed Drongo",
+      "REP.FREQ": 0.3577
+    },
+    {
+      "COMMON.NAME": "Rufescent Prinia",
+      "REP.FREQ": 0.3571
+    },
+    {
+      "COMMON.NAME": "Chestnut-bellied Rock-Thrush",
+      "REP.FREQ": 0.357
+    },
+    {
+      "COMMON.NAME": "Striated Yuhina",
+      "REP.FREQ": 0.3548
+    },
+    {
+      "COMMON.NAME": "Yellow-cheeked Tit",
+      "REP.FREQ": 0.3504
+    },
+    {
+      "COMMON.NAME": "Scaly-bellied Woodpecker",
+      "REP.FREQ": 0.3488
+    },
+    {
+      "COMMON.NAME": "Sulphur-bellied Warbler",
+      "REP.FREQ": 0.3474
+    },
+    {
+      "COMMON.NAME": "Indian Spotted Eagle",
+      "REP.FREQ": 0.3466
+    },
+    {
+      "COMMON.NAME": "Rusty-fronted Barwing",
+      "REP.FREQ": 0.3427
+    },
+    {
+      "COMMON.NAME": "Malabar Pied-Hornbill",
+      "REP.FREQ": 0.3406
+    },
+    {
+      "COMMON.NAME": "Malabar Whistling-Thrush",
+      "REP.FREQ": 0.3398
+    },
+    {
+      "COMMON.NAME": "Gray-bellied Cuckoo",
+      "REP.FREQ": 0.3397
+    },
+    {
+      "COMMON.NAME": "Rufous-backed Redstart",
+      "REP.FREQ": 0.3393
+    },
+    {
+      "COMMON.NAME": "Indochinese Roller",
+      "REP.FREQ": 0.3392
+    },
+    {
+      "COMMON.NAME": "Andaman Drongo",
+      "REP.FREQ": 0.3388
+    },
+    {
+      "COMMON.NAME": "Long-tailed Parakeet",
+      "REP.FREQ": 0.3388
+    },
+    {
+      "COMMON.NAME": "Yellow-breasted Greenfinch",
+      "REP.FREQ": 0.3315
+    },
+    {
+      "COMMON.NAME": "Black-bellied Plover",
+      "REP.FREQ": 0.3315
+    },
+    {
+      "COMMON.NAME": "Rufous Woodpecker",
+      "REP.FREQ": 0.33
+    },
+    {
+      "COMMON.NAME": "Rufous-winged Fulvetta",
+      "REP.FREQ": 0.3286
+    },
+    {
+      "COMMON.NAME": "Rufous-naped Tit",
+      "REP.FREQ": 0.3286
+    },
+    {
+      "COMMON.NAME": "Savanna Nightjar",
+      "REP.FREQ": 0.3248
+    },
+    {
+      "COMMON.NAME": "Rufous-vented Yuhina",
+      "REP.FREQ": 0.3233
+    },
+    {
+      "COMMON.NAME": "Common Crane",
+      "REP.FREQ": 0.3223
+    },
+    {
+      "COMMON.NAME": "Greater Short-toed Lark",
+      "REP.FREQ": 0.32
+    },
+    {
+      "COMMON.NAME": "Chestnut-bellied Sandgrouse",
+      "REP.FREQ": 0.3196
+    },
+    {
+      "COMMON.NAME": "Black-chinned Yuhina",
+      "REP.FREQ": 0.3122
+    },
+    {
+      "COMMON.NAME": "Bearded Vulture",
+      "REP.FREQ": 0.3108
+    },
+    {
+      "COMMON.NAME": "Yellow-browed Bulbul",
+      "REP.FREQ": 0.3101
+    },
+    {
+      "COMMON.NAME": "Spot-billed Pelican",
+      "REP.FREQ": 0.3032
+    },
+    {
+      "COMMON.NAME": "Greater Necklaced Laughingthrush",
+      "REP.FREQ": 0.3017
+    },
+    {
+      "COMMON.NAME": "Pine Bunting",
+      "REP.FREQ": 0.3
+    },
+    {
+      "COMMON.NAME": "Indian Scimitar-Babbler",
+      "REP.FREQ": 0.298
+    },
+    {
+      "COMMON.NAME": "Brown Wood-Owl",
+      "REP.FREQ": 0.2977
+    },
+    {
+      "COMMON.NAME": "Jerdon's Nightjar",
+      "REP.FREQ": 0.2977
+    },
+    {
+      "COMMON.NAME": "Great Gray Shrike",
+      "REP.FREQ": 0.2973
+    },
+    {
+      "COMMON.NAME": "Silver-eared Mesia",
+      "REP.FREQ": 0.2971
+    },
+    {
+      "COMMON.NAME": "Variable Wheatear",
+      "REP.FREQ": 0.297
+    },
+    {
+      "COMMON.NAME": "Short-toed Snake-Eagle",
+      "REP.FREQ": 0.2932
+    },
+    {
+      "COMMON.NAME": "Black Eagle",
+      "REP.FREQ": 0.2917
+    },
+    {
+      "COMMON.NAME": "Black-backed Forktail",
+      "REP.FREQ": 0.2904
+    },
+    {
+      "COMMON.NAME": "Rufous-breasted Accentor",
+      "REP.FREQ": 0.2903
+    },
+    {
+      "COMMON.NAME": "Red Spurfowl",
+      "REP.FREQ": 0.2901
+    },
+    {
+      "COMMON.NAME": "Great Thick-knee",
+      "REP.FREQ": 0.289
+    },
+    {
+      "COMMON.NAME": "Tawny-bellied Babbler",
+      "REP.FREQ": 0.2888
+    },
+    {
+      "COMMON.NAME": "Western Reef-Heron",
+      "REP.FREQ": 0.2833
+    },
+    {
+      "COMMON.NAME": "Orange Minivet",
+      "REP.FREQ": 0.2816
+    },
+    {
+      "COMMON.NAME": "Chestnut-headed Tesia",
+      "REP.FREQ": 0.2794
+    },
+    {
+      "COMMON.NAME": "Sultan Tit",
+      "REP.FREQ": 0.2786
+    },
+    {
+      "COMMON.NAME": "White-browed Scimitar-Babbler",
+      "REP.FREQ": 0.276
+    },
+    {
+      "COMMON.NAME": "White-naped Woodpecker",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Beautiful Sibia",
+      "REP.FREQ": 0.2743
+    },
+    {
+      "COMMON.NAME": "Wallcreeper",
+      "REP.FREQ": 0.2729
+    },
+    {
+      "COMMON.NAME": "Common Merganser",
+      "REP.FREQ": 0.2683
+    },
+    {
+      "COMMON.NAME": "Barred Buttonquail",
+      "REP.FREQ": 0.2664
+    },
+    {
+      "COMMON.NAME": "Mountain Bulbul",
+      "REP.FREQ": 0.2656
+    },
+    {
+      "COMMON.NAME": "Mountain Tailorbird",
+      "REP.FREQ": 0.2639
+    },
+    {
+      "COMMON.NAME": "Malabar Flameback",
+      "REP.FREQ": 0.263
+    },
+    {
+      "COMMON.NAME": "Desert Wheatear",
+      "REP.FREQ": 0.2624
+    },
+    {
+      "COMMON.NAME": "Large Niltava",
+      "REP.FREQ": 0.262
+    },
+    {
+      "COMMON.NAME": "Dark-breasted Rosefinch",
+      "REP.FREQ": 0.2617
+    },
+    {
+      "COMMON.NAME": "Chestnut-tailed Minla",
+      "REP.FREQ": 0.2606
+    },
+    {
+      "COMMON.NAME": "Pink-browed Rosefinch",
+      "REP.FREQ": 0.2595
+    },
+    {
+      "COMMON.NAME": "Southern Hill Myna",
+      "REP.FREQ": 0.2594
+    },
+    {
+      "COMMON.NAME": "Oriental Cuckooshrike",
+      "REP.FREQ": 0.2577
+    },
+    {
+      "COMMON.NAME": "Collared Kingfisher",
+      "REP.FREQ": 0.2575
+    },
+    {
+      "COMMON.NAME": "Himalayan Prinia",
+      "REP.FREQ": 0.2574
+    },
+    {
+      "COMMON.NAME": "Sand Lark",
+      "REP.FREQ": 0.2569
+    },
+    {
+      "COMMON.NAME": "Black-faced Laughingthrush",
+      "REP.FREQ": 0.2568
+    },
+    {
+      "COMMON.NAME": "Gray-bellied Tesia",
+      "REP.FREQ": 0.2563
+    },
+    {
+      "COMMON.NAME": "Flavescent Bulbul",
+      "REP.FREQ": 0.2561
+    },
+    {
+      "COMMON.NAME": "Little Forktail",
+      "REP.FREQ": 0.2546
+    },
+    {
+      "COMMON.NAME": "Isabelline Shrike",
+      "REP.FREQ": 0.2541
+    },
+    {
+      "COMMON.NAME": "Sikkim Treecreeper",
+      "REP.FREQ": 0.2536
+    },
+    {
+      "COMMON.NAME": "Daurian Redstart",
+      "REP.FREQ": 0.2531
+    },
+    {
+      "COMMON.NAME": "Andaman Teal",
+      "REP.FREQ": 0.2528
+    },
+    {
+      "COMMON.NAME": "Black-winged Cuckooshrike",
+      "REP.FREQ": 0.2528
+    },
+    {
+      "COMMON.NAME": "Common Buzzard",
+      "REP.FREQ": 0.2525
+    },
+    {
+      "COMMON.NAME": "Caspian Tern",
+      "REP.FREQ": 0.2517
+    },
+    {
+      "COMMON.NAME": "Great White Pelican",
+      "REP.FREQ": 0.2468
+    },
+    {
+      "COMMON.NAME": "White-tailed Stonechat",
+      "REP.FREQ": 0.2462
+    },
+    {
+      "COMMON.NAME": "Lesser Crested Tern",
+      "REP.FREQ": 0.2453
+    },
+    {
+      "COMMON.NAME": "Blue-winged Leafbird",
+      "REP.FREQ": 0.2444
+    },
+    {
+      "COMMON.NAME": "Slaty-backed Forktail",
+      "REP.FREQ": 0.2436
+    },
+    {
+      "COMMON.NAME": "Andaman Green-Pigeon",
+      "REP.FREQ": 0.2427
+    },
+    {
+      "COMMON.NAME": "Great Rosefinch",
+      "REP.FREQ": 0.2426
+    },
+    {
+      "COMMON.NAME": "Curlew Sandpiper",
+      "REP.FREQ": 0.2419
+    },
+    {
+      "COMMON.NAME": "Dalmatian Pelican",
+      "REP.FREQ": 0.2417
+    },
+    {
+      "COMMON.NAME": "Blue-throated Flycatcher",
+      "REP.FREQ": 0.2412
+    },
+    {
+      "COMMON.NAME": "Baillon's Crake",
+      "REP.FREQ": 0.2401
+    },
+    {
+      "COMMON.NAME": "Tickell's Thrush",
+      "REP.FREQ": 0.2395
+    },
+    {
+      "COMMON.NAME": "Cinnamon Bittern",
+      "REP.FREQ": 0.2386
+    },
+    {
+      "COMMON.NAME": "Andaman Flowerpecker",
+      "REP.FREQ": 0.2377
+    },
+    {
+      "COMMON.NAME": "Himalayan Black-lored Tit",
+      "REP.FREQ": 0.2366
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Cupwing",
+      "REP.FREQ": 0.2361
+    },
+    {
+      "COMMON.NAME": "Large Hawk-Cuckoo",
+      "REP.FREQ": 0.2357
+    },
+    {
+      "COMMON.NAME": "Watercock",
+      "REP.FREQ": 0.2329
+    },
+    {
+      "COMMON.NAME": "Black-throated Prinia",
+      "REP.FREQ": 0.2321
+    },
+    {
+      "COMMON.NAME": "White-throated Laughingthrush",
+      "REP.FREQ": 0.2316
+    },
+    {
+      "COMMON.NAME": "Tricolored Munia",
+      "REP.FREQ": 0.2313
+    },
+    {
+      "COMMON.NAME": "Red-headed Trogon",
+      "REP.FREQ": 0.2291
+    },
+    {
+      "COMMON.NAME": "Hodgson's Redstart",
+      "REP.FREQ": 0.2254
+    },
+    {
+      "COMMON.NAME": "Ibisbill",
+      "REP.FREQ": 0.2239
+    },
+    {
+      "COMMON.NAME": "Black Stork",
+      "REP.FREQ": 0.2235
+    },
+    {
+      "COMMON.NAME": "Fire-tailed Sunbird",
+      "REP.FREQ": 0.2213
+    },
+    {
+      "COMMON.NAME": "Eurasian Skylark",
+      "REP.FREQ": 0.2211
+    },
+    {
+      "COMMON.NAME": "Snowy-browed Flycatcher",
+      "REP.FREQ": 0.2207
+    },
+    {
+      "COMMON.NAME": "Jungle Bush-Quail",
+      "REP.FREQ": 0.2205
+    },
+    {
+      "COMMON.NAME": "White-headed Starling",
+      "REP.FREQ": 0.2174
+    },
+    {
+      "COMMON.NAME": "Ruby-cheeked Sunbird",
+      "REP.FREQ": 0.2173
+    },
+    {
+      "COMMON.NAME": "Crested Treeswift",
+      "REP.FREQ": 0.2168
+    },
+    {
+      "COMMON.NAME": "Black-faced Warbler",
+      "REP.FREQ": 0.2149
+    },
+    {
+      "COMMON.NAME": "Rusty-capped Fulvetta",
+      "REP.FREQ": 0.2134
+    },
+    {
+      "COMMON.NAME": "Hill Partridge",
+      "REP.FREQ": 0.2112
+    },
+    {
+      "COMMON.NAME": "Spot-breasted Scimitar-Babbler",
+      "REP.FREQ": 0.2083
+    },
+    {
+      "COMMON.NAME": "Eurasian Jay",
+      "REP.FREQ": 0.2081
+    },
+    {
+      "COMMON.NAME": "Andaman Bulbul",
+      "REP.FREQ": 0.2073
+    },
+    {
+      "COMMON.NAME": "Bonelli's Eagle",
+      "REP.FREQ": 0.2066
+    },
+    {
+      "COMMON.NAME": "Malabar Barbet",
+      "REP.FREQ": 0.2052
+    },
+    {
+      "COMMON.NAME": "Large Woodshrike",
+      "REP.FREQ": 0.2042
+    },
+    {
+      "COMMON.NAME": "Crested Goshawk",
+      "REP.FREQ": 0.2042
+    },
+    {
+      "COMMON.NAME": "Mistle Thrush",
+      "REP.FREQ": 0.2033
+    },
+    {
+      "COMMON.NAME": "Pied Cuckoo",
+      "REP.FREQ": 0.1999
+    },
+    {
+      "COMMON.NAME": "White-capped Bunting",
+      "REP.FREQ": 0.1995
+    },
+    {
+      "COMMON.NAME": "Great Crested Tern",
+      "REP.FREQ": 0.1993
+    },
+    {
+      "COMMON.NAME": "Cinereous Vulture",
+      "REP.FREQ": 0.1974
+    },
+    {
+      "COMMON.NAME": "Himalayan Swiftlet",
+      "REP.FREQ": 0.1949
+    },
+    {
+      "COMMON.NAME": "Lesser Black-backed Gull",
+      "REP.FREQ": 0.1936
+    },
+    {
+      "COMMON.NAME": "Vigors's Sunbird",
+      "REP.FREQ": 0.1928
+    },
+    {
+      "COMMON.NAME": "Blue-capped Rock-Thrush",
+      "REP.FREQ": 0.1917
+    },
+    {
+      "COMMON.NAME": "Crested Kingfisher",
+      "REP.FREQ": 0.1915
+    },
+    {
+      "COMMON.NAME": "Mottled Wood-Owl",
+      "REP.FREQ": 0.1914
+    },
+    {
+      "COMMON.NAME": "Rufous-fronted Babbler",
+      "REP.FREQ": 0.1904
+    },
+    {
+      "COMMON.NAME": "Indian Blackbird",
+      "REP.FREQ": 0.1897
+    },
+    {
+      "COMMON.NAME": "Slaty-blue Flycatcher",
+      "REP.FREQ": 0.1891
+    },
+    {
+      "COMMON.NAME": "Little Bunting",
+      "REP.FREQ": 0.189
+    },
+    {
+      "COMMON.NAME": "Horned Lark",
+      "REP.FREQ": 0.1887
+    },
+    {
+      "COMMON.NAME": "Goldcrest",
+      "REP.FREQ": 0.1886
+    },
+    {
+      "COMMON.NAME": "Snow Pigeon",
+      "REP.FREQ": 0.1875
+    },
+    {
+      "COMMON.NAME": "Pied Harrier",
+      "REP.FREQ": 0.1872
+    },
+    {
+      "COMMON.NAME": "Chestnut-crowned Warbler",
+      "REP.FREQ": 0.1871
+    },
+    {
+      "COMMON.NAME": "Dark-necked Tailorbird",
+      "REP.FREQ": 0.1867
+    },
+    {
+      "COMMON.NAME": "Montagu's Harrier",
+      "REP.FREQ": 0.1857
+    },
+    {
+      "COMMON.NAME": "Indian Nuthatch",
+      "REP.FREQ": 0.1849
+    },
+    {
+      "COMMON.NAME": "White-tailed Robin",
+      "REP.FREQ": 0.1809
+    },
+    {
+      "COMMON.NAME": "Great Hornbill",
+      "REP.FREQ": 0.1804
+    },
+    {
+      "COMMON.NAME": "Yellow-browed Tit",
+      "REP.FREQ": 0.1799
+    },
+    {
+      "COMMON.NAME": "Common Raven",
+      "REP.FREQ": 0.1799
+    },
+    {
+      "COMMON.NAME": "Black-headed Bulbul",
+      "REP.FREQ": 0.1794
+    },
+    {
+      "COMMON.NAME": "Gray-cheeked Warbler",
+      "REP.FREQ": 0.1773
+    },
+    {
+      "COMMON.NAME": "Slender-billed Scimitar-Babbler",
+      "REP.FREQ": 0.1766
+    },
+    {
+      "COMMON.NAME": "Golden Eagle",
+      "REP.FREQ": 0.1751
+    },
+    {
+      "COMMON.NAME": "Painted Spurfowl",
+      "REP.FREQ": 0.1748
+    },
+    {
+      "COMMON.NAME": "White-browed Piculet",
+      "REP.FREQ": 0.1746
+    },
+    {
+      "COMMON.NAME": "Gray-headed Bulbul",
+      "REP.FREQ": 0.1709
+    },
+    {
+      "COMMON.NAME": "Nepal House-Martin",
+      "REP.FREQ": 0.1704
+    },
+    {
+      "COMMON.NAME": "Pallid Harrier",
+      "REP.FREQ": 0.1704
+    },
+    {
+      "COMMON.NAME": "Southern Nutcracker",
+      "REP.FREQ": 0.17
+    },
+    {
+      "COMMON.NAME": "Hen Harrier",
+      "REP.FREQ": 0.1689
+    },
+    {
+      "COMMON.NAME": "Flame-throated Bulbul",
+      "REP.FREQ": 0.1688
+    },
+    {
+      "COMMON.NAME": "White-rumped Vulture",
+      "REP.FREQ": 0.1688
+    },
+    {
+      "COMMON.NAME": "White-browed Fulvetta",
+      "REP.FREQ": 0.1687
+    },
+    {
+      "COMMON.NAME": "Eyebrowed Thrush",
+      "REP.FREQ": 0.1681
+    },
+    {
+      "COMMON.NAME": "Golden-throated Barbet",
+      "REP.FREQ": 0.1679
+    },
+    {
+      "COMMON.NAME": "Golden Bush-Robin",
+      "REP.FREQ": 0.1671
+    },
+    {
+      "COMMON.NAME": "Brown Crake",
+      "REP.FREQ": 0.1652
+    },
+    {
+      "COMMON.NAME": "Rufous-fronted Prinia",
+      "REP.FREQ": 0.1648
+    },
+    {
+      "COMMON.NAME": "Long-billed Pipit",
+      "REP.FREQ": 0.1645
+    },
+    {
+      "COMMON.NAME": "Crested Finchbill",
+      "REP.FREQ": 0.1636
+    },
+    {
+      "COMMON.NAME": "Brown Fish-Owl",
+      "REP.FREQ": 0.1627
+    },
+    {
+      "COMMON.NAME": "Brown-breasted Flycatcher",
+      "REP.FREQ": 0.1627
+    },
+    {
+      "COMMON.NAME": "Brambling",
+      "REP.FREQ": 0.1623
+    },
+    {
+      "COMMON.NAME": "Tibetan Sandgrouse",
+      "REP.FREQ": 0.1617
+    },
+    {
+      "COMMON.NAME": "Scaly Thrush",
+      "REP.FREQ": 0.1611
+    },
+    {
+      "COMMON.NAME": "Gray-fronted Green-Pigeon",
+      "REP.FREQ": 0.1609
+    },
+    {
+      "COMMON.NAME": "Bhutan Laughingthrush",
+      "REP.FREQ": 0.16
+    },
+    {
+      "COMMON.NAME": "Rusty-flanked Treecreeper",
+      "REP.FREQ": 0.1599
+    },
+    {
+      "COMMON.NAME": "Maroon-backed Accentor",
+      "REP.FREQ": 0.1597
+    },
+    {
+      "COMMON.NAME": "Besra",
+      "REP.FREQ": 0.1597
+    },
+    {
+      "COMMON.NAME": "Mountain Hawk-Eagle",
+      "REP.FREQ": 0.1593
+    },
+    {
+      "COMMON.NAME": "Malabar Parakeet",
+      "REP.FREQ": 0.1589
+    },
+    {
+      "COMMON.NAME": "Eurasian Griffon",
+      "REP.FREQ": 0.1584
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Fulvetta",
+      "REP.FREQ": 0.1579
+    },
+    {
+      "COMMON.NAME": "Indian Cuckoo",
+      "REP.FREQ": 0.1572
+    },
+    {
+      "COMMON.NAME": "Scarlet Finch",
+      "REP.FREQ": 0.1571
+    },
+    {
+      "COMMON.NAME": "Darjeeling Woodpecker",
+      "REP.FREQ": 0.1556
+    },
+    {
+      "COMMON.NAME": "Indian Courser",
+      "REP.FREQ": 0.1555
+    },
+    {
+      "COMMON.NAME": "Yellowhammer",
+      "REP.FREQ": 0.155
+    },
+    {
+      "COMMON.NAME": "Pygmy Cupwing",
+      "REP.FREQ": 0.1542
+    },
+    {
+      "COMMON.NAME": "Slaty-bellied Tesia",
+      "REP.FREQ": 0.1532
+    },
+    {
+      "COMMON.NAME": "Demoiselle Crane",
+      "REP.FREQ": 0.1521
+    },
+    {
+      "COMMON.NAME": "Sirkeer Malkoha",
+      "REP.FREQ": 0.1519
+    },
+    {
+      "COMMON.NAME": "Brooks's Leaf Warbler",
+      "REP.FREQ": 0.1517
+    },
+    {
+      "COMMON.NAME": "Forest Wagtail",
+      "REP.FREQ": 0.1512
+    },
+    {
+      "COMMON.NAME": "Red-tailed Minla",
+      "REP.FREQ": 0.1505
+    },
+    {
+      "COMMON.NAME": "Malabar Starling",
+      "REP.FREQ": 0.1504
+    },
+    {
+      "COMMON.NAME": "Crimson-naped Woodpecker",
+      "REP.FREQ": 0.1486
+    },
+    {
+      "COMMON.NAME": "Dark-rumped Rosefinch",
+      "REP.FREQ": 0.1468
+    },
+    {
+      "COMMON.NAME": "White-nest Swiftlet",
+      "REP.FREQ": 0.1466
+    },
+    {
+      "COMMON.NAME": "Hoary-throated Barwing",
+      "REP.FREQ": 0.1465
+    },
+    {
+      "COMMON.NAME": "Long-tailed Broadbill",
+      "REP.FREQ": 0.1464
+    },
+    {
+      "COMMON.NAME": "Mongolian Short-toed Lark",
+      "REP.FREQ": 0.1463
+    },
+    {
+      "COMMON.NAME": "Streak-throated Woodpecker",
+      "REP.FREQ": 0.1461
+    },
+    {
+      "COMMON.NAME": "Yellow-vented Flowerpecker",
+      "REP.FREQ": 0.1446
+    },
+    {
+      "COMMON.NAME": "Isabelline Wheatear",
+      "REP.FREQ": 0.1439
+    },
+    {
+      "COMMON.NAME": "Mrs. Gould's Sunbird",
+      "REP.FREQ": 0.1409
+    },
+    {
+      "COMMON.NAME": "Bank Swallow",
+      "REP.FREQ": 0.1409
+    },
+    {
+      "COMMON.NAME": "Black Bittern",
+      "REP.FREQ": 0.1405
+    },
+    {
+      "COMMON.NAME": "Thick-billed Warbler",
+      "REP.FREQ": 0.14
+    },
+    {
+      "COMMON.NAME": "Yellow-billed Chough",
+      "REP.FREQ": 0.1393
+    },
+    {
+      "COMMON.NAME": "Eastern Marsh Harrier",
+      "REP.FREQ": 0.1381
+    },
+    {
+      "COMMON.NAME": "Indian Vulture",
+      "REP.FREQ": 0.1375
+    },
+    {
+      "COMMON.NAME": "White-naped Yuhina",
+      "REP.FREQ": 0.1371
+    },
+    {
+      "COMMON.NAME": "Freckle-breasted Woodpecker",
+      "REP.FREQ": 0.1365
+    },
+    {
+      "COMMON.NAME": "Jungle Nightjar",
+      "REP.FREQ": 0.1361
+    },
+    {
+      "COMMON.NAME": "Ultramarine Flycatcher",
+      "REP.FREQ": 0.1358
+    },
+    {
+      "COMMON.NAME": "Dusky Eagle-Owl",
+      "REP.FREQ": 0.1355
+    },
+    {
+      "COMMON.NAME": "Streaked Weaver",
+      "REP.FREQ": 0.1354
+    },
+    {
+      "COMMON.NAME": "Pin-tailed Green-Pigeon",
+      "REP.FREQ": 0.1349
+    },
+    {
+      "COMMON.NAME": "Gray-sided Bush Warbler",
+      "REP.FREQ": 0.1349
+    },
+    {
+      "COMMON.NAME": "Gray-chinned Minivet",
+      "REP.FREQ": 0.1327
+    },
+    {
+      "COMMON.NAME": "Pygmy Flycatcher",
+      "REP.FREQ": 0.1324
+    },
+    {
+      "COMMON.NAME": "Scaly Laughingthrush",
+      "REP.FREQ": 0.1319
+    },
+    {
+      "COMMON.NAME": "Greater White-fronted Goose",
+      "REP.FREQ": 0.1314
+    },
+    {
+      "COMMON.NAME": "Alpine Swift",
+      "REP.FREQ": 0.1311
+    },
+    {
+      "COMMON.NAME": "Little Tern",
+      "REP.FREQ": 0.1306
+    },
+    {
+      "COMMON.NAME": "Gray-headed Fish-Eagle",
+      "REP.FREQ": 0.1291
+    },
+    {
+      "COMMON.NAME": "Heart-spotted Woodpecker",
+      "REP.FREQ": 0.1277
+    },
+    {
+      "COMMON.NAME": "Red-headed Bunting",
+      "REP.FREQ": 0.1271
+    },
+    {
+      "COMMON.NAME": "Cachar Bulbul",
+      "REP.FREQ": 0.1266
+    },
+    {
+      "COMMON.NAME": "Oriental Pratincole",
+      "REP.FREQ": 0.1264
+    },
+    {
+      "COMMON.NAME": "Andaman Shama",
+      "REP.FREQ": 0.1264
+    },
+    {
+      "COMMON.NAME": "Andaman Woodpecker",
+      "REP.FREQ": 0.1264
+    },
+    {
+      "COMMON.NAME": "Banded Bay Cuckoo",
+      "REP.FREQ": 0.1244
+    },
+    {
+      "COMMON.NAME": "Sooty Tern",
+      "REP.FREQ": 0.1242
+    },
+    {
+      "COMMON.NAME": "Rufous-throated Wren-Babbler",
+      "REP.FREQ": 0.1239
+    },
+    {
+      "COMMON.NAME": "Lesser Necklaced Laughingthrush",
+      "REP.FREQ": 0.1236
+    },
+    {
+      "COMMON.NAME": "Brown-crowned Scimitar-Babbler",
+      "REP.FREQ": 0.1235
+    },
+    {
+      "COMMON.NAME": "Brown Parrotbill",
+      "REP.FREQ": 0.1231
+    },
+    {
+      "COMMON.NAME": "Short-billed Minivet",
+      "REP.FREQ": 0.1227
+    },
+    {
+      "COMMON.NAME": "Blyth's Pipit",
+      "REP.FREQ": 0.1223
+    },
+    {
+      "COMMON.NAME": "Square-tailed Drongo-Cuckoo",
+      "REP.FREQ": 0.1223
+    },
+    {
+      "COMMON.NAME": "Barred Cuckoo-Dove",
+      "REP.FREQ": 0.1217
+    },
+    {
+      "COMMON.NAME": "Red-throated Pipit",
+      "REP.FREQ": 0.1215
+    },
+    {
+      "COMMON.NAME": "Andaman Cuckoo-Dove",
+      "REP.FREQ": 0.1214
+    },
+    {
+      "COMMON.NAME": "Wreathed Hornbill",
+      "REP.FREQ": 0.121
+    },
+    {
+      "COMMON.NAME": "Fulvous Whistling-Duck",
+      "REP.FREQ": 0.1207
+    },
+    {
+      "COMMON.NAME": "Alpine Accentor",
+      "REP.FREQ": 0.1202
+    },
+    {
+      "COMMON.NAME": "Yellow-vented Warbler",
+      "REP.FREQ": 0.1198
+    },
+    {
+      "COMMON.NAME": "Gray Peacock-Pheasant",
+      "REP.FREQ": 0.1186
+    },
+    {
+      "COMMON.NAME": "White-gorgeted Flycatcher",
+      "REP.FREQ": 0.1183
+    },
+    {
+      "COMMON.NAME": "White-cheeked Nuthatch",
+      "REP.FREQ": 0.118
+    },
+    {
+      "COMMON.NAME": "Pied Falconet",
+      "REP.FREQ": 0.116
+    },
+    {
+      "COMMON.NAME": "Short-eared Owl",
+      "REP.FREQ": 0.1156
+    },
+    {
+      "COMMON.NAME": "Western Crowned Warbler",
+      "REP.FREQ": 0.1137
+    },
+    {
+      "COMMON.NAME": "White-collared Blackbird",
+      "REP.FREQ": 0.1133
+    },
+    {
+      "COMMON.NAME": "Chestnut Thrush",
+      "REP.FREQ": 0.1124
+    },
+    {
+      "COMMON.NAME": "Common Wood-Pigeon",
+      "REP.FREQ": 0.1122
+    },
+    {
+      "COMMON.NAME": "Malabar Trogon",
+      "REP.FREQ": 0.1119
+    },
+    {
+      "COMMON.NAME": "Swamp Francolin",
+      "REP.FREQ": 0.1117
+    },
+    {
+      "COMMON.NAME": "Dollarbird",
+      "REP.FREQ": 0.1115
+    },
+    {
+      "COMMON.NAME": "Pacific Reef-Heron",
+      "REP.FREQ": 0.1113
+    },
+    {
+      "COMMON.NAME": "Golden-breasted Fulvetta",
+      "REP.FREQ": 0.1101
+    },
+    {
+      "COMMON.NAME": "Baikal Teal",
+      "REP.FREQ": 0.1095
+    },
+    {
+      "COMMON.NAME": "Greater Sand-Plover",
+      "REP.FREQ": 0.1088
+    },
+    {
+      "COMMON.NAME": "Carrion Crow",
+      "REP.FREQ": 0.1078
+    },
+    {
+      "COMMON.NAME": "Lapland Longspur",
+      "REP.FREQ": 0.1078
+    },
+    {
+      "COMMON.NAME": "Richard's Pipit",
+      "REP.FREQ": 0.1077
+    },
+    {
+      "COMMON.NAME": "Spotted Crake",
+      "REP.FREQ": 0.1052
+    },
+    {
+      "COMMON.NAME": "Black-headed Bunting",
+      "REP.FREQ": 0.105
+    },
+    {
+      "COMMON.NAME": "Wedge-tailed Green-Pigeon",
+      "REP.FREQ": 0.1048
+    },
+    {
+      "COMMON.NAME": "Brown-backed Needletail",
+      "REP.FREQ": 0.1044
+    },
+    {
+      "COMMON.NAME": "Pallas's Fish-Eagle",
+      "REP.FREQ": 0.1041
+    },
+    {
+      "COMMON.NAME": "Crested Bunting",
+      "REP.FREQ": 0.104
+    },
+    {
+      "COMMON.NAME": "Red-faced Liocichla",
+      "REP.FREQ": 0.1033
+    },
+    {
+      "COMMON.NAME": "Orange-breasted Green-Pigeon",
+      "REP.FREQ": 0.102
+    },
+    {
+      "COMMON.NAME": "Black-throated Parrotbill",
+      "REP.FREQ": 0.1013
+    },
+    {
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "REP.FREQ": 0.0988
+    },
+    {
+      "COMMON.NAME": "Terek Sandpiper",
+      "REP.FREQ": 0.0984
+    },
+    {
+      "COMMON.NAME": "Black-breasted Thrush",
+      "REP.FREQ": 0.0966
+    },
+    {
+      "COMMON.NAME": "Pallas's Grasshopper Warbler",
+      "REP.FREQ": 0.0966
+    },
+    {
+      "COMMON.NAME": "Andaman Cuckooshrike",
+      "REP.FREQ": 0.0961
+    },
+    {
+      "COMMON.NAME": "Altai Accentor",
+      "REP.FREQ": 0.0954
+    },
+    {
+      "COMMON.NAME": "Red-headed Bullfinch",
+      "REP.FREQ": 0.0947
+    },
+    {
+      "COMMON.NAME": "Lesser Coucal",
+      "REP.FREQ": 0.0946
+    },
+    {
+      "COMMON.NAME": "Speckled Wood-Pigeon",
+      "REP.FREQ": 0.0945
+    },
+    {
+      "COMMON.NAME": "Rufous-chinned Laughingthrush",
+      "REP.FREQ": 0.094
+    },
+    {
+      "COMMON.NAME": "Blue-winged Laughingthrush",
+      "REP.FREQ": 0.0928
+    },
+    {
+      "COMMON.NAME": "Indian Swiftlet",
+      "REP.FREQ": 0.0921
+    },
+    {
+      "COMMON.NAME": "Black-capped Kingfisher",
+      "REP.FREQ": 0.0915
+    },
+    {
+      "COMMON.NAME": "Black-browed Tit",
+      "REP.FREQ": 0.0914
+    },
+    {
+      "COMMON.NAME": "Long-tailed Sibia",
+      "REP.FREQ": 0.0914
+    },
+    {
+      "COMMON.NAME": "Rufous-breasted Bush-Robin",
+      "REP.FREQ": 0.0912
+    },
+    {
+      "COMMON.NAME": "Andaman Treepie",
+      "REP.FREQ": 0.091
+    },
+    {
+      "COMMON.NAME": "Spanish Sparrow",
+      "REP.FREQ": 0.091
+    },
+    {
+      "COMMON.NAME": "Rufous-throated Partridge",
+      "REP.FREQ": 0.0905
+    },
+    {
+      "COMMON.NAME": "Kashmir Nuthatch",
+      "REP.FREQ": 0.0886
+    },
+    {
+      "COMMON.NAME": "Orange Bullfinch",
+      "REP.FREQ": 0.0886
+    },
+    {
+      "COMMON.NAME": "Hill Pigeon",
+      "REP.FREQ": 0.0882
+    },
+    {
+      "COMMON.NAME": "Pale Blue Flycatcher",
+      "REP.FREQ": 0.0873
+    },
+    {
+      "COMMON.NAME": "Chestnut-eared Bunting",
+      "REP.FREQ": 0.086
+    },
+    {
+      "COMMON.NAME": "Blue-eared Kingfisher",
+      "REP.FREQ": 0.0857
+    },
+    {
+      "COMMON.NAME": "Greater Adjutant",
+      "REP.FREQ": 0.0856
+    },
+    {
+      "COMMON.NAME": "Slaty-backed Flycatcher",
+      "REP.FREQ": 0.0856
+    },
+    {
+      "COMMON.NAME": "Gray-lored Broadbill",
+      "REP.FREQ": 0.085
+    },
+    {
+      "COMMON.NAME": "Square-tailed Bulbul",
+      "REP.FREQ": 0.0842
+    },
+    {
+      "COMMON.NAME": "Long-billed Dowitcher",
+      "REP.FREQ": 0.0835
+    },
+    {
+      "COMMON.NAME": "Abbott's Babbler",
+      "REP.FREQ": 0.0827
+    },
+    {
+      "COMMON.NAME": "Himalayan Cutia",
+      "REP.FREQ": 0.0821
+    },
+    {
+      "COMMON.NAME": "Black-breasted Weaver",
+      "REP.FREQ": 0.0815
+    },
+    {
+      "COMMON.NAME": "Jerdon's Babbler",
+      "REP.FREQ": 0.081
+    },
+    {
+      "COMMON.NAME": "Amur Stonechat",
+      "REP.FREQ": 0.0809
+    },
+    {
+      "COMMON.NAME": "Black-headed Mountain Finch",
+      "REP.FREQ": 0.0809
+    },
+    {
+      "COMMON.NAME": "Twite",
+      "REP.FREQ": 0.0809
+    },
+    {
+      "COMMON.NAME": "Upland Buzzard",
+      "REP.FREQ": 0.0809
+    },
+    {
+      "COMMON.NAME": "White-browed Tit-Warbler",
+      "REP.FREQ": 0.0809
+    },
+    {
+      "COMMON.NAME": "Large-billed Leaf Warbler",
+      "REP.FREQ": 0.0807
+    },
+    {
+      "COMMON.NAME": "Black-eared Shrike-Babbler",
+      "REP.FREQ": 0.0784
+    },
+    {
+      "COMMON.NAME": "Dark-fronted Babbler",
+      "REP.FREQ": 0.0777
+    },
+    {
+      "COMMON.NAME": "Moustached Warbler",
+      "REP.FREQ": 0.0775
+    },
+    {
+      "COMMON.NAME": "Gray-crested Tit",
+      "REP.FREQ": 0.0773
+    },
+    {
+      "COMMON.NAME": "Spotted Elachura",
+      "REP.FREQ": 0.0763
+    },
+    {
+      "COMMON.NAME": "Andaman Nightjar",
+      "REP.FREQ": 0.0759
+    },
+    {
+      "COMMON.NAME": "Smoky Warbler",
+      "REP.FREQ": 0.0757
+    },
+    {
+      "COMMON.NAME": "Oriental Reed Warbler",
+      "REP.FREQ": 0.0748
+    },
+    {
+      "COMMON.NAME": "Assam Laughingthrush",
+      "REP.FREQ": 0.0743
+    },
+    {
+      "COMMON.NAME": "Collared Treepie",
+      "REP.FREQ": 0.0735
+    },
+    {
+      "COMMON.NAME": "Greater Flamingo",
+      "REP.FREQ": 0.0734
+    },
+    {
+      "COMMON.NAME": "Red-necked Falcon",
+      "REP.FREQ": 0.0727
+    },
+    {
+      "COMMON.NAME": "Red-necked Stint",
+      "REP.FREQ": 0.0726
+    },
+    {
+      "COMMON.NAME": "Ashy-headed Green-Pigeon",
+      "REP.FREQ": 0.0724
+    },
+    {
+      "COMMON.NAME": "Slender-billed Gull",
+      "REP.FREQ": 0.0721
+    },
+    {
+      "COMMON.NAME": "Spotted Bush Warbler",
+      "REP.FREQ": 0.0719
+    },
+    {
+      "COMMON.NAME": "Red-headed Vulture",
+      "REP.FREQ": 0.0717
+    },
+    {
+      "COMMON.NAME": "Brown Hornbill",
+      "REP.FREQ": 0.0703
+    },
+    {
+      "COMMON.NAME": "Streaked Wren-Babbler",
+      "REP.FREQ": 0.0703
+    },
+    {
+      "COMMON.NAME": "White-hooded Babbler",
+      "REP.FREQ": 0.0703
+    },
+    {
+      "COMMON.NAME": "Tundra Bean-Goose",
+      "REP.FREQ": 0.0701
+    },
+    {
+      "COMMON.NAME": "Western House-Martin",
+      "REP.FREQ": 0.0694
+    },
+    {
+      "COMMON.NAME": "White-throated Tit",
+      "REP.FREQ": 0.0686
+    },
+    {
+      "COMMON.NAME": "Gray-headed Parrotbill",
+      "REP.FREQ": 0.0686
+    },
+    {
+      "COMMON.NAME": "Long-tailed Thrush",
+      "REP.FREQ": 0.0686
+    },
+    {
+      "COMMON.NAME": "Manipur Fulvetta",
+      "REP.FREQ": 0.0686
+    },
+    {
+      "COMMON.NAME": "Sichuan Leaf Warbler",
+      "REP.FREQ": 0.0686
+    },
+    {
+      "COMMON.NAME": "Snowy-throated Babbler",
+      "REP.FREQ": 0.0686
+    },
+    {
+      "COMMON.NAME": "White-tailed Flycatcher",
+      "REP.FREQ": 0.0686
+    },
+    {
+      "COMMON.NAME": "Blyth's Rosefinch",
+      "REP.FREQ": 0.0664
+    },
+    {
+      "COMMON.NAME": "Long-eared Owl",
+      "REP.FREQ": 0.0664
+    },
+    {
+      "COMMON.NAME": "Reed Bunting",
+      "REP.FREQ": 0.0664
+    },
+    {
+      "COMMON.NAME": "Andaman Crake",
+      "REP.FREQ": 0.0657
+    },
+    {
+      "COMMON.NAME": "Himalayan Rubythroat",
+      "REP.FREQ": 0.0657
+    },
+    {
+      "COMMON.NAME": "White-crowned Forktail",
+      "REP.FREQ": 0.0654
+    },
+    {
+      "COMMON.NAME": "Red-throated Thrush",
+      "REP.FREQ": 0.0644
+    },
+    {
+      "COMMON.NAME": "Jerdon's Baza",
+      "REP.FREQ": 0.0642
+    },
+    {
+      "COMMON.NAME": "Black Baza",
+      "REP.FREQ": 0.0642
+    },
+    {
+      "COMMON.NAME": "Rosy Minivet",
+      "REP.FREQ": 0.0622
+    },
+    {
+      "COMMON.NAME": "Black-winged Snowfinch",
+      "REP.FREQ": 0.0612
+    },
+    {
+      "COMMON.NAME": "Fire-capped Tit",
+      "REP.FREQ": 0.0612
+    },
+    {
+      "COMMON.NAME": "Andaman Serpent-Eagle",
+      "REP.FREQ": 0.0607
+    },
+    {
+      "COMMON.NAME": "Malabar Woodshrike",
+      "REP.FREQ": 0.0604
+    },
+    {
+      "COMMON.NAME": "Spot-breasted Laughingthrush",
+      "REP.FREQ": 0.0604
+    },
+    {
+      "COMMON.NAME": "Red Crossbill",
+      "REP.FREQ": 0.0601
+    },
+    {
+      "COMMON.NAME": "Lesser Shortwing",
+      "REP.FREQ": 0.0589
+    },
+    {
+      "COMMON.NAME": "Rufous-vented Tit",
+      "REP.FREQ": 0.0588
+    },
+    {
+      "COMMON.NAME": "White-bellied Treepie",
+      "REP.FREQ": 0.0582
+    },
+    {
+      "COMMON.NAME": "Indian Blue Robin",
+      "REP.FREQ": 0.0578
+    },
+    {
+      "COMMON.NAME": "Himalayan Flameback",
+      "REP.FREQ": 0.0563
+    },
+    {
+      "COMMON.NAME": "Black-throated Munia",
+      "REP.FREQ": 0.0562
+    },
+    {
+      "COMMON.NAME": "Rufous-necked Hornbill",
+      "REP.FREQ": 0.0562
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Woodpecker",
+      "REP.FREQ": 0.0557
+    },
+    {
+      "COMMON.NAME": "Himalayan Shortwing",
+      "REP.FREQ": 0.0556
+    },
+    {
+      "COMMON.NAME": "White-cheeked Starling",
+      "REP.FREQ": 0.0555
+    },
+    {
+      "COMMON.NAME": "Tawny Lark",
+      "REP.FREQ": 0.0555
+    },
+    {
+      "COMMON.NAME": "Rufous Babbler",
+      "REP.FREQ": 0.0552
+    },
+    {
+      "COMMON.NAME": "Fire-tailed Myzornis",
+      "REP.FREQ": 0.0545
+    },
+    {
+      "COMMON.NAME": "Eastern Orphean Warbler",
+      "REP.FREQ": 0.0545
+    },
+    {
+      "COMMON.NAME": "Tawny Eagle",
+      "REP.FREQ": 0.0544
+    },
+    {
+      "COMMON.NAME": "Rufous-faced Warbler",
+      "REP.FREQ": 0.054
+    },
+    {
+      "COMMON.NAME": "Slender-billed Vulture",
+      "REP.FREQ": 0.054
+    },
+    {
+      "COMMON.NAME": "Little Owl",
+      "REP.FREQ": 0.0539
+    },
+    {
+      "COMMON.NAME": "Tibetan Lark",
+      "REP.FREQ": 0.0539
+    },
+    {
+      "COMMON.NAME": "Tibetan Partridge",
+      "REP.FREQ": 0.0539
+    },
+    {
+      "COMMON.NAME": "Himalayan Monal",
+      "REP.FREQ": 0.0532
+    },
+    {
+      "COMMON.NAME": "Himalayan White-browed Rosefinch",
+      "REP.FREQ": 0.053
+    },
+    {
+      "COMMON.NAME": "White-cheeked Partridge",
+      "REP.FREQ": 0.0529
+    },
+    {
+      "COMMON.NAME": "Eyebrowed Wren-Babbler",
+      "REP.FREQ": 0.0523
+    },
+    {
+      "COMMON.NAME": "Alpine Thrush",
+      "REP.FREQ": 0.0523
+    },
+    {
+      "COMMON.NAME": "Common Chaffinch",
+      "REP.FREQ": 0.0516
+    },
+    {
+      "COMMON.NAME": "Koklass Pheasant",
+      "REP.FREQ": 0.0513
+    },
+    {
+      "COMMON.NAME": "Oriental Hobby",
+      "REP.FREQ": 0.0506
+    },
+    {
+      "COMMON.NAME": "White-spectacled Warbler",
+      "REP.FREQ": 0.0506
+    },
+    {
+      "COMMON.NAME": "Long-toed Stint",
+      "REP.FREQ": 0.0506
+    },
+    {
+      "COMMON.NAME": "Pacific Swallow",
+      "REP.FREQ": 0.0506
+    },
+    {
+      "COMMON.NAME": "White-breasted Woodswallow",
+      "REP.FREQ": 0.0506
+    },
+    {
+      "COMMON.NAME": "Slaty-breasted Rail",
+      "REP.FREQ": 0.0506
+    },
+    {
+      "COMMON.NAME": "White-bellied Blue Flycatcher",
+      "REP.FREQ": 0.0504
+    },
+    {
+      "COMMON.NAME": "Black-browed Reed Warbler",
+      "REP.FREQ": 0.0498
+    },
+    {
+      "COMMON.NAME": "Black-faced Bunting",
+      "REP.FREQ": 0.0491
+    },
+    {
+      "COMMON.NAME": "Van Hasselt's Sunbird",
+      "REP.FREQ": 0.0491
+    },
+    {
+      "COMMON.NAME": "White-bellied Woodpecker",
+      "REP.FREQ": 0.049
+    },
+    {
+      "COMMON.NAME": "Great Slaty Woodpecker",
+      "REP.FREQ": 0.0488
+    },
+    {
+      "COMMON.NAME": "Lesser Flamingo",
+      "REP.FREQ": 0.0488
+    },
+    {
+      "COMMON.NAME": "Eurasian Hobby",
+      "REP.FREQ": 0.0488
+    },
+    {
+      "COMMON.NAME": "Common Shelduck",
+      "REP.FREQ": 0.0484
+    },
+    {
+      "COMMON.NAME": "Gray-sided Laughingthrush",
+      "REP.FREQ": 0.0476
+    },
+    {
+      "COMMON.NAME": "Painted Francolin",
+      "REP.FREQ": 0.0467
+    },
+    {
+      "COMMON.NAME": "Lesser Kestrel",
+      "REP.FREQ": 0.0462
+    },
+    {
+      "COMMON.NAME": "Black-breasted Parrotbill",
+      "REP.FREQ": 0.0457
+    },
+    {
+      "COMMON.NAME": "Black-headed Greenfinch",
+      "REP.FREQ": 0.0457
+    },
+    {
+      "COMMON.NAME": "Brown-throated Fulvetta",
+      "REP.FREQ": 0.0457
+    },
+    {
+      "COMMON.NAME": "Gold-naped Finch",
+      "REP.FREQ": 0.0457
+    },
+    {
+      "COMMON.NAME": "Hill Prinia",
+      "REP.FREQ": 0.0457
+    },
+    {
+      "COMMON.NAME": "Red-flanked Bluetail",
+      "REP.FREQ": 0.0457
+    },
+    {
+      "COMMON.NAME": "Rufous-headed Parrotbill",
+      "REP.FREQ": 0.0457
+    },
+    {
+      "COMMON.NAME": "White-browed Bush-Robin",
+      "REP.FREQ": 0.0455
+    },
+    {
+      "COMMON.NAME": "Spotted Laughingthrush",
+      "REP.FREQ": 0.0447
+    },
+    {
+      "COMMON.NAME": "Black-crowned Sparrow-Lark",
+      "REP.FREQ": 0.0444
+    },
+    {
+      "COMMON.NAME": "Kashmir Nutcracker",
+      "REP.FREQ": 0.0443
+    },
+    {
+      "COMMON.NAME": "Rook",
+      "REP.FREQ": 0.0443
+    },
+    {
+      "COMMON.NAME": "Common Tern",
+      "REP.FREQ": 0.0442
+    },
+    {
+      "COMMON.NAME": "Gray Nightjar",
+      "REP.FREQ": 0.0441
+    },
+    {
+      "COMMON.NAME": "Gray-necked Bunting",
+      "REP.FREQ": 0.0433
+    },
+    {
+      "COMMON.NAME": "Jack Snipe",
+      "REP.FREQ": 0.0432
+    },
+    {
+      "COMMON.NAME": "Hodgson's Frogmouth",
+      "REP.FREQ": 0.043
+    },
+    {
+      "COMMON.NAME": "Eurasian Crag-Martin",
+      "REP.FREQ": 0.0425
+    },
+    {
+      "COMMON.NAME": "Black-headed Shrike-Babbler",
+      "REP.FREQ": 0.0419
+    },
+    {
+      "COMMON.NAME": "Hume's Lark",
+      "REP.FREQ": 0.0419
+    },
+    {
+      "COMMON.NAME": "Dunlin",
+      "REP.FREQ": 0.0412
+    },
+    {
+      "COMMON.NAME": "Andaman Wood-Pigeon",
+      "REP.FREQ": 0.0405
+    },
+    {
+      "COMMON.NAME": "Mountain Bamboo-Partridge",
+      "REP.FREQ": 0.0402
+    },
+    {
+      "COMMON.NAME": "Malabar Lark",
+      "REP.FREQ": 0.04
+    },
+    {
+      "COMMON.NAME": "Rufous-throated Fulvetta",
+      "REP.FREQ": 0.0393
+    },
+    {
+      "COMMON.NAME": "White-throated Bushchat",
+      "REP.FREQ": 0.0388
+    },
+    {
+      "COMMON.NAME": "Falcated Duck",
+      "REP.FREQ": 0.0384
+    },
+    {
+      "COMMON.NAME": "Green-crowned Warbler",
+      "REP.FREQ": 0.038
+    },
+    {
+      "COMMON.NAME": "Eurasian Goshawk",
+      "REP.FREQ": 0.0379
+    },
+    {
+      "COMMON.NAME": "Naumann's Thrush",
+      "REP.FREQ": 0.0376
+    },
+    {
+      "COMMON.NAME": "Blue-naped Pitta",
+      "REP.FREQ": 0.0374
+    },
+    {
+      "COMMON.NAME": "Collared Falconet",
+      "REP.FREQ": 0.0373
+    },
+    {
+      "COMMON.NAME": "Rock Bush-Quail",
+      "REP.FREQ": 0.0372
+    },
+    {
+      "COMMON.NAME": "Bar-tailed Godwit",
+      "REP.FREQ": 0.0364
+    },
+    {
+      "COMMON.NAME": "Painted Sandgrouse",
+      "REP.FREQ": 0.0361
+    },
+    {
+      "COMMON.NAME": "Black-and-yellow Grosbeak",
+      "REP.FREQ": 0.036
+    },
+    {
+      "COMMON.NAME": "Violet Cuckoo",
+      "REP.FREQ": 0.0354
+    },
+    {
+      "COMMON.NAME": "Chestnut-winged Cuckoo",
+      "REP.FREQ": 0.0348
+    },
+    {
+      "COMMON.NAME": "Yellow-eyed Pigeon",
+      "REP.FREQ": 0.0344
+    },
+    {
+      "COMMON.NAME": "Baikal Bush Warbler",
+      "REP.FREQ": 0.0344
+    },
+    {
+      "COMMON.NAME": "Lesser Fish-Eagle",
+      "REP.FREQ": 0.0338
+    },
+    {
+      "COMMON.NAME": "Hodgson's Treecreeper",
+      "REP.FREQ": 0.0338
+    },
+    {
+      "COMMON.NAME": "Tibetan Serin",
+      "REP.FREQ": 0.0338
+    },
+    {
+      "COMMON.NAME": "Desert Lark",
+      "REP.FREQ": 0.0333
+    },
+    {
+      "COMMON.NAME": "Satyr Tragopan",
+      "REP.FREQ": 0.0327
+    },
+    {
+      "COMMON.NAME": "White-tailed Iora",
+      "REP.FREQ": 0.0326
+    },
+    {
+      "COMMON.NAME": "Merlin",
+      "REP.FREQ": 0.0325
+    },
+    {
+      "COMMON.NAME": "West Himalayan Bush Warbler",
+      "REP.FREQ": 0.0314
+    },
+    {
+      "COMMON.NAME": "Siberian Blue Robin",
+      "REP.FREQ": 0.0313
+    },
+    {
+      "COMMON.NAME": "Sri Lanka Frogmouth",
+      "REP.FREQ": 0.0312
+    },
+    {
+      "COMMON.NAME": "Blyth's Paradise-Flycatcher",
+      "REP.FREQ": 0.0311
+    },
+    {
+      "COMMON.NAME": "Andaman Boobook",
+      "REP.FREQ": 0.0303
+    },
+    {
+      "COMMON.NAME": "Black-naped Tern",
+      "REP.FREQ": 0.0303
+    },
+    {
+      "COMMON.NAME": "Nicobar Megapode",
+      "REP.FREQ": 0.0303
+    },
+    {
+      "COMMON.NAME": "Brown-cheeked Rail",
+      "REP.FREQ": 0.0295
+    },
+    {
+      "COMMON.NAME": "Chestnut Munia",
+      "REP.FREQ": 0.0295
+    },
+    {
+      "COMMON.NAME": "Chinese Rubythroat",
+      "REP.FREQ": 0.0295
+    },
+    {
+      "COMMON.NAME": "Spot-winged Starling",
+      "REP.FREQ": 0.0295
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Eagle",
+      "REP.FREQ": 0.0283
+    },
+    {
+      "COMMON.NAME": "Sandwich Tern",
+      "REP.FREQ": 0.0275
+    },
+    {
+      "COMMON.NAME": "Malabar Imperial-Pigeon",
+      "REP.FREQ": 0.0272
+    },
+    {
+      "COMMON.NAME": "Blanford's Snowfinch",
+      "REP.FREQ": 0.027
+    },
+    {
+      "COMMON.NAME": "Eurasian Eagle-Owl",
+      "REP.FREQ": 0.027
+    },
+    {
+      "COMMON.NAME": "Ground Tit",
+      "REP.FREQ": 0.027
+    },
+    {
+      "COMMON.NAME": "Himalayan Snowcock",
+      "REP.FREQ": 0.027
+    },
+    {
+      "COMMON.NAME": "Mongolian Finch",
+      "REP.FREQ": 0.027
+    },
+    {
+      "COMMON.NAME": "Streaked Rosefinch",
+      "REP.FREQ": 0.027
+    },
+    {
+      "COMMON.NAME": "Tibetan Snowcock",
+      "REP.FREQ": 0.027
+    },
+    {
+      "COMMON.NAME": "Himalayan Thrush",
+      "REP.FREQ": 0.0265
+    },
+    {
+      "COMMON.NAME": "Mountain Imperial-Pigeon",
+      "REP.FREQ": 0.0265
+    },
+    {
+      "COMMON.NAME": "Laggar Falcon",
+      "REP.FREQ": 0.0258
+    },
+    {
+      "COMMON.NAME": "Mountain Chiffchaff",
+      "REP.FREQ": 0.0255
+    },
+    {
+      "COMMON.NAME": "Rufous-vented Grass Babbler",
+      "REP.FREQ": 0.0255
+    },
+    {
+      "COMMON.NAME": "White Stork",
+      "REP.FREQ": 0.0253
+    },
+    {
+      "COMMON.NAME": "Andaman Masked-Owl",
+      "REP.FREQ": 0.0253
+    },
+    {
+      "COMMON.NAME": "Arctic Warbler",
+      "REP.FREQ": 0.0253
+    },
+    {
+      "COMMON.NAME": "Chinese Pond-Heron",
+      "REP.FREQ": 0.0253
+    },
+    {
+      "COMMON.NAME": "Nicobar Imperial-Pigeon",
+      "REP.FREQ": 0.0253
+    },
+    {
+      "COMMON.NAME": "Pied Imperial-Pigeon",
+      "REP.FREQ": 0.0253
+    },
+    {
+      "COMMON.NAME": "Yellow-rumped Honeyguide",
+      "REP.FREQ": 0.025
+    },
+    {
+      "COMMON.NAME": "Spot-winged Grosbeak",
+      "REP.FREQ": 0.0248
+    },
+    {
+      "COMMON.NAME": "Large Scimitar-Babbler",
+      "REP.FREQ": 0.0245
+    },
+    {
+      "COMMON.NAME": "Eurasian Oystercatcher",
+      "REP.FREQ": 0.0245
+    },
+    {
+      "COMMON.NAME": "Fork-tailed Drongo-Cuckoo",
+      "REP.FREQ": 0.0245
+    },
+    {
+      "COMMON.NAME": "Sapphire Flycatcher",
+      "REP.FREQ": 0.0244
+    },
+    {
+      "COMMON.NAME": "Ashy Wood-Pigeon",
+      "REP.FREQ": 0.024
+    },
+    {
+      "COMMON.NAME": "Himalayan Owl",
+      "REP.FREQ": 0.024
+    },
+    {
+      "COMMON.NAME": "Asian House-Martin",
+      "REP.FREQ": 0.0239
+    },
+    {
+      "COMMON.NAME": "Nilgiri Wood-Pigeon",
+      "REP.FREQ": 0.0237
+    },
+    {
+      "COMMON.NAME": "Blossom-headed Parakeet",
+      "REP.FREQ": 0.0237
+    },
+    {
+      "COMMON.NAME": "Common Quail",
+      "REP.FREQ": 0.0236
+    },
+    {
+      "COMMON.NAME": "Eurasian Bittern",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Bianchi's Warbler",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Black-crowned Scimitar-Babbler",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Black-necked Crane",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Blanford's Rosefinch",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Eurasian Siskin",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Hume's Bush Warbler",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Long-billed Plover",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Pale-billed Parrotbill",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Red-billed Scimitar-Babbler",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Streak-throated Barwing",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Ward's Trogon",
+      "REP.FREQ": 0.0229
+    },
+    {
+      "COMMON.NAME": "Cream-colored Courser",
+      "REP.FREQ": 0.0222
+    },
+    {
+      "COMMON.NAME": "Persian Wheatear",
+      "REP.FREQ": 0.0222
+    },
+    {
+      "COMMON.NAME": "Trumpeter Finch",
+      "REP.FREQ": 0.0222
+    },
+    {
+      "COMMON.NAME": "Tawny Owl",
+      "REP.FREQ": 0.0221
+    },
+    {
+      "COMMON.NAME": "Rusty-tailed Flycatcher",
+      "REP.FREQ": 0.022
+    },
+    {
+      "COMMON.NAME": "Rain Quail",
+      "REP.FREQ": 0.0219
+    },
+    {
+      "COMMON.NAME": "Collared Pratincole",
+      "REP.FREQ": 0.0214
+    },
+    {
+      "COMMON.NAME": "Pale-capped Pigeon",
+      "REP.FREQ": 0.021
+    },
+    {
+      "COMMON.NAME": "Broad-billed Sandpiper",
+      "REP.FREQ": 0.0204
+    },
+    {
+      "COMMON.NAME": "Daurian Starling",
+      "REP.FREQ": 0.0202
+    },
+    {
+      "COMMON.NAME": "Ruddy Kingfisher",
+      "REP.FREQ": 0.0202
+    },
+    {
+      "COMMON.NAME": "Chin Hills Wren-Babbler",
+      "REP.FREQ": 0.0201
+    },
+    {
+      "COMMON.NAME": "Hume's Treecreeper",
+      "REP.FREQ": 0.0201
+    },
+    {
+      "COMMON.NAME": "Mount Victoria Babax",
+      "REP.FREQ": 0.0201
+    },
+    {
+      "COMMON.NAME": "Spot-throated Babbler",
+      "REP.FREQ": 0.0201
+    },
+    {
+      "COMMON.NAME": "Aberrant Bush Warbler",
+      "REP.FREQ": 0.0197
+    },
+    {
+      "COMMON.NAME": "Chestnut-backed Laughingthrush",
+      "REP.FREQ": 0.0196
+    },
+    {
+      "COMMON.NAME": "Marsh Babbler",
+      "REP.FREQ": 0.0196
+    },
+    {
+      "COMMON.NAME": "White-bellied Minivet",
+      "REP.FREQ": 0.0194
+    },
+    {
+      "COMMON.NAME": "Cheer Pheasant",
+      "REP.FREQ": 0.019
+    },
+    {
+      "COMMON.NAME": "Upland Pipit",
+      "REP.FREQ": 0.019
+    },
+    {
+      "COMMON.NAME": "Bristled Grassbird",
+      "REP.FREQ": 0.0189
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Bulbul",
+      "REP.FREQ": 0.0172
+    },
+    {
+      "COMMON.NAME": "Crab-Plover",
+      "REP.FREQ": 0.017
+    },
+    {
+      "COMMON.NAME": "Pallid Scops-Owl",
+      "REP.FREQ": 0.0169
+    },
+    {
+      "COMMON.NAME": "Himalayan Beautiful Rosefinch",
+      "REP.FREQ": 0.0168
+    },
+    {
+      "COMMON.NAME": "Indian Spotted Creeper",
+      "REP.FREQ": 0.0166
+    },
+    {
+      "COMMON.NAME": "White-browed Bushchat",
+      "REP.FREQ": 0.0166
+    },
+    {
+      "COMMON.NAME": "Brown-winged Kingfisher",
+      "REP.FREQ": 0.0166
+    },
+    {
+      "COMMON.NAME": "Oriental Bay-Owl",
+      "REP.FREQ": 0.0162
+    },
+    {
+      "COMMON.NAME": "Bimaculated Lark",
+      "REP.FREQ": 0.0162
+    },
+    {
+      "COMMON.NAME": "Pale Martin",
+      "REP.FREQ": 0.016
+    },
+    {
+      "COMMON.NAME": "Andaman Scops-Owl",
+      "REP.FREQ": 0.0152
+    },
+    {
+      "COMMON.NAME": "Ashy Minivet",
+      "REP.FREQ": 0.0152
+    },
+    {
+      "COMMON.NAME": "Mangrove Whistler",
+      "REP.FREQ": 0.0152
+    },
+    {
+      "COMMON.NAME": "Nicobar Hooded Pitta",
+      "REP.FREQ": 0.0152
+    },
+    {
+      "COMMON.NAME": "Nicobar Parakeet",
+      "REP.FREQ": 0.0152
+    },
+    {
+      "COMMON.NAME": "Nicobar Pigeon",
+      "REP.FREQ": 0.0152
+    },
+    {
+      "COMMON.NAME": "Nicobar Serpent-Eagle",
+      "REP.FREQ": 0.0152
+    },
+    {
+      "COMMON.NAME": "White-naped Tit",
+      "REP.FREQ": 0.0151
+    },
+    {
+      "COMMON.NAME": "Bengal Florican",
+      "REP.FREQ": 0.0147
+    },
+    {
+      "COMMON.NAME": "Burmese Shrike",
+      "REP.FREQ": 0.0147
+    },
+    {
+      "COMMON.NAME": "Swamp Grass Babbler",
+      "REP.FREQ": 0.0147
+    },
+    {
+      "COMMON.NAME": "Namaqua Dove",
+      "REP.FREQ": 0.0142
+    },
+    {
+      "COMMON.NAME": "Blue-cheeked Bee-eater",
+      "REP.FREQ": 0.0133
+    },
+    {
+      "COMMON.NAME": "Eurasian Woodcock",
+      "REP.FREQ": 0.0131
+    },
+    {
+      "COMMON.NAME": "Gray-crowned Prinia",
+      "REP.FREQ": 0.0131
+    },
+    {
+      "COMMON.NAME": "Long-billed Thrush",
+      "REP.FREQ": 0.0131
+    },
+    {
+      "COMMON.NAME": "Striolated Bunting",
+      "REP.FREQ": 0.0129
+    },
+    {
+      "COMMON.NAME": "Eared Grebe",
+      "REP.FREQ": 0.0128
+    },
+    {
+      "COMMON.NAME": "White-bellied Redstart",
+      "REP.FREQ": 0.0127
+    },
+    {
+      "COMMON.NAME": "Asian Desert Warbler",
+      "REP.FREQ": 0.0127
+    },
+    {
+      "COMMON.NAME": "Parasitic Jaeger",
+      "REP.FREQ": 0.0122
+    },
+    {
+      "COMMON.NAME": "Great Knot",
+      "REP.FREQ": 0.0121
+    },
+    {
+      "COMMON.NAME": "Common Grasshopper Warbler",
+      "REP.FREQ": 0.0121
+    },
+    {
+      "COMMON.NAME": "Tytler's Leaf Warbler",
+      "REP.FREQ": 0.0119
+    },
+    {
+      "COMMON.NAME": "Buff-breasted Babbler",
+      "REP.FREQ": 0.0113
+    },
+    {
+      "COMMON.NAME": "Spot-breasted Parrotbill",
+      "REP.FREQ": 0.0113
+    },
+    {
+      "COMMON.NAME": "Greater Hoopoe-Lark",
+      "REP.FREQ": 0.0111
+    },
+    {
+      "COMMON.NAME": "White-throated Redstart",
+      "REP.FREQ": 0.0109
+    },
+    {
+      "COMMON.NAME": "European Honey-buzzard",
+      "REP.FREQ": 0.0105
+    },
+    {
+      "COMMON.NAME": "Brown-rumped Minivet",
+      "REP.FREQ": 0.0104
+    },
+    {
+      "COMMON.NAME": "Chinese Egret",
+      "REP.FREQ": 0.0101
+    },
+    {
+      "COMMON.NAME": "Chinese Sparrowhawk",
+      "REP.FREQ": 0.0101
+    },
+    {
+      "COMMON.NAME": "Nicobar Jungle Flycatcher",
+      "REP.FREQ": 0.0101
+    },
+    {
+      "COMMON.NAME": "Nicobar Scops-Owl",
+      "REP.FREQ": 0.0101
+    },
+    {
+      "COMMON.NAME": "Nilgiri Flycatcher",
+      "REP.FREQ": 0.0098
+    },
+    {
+      "COMMON.NAME": "Asian Stubtail",
+      "REP.FREQ": 0.0098
+    },
+    {
+      "COMMON.NAME": "Baer's Pochard",
+      "REP.FREQ": 0.0098
+    },
+    {
+      "COMMON.NAME": "Dark-sided Thrush",
+      "REP.FREQ": 0.0098
+    },
+    {
+      "COMMON.NAME": "Hill Blue Flycatcher",
+      "REP.FREQ": 0.0098
+    },
+    {
+      "COMMON.NAME": "Jerdon's Bushchat",
+      "REP.FREQ": 0.0098
+    },
+    {
+      "COMMON.NAME": "White-rumped Spinetail",
+      "REP.FREQ": 0.0096
+    },
+    {
+      "COMMON.NAME": "Common Ringed Plover",
+      "REP.FREQ": 0.0091
+    },
+    {
+      "COMMON.NAME": "Hypocolius",
+      "REP.FREQ": 0.0089
+    },
+    {
+      "COMMON.NAME": "Sykes's Nightjar",
+      "REP.FREQ": 0.0089
+    },
+    {
+      "COMMON.NAME": "Chestnut-crowned Bush Warbler",
+      "REP.FREQ": 0.0088
+    },
+    {
+      "COMMON.NAME": "Green Shrike-Babbler",
+      "REP.FREQ": 0.0088
+    },
+    {
+      "COMMON.NAME": "Palani Laughingthrush",
+      "REP.FREQ": 0.0087
+    },
+    {
+      "COMMON.NAME": "Hill Swallow",
+      "REP.FREQ": 0.0077
+    },
+    {
+      "COMMON.NAME": "Red-fronted Rosefinch",
+      "REP.FREQ": 0.0073
+    },
+    {
+      "COMMON.NAME": "Siberian Pipit",
+      "REP.FREQ": 0.0073
+    },
+    {
+      "COMMON.NAME": "White-crowned Penduline-Tit",
+      "REP.FREQ": 0.0073
+    },
+    {
+      "COMMON.NAME": "Black-backed Dwarf-Kingfisher",
+      "REP.FREQ": 0.0072
+    },
+    {
+      "COMMON.NAME": "Black-and-orange Flycatcher",
+      "REP.FREQ": 0.007
+    },
+    {
+      "COMMON.NAME": "Immaculate Cupwing",
+      "REP.FREQ": 0.0066
+    },
+    {
+      "COMMON.NAME": "Spot-bellied Eagle-Owl",
+      "REP.FREQ": 0.0065
+    },
+    {
+      "COMMON.NAME": "Thick-billed Green-Pigeon",
+      "REP.FREQ": 0.0062
+    },
+    {
+      "COMMON.NAME": "European Bee-eater",
+      "REP.FREQ": 0.0061
+    },
+    {
+      "COMMON.NAME": "Saunders's Tern",
+      "REP.FREQ": 0.0053
+    },
+    {
+      "COMMON.NAME": "Chestnut-cheeked Starling",
+      "REP.FREQ": 0.0051
+    },
+    {
+      "COMMON.NAME": "Himalayan Cuckoo",
+      "REP.FREQ": 0.0051
+    },
+    {
+      "COMMON.NAME": "Eastern Spot-billed Duck",
+      "REP.FREQ": 0.0049
+    },
+    {
+      "COMMON.NAME": "Indian Grassbird",
+      "REP.FREQ": 0.0049
+    },
+    {
+      "COMMON.NAME": "Mandarin Duck",
+      "REP.FREQ": 0.0049
+    },
+    {
+      "COMMON.NAME": "Rusty-bellied Shortwing",
+      "REP.FREQ": 0.0049
+    },
+    {
+      "COMMON.NAME": "Slender-billed Babbler",
+      "REP.FREQ": 0.0049
+    },
+    {
+      "COMMON.NAME": "White-winged Duck",
+      "REP.FREQ": 0.0049
+    },
+    {
+      "COMMON.NAME": "Golden-headed Cisticola",
+      "REP.FREQ": 0.0048
+    },
+    {
+      "COMMON.NAME": "Spectacled Finch",
+      "REP.FREQ": 0.0044
+    },
+    {
+      "COMMON.NAME": "Spot-winged Rosefinch",
+      "REP.FREQ": 0.0044
+    },
+    {
+      "COMMON.NAME": "Tawny Fish-Owl",
+      "REP.FREQ": 0.0044
+    },
+    {
+      "COMMON.NAME": "Vinaceous Rosefinch",
+      "REP.FREQ": 0.0044
+    },
+    {
+      "COMMON.NAME": "Great Eared-Nightjar",
+      "REP.FREQ": 0.0043
+    },
+    {
+      "COMMON.NAME": "Blue-fronted Robin",
+      "REP.FREQ": 0.0037
+    },
+    {
+      "COMMON.NAME": "Greater Scaup",
+      "REP.FREQ": 0.0037
+    },
+    {
+      "COMMON.NAME": "Lanceolated Warbler",
+      "REP.FREQ": 0.0037
+    },
+    {
+      "COMMON.NAME": "Yellow-legged Buttonquail",
+      "REP.FREQ": 0.0035
+    },
+    {
+      "COMMON.NAME": "Wayanad Laughingthrush",
+      "REP.FREQ": 0.0035
+    },
+    {
+      "COMMON.NAME": "White-bellied Sholakili",
+      "REP.FREQ": 0.0033
+    },
+    {
+      "COMMON.NAME": "Blyth's Swift",
+      "REP.FREQ": 0.0031
+    },
+    {
+      "COMMON.NAME": "Common Swift",
+      "REP.FREQ": 0.0031
+    },
+    {
+      "COMMON.NAME": "Painted Bush-Quail",
+      "REP.FREQ": 0.003
+    },
+    {
+      "COMMON.NAME": "Legge's Hawk-Eagle",
+      "REP.FREQ": 0.0029
+    },
+    {
+      "COMMON.NAME": "Asian Dowitcher",
+      "REP.FREQ": 0.0025
+    },
+    {
+      "COMMON.NAME": "Nilgiri Laughingthrush",
+      "REP.FREQ": 0.0023
+    },
+    {
+      "COMMON.NAME": "Collared Grosbeak",
+      "REP.FREQ": 0.0022
+    },
+    {
+      "COMMON.NAME": "Snow Partridge",
+      "REP.FREQ": 0.0022
+    },
+    {
+      "COMMON.NAME": "Common Flameback",
+      "REP.FREQ": 0.0021
+    },
+    {
+      "COMMON.NAME": "Common Cuckoo",
+      "REP.FREQ": 0.002
+    },
+    {
+      "COMMON.NAME": "Nilgiri Sholakili",
+      "REP.FREQ": 0.0019
+    },
+    {
+      "COMMON.NAME": "Blue-breasted Quail",
+      "REP.FREQ": 0.0018
+    },
+    {
+      "COMMON.NAME": "Firethroat",
+      "REP.FREQ": 0.0018
+    },
+    {
+      "COMMON.NAME": "Smew",
+      "REP.FREQ": 0.0018
+    },
+    {
+      "COMMON.NAME": "Broad-tailed Grassbird",
+      "REP.FREQ": 0.0018
+    },
+    {
+      "COMMON.NAME": "Spotted Sandgrouse",
+      "REP.FREQ": 0.0018
+    },
+    {
+      "COMMON.NAME": "Nilgiri Thrush",
+      "REP.FREQ": 0.0017
+    },
+    {
+      "COMMON.NAME": "Singing Bushlark",
+      "REP.FREQ": 0.0013
+    },
+    {
+      "COMMON.NAME": "Mangrove Pitta",
+      "REP.FREQ": 0.0012
+    },
+    {
+      "COMMON.NAME": "Pied Thrush",
+      "REP.FREQ": 0.0012
+    },
+    {
+      "COMMON.NAME": "Malayan Night Heron",
+      "REP.FREQ": 0.0011
+    },
+    {
+      "COMMON.NAME": "Sri Lanka Bay-Owl",
+      "REP.FREQ": 0.001
+    },
+    {
+      "COMMON.NAME": "Amur Falcon",
+      "REP.FREQ": 0.0009
+    },
+    {
+      "COMMON.NAME": "Forest Owlet",
+      "REP.FREQ": 0.0009
+    },
+    {
+      "COMMON.NAME": "Masked Booby",
+      "REP.FREQ": 0.0009
+    },
+    {
+      "COMMON.NAME": "Nilgiri Pipit",
+      "REP.FREQ": 0.0006
+    },
+    {
+      "COMMON.NAME": "Bridled Tern",
+      "REP.FREQ": 0.0005
+    },
+    {
+      "COMMON.NAME": "Slaty-legged Crake",
+      "REP.FREQ": 0.0005
+    },
+    {
+      "COMMON.NAME": "Dark-sided Flycatcher",
+      "REP.FREQ": 0.0003
+    },
+    {
+      "COMMON.NAME": "Kashmir Flycatcher",
+      "REP.FREQ": 0.0003
+    },
+    {
+      "COMMON.NAME": "White-winged Tern",
+      "REP.FREQ": 0.0003
+    }
+  ]
+}

@@ -43,7 +43,7 @@ interface EventHeroProps {
 
 export function EventHero({ event, showStats = true, subtitle }: EventHeroProps) {
   const long = event.name.length > 48;
-  const hasResults = event.dataStage !== 'none';
+  const hasResults = event.dataStage !== 'none' && event.hasResults !== false;
   return (
     <header className="relative">
       <Breadcrumbs
@@ -54,7 +54,7 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
         ]}
         className="mb-5"
       />
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-center">
+      <div className="grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] lg:items-center">
         <div className="min-w-0">
           {event.parentSlug && (
             <div className="mb-3">
@@ -64,9 +64,11 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
           <div className="mb-4 flex flex-wrap gap-1.5">
             <StatusChip status={event.status} wording="long" />
             <Chip tone="neutral">{CATEGORY_LABEL[event.category]}</Chip>
-            <Chip tone="outline" className="border-hairline">
-              {DATA_STAGE_LABEL[event.dataStage]}
-            </Chip>
+            {hasResults && (
+              <Chip tone="outline" className="border-hairline">
+                {DATA_STAGE_LABEL[event.dataStage]}
+              </Chip>
+            )}
           </div>
           <h1
             className={cn(

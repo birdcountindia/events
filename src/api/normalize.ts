@@ -69,7 +69,7 @@ export function slugify(text: string): string {
     .replace(/^-|-$/g, '');
 }
 
-/** Google Sheet campus row (see mocks/campusSheet.ts for the column names). */
+/** Google Sheet campus row (column names as in the campus registration sheet). */
 export interface CampusSheetRow {
   'Campus Name': string;
   City: string;

@@ -35,7 +35,7 @@ function message(
     case 'preliminary':
       return 'Detailed reporting coming soon. Figures may change when final results are published.';
     case 'final':
-      return `Reviewed figures${asOf ? `, published ${formatTimestampDate(asOf)}` : ''}.`;
+      return `Figures from the Bird Count India analysis outputs${asOf ? ` (files dated ${formatTimestampDate(asOf)})` : ''}.`;
     case 'none':
       return status === 'upcoming'
         ? `The count runs ${range}. Results will appear here once it begins.`

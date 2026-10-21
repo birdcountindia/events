@@ -25,7 +25,7 @@ export default defineConfig({
     port: PORT,
     reuseExistingServer: !process.env.CI,
     // Deterministic "today" and fast mock responses for stable tests.
-    env: { VITE_REFERENCE_DATE: '2026-10-01', VITE_MOCK_LATENCY: '60' },
+    env: { VITE_REFERENCE_DATE: '2026-10-01' },
     timeout: 60_000,
   },
 });

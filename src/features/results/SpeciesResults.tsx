@@ -1,7 +1,7 @@
 import type { EventResults, SpeciesSummary } from '@/api/types';
-import { formatNumber } from '@/lib/format';
 import { DataTable, type Column } from '@/components/ui/DataTable';
 import { SpeciesTile } from '@/components/species/SpeciesTile';
+import { NotableSpeciesList } from '@/components/report/NotableSpeciesList';
 
 const COLUMNS: Column<SpeciesSummary & { rank: number }>[] = [
   { key: 'rank', header: '#', value: (s) => s.rank, align: 'right' },
@@ -19,22 +19,24 @@ const COLUMNS: Column<SpeciesSummary & { rank: number }>[] = [
     ),
   },
   {
-    key: 'checklists',
-    header: 'Checklists',
-    value: (s) => s.checklists,
-    align: 'right',
-    render: (s) => formatNumber(s.checklists),
-  },
-  {
     key: 'frequency',
-    header: 'Frequency',
+    header: 'Reporting frequency',
     value: (s) => s.frequency ?? null,
     align: 'right',
-    render: (s) => (s.frequency == null ? 'N/A' : `${s.frequency.toLocaleString('en-IN')}%`),
+    render: (s) =>
+      s.frequency == null ? (
+        <span className="text-muted">Not available</span>
+      ) : (
+        `${s.frequency.toLocaleString('en-IN')}%`
+      ),
   },
 ];
 
-/** Species highlights: top five tiles, a sortable list, and top species per region. */
+/**
+ * Species highlights: top five tiles, the full list with reporting frequency
+ * (% of checklists, from the outputs' species list), flagged species, and the
+ * most common species per region.
+ */
 export function SpeciesResults({ results }: { results: EventResults }) {
   const ranked = results.topSpecies.map((s, i) => ({ ...s, rank: i + 1 }));
   return (
@@ -50,11 +52,12 @@ export function SpeciesResults({ results }: { results: EventResults }) {
         rows={ranked}
         columns={COLUMNS}
         rowKey={(s) => s.code}
-        caption="Species reported, by number of checklists"
+        caption="Species reported, by share of checklists"
         searchLabel="Search species"
-        initialSort={{ key: 'checklists', dir: 'desc' }}
+        initialSort={{ key: 'frequency', dir: 'desc' }}
       />
-      {results.speciesByRegion && (
+      <NotableSpeciesList species={results.notableSpecies} />
+      {results.speciesByRegion && results.speciesByRegion.length > 0 && (
         <div>
           <h3 className="mb-3 font-display text-xl">Most common species by region</h3>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

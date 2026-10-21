@@ -144,16 +144,16 @@ test.describe('Out in the field carousel', () => {
     await page.clock.install();
     await page.goto('/');
     const slide = page.locator('#moments-slide');
-    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 5/);
     await expect(slide.getByRole('link', { name: 'GBBC 2026' })).toBeVisible();
     await expect(slide.getByRole('link', { name: 'P. Jeganathan' })).toBeVisible();
     await page.getByRole('button', { name: 'Next photo' }).first().click();
-    await expect(slide).toHaveAttribute('aria-label', /^2 of 7/);
-    await page.getByRole('button', { name: /Show photo 3: Onam/ }).click();
-    await expect(slide).toHaveAttribute('aria-label', /^3 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^2 of 5/);
+    await page.getByRole('button', { name: /Show photo 3: OBC 2026/ }).click();
+    await expect(slide).toHaveAttribute('aria-label', /^3 of 5/);
     // The active card is now the pause control, so it names the slideshow.
     await expect(
-      page.getByRole('button', { name: /^(Pause|Play) slideshow \(showing photo 3: Onam/ }),
+      page.getByRole('button', { name: /^(Pause|Play) slideshow \(showing photo 3: OBC 2026/ }),
     ).toBeVisible();
     await expect(slide.getByRole('link', { name: 'View event' })).toHaveAttribute(
       'href',
@@ -162,7 +162,7 @@ test.describe('Out in the field carousel', () => {
     await page.getByRole('button', { name: 'Previous photo' }).first().click();
     await page.getByRole('button', { name: 'Previous photo' }).first().click();
     await page.getByRole('button', { name: 'Previous photo' }).first().click();
-    await expect(slide).toHaveAttribute('aria-label', /^7 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^5 of 5/);
   });
 
   test('auto-rotates through every photo every 7 seconds, even on hover and after clicks', async ({
@@ -171,24 +171,24 @@ test.describe('Out in the field carousel', () => {
     await page.clock.install();
     await page.goto('/');
     const slide = page.locator('#moments-slide');
-    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 5/);
     // Still on photo 1 well before 7 s (margin for real page-load time), then advances.
     await page.clock.runFor(5000);
-    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 5/);
     await page.clock.runFor(2200);
-    await expect(slide).toHaveAttribute('aria-label', /^2 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^2 of 5/);
     // Hovering does not stop it.
     await slide.hover();
     await page.clock.runFor(7100);
-    await expect(slide).toHaveAttribute('aria-label', /^3 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^3 of 5/);
     // Clicking an arrow restarts the timer but keeps rotating.
     await page.getByRole('button', { name: 'Next photo' }).filter({ visible: true }).click();
-    await expect(slide).toHaveAttribute('aria-label', /^4 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^4 of 5/);
     await page.clock.runFor(7100);
-    await expect(slide).toHaveAttribute('aria-label', /^5 of 7/);
-    // Cycles through all seven and wraps round.
-    await page.clock.runFor(7100 * 3);
-    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^5 of 5/);
+    // Cycles through all five and wraps round.
+    await page.clock.runFor(7100);
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 5/);
   });
 
   test('rotating never scrolls the page', async ({ browser }) => {
@@ -203,8 +203,8 @@ test.describe('Out in the field carousel', () => {
       await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
       const before = await page.evaluate(() => window.scrollY);
       expect(before).toBeGreaterThan(500);
-      await page.clock.runFor(7100 * 6);
-      await expect(page.locator('#moments-slide')).toHaveAttribute('aria-label', /^7 of 7/);
+      await page.clock.runFor(7100 * 4);
+      await expect(page.locator('#moments-slide')).toHaveAttribute('aria-label', /^5 of 5/);
       expect(await page.evaluate(() => window.scrollY)).toBe(before);
       await page.close();
     }
@@ -216,8 +216,8 @@ test.describe('Out in the field carousel', () => {
     await page.goto('/');
     const strip = page.getByRole('list', { name: 'Choose a photo' });
     await expect(strip).toBeVisible();
-    await page.clock.runFor(7100 * 5);
-    await expect(page.locator('#moments-slide')).toHaveAttribute('aria-label', /^6 of 7/);
+    await page.clock.runFor(7100 * 4);
+    await expect(page.locator('#moments-slide')).toHaveAttribute('aria-label', /^5 of 5/);
     await expect.poll(() => strip.evaluate((el) => el.scrollLeft)).toBeGreaterThan(100);
     await page.close();
   });
@@ -228,10 +228,10 @@ test.describe('Out in the field carousel', () => {
     const slide = page.locator('#moments-slide');
     await page.getByRole('button', { name: /^Pause slideshow/ }).click();
     await page.clock.runFor(30000);
-    await expect(slide).toHaveAttribute('aria-label', /^1 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^1 of 5/);
     await page.getByRole('button', { name: /^Play slideshow/ }).click();
     await page.clock.runFor(7100);
-    await expect(slide).toHaveAttribute('aria-label', /^2 of 7/);
+    await expect(slide).toHaveAttribute('aria-label', /^2 of 5/);
   });
 
   test('arrows sit at the bottom on phones', async ({ browser }) => {
@@ -272,15 +272,9 @@ test.describe('page features', () => {
     await expect(page).toHaveURL(/sort=least/);
     await expect(page.locator('main figcaption').first()).not.toHaveText(most[0]!);
     const least = await names();
-    // Counted species lead both orders, one the reverse of the other; uncounted follow.
-    let counted = most.length;
-    while (
-      counted > 0 &&
-      least.slice(0, counted).join('|') !== most.slice(0, counted).reverse().join('|')
-    ) {
-      counted -= 1;
-    }
-    expect(counted).toBeGreaterThan(5);
+    // Least reported starts with species recorded in a single count; most reported
+    // with those recorded in every count. No overlap on the first page.
+    expect(least.filter((n) => most.includes(n))).toEqual([]);
     // Tiles no longer show a checklist count.
     await expect(page.locator('main figcaption').first()).not.toContainText(/\d{2,}/);
   });
@@ -345,29 +339,25 @@ test.describe('page features', () => {
   test('species can be searched by event name and sorted by status', async ({ page }) => {
     await page.goto('/species');
     await expect(page.locator('main figcaption').first()).toBeVisible();
-    await page.getByRole('searchbox', { name: /search species/i }).fill('Himalayan');
+    await page.getByRole('searchbox', { name: /search species/i }).fill('Himalayan Bird');
     await expect(
       page.getByRole('status').filter({ hasText: /recorded at HBC 2026/ }),
     ).toBeVisible();
-    await expect(page.locator('main').getByText('Himalayan Monal', { exact: true })).toBeVisible();
+    // Satyr Tragopan appears in HBC_2026_speclist.json.
+    await page.getByRole('searchbox', { name: /search species/i }).fill('Tragopan');
+    await expect(page.locator('main').getByText('Satyr Tragopan', { exact: true })).toBeVisible();
     await page.getByRole('searchbox', { name: /search species/i }).fill('');
     const select = page.getByLabel('Sort by');
     await expect(select.locator('option')).toHaveText([
       'Most reported',
       'Least reported',
       'Name (A–Z)',
-      'Endemic',
       'SoIB priority',
-      'IUCN Red List',
-      'Migratory',
     ]);
-    await select.selectOption('iucn');
-    await expect(page).toHaveURL(/sort=iucn/);
-    const first = page.locator('main figcaption').first();
-    await expect(first).toContainText('Greater Adjutant');
-    await expect(first).toContainText('IUCN: EN');
-    await select.selectOption('endemic');
-    await expect(page.locator('main figcaption').first()).toContainText('Endemic to India');
+    await select.selectOption('soib');
+    await expect(page).toHaveURL(/sort=soib/);
+    // Only the SoIB status the outputs state is shown.
+    await expect(page.locator('main figcaption').first()).toContainText('SoIB: High priority');
   });
 
   test('About BCI downloads raw data as CSV and shows the credited hornbill', async ({ page }) => {
@@ -388,7 +378,8 @@ test.describe('page features', () => {
   test('individual event pages keep Partners and Collaborators', async ({ page }) => {
     await page.goto('/events/onam-bird-count-2026');
     await expect(page.getByRole('heading', { name: /partners and collaborators/i })).toBeVisible();
-    await expect(page.locator('#partners').getByText('Kerala Birders Collective')).toBeVisible();
+    // The outputs name no partners, so none are invented.
+    await expect(page.locator('#partners').getByText(/haven’t been listed yet/)).toBeVisible();
   });
 
   test('event pages end with their own partners and have no Explore the data section', async ({
@@ -420,14 +411,7 @@ test.describe('page features', () => {
     const heading = page.getByRole('heading', { name: /partners and collaborators/i });
     await expect(heading).toBeVisible();
     const section = page.locator('section[aria-labelledby="partners-title"]');
-    for (const name of [
-      'Bird Count India',
-      'Kerala Birders Collective',
-      'Himalayan Birding Network',
-      'Women in Birding India',
-    ]) {
-      await expect(section.getByText(name, { exact: true })).toBeVisible();
-    }
+    await expect(section.getByText('Partner logo').first()).toBeVisible();
     // It is the last section on the page.
     expect(await page.locator('main section').last().getAttribute('aria-labelledby')).toBe(
       'partners-title',

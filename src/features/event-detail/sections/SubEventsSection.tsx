@@ -7,10 +7,16 @@ import { StatusChip } from '@/components/events/StatusChip';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { Section } from './Section';
 
-/** Parent events: pick a sub-event, or open the cumulative results (wireframe 6). */
+/**
+ * Parent events: pick a sub-event, in date order. The cumulative-results link
+ * appears only when the parent has a results record of its own.
+ */
 export function SubEventsSection({ event }: { event: BCIEvent }) {
   const { data: events, isPending } = useEvents();
-  const subs = event.subEvents ?? [];
+  const start = (slug: string) => events?.find((e) => e.slug === slug)?.startDate ?? '';
+  const subs = [...(event.subEvents ?? [])].sort((a, b) =>
+    start(a.slug).localeCompare(start(b.slug)),
+  );
 
   return (
     <Section
@@ -56,23 +62,25 @@ export function SubEventsSection({ event }: { event: BCIEvent }) {
         </ul>
       )}
 
-      <Link
-        to={`/events/${event.slug}/results`}
-        className="group mt-6 flex flex-wrap items-center justify-between gap-3 border-2 border-line bg-panel px-5 py-5 text-panel-ink shadow-brut transition-transform hover:-translate-y-0.5"
-      >
-        <span className="flex items-center gap-3">
-          <LayersIcon className="size-7" />
-          <span>
-            <span className="block font-display text-2xl">{event.name}</span>
-            <span className="text-sm text-panel-muted">
-              Cumulative results · All {subs.length} events
+      {event.hasResults !== false && (
+        <Link
+          to={`/events/${event.slug}/results`}
+          className="group mt-6 flex flex-wrap items-center justify-between gap-3 border-2 border-line bg-panel px-5 py-5 text-panel-ink shadow-brut transition-transform hover:-translate-y-0.5"
+        >
+          <span className="flex items-center gap-3">
+            <LayersIcon className="size-7" />
+            <span>
+              <span className="block font-display text-2xl">{event.name}</span>
+              <span className="text-sm text-panel-muted">
+                Cumulative results · All {subs.length} events
+              </span>
             </span>
           </span>
-        </span>
-        <span className="flex items-center gap-1.5 font-bold">
-          View <ArrowRight className="size-5 transition-transform group-hover:translate-x-1" />
-        </span>
-      </Link>
+          <span className="flex items-center gap-1.5 font-bold">
+            View <ArrowRight className="size-5 transition-transform group-hover:translate-x-1" />
+          </span>
+        </Link>
+      )}
     </Section>
   );
 }

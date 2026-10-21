@@ -1,0 +1,40 @@
+{
+  "Overall stats": [
+    {
+      "Number of": "eBirders",
+      "Values": 534
+    },
+    {
+      "Number of": "observations",
+      "Values": 25951
+    },
+    {
+      "Number of": "lists (all types)",
+      "Values": 1467
+    },
+    {
+      "Number of": "unique lists",
+      "Values": 1049
+    },
+    {
+      "Number of": "complete lists",
+      "Values": 1336
+    },
+    {
+      "Number of": "unique lists with media",
+      "Values": 123
+    },
+    {
+      "Number of": "species",
+      "Values": 688
+    },
+    {
+      "Number of": "locations",
+      "Values": 795
+    },
+    {
+      "Number of": "person hours",
+      "Values": 1772.7333
+    }
+  ]
+}

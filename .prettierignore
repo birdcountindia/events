@@ -6,3 +6,7 @@ test-results
 src/assets/geo
 docs/screenshots
 design-reference
+
+# Generated data and the R pipeline outputs (kept byte-for-byte)
+public/data/bci
+outputs

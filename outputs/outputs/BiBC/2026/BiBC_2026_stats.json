@@ -1,0 +1,1581 @@
+{
+  "Participation (overall)": [
+    {
+      "REGION": "IN-AS",
+      "REGION.NAME": "Assam",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 73,
+      "DAY2": 79,
+      "DAY3": 72,
+      "DAY4": 84,
+      "ALL.DAYS": 176
+    },
+    {
+      "REGION": "IN-AS",
+      "REGION.NAME": "Assam",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 206,
+      "DAY2": 197,
+      "DAY3": 104,
+      "DAY4": 150,
+      "ALL.DAYS": 657
+    },
+    {
+      "REGION": "IN-AS",
+      "REGION.NAME": "Assam",
+      "TOTAL": "SPECIES",
+      "DAY1": 274,
+      "DAY2": 284,
+      "DAY3": 261,
+      "DAY4": 281,
+      "ALL.DAYS": 376
+    }
+  ],
+  "Participation (subregions)": [
+    {
+      "REGION": "IN-AS-BA",
+      "REGION.NAME": "Barpeta",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 2,
+      "DAY3": 4,
+      "DAY4": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-BA",
+      "REGION.NAME": "Barpeta",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 4,
+      "DAY2": 2,
+      "DAY3": 4,
+      "DAY4": 2,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-AS-BA",
+      "REGION.NAME": "Barpeta",
+      "TOTAL": "SPECIES",
+      "DAY1": 35,
+      "DAY2": 36,
+      "DAY3": 61,
+      "DAY4": 34,
+      "ALL.DAYS": 71
+    },
+    {
+      "REGION": "IN-AS-BI",
+      "REGION.NAME": "Biswanath",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 3,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-BI",
+      "REGION.NAME": "Biswanath",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 7,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 16,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-AS-BI",
+      "REGION.NAME": "Biswanath",
+      "TOTAL": "SPECIES",
+      "DAY1": 14,
+      "DAY2": 9,
+      "DAY3": 6,
+      "DAY4": 66,
+      "ALL.DAYS": 70
+    },
+    {
+      "REGION": "IN-AS-BK",
+      "REGION.NAME": "Baksa",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 19,
+      "DAY2": 19,
+      "DAY3": 11,
+      "DAY4": 3,
+      "ALL.DAYS": 24
+    },
+    {
+      "REGION": "IN-AS-BK",
+      "REGION.NAME": "Baksa",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 59,
+      "DAY2": 52,
+      "DAY3": 10,
+      "DAY4": 3,
+      "ALL.DAYS": 124
+    },
+    {
+      "REGION": "IN-AS-BK",
+      "REGION.NAME": "Baksa",
+      "TOTAL": "SPECIES",
+      "DAY1": 167,
+      "DAY2": 170,
+      "DAY3": 105,
+      "DAY4": 90,
+      "ALL.DAYS": 223
+    },
+    {
+      "REGION": "IN-AS-BO",
+      "REGION.NAME": "Bongaigaon",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-BO",
+      "REGION.NAME": "Bongaigaon",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-BO",
+      "REGION.NAME": "Bongaigaon",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 14,
+      "DAY4": 0,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-AS-CA",
+      "REGION.NAME": "Cachar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 1,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-CA",
+      "REGION.NAME": "Cachar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 1,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-CA",
+      "REGION.NAME": "Cachar",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 15,
+      "DAY3": 37,
+      "DAY4": 1,
+      "ALL.DAYS": 44
+    },
+    {
+      "REGION": "IN-AS-CR",
+      "REGION.NAME": "Chirang",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-CR",
+      "REGION.NAME": "Chirang",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-CR",
+      "REGION.NAME": "Chirang",
+      "TOTAL": "SPECIES",
+      "DAY1": 13,
+      "DAY2": 12,
+      "DAY3": 0,
+      "DAY4": 10,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-AS-DA",
+      "REGION.NAME": "Darrang",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 9,
+      "ALL.DAYS": 11
+    },
+    {
+      "REGION": "IN-AS-DA",
+      "REGION.NAME": "Darrang",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 15,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-AS-DA",
+      "REGION.NAME": "Darrang",
+      "TOTAL": "SPECIES",
+      "DAY1": 17,
+      "DAY2": 9,
+      "DAY3": 0,
+      "DAY4": 85,
+      "ALL.DAYS": 90
+    },
+    {
+      "REGION": "IN-AS-DB",
+      "REGION.NAME": "Dhubri",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-DB",
+      "REGION.NAME": "Dhubri",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-DB",
+      "REGION.NAME": "Dhubri",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 9,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-AS-DI",
+      "REGION.NAME": "Dibrugarh",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-AS-DI",
+      "REGION.NAME": "Dibrugarh",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 2,
+      "ALL.DAYS": 8
+    },
+    {
+      "REGION": "IN-AS-DI",
+      "REGION.NAME": "Dibrugarh",
+      "TOTAL": "SPECIES",
+      "DAY1": 24,
+      "DAY2": 14,
+      "DAY3": 14,
+      "DAY4": 49,
+      "ALL.DAYS": 68
+    },
+    {
+      "REGION": "IN-AS-DM",
+      "REGION.NAME": "Dhemaji",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-DM",
+      "REGION.NAME": "Dhemaji",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-DM",
+      "REGION.NAME": "Dhemaji",
+      "TOTAL": "SPECIES",
+      "DAY1": 35,
+      "DAY2": 0,
+      "DAY3": 12,
+      "DAY4": 0,
+      "ALL.DAYS": 47
+    },
+    {
+      "REGION": "IN-AS-GG",
+      "REGION.NAME": "Golaghat",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 9,
+      "DAY2": 11,
+      "DAY3": 8,
+      "DAY4": 5,
+      "ALL.DAYS": 18
+    },
+    {
+      "REGION": "IN-AS-GG",
+      "REGION.NAME": "Golaghat",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 12,
+      "DAY2": 53,
+      "DAY3": 11,
+      "DAY4": 10,
+      "ALL.DAYS": 86
+    },
+    {
+      "REGION": "IN-AS-GG",
+      "REGION.NAME": "Golaghat",
+      "TOTAL": "SPECIES",
+      "DAY1": 90,
+      "DAY2": 145,
+      "DAY3": 93,
+      "DAY4": 130,
+      "ALL.DAYS": 183
+    },
+    {
+      "REGION": "IN-AS-GP",
+      "REGION.NAME": "Goalpara",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 3,
+      "DAY4": 0,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-AS-GP",
+      "REGION.NAME": "Goalpara",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 4,
+      "DAY4": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-AS-GP",
+      "REGION.NAME": "Goalpara",
+      "TOTAL": "SPECIES",
+      "DAY1": 23,
+      "DAY2": 1,
+      "DAY3": 43,
+      "DAY4": 0,
+      "ALL.DAYS": 58
+    },
+    {
+      "REGION": "IN-AS-JO",
+      "REGION.NAME": "Jorhat",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-JO",
+      "REGION.NAME": "Jorhat",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-JO",
+      "REGION.NAME": "Jorhat",
+      "TOTAL": "SPECIES",
+      "DAY1": 67,
+      "DAY2": 0,
+      "DAY3": 16,
+      "DAY4": 0,
+      "ALL.DAYS": 78
+    },
+    {
+      "REGION": "IN-AS-KA",
+      "REGION.NAME": "Karbi Anglong",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 3,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-KA",
+      "REGION.NAME": "Karbi Anglong",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 9,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-AS-KA",
+      "REGION.NAME": "Karbi Anglong",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 67,
+      "DAY3": 4,
+      "DAY4": 0,
+      "ALL.DAYS": 68
+    },
+    {
+      "REGION": "IN-AS-KK",
+      "REGION.NAME": "Kokrajhar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-KK",
+      "REGION.NAME": "Kokrajhar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-KK",
+      "REGION.NAME": "Kokrajhar",
+      "TOTAL": "SPECIES",
+      "DAY1": 33,
+      "DAY2": 6,
+      "DAY3": 1,
+      "DAY4": 30,
+      "ALL.DAYS": 41
+    },
+    {
+      "REGION": "IN-AS-KM",
+      "REGION.NAME": "Kamrup Metropolitan",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 18,
+      "DAY2": 7,
+      "DAY3": 6,
+      "DAY4": 16,
+      "ALL.DAYS": 41
+    },
+    {
+      "REGION": "IN-AS-KM",
+      "REGION.NAME": "Kamrup Metropolitan",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 28,
+      "DAY2": 8,
+      "DAY3": 8,
+      "DAY4": 17,
+      "ALL.DAYS": 61
+    },
+    {
+      "REGION": "IN-AS-KM",
+      "REGION.NAME": "Kamrup Metropolitan",
+      "TOTAL": "SPECIES",
+      "DAY1": 82,
+      "DAY2": 106,
+      "DAY3": 100,
+      "DAY4": 79,
+      "ALL.DAYS": 173
+    },
+    {
+      "REGION": "IN-AS-KP",
+      "REGION.NAME": "Kamrup",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 3,
+      "DAY4": 11,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-AS-KP",
+      "REGION.NAME": "Kamrup",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 3,
+      "DAY4": 6,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-AS-KP",
+      "REGION.NAME": "Kamrup",
+      "TOTAL": "SPECIES",
+      "DAY1": 23,
+      "DAY2": 53,
+      "DAY3": 27,
+      "DAY4": 73,
+      "ALL.DAYS": 94
+    },
+    {
+      "REGION": "IN-AS-LA",
+      "REGION.NAME": "Lakhimpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 4,
+      "DAY3": 1,
+      "DAY4": 2,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-AS-LA",
+      "REGION.NAME": "Lakhimpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 4,
+      "DAY2": 6,
+      "DAY3": 3,
+      "DAY4": 6,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-AS-LA",
+      "REGION.NAME": "Lakhimpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 24,
+      "DAY2": 60,
+      "DAY3": 17,
+      "DAY4": 40,
+      "ALL.DAYS": 82
+    },
+    {
+      "REGION": "IN-AS-MJ",
+      "REGION.NAME": "Majuli",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 5,
+      "DAY3": 0,
+      "DAY4": 4,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-AS-MJ",
+      "REGION.NAME": "Majuli",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 2,
+      "DAY2": 15,
+      "DAY3": 0,
+      "DAY4": 6,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-AS-MJ",
+      "REGION.NAME": "Majuli",
+      "TOTAL": "SPECIES",
+      "DAY1": 32,
+      "DAY2": 51,
+      "DAY3": 0,
+      "DAY4": 19,
+      "ALL.DAYS": 68
+    },
+    {
+      "REGION": "IN-AS-NC",
+      "REGION.NAME": "Dima Hasao",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 2,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-NC",
+      "REGION.NAME": "Dima Hasao",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 2,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-NC",
+      "REGION.NAME": "Dima Hasao",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 17,
+      "ALL.DAYS": 17
+    },
+    {
+      "REGION": "IN-AS-NG",
+      "REGION.NAME": "Nagaon",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 9,
+      "DAY2": 4,
+      "DAY3": 2,
+      "DAY4": 4,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-AS-NG",
+      "REGION.NAME": "Nagaon",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 13,
+      "DAY2": 4,
+      "DAY3": 2,
+      "DAY4": 4,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-AS-NG",
+      "REGION.NAME": "Nagaon",
+      "TOTAL": "SPECIES",
+      "DAY1": 82,
+      "DAY2": 47,
+      "DAY3": 27,
+      "DAY4": 4,
+      "ALL.DAYS": 103
+    },
+    {
+      "REGION": "IN-AS-NL",
+      "REGION.NAME": "Nalbari",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-NL",
+      "REGION.NAME": "Nalbari",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-NL",
+      "REGION.NAME": "Nalbari",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 9,
+      "DAY3": 2,
+      "DAY4": 7,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-AS-SI",
+      "REGION.NAME": "Sivasagar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 3,
+      "DAY4": 2,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-SI",
+      "REGION.NAME": "Sivasagar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 3,
+      "DAY3": 2,
+      "DAY4": 2,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-AS-SI",
+      "REGION.NAME": "Sivasagar",
+      "TOTAL": "SPECIES",
+      "DAY1": 47,
+      "DAY2": 24,
+      "DAY3": 25,
+      "DAY4": 22,
+      "ALL.DAYS": 62
+    },
+    {
+      "REGION": "IN-AS-SO",
+      "REGION.NAME": "Sonitpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 10,
+      "DAY2": 7,
+      "DAY3": 12,
+      "DAY4": 17,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-AS-SO",
+      "REGION.NAME": "Sonitpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 42,
+      "DAY2": 17,
+      "DAY3": 24,
+      "DAY4": 31,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-AS-SO",
+      "REGION.NAME": "Sonitpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 150,
+      "DAY2": 58,
+      "DAY3": 118,
+      "DAY4": 107,
+      "ALL.DAYS": 199
+    },
+    {
+      "REGION": "IN-AS-TI",
+      "REGION.NAME": "Tinsukia",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 9,
+      "DAY3": 13,
+      "DAY4": 12,
+      "ALL.DAYS": 24
+    },
+    {
+      "REGION": "IN-AS-TI",
+      "REGION.NAME": "Tinsukia",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 17,
+      "DAY2": 15,
+      "DAY3": 22,
+      "DAY4": 24,
+      "ALL.DAYS": 78
+    },
+    {
+      "REGION": "IN-AS-TI",
+      "REGION.NAME": "Tinsukia",
+      "TOTAL": "SPECIES",
+      "DAY1": 50,
+      "DAY2": 123,
+      "DAY3": 91,
+      "DAY4": 117,
+      "ALL.DAYS": 193
+    },
+    {
+      "REGION": "IN-AS-UD",
+      "REGION.NAME": "Udalguri",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-UD",
+      "REGION.NAME": "Udalguri",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-UD",
+      "REGION.NAME": "Udalguri",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 15,
+      "DAY3": 23,
+      "DAY4": 0,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-AS-WK",
+      "REGION.NAME": "West Karbi Anglong",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-WK",
+      "REGION.NAME": "West Karbi Anglong",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-WK",
+      "REGION.NAME": "West Karbi Anglong",
+      "TOTAL": "SPECIES",
+      "DAY1": 4,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 4
+    }
+  ],
+  "Checklists per subregion": [
+    {
+      "REGION": "IN-AS-BK",
+      "REGION.NAME": "Baksa",
+      "DAY1": 59,
+      "DAY2": 52,
+      "DAY3": 10,
+      "DAY4": 3,
+      "ALL.DAYS": 124
+    },
+    {
+      "REGION": "IN-AS-SO",
+      "REGION.NAME": "Sonitpur",
+      "DAY1": 42,
+      "DAY2": 17,
+      "DAY3": 24,
+      "DAY4": 31,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-AS-GG",
+      "REGION.NAME": "Golaghat",
+      "DAY1": 12,
+      "DAY2": 53,
+      "DAY3": 11,
+      "DAY4": 10,
+      "ALL.DAYS": 86
+    },
+    {
+      "REGION": "IN-AS-TI",
+      "REGION.NAME": "Tinsukia",
+      "DAY1": 17,
+      "DAY2": 15,
+      "DAY3": 22,
+      "DAY4": 24,
+      "ALL.DAYS": 78
+    },
+    {
+      "REGION": "IN-AS-KM",
+      "REGION.NAME": "Kamrup Metropolitan",
+      "DAY1": 28,
+      "DAY2": 8,
+      "DAY3": 8,
+      "DAY4": 17,
+      "ALL.DAYS": 61
+    },
+    {
+      "REGION": "IN-AS-BI",
+      "REGION.NAME": "Biswanath",
+      "DAY1": 7,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 16,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-AS-MJ",
+      "REGION.NAME": "Majuli",
+      "DAY1": 2,
+      "DAY2": 15,
+      "DAY3": 0,
+      "DAY4": 6,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-AS-NG",
+      "REGION.NAME": "Nagaon",
+      "DAY1": 13,
+      "DAY2": 4,
+      "DAY3": 2,
+      "DAY4": 4,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-AS-LA",
+      "REGION.NAME": "Lakhimpur",
+      "DAY1": 4,
+      "DAY2": 6,
+      "DAY3": 3,
+      "DAY4": 6,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-AS-DA",
+      "REGION.NAME": "Darrang",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 15,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-AS-KP",
+      "REGION.NAME": "Kamrup",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 3,
+      "DAY4": 6,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-AS-BA",
+      "REGION.NAME": "Barpeta",
+      "DAY1": 4,
+      "DAY2": 2,
+      "DAY3": 4,
+      "DAY4": 2,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-AS-KA",
+      "REGION.NAME": "Karbi Anglong",
+      "DAY1": 0,
+      "DAY2": 9,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-AS-SI",
+      "REGION.NAME": "Sivasagar",
+      "DAY1": 3,
+      "DAY2": 3,
+      "DAY3": 2,
+      "DAY4": 2,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-AS-DI",
+      "REGION.NAME": "Dibrugarh",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 2,
+      "ALL.DAYS": 8
+    },
+    {
+      "REGION": "IN-AS-GP",
+      "REGION.NAME": "Goalpara",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 4,
+      "DAY4": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-AS-CA",
+      "REGION.NAME": "Cachar",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 1,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-JO",
+      "REGION.NAME": "Jorhat",
+      "DAY1": 3,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-CR",
+      "REGION.NAME": "Chirang",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-DM",
+      "REGION.NAME": "Dhemaji",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-KK",
+      "REGION.NAME": "Kokrajhar",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-NL",
+      "REGION.NAME": "Nalbari",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-UD",
+      "REGION.NAME": "Udalguri",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-NC",
+      "REGION.NAME": "Dima Hasao",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 2,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-BO",
+      "REGION.NAME": "Bongaigaon",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-DB",
+      "REGION.NAME": "Dhubri",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-WK",
+      "REGION.NAME": "West Karbi Anglong",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    }
+  ],
+  "Species per subregion": [
+    {
+      "REGION": "IN-AS-BK",
+      "REGION.NAME": "Baksa",
+      "DAY1": 167,
+      "DAY2": 170,
+      "DAY3": 105,
+      "DAY4": 90,
+      "ALL.DAYS": 223
+    },
+    {
+      "REGION": "IN-AS-SO",
+      "REGION.NAME": "Sonitpur",
+      "DAY1": 150,
+      "DAY2": 58,
+      "DAY3": 118,
+      "DAY4": 107,
+      "ALL.DAYS": 199
+    },
+    {
+      "REGION": "IN-AS-TI",
+      "REGION.NAME": "Tinsukia",
+      "DAY1": 50,
+      "DAY2": 123,
+      "DAY3": 91,
+      "DAY4": 117,
+      "ALL.DAYS": 193
+    },
+    {
+      "REGION": "IN-AS-GG",
+      "REGION.NAME": "Golaghat",
+      "DAY1": 90,
+      "DAY2": 145,
+      "DAY3": 93,
+      "DAY4": 130,
+      "ALL.DAYS": 183
+    },
+    {
+      "REGION": "IN-AS-KM",
+      "REGION.NAME": "Kamrup Metropolitan",
+      "DAY1": 82,
+      "DAY2": 106,
+      "DAY3": 100,
+      "DAY4": 79,
+      "ALL.DAYS": 173
+    },
+    {
+      "REGION": "IN-AS-NG",
+      "REGION.NAME": "Nagaon",
+      "DAY1": 82,
+      "DAY2": 47,
+      "DAY3": 27,
+      "DAY4": 4,
+      "ALL.DAYS": 103
+    },
+    {
+      "REGION": "IN-AS-KP",
+      "REGION.NAME": "Kamrup",
+      "DAY1": 23,
+      "DAY2": 53,
+      "DAY3": 27,
+      "DAY4": 73,
+      "ALL.DAYS": 94
+    },
+    {
+      "REGION": "IN-AS-DA",
+      "REGION.NAME": "Darrang",
+      "DAY1": 17,
+      "DAY2": 9,
+      "DAY3": 0,
+      "DAY4": 85,
+      "ALL.DAYS": 90
+    },
+    {
+      "REGION": "IN-AS-LA",
+      "REGION.NAME": "Lakhimpur",
+      "DAY1": 24,
+      "DAY2": 60,
+      "DAY3": 17,
+      "DAY4": 40,
+      "ALL.DAYS": 82
+    },
+    {
+      "REGION": "IN-AS-JO",
+      "REGION.NAME": "Jorhat",
+      "DAY1": 67,
+      "DAY2": 0,
+      "DAY3": 16,
+      "DAY4": 0,
+      "ALL.DAYS": 78
+    },
+    {
+      "REGION": "IN-AS-BA",
+      "REGION.NAME": "Barpeta",
+      "DAY1": 35,
+      "DAY2": 36,
+      "DAY3": 61,
+      "DAY4": 34,
+      "ALL.DAYS": 71
+    },
+    {
+      "REGION": "IN-AS-BI",
+      "REGION.NAME": "Biswanath",
+      "DAY1": 14,
+      "DAY2": 9,
+      "DAY3": 6,
+      "DAY4": 66,
+      "ALL.DAYS": 70
+    },
+    {
+      "REGION": "IN-AS-DI",
+      "REGION.NAME": "Dibrugarh",
+      "DAY1": 24,
+      "DAY2": 14,
+      "DAY3": 14,
+      "DAY4": 49,
+      "ALL.DAYS": 68
+    },
+    {
+      "REGION": "IN-AS-KA",
+      "REGION.NAME": "Karbi Anglong",
+      "DAY1": 0,
+      "DAY2": 67,
+      "DAY3": 4,
+      "DAY4": 0,
+      "ALL.DAYS": 68
+    },
+    {
+      "REGION": "IN-AS-MJ",
+      "REGION.NAME": "Majuli",
+      "DAY1": 32,
+      "DAY2": 51,
+      "DAY3": 0,
+      "DAY4": 19,
+      "ALL.DAYS": 68
+    },
+    {
+      "REGION": "IN-AS-SI",
+      "REGION.NAME": "Sivasagar",
+      "DAY1": 47,
+      "DAY2": 24,
+      "DAY3": 25,
+      "DAY4": 22,
+      "ALL.DAYS": 62
+    },
+    {
+      "REGION": "IN-AS-GP",
+      "REGION.NAME": "Goalpara",
+      "DAY1": 23,
+      "DAY2": 1,
+      "DAY3": 43,
+      "DAY4": 0,
+      "ALL.DAYS": 58
+    },
+    {
+      "REGION": "IN-AS-DM",
+      "REGION.NAME": "Dhemaji",
+      "DAY1": 35,
+      "DAY2": 0,
+      "DAY3": 12,
+      "DAY4": 0,
+      "ALL.DAYS": 47
+    },
+    {
+      "REGION": "IN-AS-CA",
+      "REGION.NAME": "Cachar",
+      "DAY1": 0,
+      "DAY2": 15,
+      "DAY3": 37,
+      "DAY4": 1,
+      "ALL.DAYS": 44
+    },
+    {
+      "REGION": "IN-AS-KK",
+      "REGION.NAME": "Kokrajhar",
+      "DAY1": 33,
+      "DAY2": 6,
+      "DAY3": 1,
+      "DAY4": 30,
+      "ALL.DAYS": 41
+    },
+    {
+      "REGION": "IN-AS-UD",
+      "REGION.NAME": "Udalguri",
+      "DAY1": 0,
+      "DAY2": 15,
+      "DAY3": 23,
+      "DAY4": 0,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-AS-CR",
+      "REGION.NAME": "Chirang",
+      "DAY1": 13,
+      "DAY2": 12,
+      "DAY3": 0,
+      "DAY4": 10,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-AS-NC",
+      "REGION.NAME": "Dima Hasao",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 17,
+      "ALL.DAYS": 17
+    },
+    {
+      "REGION": "IN-AS-BO",
+      "REGION.NAME": "Bongaigaon",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 14,
+      "DAY4": 0,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-AS-NL",
+      "REGION.NAME": "Nalbari",
+      "DAY1": 0,
+      "DAY2": 9,
+      "DAY3": 2,
+      "DAY4": 7,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-AS-DB",
+      "REGION.NAME": "Dhubri",
+      "DAY1": 0,
+      "DAY2": 9,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-AS-WK",
+      "REGION.NAME": "West Karbi Anglong",
+      "DAY1": 4,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 4
+    }
+  ],
+  "Observers per subregion": [
+    {
+      "REGION": "IN-AS-KM",
+      "REGION.NAME": "Kamrup Metropolitan",
+      "DAY1": 18,
+      "DAY2": 7,
+      "DAY3": 6,
+      "DAY4": 16,
+      "ALL.DAYS": 41
+    },
+    {
+      "REGION": "IN-AS-SO",
+      "REGION.NAME": "Sonitpur",
+      "DAY1": 10,
+      "DAY2": 7,
+      "DAY3": 12,
+      "DAY4": 17,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-AS-BK",
+      "REGION.NAME": "Baksa",
+      "DAY1": 19,
+      "DAY2": 19,
+      "DAY3": 11,
+      "DAY4": 3,
+      "ALL.DAYS": 24
+    },
+    {
+      "REGION": "IN-AS-TI",
+      "REGION.NAME": "Tinsukia",
+      "DAY1": 4,
+      "DAY2": 9,
+      "DAY3": 13,
+      "DAY4": 12,
+      "ALL.DAYS": 24
+    },
+    {
+      "REGION": "IN-AS-GG",
+      "REGION.NAME": "Golaghat",
+      "DAY1": 9,
+      "DAY2": 11,
+      "DAY3": 8,
+      "DAY4": 5,
+      "ALL.DAYS": 18
+    },
+    {
+      "REGION": "IN-AS-KP",
+      "REGION.NAME": "Kamrup",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 3,
+      "DAY4": 11,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-AS-NG",
+      "REGION.NAME": "Nagaon",
+      "DAY1": 9,
+      "DAY2": 4,
+      "DAY3": 2,
+      "DAY4": 4,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-AS-DA",
+      "REGION.NAME": "Darrang",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 9,
+      "ALL.DAYS": 11
+    },
+    {
+      "REGION": "IN-AS-MJ",
+      "REGION.NAME": "Majuli",
+      "DAY1": 2,
+      "DAY2": 5,
+      "DAY3": 0,
+      "DAY4": 4,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-AS-DI",
+      "REGION.NAME": "Dibrugarh",
+      "DAY1": 2,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-AS-GP",
+      "REGION.NAME": "Goalpara",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 3,
+      "DAY4": 0,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-AS-LA",
+      "REGION.NAME": "Lakhimpur",
+      "DAY1": 2,
+      "DAY2": 4,
+      "DAY3": 1,
+      "DAY4": 2,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-AS-BA",
+      "REGION.NAME": "Barpeta",
+      "DAY1": 2,
+      "DAY2": 2,
+      "DAY3": 4,
+      "DAY4": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-BI",
+      "REGION.NAME": "Biswanath",
+      "DAY1": 1,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 3,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-CA",
+      "REGION.NAME": "Cachar",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 1,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-JO",
+      "REGION.NAME": "Jorhat",
+      "DAY1": 3,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-AS-DM",
+      "REGION.NAME": "Dhemaji",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-KA",
+      "REGION.NAME": "Karbi Anglong",
+      "DAY1": 0,
+      "DAY2": 3,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-SI",
+      "REGION.NAME": "Sivasagar",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 3,
+      "DAY4": 2,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-UD",
+      "REGION.NAME": "Udalguri",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 2,
+      "DAY4": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-AS-CR",
+      "REGION.NAME": "Chirang",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-KK",
+      "REGION.NAME": "Kokrajhar",
+      "DAY1": 1,
+      "DAY2": 2,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-NC",
+      "REGION.NAME": "Dima Hasao",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 2,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-NL",
+      "REGION.NAME": "Nalbari",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-AS-BO",
+      "REGION.NAME": "Bongaigaon",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-DB",
+      "REGION.NAME": "Dhubri",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-AS-WK",
+      "REGION.NAME": "West Karbi Anglong",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "ALL.DAYS": 1
+    }
+  ]
+}

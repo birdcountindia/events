@@ -1,0 +1,8520 @@
+{
+  "Stats": [
+    {
+      "REGION1": "A&N",
+      "PARTICIPANTS": 7,
+      "OBSERVATIONS": 334,
+      "LISTS.ALL": 52,
+      "LISTS.U": 49,
+      "LISTS.C": 50,
+      "LISTS.M": 5,
+      "SPECIES": 72,
+      "LOCATIONS": 25,
+      "HOURS": 16.1333
+    },
+    {
+      "REGION1": "Central",
+      "PARTICIPANTS": 264,
+      "OBSERVATIONS": 9822,
+      "LISTS.ALL": 588,
+      "LISTS.U": 454,
+      "LISTS.C": 541,
+      "LISTS.M": 66,
+      "SPECIES": 306,
+      "LOCATIONS": 335,
+      "HOURS": 510.7167
+    },
+    {
+      "REGION1": "East",
+      "PARTICIPANTS": 239,
+      "OBSERVATIONS": 11397,
+      "LISTS.ALL": 798,
+      "LISTS.U": 451,
+      "LISTS.C": 715,
+      "LISTS.M": 109,
+      "SPECIES": 569,
+      "LOCATIONS": 328,
+      "HOURS": 845.5333
+    },
+    {
+      "REGION1": "Himalaya",
+      "PARTICIPANTS": 225,
+      "OBSERVATIONS": 9074,
+      "LISTS.ALL": 545,
+      "LISTS.U": 419,
+      "LISTS.C": 490,
+      "LISTS.M": 33,
+      "SPECIES": 440,
+      "LOCATIONS": 296,
+      "HOURS": 628.0667
+    },
+    {
+      "REGION1": "North",
+      "PARTICIPANTS": 138,
+      "OBSERVATIONS": 7903,
+      "LISTS.ALL": 450,
+      "LISTS.U": 228,
+      "LISTS.C": 419,
+      "LISTS.M": 45,
+      "SPECIES": 198,
+      "LOCATIONS": 190,
+      "HOURS": 208.3667
+    },
+    {
+      "REGION1": "South",
+      "PARTICIPANTS": 465,
+      "OBSERVATIONS": 19058,
+      "LISTS.ALL": 1025,
+      "LISTS.U": 725,
+      "LISTS.C": 912,
+      "LISTS.M": 122,
+      "SPECIES": 314,
+      "LOCATIONS": 532,
+      "HOURS": 848.8333
+    },
+    {
+      "REGION1": "West",
+      "PARTICIPANTS": 86,
+      "OBSERVATIONS": 2888,
+      "LISTS.ALL": 136,
+      "LISTS.U": 116,
+      "LISTS.C": 130,
+      "LISTS.M": 13,
+      "SPECIES": 211,
+      "LOCATIONS": 92,
+      "HOURS": 116.25
+    }
+  ],
+  "Common species": [
+    {
+      "COMMON.NAME": "Common Myna",
+      "REGION1": "A&N",
+      "REP.FREQ": 82.6087
+    },
+    {
+      "COMMON.NAME": "House Crow",
+      "REGION1": "A&N",
+      "REP.FREQ": 43.4783
+    },
+    {
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "REGION1": "A&N",
+      "REP.FREQ": 39.1304
+    },
+    {
+      "COMMON.NAME": "White-throated Kingfisher",
+      "REGION1": "A&N",
+      "REP.FREQ": 32.6087
+    },
+    {
+      "COMMON.NAME": "Gray-headed Swamphen",
+      "REGION1": "A&N",
+      "REP.FREQ": 19.5652
+    },
+    {
+      "COMMON.NAME": "House Sparrow",
+      "REGION1": "A&N",
+      "REP.FREQ": 19.5652
+    },
+    {
+      "COMMON.NAME": "White-breasted Waterhen",
+      "REGION1": "A&N",
+      "REP.FREQ": 19.5652
+    },
+    {
+      "COMMON.NAME": "Ornate Sunbird",
+      "REGION1": "A&N",
+      "REP.FREQ": 17.3913
+    },
+    {
+      "COMMON.NAME": "Andaman Teal",
+      "REGION1": "A&N",
+      "REP.FREQ": 15.2174
+    },
+    {
+      "COMMON.NAME": "Asian Koel",
+      "REGION1": "A&N",
+      "REP.FREQ": 15.2174
+    },
+    {
+      "COMMON.NAME": "Great Egret",
+      "REGION1": "A&N",
+      "REP.FREQ": 15.2174
+    },
+    {
+      "COMMON.NAME": "Lesser Whistling-Duck",
+      "REGION1": "A&N",
+      "REP.FREQ": 15.2174
+    },
+    {
+      "COMMON.NAME": "Little Egret",
+      "REGION1": "A&N",
+      "REP.FREQ": 15.2174
+    },
+    {
+      "COMMON.NAME": "Andaman Coucal",
+      "REGION1": "A&N",
+      "REP.FREQ": 13.0435
+    },
+    {
+      "COMMON.NAME": "Red Collared-Dove",
+      "REGION1": "A&N",
+      "REP.FREQ": 13.0435
+    },
+    {
+      "COMMON.NAME": "Stork-billed Kingfisher",
+      "REGION1": "A&N",
+      "REP.FREQ": 13.0435
+    },
+    {
+      "COMMON.NAME": "Eurasian Moorhen",
+      "REGION1": "A&N",
+      "REP.FREQ": 10.8696
+    },
+    {
+      "COMMON.NAME": "Greater Racket-tailed Drongo",
+      "REGION1": "A&N",
+      "REP.FREQ": 10.8696
+    },
+    {
+      "COMMON.NAME": "Medium Egret",
+      "REGION1": "A&N",
+      "REP.FREQ": 10.8696
+    },
+    {
+      "COMMON.NAME": "Common Redshank",
+      "REGION1": "A&N",
+      "REP.FREQ": 8.6957
+    },
+    {
+      "COMMON.NAME": "Plume-toed Swiftlet",
+      "REGION1": "A&N",
+      "REP.FREQ": 8.6957
+    },
+    {
+      "COMMON.NAME": "Red-breasted Parakeet",
+      "REGION1": "A&N",
+      "REP.FREQ": 8.6957
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "REGION1": "A&N",
+      "REP.FREQ": 8.6957
+    },
+    {
+      "COMMON.NAME": "Andaman Drongo",
+      "REGION1": "A&N",
+      "REP.FREQ": 6.5217
+    },
+    {
+      "COMMON.NAME": "Asian Fairy-bluebird",
+      "REGION1": "A&N",
+      "REP.FREQ": 6.5217
+    },
+    {
+      "COMMON.NAME": "Eastern Cattle-Egret",
+      "REGION1": "A&N",
+      "REP.FREQ": 6.5217
+    },
+    {
+      "COMMON.NAME": "Little Heron",
+      "REGION1": "A&N",
+      "REP.FREQ": 6.5217
+    },
+    {
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "REGION1": "A&N",
+      "REP.FREQ": 6.5217
+    },
+    {
+      "COMMON.NAME": "Vernal Hanging-Parrot",
+      "REGION1": "A&N",
+      "REP.FREQ": 6.5217
+    },
+    {
+      "COMMON.NAME": "White-bellied Sea-Eagle",
+      "REGION1": "A&N",
+      "REP.FREQ": 6.5217
+    },
+    {
+      "COMMON.NAME": "Andaman Bulbul",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Asian Emerald Dove",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Blue-eared Kingfisher",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Brown-backed Needletail",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Indian Pond-Heron",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Mangrove Whistler",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Pacific Swallow",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Pheasant-tailed Jacana",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Watercock",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Yellow Bittern",
+      "REGION1": "A&N",
+      "REP.FREQ": 4.3478
+    },
+    {
+      "COMMON.NAME": "Andaman Boobook",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Andaman Serpent-Eagle",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Andaman Shama",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Andaman Treepie",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Andaman Woodpecker",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Asian Glossy Starling",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Baillon's Crake",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Black-naped Oriole",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Black-naped Tern",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Cinnamon Bittern",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Collared Kingfisher",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Common Kingfisher",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Common Sandpiper",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Cotton Pygmy-Goose",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Eurasian Whimbrel",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Hume's Boobook",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Indian Cuckoo",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Indian White-eye",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Javan Pond-Heron",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Large-billed Crow",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Orange-headed Thrush",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Pacific Golden-Plover",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Pacific Reef-Heron",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Purple Heron",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Ruddy Kingfisher",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "White-headed Starling",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "White-nest Swiftlet",
+      "REGION1": "A&N",
+      "REP.FREQ": 2.1739
+    },
+    {
+      "COMMON.NAME": "Red-vented Bulbul",
+      "REGION1": "Central",
+      "REP.FREQ": 56.1796
+    },
+    {
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "REGION1": "Central",
+      "REP.FREQ": 49.9664
+    },
+    {
+      "COMMON.NAME": "Asian Koel",
+      "REGION1": "Central",
+      "REP.FREQ": 41.7175
+    },
+    {
+      "COMMON.NAME": "Common Tailorbird",
+      "REGION1": "Central",
+      "REP.FREQ": 37.1404
+    },
+    {
+      "COMMON.NAME": "White-throated Kingfisher",
+      "REGION1": "Central",
+      "REP.FREQ": 36.534
+    },
+    {
+      "COMMON.NAME": "Greater Coucal",
+      "REGION1": "Central",
+      "REP.FREQ": 35.5164
+    },
+    {
+      "COMMON.NAME": "Common Myna",
+      "REGION1": "Central",
+      "REP.FREQ": 32.8923
+    },
+    {
+      "COMMON.NAME": "Eastern Cattle-Egret",
+      "REGION1": "Central",
+      "REP.FREQ": 32.3522
+    },
+    {
+      "COMMON.NAME": "Coppersmith Barbet",
+      "REGION1": "Central",
+      "REP.FREQ": 32.2515
+    },
+    {
+      "COMMON.NAME": "Purple Sunbird",
+      "REGION1": "Central",
+      "REP.FREQ": 32.0164
+    },
+    {
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "REGION1": "Central",
+      "REP.FREQ": 31.6517
+    },
+    {
+      "COMMON.NAME": "House Crow",
+      "REGION1": "Central",
+      "REP.FREQ": 29.4159
+    },
+    {
+      "COMMON.NAME": "Indian Pond-Heron",
+      "REGION1": "Central",
+      "REP.FREQ": 28.5771
+    },
+    {
+      "COMMON.NAME": "Black Drongo",
+      "REGION1": "Central",
+      "REP.FREQ": 28.5089
+    },
+    {
+      "COMMON.NAME": "Jungle Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 28.261
+    },
+    {
+      "COMMON.NAME": "Spotted Dove",
+      "REGION1": "Central",
+      "REP.FREQ": 28.0786
+    },
+    {
+      "COMMON.NAME": "Red-wattled Lapwing",
+      "REGION1": "Central",
+      "REP.FREQ": 27.7925
+    },
+    {
+      "COMMON.NAME": "Black Kite",
+      "REGION1": "Central",
+      "REP.FREQ": 24.8419
+    },
+    {
+      "COMMON.NAME": "Ashy Prinia",
+      "REGION1": "Central",
+      "REP.FREQ": 23.5145
+    },
+    {
+      "COMMON.NAME": "Common Hawk-Cuckoo",
+      "REGION1": "Central",
+      "REP.FREQ": 23.2029
+    },
+    {
+      "COMMON.NAME": "Asian Green Bee-eater",
+      "REGION1": "Central",
+      "REP.FREQ": 22.9423
+    },
+    {
+      "COMMON.NAME": "Purple-rumped Sunbird",
+      "REGION1": "Central",
+      "REP.FREQ": 22.912
+    },
+    {
+      "COMMON.NAME": "Rose-ringed Parakeet",
+      "REGION1": "Central",
+      "REP.FREQ": 22.8596
+    },
+    {
+      "COMMON.NAME": "Indian Robin",
+      "REGION1": "Central",
+      "REP.FREQ": 22.1889
+    },
+    {
+      "COMMON.NAME": "Laughing Dove",
+      "REGION1": "Central",
+      "REP.FREQ": 22.1778
+    },
+    {
+      "COMMON.NAME": "Large-billed Crow",
+      "REGION1": "Central",
+      "REP.FREQ": 22.1456
+    },
+    {
+      "COMMON.NAME": "White-breasted Waterhen",
+      "REGION1": "Central",
+      "REP.FREQ": 22.0118
+    },
+    {
+      "COMMON.NAME": "Little Egret",
+      "REGION1": "Central",
+      "REP.FREQ": 21.4436
+    },
+    {
+      "COMMON.NAME": "Little Cormorant",
+      "REGION1": "Central",
+      "REP.FREQ": 21.4088
+    },
+    {
+      "COMMON.NAME": "House Sparrow",
+      "REGION1": "Central",
+      "REP.FREQ": 21.1605
+    },
+    {
+      "COMMON.NAME": "Common Iora",
+      "REGION1": "Central",
+      "REP.FREQ": 20.9319
+    },
+    {
+      "COMMON.NAME": "Black-hooded Oriole",
+      "REGION1": "Central",
+      "REP.FREQ": 20.6258
+    },
+    {
+      "COMMON.NAME": "Brown-headed Barbet",
+      "REGION1": "Central",
+      "REP.FREQ": 17.345
+    },
+    {
+      "COMMON.NAME": "Shikra",
+      "REGION1": "Central",
+      "REP.FREQ": 16.6127
+    },
+    {
+      "COMMON.NAME": "Rufous Treepie",
+      "REGION1": "Central",
+      "REP.FREQ": 16.1599
+    },
+    {
+      "COMMON.NAME": "Spot-breasted Fantail",
+      "REGION1": "Central",
+      "REP.FREQ": 14.4386
+    },
+    {
+      "COMMON.NAME": "Indian Pied Starling",
+      "REGION1": "Central",
+      "REP.FREQ": 12.92
+    },
+    {
+      "COMMON.NAME": "Orange-headed Thrush",
+      "REGION1": "Central",
+      "REP.FREQ": 12.1181
+    },
+    {
+      "COMMON.NAME": "Indian Pitta",
+      "REGION1": "Central",
+      "REP.FREQ": 11.7178
+    },
+    {
+      "COMMON.NAME": "Brahminy Starling",
+      "REGION1": "Central",
+      "REP.FREQ": 11.5429
+    },
+    {
+      "COMMON.NAME": "Indian White-eye",
+      "REGION1": "Central",
+      "REP.FREQ": 11.3867
+    },
+    {
+      "COMMON.NAME": "Asian Palm Swift",
+      "REGION1": "Central",
+      "REP.FREQ": 10.3812
+    },
+    {
+      "COMMON.NAME": "Alexandrine Parakeet",
+      "REGION1": "Central",
+      "REP.FREQ": 10.371
+    },
+    {
+      "COMMON.NAME": "Tickell's Blue Flycatcher",
+      "REGION1": "Central",
+      "REP.FREQ": 9.3431
+    },
+    {
+      "COMMON.NAME": "Dusky Crag-Martin",
+      "REGION1": "Central",
+      "REP.FREQ": 9.2814
+    },
+    {
+      "COMMON.NAME": "Jungle Owlet",
+      "REGION1": "Central",
+      "REP.FREQ": 8.8789
+    },
+    {
+      "COMMON.NAME": "Indian Peafowl",
+      "REGION1": "Central",
+      "REP.FREQ": 8.8746
+    },
+    {
+      "COMMON.NAME": "Little Swift",
+      "REGION1": "Central",
+      "REP.FREQ": 8.7758
+    },
+    {
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "REGION1": "Central",
+      "REP.FREQ": 8.4821
+    },
+    {
+      "COMMON.NAME": "Greater Racket-tailed Drongo",
+      "REGION1": "Central",
+      "REP.FREQ": 8.0683
+    },
+    {
+      "COMMON.NAME": "Gray Heron",
+      "REGION1": "Central",
+      "REP.FREQ": 7.9935
+    },
+    {
+      "COMMON.NAME": "White-cheeked Barbet",
+      "REGION1": "Central",
+      "REP.FREQ": 7.6411
+    },
+    {
+      "COMMON.NAME": "Puff-throated Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 7.3818
+    },
+    {
+      "COMMON.NAME": "Eurasian Collared-Dove",
+      "REGION1": "Central",
+      "REP.FREQ": 7.3146
+    },
+    {
+      "COMMON.NAME": "Pale-billed Flowerpecker",
+      "REGION1": "Central",
+      "REP.FREQ": 7.1038
+    },
+    {
+      "COMMON.NAME": "Black-rumped Flameback",
+      "REGION1": "Central",
+      "REP.FREQ": 7.0401
+    },
+    {
+      "COMMON.NAME": "Lesser Whistling-Duck",
+      "REGION1": "Central",
+      "REP.FREQ": 7.037
+    },
+    {
+      "COMMON.NAME": "Indian Gray Hornbill",
+      "REGION1": "Central",
+      "REP.FREQ": 6.8136
+    },
+    {
+      "COMMON.NAME": "Indian Roller",
+      "REGION1": "Central",
+      "REP.FREQ": 6.7626
+    },
+    {
+      "COMMON.NAME": "Medium Egret",
+      "REGION1": "Central",
+      "REP.FREQ": 6.7424
+    },
+    {
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "REGION1": "Central",
+      "REP.FREQ": 6.4824
+    },
+    {
+      "COMMON.NAME": "Wire-tailed Swallow",
+      "REGION1": "Central",
+      "REP.FREQ": 6.4242
+    },
+    {
+      "COMMON.NAME": "Asian Openbill",
+      "REGION1": "Central",
+      "REP.FREQ": 6.3538
+    },
+    {
+      "COMMON.NAME": "White-rumped Shama",
+      "REGION1": "Central",
+      "REP.FREQ": 6.3367
+    },
+    {
+      "COMMON.NAME": "Gray-headed Swamphen",
+      "REGION1": "Central",
+      "REP.FREQ": 6.2982
+    },
+    {
+      "COMMON.NAME": "Black-winged Stilt",
+      "REGION1": "Central",
+      "REP.FREQ": 6.2308
+    },
+    {
+      "COMMON.NAME": "Indian Cuckoo",
+      "REGION1": "Central",
+      "REP.FREQ": 6.1218
+    },
+    {
+      "COMMON.NAME": "Brahminy Kite",
+      "REGION1": "Central",
+      "REP.FREQ": 6.0076
+    },
+    {
+      "COMMON.NAME": "Black-headed Ibis",
+      "REGION1": "Central",
+      "REP.FREQ": 5.9989
+    },
+    {
+      "COMMON.NAME": "Gray Junglefowl",
+      "REGION1": "Central",
+      "REP.FREQ": 5.8897
+    },
+    {
+      "COMMON.NAME": "Vigors's Sunbird",
+      "REGION1": "Central",
+      "REP.FREQ": 5.8151
+    },
+    {
+      "COMMON.NAME": "Black-naped Monarch",
+      "REGION1": "Central",
+      "REP.FREQ": 5.6898
+    },
+    {
+      "COMMON.NAME": "Indian Blackbird",
+      "REGION1": "Central",
+      "REP.FREQ": 5.6319
+    },
+    {
+      "COMMON.NAME": "Great Egret",
+      "REGION1": "Central",
+      "REP.FREQ": 5.5529
+    },
+    {
+      "COMMON.NAME": "Gray Francolin",
+      "REGION1": "Central",
+      "REP.FREQ": 5.3904
+    },
+    {
+      "COMMON.NAME": "Eastern Red-rumped Swallow",
+      "REGION1": "Central",
+      "REP.FREQ": 5.387
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "REGION1": "Central",
+      "REP.FREQ": 5.3752
+    },
+    {
+      "COMMON.NAME": "White-rumped Munia",
+      "REGION1": "Central",
+      "REP.FREQ": 5.3342
+    },
+    {
+      "COMMON.NAME": "Black-winged Kite",
+      "REGION1": "Central",
+      "REP.FREQ": 5.0769
+    },
+    {
+      "COMMON.NAME": "Whiskered Tern",
+      "REGION1": "Central",
+      "REP.FREQ": 4.9919
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Sparrow",
+      "REGION1": "Central",
+      "REP.FREQ": 4.9527
+    },
+    {
+      "COMMON.NAME": "Indian Silverbill",
+      "REGION1": "Central",
+      "REP.FREQ": 4.8647
+    },
+    {
+      "COMMON.NAME": "White-browed Wagtail",
+      "REGION1": "Central",
+      "REP.FREQ": 4.8365
+    },
+    {
+      "COMMON.NAME": "Jungle Myna",
+      "REGION1": "Central",
+      "REP.FREQ": 4.752
+    },
+    {
+      "COMMON.NAME": "Stork-billed Kingfisher",
+      "REGION1": "Central",
+      "REP.FREQ": 4.7124
+    },
+    {
+      "COMMON.NAME": "Malabar Whistling-Thrush",
+      "REGION1": "Central",
+      "REP.FREQ": 4.7039
+    },
+    {
+      "COMMON.NAME": "Indian Golden Oriole",
+      "REGION1": "Central",
+      "REP.FREQ": 4.6643
+    },
+    {
+      "COMMON.NAME": "Crimson-backed Sunbird",
+      "REGION1": "Central",
+      "REP.FREQ": 4.5569
+    },
+    {
+      "COMMON.NAME": "Indian Scimitar-Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 4.5414
+    },
+    {
+      "COMMON.NAME": "Black-crowned Night Heron",
+      "REGION1": "Central",
+      "REP.FREQ": 4.523
+    },
+    {
+      "COMMON.NAME": "Spotted Owlet",
+      "REGION1": "Central",
+      "REP.FREQ": 4.4985
+    },
+    {
+      "COMMON.NAME": "Brown Rock Chat",
+      "REGION1": "Central",
+      "REP.FREQ": 4.4896
+    },
+    {
+      "COMMON.NAME": "Common Kingfisher",
+      "REGION1": "Central",
+      "REP.FREQ": 4.402
+    },
+    {
+      "COMMON.NAME": "Purple Heron",
+      "REGION1": "Central",
+      "REP.FREQ": 4.3252
+    },
+    {
+      "COMMON.NAME": "Gray-bellied Cuckoo",
+      "REGION1": "Central",
+      "REP.FREQ": 4.3125
+    },
+    {
+      "COMMON.NAME": "Asian Tit",
+      "REGION1": "Central",
+      "REP.FREQ": 4.2119
+    },
+    {
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "REGION1": "Central",
+      "REP.FREQ": 4.197
+    },
+    {
+      "COMMON.NAME": "Golden-fronted Leafbird",
+      "REGION1": "Central",
+      "REP.FREQ": 4.1316
+    },
+    {
+      "COMMON.NAME": "White-bellied Drongo",
+      "REGION1": "Central",
+      "REP.FREQ": 4.1024
+    },
+    {
+      "COMMON.NAME": "Bronze-winged Jacana",
+      "REGION1": "Central",
+      "REP.FREQ": 4.0998
+    },
+    {
+      "COMMON.NAME": "Rufous Woodpecker",
+      "REGION1": "Central",
+      "REP.FREQ": 4.0381
+    },
+    {
+      "COMMON.NAME": "Glossy Ibis",
+      "REGION1": "Central",
+      "REP.FREQ": 3.9885
+    },
+    {
+      "COMMON.NAME": "White-browed Bulbul",
+      "REGION1": "Central",
+      "REP.FREQ": 3.9747
+    },
+    {
+      "COMMON.NAME": "Yellow-browed Bulbul",
+      "REGION1": "Central",
+      "REP.FREQ": 3.9706
+    },
+    {
+      "COMMON.NAME": "Brown-cheeked Fulvetta",
+      "REGION1": "Central",
+      "REP.FREQ": 3.9266
+    },
+    {
+      "COMMON.NAME": "Indian Spot-billed Duck",
+      "REGION1": "Central",
+      "REP.FREQ": 3.8457
+    },
+    {
+      "COMMON.NAME": "Orange Minivet",
+      "REGION1": "Central",
+      "REP.FREQ": 3.7949
+    },
+    {
+      "COMMON.NAME": "Wood Sandpiper",
+      "REGION1": "Central",
+      "REP.FREQ": 3.7355
+    },
+    {
+      "COMMON.NAME": "Gray-fronted Green-Pigeon",
+      "REGION1": "Central",
+      "REP.FREQ": 3.6631
+    },
+    {
+      "COMMON.NAME": "Painted Stork",
+      "REGION1": "Central",
+      "REP.FREQ": 3.5796
+    },
+    {
+      "COMMON.NAME": "Small Minivet",
+      "REGION1": "Central",
+      "REP.FREQ": 3.5665
+    },
+    {
+      "COMMON.NAME": "Pied Bushchat",
+      "REGION1": "Central",
+      "REP.FREQ": 3.5444
+    },
+    {
+      "COMMON.NAME": "Chestnut-headed Bee-eater",
+      "REGION1": "Central",
+      "REP.FREQ": 3.4314
+    },
+    {
+      "COMMON.NAME": "Red-naped Ibis",
+      "REGION1": "Central",
+      "REP.FREQ": 3.4295
+    },
+    {
+      "COMMON.NAME": "Pied Kingfisher",
+      "REGION1": "Central",
+      "REP.FREQ": 3.4156
+    },
+    {
+      "COMMON.NAME": "Indian Paradise-Flycatcher",
+      "REGION1": "Central",
+      "REP.FREQ": 3.3405
+    },
+    {
+      "COMMON.NAME": "Red Spurfowl",
+      "REGION1": "Central",
+      "REP.FREQ": 3.3254
+    },
+    {
+      "COMMON.NAME": "Yellow-footed Green-Pigeon",
+      "REGION1": "Central",
+      "REP.FREQ": 3.2929
+    },
+    {
+      "COMMON.NAME": "Bronzed Drongo",
+      "REGION1": "Central",
+      "REP.FREQ": 3.2086
+    },
+    {
+      "COMMON.NAME": "Malabar Flameback",
+      "REGION1": "Central",
+      "REP.FREQ": 3.2086
+    },
+    {
+      "COMMON.NAME": "Malabar Gray Hornbill",
+      "REGION1": "Central",
+      "REP.FREQ": 3.2086
+    },
+    {
+      "COMMON.NAME": "Eurasian Moorhen",
+      "REGION1": "Central",
+      "REP.FREQ": 3.1627
+    },
+    {
+      "COMMON.NAME": "Asian Woolly-necked Stork",
+      "REGION1": "Central",
+      "REP.FREQ": 3.1244
+    },
+    {
+      "COMMON.NAME": "Lesser Flamingo",
+      "REGION1": "Central",
+      "REP.FREQ": 3.0889
+    },
+    {
+      "COMMON.NAME": "Common Woodshrike",
+      "REGION1": "Central",
+      "REP.FREQ": 3.0129
+    },
+    {
+      "COMMON.NAME": "Plum-headed Parakeet",
+      "REGION1": "Central",
+      "REP.FREQ": 2.9499
+    },
+    {
+      "COMMON.NAME": "Vernal Hanging-Parrot",
+      "REGION1": "Central",
+      "REP.FREQ": 2.9011
+    },
+    {
+      "COMMON.NAME": "Paddyfield Pipit",
+      "REGION1": "Central",
+      "REP.FREQ": 2.7839
+    },
+    {
+      "COMMON.NAME": "Indian Bushlark",
+      "REGION1": "Central",
+      "REP.FREQ": 2.7745
+    },
+    {
+      "COMMON.NAME": "River Tern",
+      "REGION1": "Central",
+      "REP.FREQ": 2.7477
+    },
+    {
+      "COMMON.NAME": "Plain Prinia",
+      "REGION1": "Central",
+      "REP.FREQ": 2.7018
+    },
+    {
+      "COMMON.NAME": "Malabar Pied-Hornbill",
+      "REGION1": "Central",
+      "REP.FREQ": 2.6738
+    },
+    {
+      "COMMON.NAME": "Malabar Trogon",
+      "REGION1": "Central",
+      "REP.FREQ": 2.6738
+    },
+    {
+      "COMMON.NAME": "Nilgiri Flowerpecker",
+      "REGION1": "Central",
+      "REP.FREQ": 2.6738
+    },
+    {
+      "COMMON.NAME": "Yellow-wattled Lapwing",
+      "REGION1": "Central",
+      "REP.FREQ": 2.6661
+    },
+    {
+      "COMMON.NAME": "Thick-billed Flowerpecker",
+      "REGION1": "Central",
+      "REP.FREQ": 2.5927
+    },
+    {
+      "COMMON.NAME": "Greater Painted-Snipe",
+      "REGION1": "Central",
+      "REP.FREQ": 2.5657
+    },
+    {
+      "COMMON.NAME": "Heart-spotted Woodpecker",
+      "REGION1": "Central",
+      "REP.FREQ": 2.4757
+    },
+    {
+      "COMMON.NAME": "Rufous-tailed Lark",
+      "REGION1": "Central",
+      "REP.FREQ": 2.4618
+    },
+    {
+      "COMMON.NAME": "Yellow-eyed Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 2.2754
+    },
+    {
+      "COMMON.NAME": "Little Ringed Plover",
+      "REGION1": "Central",
+      "REP.FREQ": 2.2741
+    },
+    {
+      "COMMON.NAME": "Savanna Nightjar",
+      "REGION1": "Central",
+      "REP.FREQ": 2.2741
+    },
+    {
+      "COMMON.NAME": "Indian Cuckooshrike",
+      "REGION1": "Central",
+      "REP.FREQ": 2.2169
+    },
+    {
+      "COMMON.NAME": "Little Grebe",
+      "REGION1": "Central",
+      "REP.FREQ": 2.1865
+    },
+    {
+      "COMMON.NAME": "Oriental Darter",
+      "REGION1": "Central",
+      "REP.FREQ": 2.139
+    },
+    {
+      "COMMON.NAME": "Ashy-crowned Sparrow-Lark",
+      "REGION1": "Central",
+      "REP.FREQ": 2.1251
+    },
+    {
+      "COMMON.NAME": "Jerdon's Leafbird",
+      "REGION1": "Central",
+      "REP.FREQ": 2.1213
+    },
+    {
+      "COMMON.NAME": "Long-tailed Shrike",
+      "REGION1": "Central",
+      "REP.FREQ": 2.0798
+    },
+    {
+      "COMMON.NAME": "Indian Nightjar",
+      "REGION1": "Central",
+      "REP.FREQ": 2.064
+    },
+    {
+      "COMMON.NAME": "Jungle Nightjar",
+      "REGION1": "Central",
+      "REP.FREQ": 1.9837
+    },
+    {
+      "COMMON.NAME": "Asian Emerald Dove",
+      "REGION1": "Central",
+      "REP.FREQ": 1.9786
+    },
+    {
+      "COMMON.NAME": "Baya Weaver",
+      "REGION1": "Central",
+      "REP.FREQ": 1.9453
+    },
+    {
+      "COMMON.NAME": "Common Sandpiper",
+      "REGION1": "Central",
+      "REP.FREQ": 1.8365
+    },
+    {
+      "COMMON.NAME": "Streak-throated Swallow",
+      "REGION1": "Central",
+      "REP.FREQ": 1.8348
+    },
+    {
+      "COMMON.NAME": "Indian Yellow Tit",
+      "REGION1": "Central",
+      "REP.FREQ": 1.8219
+    },
+    {
+      "COMMON.NAME": "Zitting Cisticola",
+      "REGION1": "Central",
+      "REP.FREQ": 1.8125
+    },
+    {
+      "COMMON.NAME": "Black-headed Cuckooshrike",
+      "REGION1": "Central",
+      "REP.FREQ": 1.8029
+    },
+    {
+      "COMMON.NAME": "Little Stint",
+      "REGION1": "Central",
+      "REP.FREQ": 1.7912
+    },
+    {
+      "COMMON.NAME": "Indian Thick-knee",
+      "REGION1": "Central",
+      "REP.FREQ": 1.7393
+    },
+    {
+      "COMMON.NAME": "Black-headed Gull",
+      "REGION1": "Central",
+      "REP.FREQ": 1.6835
+    },
+    {
+      "COMMON.NAME": "Little Spiderhunter",
+      "REGION1": "Central",
+      "REP.FREQ": 1.6043
+    },
+    {
+      "COMMON.NAME": "White-rumped Spinetail",
+      "REGION1": "Central",
+      "REP.FREQ": 1.6043
+    },
+    {
+      "COMMON.NAME": "Large Gray Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 1.5888
+    },
+    {
+      "COMMON.NAME": "Caspian Tern",
+      "REGION1": "Central",
+      "REP.FREQ": 1.5371
+    },
+    {
+      "COMMON.NAME": "Kentish Plover",
+      "REGION1": "Central",
+      "REP.FREQ": 1.3813
+    },
+    {
+      "COMMON.NAME": "Jungle Bush-Quail",
+      "REGION1": "Central",
+      "REP.FREQ": 1.3043
+    },
+    {
+      "COMMON.NAME": "Cotton Pygmy-Goose",
+      "REGION1": "Central",
+      "REP.FREQ": 1.2987
+    },
+    {
+      "COMMON.NAME": "Indian Courser",
+      "REGION1": "Central",
+      "REP.FREQ": 1.2987
+    },
+    {
+      "COMMON.NAME": "Tawny-bellied Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 1.2959
+    },
+    {
+      "COMMON.NAME": "Brown-headed Gull",
+      "REGION1": "Central",
+      "REP.FREQ": 1.2736
+    },
+    {
+      "COMMON.NAME": "White-naped Woodpecker",
+      "REGION1": "Central",
+      "REP.FREQ": 1.1631
+    },
+    {
+      "COMMON.NAME": "Black Bittern",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0695
+    },
+    {
+      "COMMON.NAME": "Blue-bearded Bee-eater",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0695
+    },
+    {
+      "COMMON.NAME": "Blue-eared Kingfisher",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0695
+    },
+    {
+      "COMMON.NAME": "Dark-fronted Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0695
+    },
+    {
+      "COMMON.NAME": "Gray-headed Bulbul",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0695
+    },
+    {
+      "COMMON.NAME": "Sri Lanka Frogmouth",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0695
+    },
+    {
+      "COMMON.NAME": "White-bellied Sea-Eagle",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0695
+    },
+    {
+      "COMMON.NAME": "Barn Swallow",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0446
+    },
+    {
+      "COMMON.NAME": "Eurasian Coot",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0446
+    },
+    {
+      "COMMON.NAME": "Eurasian Spoonbill",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0446
+    },
+    {
+      "COMMON.NAME": "Little Tern",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0446
+    },
+    {
+      "COMMON.NAME": "Oriental Pratincole",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0446
+    },
+    {
+      "COMMON.NAME": "Small Pratincole",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0446
+    },
+    {
+      "COMMON.NAME": "Tawny Lark",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0446
+    },
+    {
+      "COMMON.NAME": "Changeable Hawk-Eagle",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0408
+    },
+    {
+      "COMMON.NAME": "Eurasian Curlew",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0101
+    },
+    {
+      "COMMON.NAME": "Little Heron",
+      "REGION1": "Central",
+      "REP.FREQ": 1.0084
+    },
+    {
+      "COMMON.NAME": "Indian Cormorant",
+      "REGION1": "Central",
+      "REP.FREQ": 0.9955
+    },
+    {
+      "COMMON.NAME": "Square-tailed Bulbul",
+      "REGION1": "Central",
+      "REP.FREQ": 0.9893
+    },
+    {
+      "COMMON.NAME": "Red Collared-Dove",
+      "REGION1": "Central",
+      "REP.FREQ": 0.9861
+    },
+    {
+      "COMMON.NAME": "Barred Buttonquail",
+      "REGION1": "Central",
+      "REP.FREQ": 0.9582
+    },
+    {
+      "COMMON.NAME": "Great Cormorant",
+      "REGION1": "Central",
+      "REP.FREQ": 0.9582
+    },
+    {
+      "COMMON.NAME": "Malabar Lark",
+      "REGION1": "Central",
+      "REP.FREQ": 0.93
+    },
+    {
+      "COMMON.NAME": "Pacific Golden-Plover",
+      "REGION1": "Central",
+      "REP.FREQ": 0.9129
+    },
+    {
+      "COMMON.NAME": "Ruddy Shelduck",
+      "REGION1": "Central",
+      "REP.FREQ": 0.9129
+    },
+    {
+      "COMMON.NAME": "Crested Treeswift",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8938
+    },
+    {
+      "COMMON.NAME": "Ashy Drongo",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8264
+    },
+    {
+      "COMMON.NAME": "Blue-tailed Bee-eater",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8264
+    },
+    {
+      "COMMON.NAME": "Hair-crested Drongo",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8264
+    },
+    {
+      "COMMON.NAME": "Indian Nuthatch",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8264
+    },
+    {
+      "COMMON.NAME": "Rock Pigeon",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8264
+    },
+    {
+      "COMMON.NAME": "Velvet-fronted Nuthatch",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8264
+    },
+    {
+      "COMMON.NAME": "Banded Bay Cuckoo",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8136
+    },
+    {
+      "COMMON.NAME": "Greater Flamingo",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8052
+    },
+    {
+      "COMMON.NAME": "Tibetan Sand-Plover",
+      "REGION1": "Central",
+      "REP.FREQ": 0.8052
+    },
+    {
+      "COMMON.NAME": "Eastern Barn Owl",
+      "REGION1": "Central",
+      "REP.FREQ": 0.7983
+    },
+    {
+      "COMMON.NAME": "Spotted Redshank",
+      "REGION1": "Central",
+      "REP.FREQ": 0.7811
+    },
+    {
+      "COMMON.NAME": "Cinnamon Bittern",
+      "REGION1": "Central",
+      "REP.FREQ": 0.7576
+    },
+    {
+      "COMMON.NAME": "Slender-billed Gull",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6734
+    },
+    {
+      "COMMON.NAME": "Western Reef-Heron",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6734
+    },
+    {
+      "COMMON.NAME": "White-eyed Buzzard",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6734
+    },
+    {
+      "COMMON.NAME": "Bay-backed Shrike",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6494
+    },
+    {
+      "COMMON.NAME": "Brown-capped Pygmy Woodpecker",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6494
+    },
+    {
+      "COMMON.NAME": "Common Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6494
+    },
+    {
+      "COMMON.NAME": "Garganey",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6494
+    },
+    {
+      "COMMON.NAME": "Painted Sandgrouse",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6494
+    },
+    {
+      "COMMON.NAME": "Short-toed Snake-Eagle",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6494
+    },
+    {
+      "COMMON.NAME": "Temminck's Stint",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6494
+    },
+    {
+      "COMMON.NAME": "Western Yellow Wagtail",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6494
+    },
+    {
+      "COMMON.NAME": "Mottled Wood-Owl",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6002
+    },
+    {
+      "COMMON.NAME": "Yellow-crowned Woodpecker",
+      "REGION1": "Central",
+      "REP.FREQ": 0.6002
+    },
+    {
+      "COMMON.NAME": "Asian Brown Flycatcher",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Black Eagle",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Black-backed Dwarf-Kingfisher",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Flame-throated Bulbul",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Large-billed Leaf Warbler",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Malabar Imperial-Pigeon",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Malayan Night Heron",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Orange-breasted Green-Pigeon",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Rufous Babbler",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Speckled Piculet",
+      "REGION1": "Central",
+      "REP.FREQ": 0.5348
+    },
+    {
+      "COMMON.NAME": "Gull-billed Tern",
+      "REGION1": "Central",
+      "REP.FREQ": 0.4685
+    },
+    {
+      "COMMON.NAME": "Fork-tailed Drongo-Cuckoo",
+      "REGION1": "Central",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Brown Boobook",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3953
+    },
+    {
+      "COMMON.NAME": "Jungle Prinia",
+      "REGION1": "Central",
+      "REP.FREQ": 0.359
+    },
+    {
+      "COMMON.NAME": "Black-bellied Plover",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3367
+    },
+    {
+      "COMMON.NAME": "Clamorous Reed Warbler",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3367
+    },
+    {
+      "COMMON.NAME": "Curlew Sandpiper",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3367
+    },
+    {
+      "COMMON.NAME": "Lesser Black-backed Gull",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3367
+    },
+    {
+      "COMMON.NAME": "Loten's Sunbird",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3367
+    },
+    {
+      "COMMON.NAME": "Malabar Parakeet",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3367
+    },
+    {
+      "COMMON.NAME": "Pallas's Gull",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3367
+    },
+    {
+      "COMMON.NAME": "Red Avadavat",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3367
+    },
+    {
+      "COMMON.NAME": "Jerdon's Bushlark",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3247
+    },
+    {
+      "COMMON.NAME": "Pied Cuckoo",
+      "REGION1": "Central",
+      "REP.FREQ": 0.3247
+    },
+    {
+      "COMMON.NAME": "Collared Pratincole",
+      "REGION1": "Central",
+      "REP.FREQ": 0.2635
+    },
+    {
+      "COMMON.NAME": "Indian Scops-Owl",
+      "REGION1": "Central",
+      "REP.FREQ": 0.2635
+    },
+    {
+      "COMMON.NAME": "Eurasian Kestrel",
+      "REGION1": "Central",
+      "REP.FREQ": 0.2273
+    },
+    {
+      "COMMON.NAME": "Jerdon's Nightjar",
+      "REGION1": "Central",
+      "REP.FREQ": 0.2273
+    },
+    {
+      "COMMON.NAME": "Alpine Swift",
+      "REGION1": "Central",
+      "REP.FREQ": 0.1318
+    },
+    {
+      "COMMON.NAME": "Black-tailed Godwit",
+      "REGION1": "Central",
+      "REP.FREQ": 0.1318
+    },
+    {
+      "COMMON.NAME": "Nilgiri Wood-Pigeon",
+      "REGION1": "Central",
+      "REP.FREQ": 0.1318
+    },
+    {
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "REGION1": "Central",
+      "REP.FREQ": 0.1318
+    },
+    {
+      "COMMON.NAME": "Red-necked Falcon",
+      "REGION1": "Central",
+      "REP.FREQ": 0.1318
+    },
+    {
+      "COMMON.NAME": "Red-vented Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 35.7795
+    },
+    {
+      "COMMON.NAME": "Blue-throated Barbet",
+      "REGION1": "East",
+      "REP.FREQ": 29.2163
+    },
+    {
+      "COMMON.NAME": "Common Myna",
+      "REGION1": "East",
+      "REP.FREQ": 27.0264
+    },
+    {
+      "COMMON.NAME": "Spotted Dove",
+      "REGION1": "East",
+      "REP.FREQ": 24.5997
+    },
+    {
+      "COMMON.NAME": "Common Tailorbird",
+      "REGION1": "East",
+      "REP.FREQ": 22.8608
+    },
+    {
+      "COMMON.NAME": "Large Hawk-Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 20.1861
+    },
+    {
+      "COMMON.NAME": "Asian Koel",
+      "REGION1": "East",
+      "REP.FREQ": 20.0522
+    },
+    {
+      "COMMON.NAME": "Black-hooded Oriole",
+      "REGION1": "East",
+      "REP.FREQ": 17.1262
+    },
+    {
+      "COMMON.NAME": "White-throated Kingfisher",
+      "REGION1": "East",
+      "REP.FREQ": 16.9629
+    },
+    {
+      "COMMON.NAME": "House Crow",
+      "REGION1": "East",
+      "REP.FREQ": 16.3469
+    },
+    {
+      "COMMON.NAME": "Great Barbet",
+      "REGION1": "East",
+      "REP.FREQ": 16.0543
+    },
+    {
+      "COMMON.NAME": "Greater Coucal",
+      "REGION1": "East",
+      "REP.FREQ": 15.4422
+    },
+    {
+      "COMMON.NAME": "Himalayan Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 13.1971
+    },
+    {
+      "COMMON.NAME": "Blue Whistling-Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 12.7763
+    },
+    {
+      "COMMON.NAME": "Verditer Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 12.7681
+    },
+    {
+      "COMMON.NAME": "Black Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 12.7305
+    },
+    {
+      "COMMON.NAME": "Purple Sunbird",
+      "REGION1": "East",
+      "REP.FREQ": 12.4179
+    },
+    {
+      "COMMON.NAME": "Common Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 12.3099
+    },
+    {
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "REGION1": "East",
+      "REP.FREQ": 11.6673
+    },
+    {
+      "COMMON.NAME": "Jungle Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 11.4381
+    },
+    {
+      "COMMON.NAME": "Indian Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 10.9465
+    },
+    {
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 10.466
+    },
+    {
+      "COMMON.NAME": "Asian Palm Swift",
+      "REGION1": "East",
+      "REP.FREQ": 9.6359
+    },
+    {
+      "COMMON.NAME": "Coppersmith Barbet",
+      "REGION1": "East",
+      "REP.FREQ": 9.5409
+    },
+    {
+      "COMMON.NAME": "Rose-ringed Parakeet",
+      "REGION1": "East",
+      "REP.FREQ": 9.5326
+    },
+    {
+      "COMMON.NAME": "Black Kite",
+      "REGION1": "East",
+      "REP.FREQ": 9.4856
+    },
+    {
+      "COMMON.NAME": "Common Hawk-Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 9.3479
+    },
+    {
+      "COMMON.NAME": "Green-backed Tit",
+      "REGION1": "East",
+      "REP.FREQ": 9.3183
+    },
+    {
+      "COMMON.NAME": "White-rumped Shama",
+      "REGION1": "East",
+      "REP.FREQ": 9.0987
+    },
+    {
+      "COMMON.NAME": "Common Iora",
+      "REGION1": "East",
+      "REP.FREQ": 9.0962
+    },
+    {
+      "COMMON.NAME": "House Sparrow",
+      "REGION1": "East",
+      "REP.FREQ": 8.7929
+    },
+    {
+      "COMMON.NAME": "Black Drongo",
+      "REGION1": "East",
+      "REP.FREQ": 8.7265
+    },
+    {
+      "COMMON.NAME": "Green-tailed Sunbird",
+      "REGION1": "East",
+      "REP.FREQ": 8.6305
+    },
+    {
+      "COMMON.NAME": "Scarlet Minivet",
+      "REGION1": "East",
+      "REP.FREQ": 8.4837
+    },
+    {
+      "COMMON.NAME": "Blyth's Leaf Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 8.423
+    },
+    {
+      "COMMON.NAME": "Lesser Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 8.4119
+    },
+    {
+      "COMMON.NAME": "Indian Pied Starling",
+      "REGION1": "East",
+      "REP.FREQ": 8.1349
+    },
+    {
+      "COMMON.NAME": "Whiskered Yuhina",
+      "REGION1": "East",
+      "REP.FREQ": 8.0253
+    },
+    {
+      "COMMON.NAME": "Eurasian Collared-Dove",
+      "REGION1": "East",
+      "REP.FREQ": 7.9216
+    },
+    {
+      "COMMON.NAME": "Ashy Drongo",
+      "REGION1": "East",
+      "REP.FREQ": 7.7932
+    },
+    {
+      "COMMON.NAME": "Pale-billed Flowerpecker",
+      "REGION1": "East",
+      "REP.FREQ": 7.7652
+    },
+    {
+      "COMMON.NAME": "Eastern Cattle-Egret",
+      "REGION1": "East",
+      "REP.FREQ": 7.6805
+    },
+    {
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 7.6173
+    },
+    {
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "REGION1": "East",
+      "REP.FREQ": 7.5425
+    },
+    {
+      "COMMON.NAME": "Rufous Treepie",
+      "REGION1": "East",
+      "REP.FREQ": 7.4374
+    },
+    {
+      "COMMON.NAME": "Maroon Oriole",
+      "REGION1": "East",
+      "REP.FREQ": 7.3225
+    },
+    {
+      "COMMON.NAME": "Stork-billed Kingfisher",
+      "REGION1": "East",
+      "REP.FREQ": 7.2097
+    },
+    {
+      "COMMON.NAME": "Black-crested Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 7.1562
+    },
+    {
+      "COMMON.NAME": "Gray Treepie",
+      "REGION1": "East",
+      "REP.FREQ": 6.8353
+    },
+    {
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 6.5826
+    },
+    {
+      "COMMON.NAME": "White-breasted Waterhen",
+      "REGION1": "East",
+      "REP.FREQ": 6.5635
+    },
+    {
+      "COMMON.NAME": "Gray Bushchat",
+      "REGION1": "East",
+      "REP.FREQ": 6.5493
+    },
+    {
+      "COMMON.NAME": "Lineated Barbet",
+      "REGION1": "East",
+      "REP.FREQ": 6.5125
+    },
+    {
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "REGION1": "East",
+      "REP.FREQ": 6.4846
+    },
+    {
+      "COMMON.NAME": "Large-billed Crow",
+      "REGION1": "East",
+      "REP.FREQ": 6.3914
+    },
+    {
+      "COMMON.NAME": "Little Cormorant",
+      "REGION1": "East",
+      "REP.FREQ": 6.3348
+    },
+    {
+      "COMMON.NAME": "Rufous Sibia",
+      "REGION1": "East",
+      "REP.FREQ": 6.2855
+    },
+    {
+      "COMMON.NAME": "Pin-striped Tit-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 6.216
+    },
+    {
+      "COMMON.NAME": "Common Green-Magpie",
+      "REGION1": "East",
+      "REP.FREQ": 6.1896
+    },
+    {
+      "COMMON.NAME": "Asian Emerald Dove",
+      "REGION1": "East",
+      "REP.FREQ": 6.0251
+    },
+    {
+      "COMMON.NAME": "Bronzed Drongo",
+      "REGION1": "East",
+      "REP.FREQ": 6.0103
+    },
+    {
+      "COMMON.NAME": "White-throated Fantail",
+      "REGION1": "East",
+      "REP.FREQ": 6.0002
+    },
+    {
+      "COMMON.NAME": "Asian Barred Owlet",
+      "REGION1": "East",
+      "REP.FREQ": 5.9017
+    },
+    {
+      "COMMON.NAME": "Black-rumped Flameback",
+      "REGION1": "East",
+      "REP.FREQ": 5.7989
+    },
+    {
+      "COMMON.NAME": "Indian Pond-Heron",
+      "REGION1": "East",
+      "REP.FREQ": 5.7477
+    },
+    {
+      "COMMON.NAME": "Chestnut-tailed Starling",
+      "REGION1": "East",
+      "REP.FREQ": 5.5569
+    },
+    {
+      "COMMON.NAME": "Gray-winged Blackbird",
+      "REGION1": "East",
+      "REP.FREQ": 5.5274
+    },
+    {
+      "COMMON.NAME": "Red-billed Leiothrix",
+      "REGION1": "East",
+      "REP.FREQ": 5.4027
+    },
+    {
+      "COMMON.NAME": "Silver-eared Mesia",
+      "REGION1": "East",
+      "REP.FREQ": 5.3999
+    },
+    {
+      "COMMON.NAME": "Long-tailed Shrike",
+      "REGION1": "East",
+      "REP.FREQ": 5.3486
+    },
+    {
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "REGION1": "East",
+      "REP.FREQ": 5.2307
+    },
+    {
+      "COMMON.NAME": "Purple-rumped Sunbird",
+      "REGION1": "East",
+      "REP.FREQ": 5.2245
+    },
+    {
+      "COMMON.NAME": "Yellow-footed Green-Pigeon",
+      "REGION1": "East",
+      "REP.FREQ": 5.2128
+    },
+    {
+      "COMMON.NAME": "Golden-throated Barbet",
+      "REGION1": "East",
+      "REP.FREQ": 5.1884
+    },
+    {
+      "COMMON.NAME": "Chestnut-crowned Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 5.1851
+    },
+    {
+      "COMMON.NAME": "Himalayan Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 5.0542
+    },
+    {
+      "COMMON.NAME": "Chestnut-crowned Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 5.0396
+    },
+    {
+      "COMMON.NAME": "Indian Pitta",
+      "REGION1": "East",
+      "REP.FREQ": 4.8323
+    },
+    {
+      "COMMON.NAME": "Rusty-fronted Barwing",
+      "REGION1": "East",
+      "REP.FREQ": 4.7744
+    },
+    {
+      "COMMON.NAME": "Indian White-eye",
+      "REGION1": "East",
+      "REP.FREQ": 4.6982
+    },
+    {
+      "COMMON.NAME": "Gray Sibia",
+      "REGION1": "East",
+      "REP.FREQ": 4.6746
+    },
+    {
+      "COMMON.NAME": "Golden Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 4.6157
+    },
+    {
+      "COMMON.NAME": "White-crested Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 4.4729
+    },
+    {
+      "COMMON.NAME": "Striated Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 4.4281
+    },
+    {
+      "COMMON.NAME": "Indian Golden Oriole",
+      "REGION1": "East",
+      "REP.FREQ": 4.405
+    },
+    {
+      "COMMON.NAME": "Hair-crested Drongo",
+      "REGION1": "East",
+      "REP.FREQ": 4.289
+    },
+    {
+      "COMMON.NAME": "Asian Green Bee-eater",
+      "REGION1": "East",
+      "REP.FREQ": 4.2665
+    },
+    {
+      "COMMON.NAME": "Chestnut-tailed Minla",
+      "REGION1": "East",
+      "REP.FREQ": 4.2589
+    },
+    {
+      "COMMON.NAME": "Blue-winged Minla",
+      "REGION1": "East",
+      "REP.FREQ": 4.2404
+    },
+    {
+      "COMMON.NAME": "Square-tailed Drongo-Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 4.2332
+    },
+    {
+      "COMMON.NAME": "Striated Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 4.2327
+    },
+    {
+      "COMMON.NAME": "Eastern Red-rumped Swallow",
+      "REGION1": "East",
+      "REP.FREQ": 4.188
+    },
+    {
+      "COMMON.NAME": "Puff-throated Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 4.1103
+    },
+    {
+      "COMMON.NAME": "White-capped Redstart",
+      "REGION1": "East",
+      "REP.FREQ": 4.107
+    },
+    {
+      "COMMON.NAME": "Little Egret",
+      "REGION1": "East",
+      "REP.FREQ": 4.0238
+    },
+    {
+      "COMMON.NAME": "Spot-breasted Scimitar-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 3.9842
+    },
+    {
+      "COMMON.NAME": "Chestnut-bellied Rock-Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 3.9714
+    },
+    {
+      "COMMON.NAME": "Asian Openbill",
+      "REGION1": "East",
+      "REP.FREQ": 3.9584
+    },
+    {
+      "COMMON.NAME": "Black-naped Monarch",
+      "REGION1": "East",
+      "REP.FREQ": 3.9449
+    },
+    {
+      "COMMON.NAME": "Western Hooded Pitta",
+      "REGION1": "East",
+      "REP.FREQ": 3.9161
+    },
+    {
+      "COMMON.NAME": "Russet Sparrow",
+      "REGION1": "East",
+      "REP.FREQ": 3.9139
+    },
+    {
+      "COMMON.NAME": "Indian Robin",
+      "REGION1": "East",
+      "REP.FREQ": 3.9119
+    },
+    {
+      "COMMON.NAME": "Barn Swallow",
+      "REGION1": "East",
+      "REP.FREQ": 3.8414
+    },
+    {
+      "COMMON.NAME": "Red-wattled Lapwing",
+      "REGION1": "East",
+      "REP.FREQ": 3.8058
+    },
+    {
+      "COMMON.NAME": "Shikra",
+      "REGION1": "East",
+      "REP.FREQ": 3.7776
+    },
+    {
+      "COMMON.NAME": "Black-winged Cuckooshrike",
+      "REGION1": "East",
+      "REP.FREQ": 3.7631
+    },
+    {
+      "COMMON.NAME": "Golden-fronted Leafbird",
+      "REGION1": "East",
+      "REP.FREQ": 3.7566
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Niltava",
+      "REGION1": "East",
+      "REP.FREQ": 3.7165
+    },
+    {
+      "COMMON.NAME": "White-throated Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 3.6586
+    },
+    {
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 3.6464
+    },
+    {
+      "COMMON.NAME": "Jungle Myna",
+      "REGION1": "East",
+      "REP.FREQ": 3.6214
+    },
+    {
+      "COMMON.NAME": "Gray-bellied Tesia",
+      "REGION1": "East",
+      "REP.FREQ": 3.5655
+    },
+    {
+      "COMMON.NAME": "Lesser Whistling-Duck",
+      "REGION1": "East",
+      "REP.FREQ": 3.5166
+    },
+    {
+      "COMMON.NAME": "Hill Partridge",
+      "REGION1": "East",
+      "REP.FREQ": 3.5098
+    },
+    {
+      "COMMON.NAME": "Stripe-throated Yuhina",
+      "REGION1": "East",
+      "REP.FREQ": 3.5021
+    },
+    {
+      "COMMON.NAME": "Beautiful Sibia",
+      "REGION1": "East",
+      "REP.FREQ": 3.4743
+    },
+    {
+      "COMMON.NAME": "Plain Prinia",
+      "REGION1": "East",
+      "REP.FREQ": 3.454
+    },
+    {
+      "COMMON.NAME": "Nepal House-Martin",
+      "REGION1": "East",
+      "REP.FREQ": 3.4357
+    },
+    {
+      "COMMON.NAME": "Black-throated Tit",
+      "REGION1": "East",
+      "REP.FREQ": 3.4015
+    },
+    {
+      "COMMON.NAME": "Greater Yellownape",
+      "REGION1": "East",
+      "REP.FREQ": 3.3773
+    },
+    {
+      "COMMON.NAME": "Ashy Prinia",
+      "REGION1": "East",
+      "REP.FREQ": 3.3202
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "REGION1": "East",
+      "REP.FREQ": 3.2935
+    },
+    {
+      "COMMON.NAME": "Ruby-cheeked Sunbird",
+      "REGION1": "East",
+      "REP.FREQ": 3.2634
+    },
+    {
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "REGION1": "East",
+      "REP.FREQ": 3.2503
+    },
+    {
+      "COMMON.NAME": "Brown Shrike",
+      "REGION1": "East",
+      "REP.FREQ": 3.2236
+    },
+    {
+      "COMMON.NAME": "Whistler's Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 3.2186
+    },
+    {
+      "COMMON.NAME": "Red-tailed Minla",
+      "REGION1": "East",
+      "REP.FREQ": 3.1314
+    },
+    {
+      "COMMON.NAME": "Paddyfield Pipit",
+      "REGION1": "East",
+      "REP.FREQ": 3.0837
+    },
+    {
+      "COMMON.NAME": "Spotted Elachura",
+      "REGION1": "East",
+      "REP.FREQ": 3.0773
+    },
+    {
+      "COMMON.NAME": "Yellow-wattled Lapwing",
+      "REGION1": "East",
+      "REP.FREQ": 3.0572
+    },
+    {
+      "COMMON.NAME": "Scarlet-backed Flowerpecker",
+      "REGION1": "East",
+      "REP.FREQ": 3.0253
+    },
+    {
+      "COMMON.NAME": "Red Junglefowl",
+      "REGION1": "East",
+      "REP.FREQ": 3.0148
+    },
+    {
+      "COMMON.NAME": "Short-billed Minivet",
+      "REGION1": "East",
+      "REP.FREQ": 3.0095
+    },
+    {
+      "COMMON.NAME": "Mrs. Gould's Sunbird",
+      "REGION1": "East",
+      "REP.FREQ": 3.0061
+    },
+    {
+      "COMMON.NAME": "Red-faced Liocichla",
+      "REGION1": "East",
+      "REP.FREQ": 3.0018
+    },
+    {
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "REGION1": "East",
+      "REP.FREQ": 3
+    },
+    {
+      "COMMON.NAME": "Asian Tit",
+      "REGION1": "East",
+      "REP.FREQ": 2.9643
+    },
+    {
+      "COMMON.NAME": "Assam Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 2.9586
+    },
+    {
+      "COMMON.NAME": "Indian Blue Robin",
+      "REGION1": "East",
+      "REP.FREQ": 2.9586
+    },
+    {
+      "COMMON.NAME": "Rufous-capped Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 2.9272
+    },
+    {
+      "COMMON.NAME": "Long-tailed Minivet",
+      "REGION1": "East",
+      "REP.FREQ": 2.8867
+    },
+    {
+      "COMMON.NAME": "Mountain Bamboo-Partridge",
+      "REGION1": "East",
+      "REP.FREQ": 2.8797
+    },
+    {
+      "COMMON.NAME": "Streak-breasted Scimitar-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 2.8583
+    },
+    {
+      "COMMON.NAME": "Green-billed Malkoha",
+      "REGION1": "East",
+      "REP.FREQ": 2.8516
+    },
+    {
+      "COMMON.NAME": "Collared Scops-Owl",
+      "REGION1": "East",
+      "REP.FREQ": 2.8384
+    },
+    {
+      "COMMON.NAME": "Rufous-winged Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 2.8339
+    },
+    {
+      "COMMON.NAME": "Greater Racket-tailed Drongo",
+      "REGION1": "East",
+      "REP.FREQ": 2.8028
+    },
+    {
+      "COMMON.NAME": "White-bellied Erpornis",
+      "REGION1": "East",
+      "REP.FREQ": 2.8028
+    },
+    {
+      "COMMON.NAME": "Indian Paradise-Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 2.7942
+    },
+    {
+      "COMMON.NAME": "Buff-barred Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 2.683
+    },
+    {
+      "COMMON.NAME": "Great Egret",
+      "REGION1": "East",
+      "REP.FREQ": 2.6646
+    },
+    {
+      "COMMON.NAME": "Black-faced Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 2.644
+    },
+    {
+      "COMMON.NAME": "Rufous Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 2.6153
+    },
+    {
+      "COMMON.NAME": "White-browed Shrike-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 2.5918
+    },
+    {
+      "COMMON.NAME": "Rufous-throated Partridge",
+      "REGION1": "East",
+      "REP.FREQ": 2.5322
+    },
+    {
+      "COMMON.NAME": "Indian Peafowl",
+      "REGION1": "East",
+      "REP.FREQ": 2.4972
+    },
+    {
+      "COMMON.NAME": "Black-throated Sunbird",
+      "REGION1": "East",
+      "REP.FREQ": 2.4965
+    },
+    {
+      "COMMON.NAME": "Banded Bay Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 2.4864
+    },
+    {
+      "COMMON.NAME": "Tibetan Sand-Plover",
+      "REGION1": "East",
+      "REP.FREQ": 2.4725
+    },
+    {
+      "COMMON.NAME": "Lesser Coucal",
+      "REGION1": "East",
+      "REP.FREQ": 2.3956
+    },
+    {
+      "COMMON.NAME": "Streaked Spiderhunter",
+      "REGION1": "East",
+      "REP.FREQ": 2.3861
+    },
+    {
+      "COMMON.NAME": "Black-breasted Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 2.3669
+    },
+    {
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "REGION1": "East",
+      "REP.FREQ": 2.3669
+    },
+    {
+      "COMMON.NAME": "Wedge-tailed Green-Pigeon",
+      "REGION1": "East",
+      "REP.FREQ": 2.3622
+    },
+    {
+      "COMMON.NAME": "Blue-eared Barbet",
+      "REGION1": "East",
+      "REP.FREQ": 2.331
+    },
+    {
+      "COMMON.NAME": "Little Swift",
+      "REGION1": "East",
+      "REP.FREQ": 2.3129
+    },
+    {
+      "COMMON.NAME": "White-rumped Munia",
+      "REGION1": "East",
+      "REP.FREQ": 2.3077
+    },
+    {
+      "COMMON.NAME": "Black-eared Shrike-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 2.2379
+    },
+    {
+      "COMMON.NAME": "Large Woodshrike",
+      "REGION1": "East",
+      "REP.FREQ": 2.22
+    },
+    {
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "REGION1": "East",
+      "REP.FREQ": 2.2025
+    },
+    {
+      "COMMON.NAME": "Black-bellied Plover",
+      "REGION1": "East",
+      "REP.FREQ": 2.1978
+    },
+    {
+      "COMMON.NAME": "Large Niltava",
+      "REGION1": "East",
+      "REP.FREQ": 2.19
+    },
+    {
+      "COMMON.NAME": "Bar-winged Flycatcher-shrike",
+      "REGION1": "East",
+      "REP.FREQ": 2.1487
+    },
+    {
+      "COMMON.NAME": "White-browed Piculet",
+      "REGION1": "East",
+      "REP.FREQ": 2.1445
+    },
+    {
+      "COMMON.NAME": "Red-naped Ibis",
+      "REGION1": "East",
+      "REP.FREQ": 2.1368
+    },
+    {
+      "COMMON.NAME": "Black-throated Prinia",
+      "REGION1": "East",
+      "REP.FREQ": 2.1312
+    },
+    {
+      "COMMON.NAME": "Red Collared-Dove",
+      "REGION1": "East",
+      "REP.FREQ": 2.1236
+    },
+    {
+      "COMMON.NAME": "Yellow-cheeked Tit",
+      "REGION1": "East",
+      "REP.FREQ": 2.1201
+    },
+    {
+      "COMMON.NAME": "Zitting Cisticola",
+      "REGION1": "East",
+      "REP.FREQ": 2.1186
+    },
+    {
+      "COMMON.NAME": "Gray-capped Pygmy Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 2.1171
+    },
+    {
+      "COMMON.NAME": "Blue-tailed Bee-eater",
+      "REGION1": "East",
+      "REP.FREQ": 2.1152
+    },
+    {
+      "COMMON.NAME": "Dark-sided Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 2.1001
+    },
+    {
+      "COMMON.NAME": "Collared Owlet",
+      "REGION1": "East",
+      "REP.FREQ": 2.0542
+    },
+    {
+      "COMMON.NAME": "Gray Wagtail",
+      "REGION1": "East",
+      "REP.FREQ": 2.0513
+    },
+    {
+      "COMMON.NAME": "Plumbeous Redstart",
+      "REGION1": "East",
+      "REP.FREQ": 2.0513
+    },
+    {
+      "COMMON.NAME": "Bengal Bushlark",
+      "REGION1": "East",
+      "REP.FREQ": 2.0499
+    },
+    {
+      "COMMON.NAME": "Indian Cuckooshrike",
+      "REGION1": "East",
+      "REP.FREQ": 2.0381
+    },
+    {
+      "COMMON.NAME": "Blue-capped Rock-Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 2.0283
+    },
+    {
+      "COMMON.NAME": "Ashy-throated Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 2.0091
+    },
+    {
+      "COMMON.NAME": "Blue-winged Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.9988
+    },
+    {
+      "COMMON.NAME": "Gray-backed Shrike",
+      "REGION1": "East",
+      "REP.FREQ": 1.9691
+    },
+    {
+      "COMMON.NAME": "Pied Kingfisher",
+      "REGION1": "East",
+      "REP.FREQ": 1.9653
+    },
+    {
+      "COMMON.NAME": "Black-winged Kite",
+      "REGION1": "East",
+      "REP.FREQ": 1.9542
+    },
+    {
+      "COMMON.NAME": "Scarlet Finch",
+      "REGION1": "East",
+      "REP.FREQ": 1.9405
+    },
+    {
+      "COMMON.NAME": "Great Knot",
+      "REGION1": "East",
+      "REP.FREQ": 1.9231
+    },
+    {
+      "COMMON.NAME": "Terek Sandpiper",
+      "REGION1": "East",
+      "REP.FREQ": 1.9231
+    },
+    {
+      "COMMON.NAME": "Pygmy Cupwing",
+      "REGION1": "East",
+      "REP.FREQ": 1.916
+    },
+    {
+      "COMMON.NAME": "Yellow-bellied Fairy-Fantail",
+      "REGION1": "East",
+      "REP.FREQ": 1.916
+    },
+    {
+      "COMMON.NAME": "Rock Pigeon",
+      "REGION1": "East",
+      "REP.FREQ": 1.9114
+    },
+    {
+      "COMMON.NAME": "Greater Necklaced Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.8977
+    },
+    {
+      "COMMON.NAME": "Yellow-bellied Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.8977
+    },
+    {
+      "COMMON.NAME": "Barred Cuckoo-Dove",
+      "REGION1": "East",
+      "REP.FREQ": 1.8937
+    },
+    {
+      "COMMON.NAME": "Baya Weaver",
+      "REGION1": "East",
+      "REP.FREQ": 1.8855
+    },
+    {
+      "COMMON.NAME": "Tricolored Munia",
+      "REGION1": "East",
+      "REP.FREQ": 1.8855
+    },
+    {
+      "COMMON.NAME": "Ashy Woodswallow",
+      "REGION1": "East",
+      "REP.FREQ": 1.8249
+    },
+    {
+      "COMMON.NAME": "White-tailed Nuthatch",
+      "REGION1": "East",
+      "REP.FREQ": 1.8149
+    },
+    {
+      "COMMON.NAME": "Eurasian Moorhen",
+      "REGION1": "East",
+      "REP.FREQ": 1.7982
+    },
+    {
+      "COMMON.NAME": "Large-billed Leaf Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.7871
+    },
+    {
+      "COMMON.NAME": "Black-headed Cuckooshrike",
+      "REGION1": "East",
+      "REP.FREQ": 1.7751
+    },
+    {
+      "COMMON.NAME": "Brown-capped Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.7751
+    },
+    {
+      "COMMON.NAME": "Crested Finchbill",
+      "REGION1": "East",
+      "REP.FREQ": 1.7751
+    },
+    {
+      "COMMON.NAME": "Dark-rumped Swift",
+      "REGION1": "East",
+      "REP.FREQ": 1.7751
+    },
+    {
+      "COMMON.NAME": "Gray-crowned Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.7751
+    },
+    {
+      "COMMON.NAME": "Naga Wren-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.7751
+    },
+    {
+      "COMMON.NAME": "Black-throated Parrotbill",
+      "REGION1": "East",
+      "REP.FREQ": 1.7683
+    },
+    {
+      "COMMON.NAME": "Brown-headed Barbet",
+      "REGION1": "East",
+      "REP.FREQ": 1.7094
+    },
+    {
+      "COMMON.NAME": "House Swift",
+      "REGION1": "East",
+      "REP.FREQ": 1.6963
+    },
+    {
+      "COMMON.NAME": "White-tailed Robin",
+      "REGION1": "East",
+      "REP.FREQ": 1.6894
+    },
+    {
+      "COMMON.NAME": "Yellow-browed Tit",
+      "REGION1": "East",
+      "REP.FREQ": 1.6539
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 1.6539
+    },
+    {
+      "COMMON.NAME": "Eurasian Curlew",
+      "REGION1": "East",
+      "REP.FREQ": 1.6484
+    },
+    {
+      "COMMON.NAME": "Greater Sand-Plover",
+      "REGION1": "East",
+      "REP.FREQ": 1.6484
+    },
+    {
+      "COMMON.NAME": "Kentish Plover",
+      "REGION1": "East",
+      "REP.FREQ": 1.6484
+    },
+    {
+      "COMMON.NAME": "Red Knot",
+      "REGION1": "East",
+      "REP.FREQ": 1.6484
+    },
+    {
+      "COMMON.NAME": "Ruddy Turnstone",
+      "REGION1": "East",
+      "REP.FREQ": 1.6484
+    },
+    {
+      "COMMON.NAME": "Orange-bellied Leafbird",
+      "REGION1": "East",
+      "REP.FREQ": 1.6387
+    },
+    {
+      "COMMON.NAME": "Common Kingfisher",
+      "REGION1": "East",
+      "REP.FREQ": 1.6357
+    },
+    {
+      "COMMON.NAME": "Speckled Piculet",
+      "REGION1": "East",
+      "REP.FREQ": 1.6317
+    },
+    {
+      "COMMON.NAME": "Manipur Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 1.6317
+    },
+    {
+      "COMMON.NAME": "Ashy-crowned Sparrow-Lark",
+      "REGION1": "East",
+      "REP.FREQ": 1.6108
+    },
+    {
+      "COMMON.NAME": "Common Woodshrike",
+      "REGION1": "East",
+      "REP.FREQ": 1.6108
+    },
+    {
+      "COMMON.NAME": "White-throated Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.6002
+    },
+    {
+      "COMMON.NAME": "Black-faced Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.5651
+    },
+    {
+      "COMMON.NAME": "Pied Bushchat",
+      "REGION1": "East",
+      "REP.FREQ": 1.5385
+    },
+    {
+      "COMMON.NAME": "Black-chinned Yuhina",
+      "REGION1": "East",
+      "REP.FREQ": 1.5181
+    },
+    {
+      "COMMON.NAME": "Bay Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 1.5018
+    },
+    {
+      "COMMON.NAME": "Nepal Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 1.4918
+    },
+    {
+      "COMMON.NAME": "Striated Yuhina",
+      "REGION1": "East",
+      "REP.FREQ": 1.4918
+    },
+    {
+      "COMMON.NAME": "Crested Goshawk",
+      "REGION1": "East",
+      "REP.FREQ": 1.4708
+    },
+    {
+      "COMMON.NAME": "Velvet-fronted Nuthatch",
+      "REGION1": "East",
+      "REP.FREQ": 1.4685
+    },
+    {
+      "COMMON.NAME": "Small Minivet",
+      "REGION1": "East",
+      "REP.FREQ": 1.4582
+    },
+    {
+      "COMMON.NAME": "Spotted Owlet",
+      "REGION1": "East",
+      "REP.FREQ": 1.4582
+    },
+    {
+      "COMMON.NAME": "Brahminy Starling",
+      "REGION1": "East",
+      "REP.FREQ": 1.4464
+    },
+    {
+      "COMMON.NAME": "White-naped Yuhina",
+      "REGION1": "East",
+      "REP.FREQ": 1.4319
+    },
+    {
+      "COMMON.NAME": "Himalayan Swiftlet",
+      "REGION1": "East",
+      "REP.FREQ": 1.4276
+    },
+    {
+      "COMMON.NAME": "Lesser Shortwing",
+      "REGION1": "East",
+      "REP.FREQ": 1.4276
+    },
+    {
+      "COMMON.NAME": "Chestnut-winged Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 1.4178
+    },
+    {
+      "COMMON.NAME": "Pale-headed Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 1.3986
+    },
+    {
+      "COMMON.NAME": "Plain Flowerpecker",
+      "REGION1": "East",
+      "REP.FREQ": 1.3986
+    },
+    {
+      "COMMON.NAME": "Red-headed Trogon",
+      "REGION1": "East",
+      "REP.FREQ": 1.396
+    },
+    {
+      "COMMON.NAME": "Lesser Yellownape",
+      "REGION1": "East",
+      "REP.FREQ": 1.3849
+    },
+    {
+      "COMMON.NAME": "Blue-fronted Redstart",
+      "REGION1": "East",
+      "REP.FREQ": 1.3808
+    },
+    {
+      "COMMON.NAME": "Bronze-winged Jacana",
+      "REGION1": "East",
+      "REP.FREQ": 1.3736
+    },
+    {
+      "COMMON.NAME": "Common Redshank",
+      "REGION1": "East",
+      "REP.FREQ": 1.3736
+    },
+    {
+      "COMMON.NAME": "Curlew Sandpiper",
+      "REGION1": "East",
+      "REP.FREQ": 1.3736
+    },
+    {
+      "COMMON.NAME": "Little Stint",
+      "REGION1": "East",
+      "REP.FREQ": 1.3736
+    },
+    {
+      "COMMON.NAME": "Little Tern",
+      "REGION1": "East",
+      "REP.FREQ": 1.3736
+    },
+    {
+      "COMMON.NAME": "Chestnut-headed Tesia",
+      "REGION1": "East",
+      "REP.FREQ": 1.3675
+    },
+    {
+      "COMMON.NAME": "Rufous-vented Yuhina",
+      "REGION1": "East",
+      "REP.FREQ": 1.3675
+    },
+    {
+      "COMMON.NAME": "White-collared Blackbird",
+      "REGION1": "East",
+      "REP.FREQ": 1.3675
+    },
+    {
+      "COMMON.NAME": "Rusty-cheeked Scimitar-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.3575
+    },
+    {
+      "COMMON.NAME": "Gray-cheeked Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.3453
+    },
+    {
+      "COMMON.NAME": "Gray-throated Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.3342
+    },
+    {
+      "COMMON.NAME": "Long-tailed Sibia",
+      "REGION1": "East",
+      "REP.FREQ": 1.3209
+    },
+    {
+      "COMMON.NAME": "Tickell's Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.3098
+    },
+    {
+      "COMMON.NAME": "Blyth's Swift",
+      "REGION1": "East",
+      "REP.FREQ": 1.3055
+    },
+    {
+      "COMMON.NAME": "Spot-winged Grosbeak",
+      "REGION1": "East",
+      "REP.FREQ": 1.3055
+    },
+    {
+      "COMMON.NAME": "Himalayan Cutia",
+      "REGION1": "East",
+      "REP.FREQ": 1.285
+    },
+    {
+      "COMMON.NAME": "Gray-bellied Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 1.2821
+    },
+    {
+      "COMMON.NAME": "Plum-headed Parakeet",
+      "REGION1": "East",
+      "REP.FREQ": 1.2821
+    },
+    {
+      "COMMON.NAME": "Rufous-fronted Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.2821
+    },
+    {
+      "COMMON.NAME": "Wire-tailed Swallow",
+      "REGION1": "East",
+      "REP.FREQ": 1.2821
+    },
+    {
+      "COMMON.NAME": "Kalij Pheasant",
+      "REGION1": "East",
+      "REP.FREQ": 1.2144
+    },
+    {
+      "COMMON.NAME": "Crimson Sunbird",
+      "REGION1": "East",
+      "REP.FREQ": 1.2121
+    },
+    {
+      "COMMON.NAME": "Dark-necked Tailorbird",
+      "REGION1": "East",
+      "REP.FREQ": 1.2121
+    },
+    {
+      "COMMON.NAME": "Red-breasted Parakeet",
+      "REGION1": "East",
+      "REP.FREQ": 1.2121
+    },
+    {
+      "COMMON.NAME": "Mountain Hawk-Eagle",
+      "REGION1": "East",
+      "REP.FREQ": 1.1984
+    },
+    {
+      "COMMON.NAME": "Yellow-billed Blue-Magpie",
+      "REGION1": "East",
+      "REP.FREQ": 1.1877
+    },
+    {
+      "COMMON.NAME": "Chestnut-vented Nuthatch",
+      "REGION1": "East",
+      "REP.FREQ": 1.1834
+    },
+    {
+      "COMMON.NAME": "Little Pied Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 1.1834
+    },
+    {
+      "COMMON.NAME": "Red Avadavat",
+      "REGION1": "East",
+      "REP.FREQ": 1.1834
+    },
+    {
+      "COMMON.NAME": "Rusty-capped Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 1.1834
+    },
+    {
+      "COMMON.NAME": "Sand Lark",
+      "REGION1": "East",
+      "REP.FREQ": 1.1834
+    },
+    {
+      "COMMON.NAME": "Snowy-browed Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 1.1834
+    },
+    {
+      "COMMON.NAME": "Striped Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.1834
+    },
+    {
+      "COMMON.NAME": "Rufous-necked Hornbill",
+      "REGION1": "East",
+      "REP.FREQ": 1.1629
+    },
+    {
+      "COMMON.NAME": "Rufous-necked Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.1381
+    },
+    {
+      "COMMON.NAME": "Himalayan White-browed Rosefinch",
+      "REGION1": "East",
+      "REP.FREQ": 1.1233
+    },
+    {
+      "COMMON.NAME": "Spot-breasted Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.1045
+    },
+    {
+      "COMMON.NAME": "Taiga Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 1.0995
+    },
+    {
+      "COMMON.NAME": "Eurasian Whimbrel",
+      "REGION1": "East",
+      "REP.FREQ": 1.0989
+    },
+    {
+      "COMMON.NAME": "Fulvous-breasted Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 1.0806
+    },
+    {
+      "COMMON.NAME": "Mountain Tailorbird",
+      "REGION1": "East",
+      "REP.FREQ": 1.069
+    },
+    {
+      "COMMON.NAME": "Alpine Accentor",
+      "REGION1": "East",
+      "REP.FREQ": 1.0656
+    },
+    {
+      "COMMON.NAME": "Crimson-naped Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 1.0656
+    },
+    {
+      "COMMON.NAME": "Ward's Trogon",
+      "REGION1": "East",
+      "REP.FREQ": 1.0656
+    },
+    {
+      "COMMON.NAME": "Slender-billed Scimitar-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.0545
+    },
+    {
+      "COMMON.NAME": "Abbott's Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.0256
+    },
+    {
+      "COMMON.NAME": "Lesser Necklaced Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 1.0256
+    },
+    {
+      "COMMON.NAME": "Tickell's Leaf Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 1.0256
+    },
+    {
+      "COMMON.NAME": "Black-headed Ibis",
+      "REGION1": "East",
+      "REP.FREQ": 1.0191
+    },
+    {
+      "COMMON.NAME": "Gray Francolin",
+      "REGION1": "East",
+      "REP.FREQ": 1.0191
+    },
+    {
+      "COMMON.NAME": "Indian Roller",
+      "REGION1": "East",
+      "REP.FREQ": 1.0191
+    },
+    {
+      "COMMON.NAME": "Indian Scops-Owl",
+      "REGION1": "East",
+      "REP.FREQ": 1.0191
+    },
+    {
+      "COMMON.NAME": "Indian Silverbill",
+      "REGION1": "East",
+      "REP.FREQ": 1.0191
+    },
+    {
+      "COMMON.NAME": "Little Ringed Plover",
+      "REGION1": "East",
+      "REP.FREQ": 1.0191
+    },
+    {
+      "COMMON.NAME": "Ashy Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 1.0023
+    },
+    {
+      "COMMON.NAME": "Fire-tailed Sunbird",
+      "REGION1": "East",
+      "REP.FREQ": 1.0012
+    },
+    {
+      "COMMON.NAME": "Gray-sided Bush Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.9901
+    },
+    {
+      "COMMON.NAME": "Slaty-bellied Tesia",
+      "REGION1": "East",
+      "REP.FREQ": 0.9901
+    },
+    {
+      "COMMON.NAME": "Yellow-rumped Honeyguide",
+      "REGION1": "East",
+      "REP.FREQ": 0.9901
+    },
+    {
+      "COMMON.NAME": "Black Eagle",
+      "REGION1": "East",
+      "REP.FREQ": 0.979
+    },
+    {
+      "COMMON.NAME": "Scaly Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.979
+    },
+    {
+      "COMMON.NAME": "Medium Egret",
+      "REGION1": "East",
+      "REP.FREQ": 0.9768
+    },
+    {
+      "COMMON.NAME": "Slender-billed Oriole",
+      "REGION1": "East",
+      "REP.FREQ": 0.9768
+    },
+    {
+      "COMMON.NAME": "Rufescent Prinia",
+      "REGION1": "East",
+      "REP.FREQ": 0.9557
+    },
+    {
+      "COMMON.NAME": "Plaintive Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 0.9469
+    },
+    {
+      "COMMON.NAME": "Great Myna",
+      "REGION1": "East",
+      "REP.FREQ": 0.9324
+    },
+    {
+      "COMMON.NAME": "Oriental Hobby",
+      "REGION1": "East",
+      "REP.FREQ": 0.905
+    },
+    {
+      "COMMON.NAME": "Dark-breasted Rosefinch",
+      "REGION1": "East",
+      "REP.FREQ": 0.8791
+    },
+    {
+      "COMMON.NAME": "Olive-backed Pipit",
+      "REGION1": "East",
+      "REP.FREQ": 0.868
+    },
+    {
+      "COMMON.NAME": "Cotton Pygmy-Goose",
+      "REGION1": "East",
+      "REP.FREQ": 0.8664
+    },
+    {
+      "COMMON.NAME": "Bank Myna",
+      "REGION1": "East",
+      "REP.FREQ": 0.8547
+    },
+    {
+      "COMMON.NAME": "Indian Gray Hornbill",
+      "REGION1": "East",
+      "REP.FREQ": 0.8547
+    },
+    {
+      "COMMON.NAME": "Broad-billed Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.8325
+    },
+    {
+      "COMMON.NAME": "Hodgson's Hawk-Cuckoo",
+      "REGION1": "East",
+      "REP.FREQ": 0.8325
+    },
+    {
+      "COMMON.NAME": "Sapphire Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.8325
+    },
+    {
+      "COMMON.NAME": "Collared Kingfisher",
+      "REGION1": "East",
+      "REP.FREQ": 0.8242
+    },
+    {
+      "COMMON.NAME": "Beautiful Nuthatch",
+      "REGION1": "East",
+      "REP.FREQ": 0.8214
+    },
+    {
+      "COMMON.NAME": "Blue-bearded Bee-eater",
+      "REGION1": "East",
+      "REP.FREQ": 0.8214
+    },
+    {
+      "COMMON.NAME": "Blyth's Tragopan",
+      "REGION1": "East",
+      "REP.FREQ": 0.8214
+    },
+    {
+      "COMMON.NAME": "Dark-rumped Rosefinch",
+      "REGION1": "East",
+      "REP.FREQ": 0.8214
+    },
+    {
+      "COMMON.NAME": "Gould's Shortwing",
+      "REGION1": "East",
+      "REP.FREQ": 0.8214
+    },
+    {
+      "COMMON.NAME": "White-hooded Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.8214
+    },
+    {
+      "COMMON.NAME": "Little Heron",
+      "REGION1": "East",
+      "REP.FREQ": 0.7826
+    },
+    {
+      "COMMON.NAME": "Brown Parrotbill",
+      "REGION1": "East",
+      "REP.FREQ": 0.757
+    },
+    {
+      "COMMON.NAME": "Fire-tailed Myzornis",
+      "REGION1": "East",
+      "REP.FREQ": 0.757
+    },
+    {
+      "COMMON.NAME": "Small Niltava",
+      "REGION1": "East",
+      "REP.FREQ": 0.757
+    },
+    {
+      "COMMON.NAME": "Snow Pigeon",
+      "REGION1": "East",
+      "REP.FREQ": 0.757
+    },
+    {
+      "COMMON.NAME": "Blue-throated Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.7459
+    },
+    {
+      "COMMON.NAME": "Chestnut-bellied Nuthatch",
+      "REGION1": "East",
+      "REP.FREQ": 0.7459
+    },
+    {
+      "COMMON.NAME": "Gray-sided Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.7326
+    },
+    {
+      "COMMON.NAME": "Long-billed Plover",
+      "REGION1": "East",
+      "REP.FREQ": 0.7326
+    },
+    {
+      "COMMON.NAME": "Southern Nutcracker",
+      "REGION1": "East",
+      "REP.FREQ": 0.7326
+    },
+    {
+      "COMMON.NAME": "Streak-throated Barwing",
+      "REGION1": "East",
+      "REP.FREQ": 0.7104
+    },
+    {
+      "COMMON.NAME": "Asian Fairy-bluebird",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Black-crowned Night Heron",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Blue-naped Pitta",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Blue-winged Leafbird",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Chinese Vivid Niltava",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Common Hill Myna",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Dollarbird",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Greater Adjutant",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Indochinese Roller",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Mishmi Wren-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Oriental Pied-Hornbill",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Oriental Scops-Owl",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Ruddy Shelduck",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Rufous-faced Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "White-browed Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 0.6993
+    },
+    {
+      "COMMON.NAME": "Large-tailed Nightjar",
+      "REGION1": "East",
+      "REP.FREQ": 0.6838
+    },
+    {
+      "COMMON.NAME": "Long-tailed Broadbill",
+      "REGION1": "East",
+      "REP.FREQ": 0.6349
+    },
+    {
+      "COMMON.NAME": "Plain Mountain Finch",
+      "REGION1": "East",
+      "REP.FREQ": 0.6349
+    },
+    {
+      "COMMON.NAME": "Blue-fronted Robin",
+      "REGION1": "East",
+      "REP.FREQ": 0.6105
+    },
+    {
+      "COMMON.NAME": "Spotted Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.6105
+    },
+    {
+      "COMMON.NAME": "Brown-throated Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 0.5994
+    },
+    {
+      "COMMON.NAME": "Asian Woolly-necked Stork",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Barred Buttonquail",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Black Bittern",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Black Francolin",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Cinnamon Bittern",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Eastern Barn Owl",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Eastern Yellow Wagtail",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Gray-throated Martin",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Greater Painted-Snipe",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Green Sandpiper",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Little Bunting",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Orange-headed Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "River Lapwing",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "White-browed Wagtail",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "White-eyed Buzzard",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Yellow Bittern",
+      "REGION1": "East",
+      "REP.FREQ": 0.5917
+    },
+    {
+      "COMMON.NAME": "Darjeeling Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 0.5883
+    },
+    {
+      "COMMON.NAME": "Eurasian Jay",
+      "REGION1": "East",
+      "REP.FREQ": 0.5883
+    },
+    {
+      "COMMON.NAME": "Lesser Racket-tailed Drongo",
+      "REGION1": "East",
+      "REP.FREQ": 0.5883
+    },
+    {
+      "COMMON.NAME": "Mountain Imperial-Pigeon",
+      "REGION1": "East",
+      "REP.FREQ": 0.5883
+    },
+    {
+      "COMMON.NAME": "Rufous-gorgeted Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.5883
+    },
+    {
+      "COMMON.NAME": "Sultan Tit",
+      "REGION1": "East",
+      "REP.FREQ": 0.5746
+    },
+    {
+      "COMMON.NAME": "Brahminy Kite",
+      "REGION1": "East",
+      "REP.FREQ": 0.5495
+    },
+    {
+      "COMMON.NAME": "Brown-headed Gull",
+      "REGION1": "East",
+      "REP.FREQ": 0.5495
+    },
+    {
+      "COMMON.NAME": "Osprey",
+      "REGION1": "East",
+      "REP.FREQ": 0.5495
+    },
+    {
+      "COMMON.NAME": "Pacific Golden-Plover",
+      "REGION1": "East",
+      "REP.FREQ": 0.5495
+    },
+    {
+      "COMMON.NAME": "Black Redstart",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Black-headed Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Common Rosefinch",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Crimson-browed Finch",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Eurasian Kestrel",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Flavescent Bulbul",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Gray Nightjar",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Gray-headed Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Himalayan Buzzard",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Himalayan Griffon",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Himalayan Monal",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Oriental Cuckooshrike",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Rosy Pipit",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Rufous-breasted Bush-Robin",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Rufous-vented Tit",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Satyr Tragopan",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Spotted Forktail",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "White-gorgeted Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.5128
+    },
+    {
+      "COMMON.NAME": "Black-backed Forktail",
+      "REGION1": "East",
+      "REP.FREQ": 0.4895
+    },
+    {
+      "COMMON.NAME": "Bhutan Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.4884
+    },
+    {
+      "COMMON.NAME": "Golden Bush-Robin",
+      "REGION1": "East",
+      "REP.FREQ": 0.4884
+    },
+    {
+      "COMMON.NAME": "Grandala",
+      "REGION1": "East",
+      "REP.FREQ": 0.4884
+    },
+    {
+      "COMMON.NAME": "Rufous-throated Wren-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.4884
+    },
+    {
+      "COMMON.NAME": "Ultramarine Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.4884
+    },
+    {
+      "COMMON.NAME": "White-throated Needletail",
+      "REGION1": "East",
+      "REP.FREQ": 0.4884
+    },
+    {
+      "COMMON.NAME": "Black-crowned Scimitar-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.4773
+    },
+    {
+      "COMMON.NAME": "Gold-naped Finch",
+      "REGION1": "East",
+      "REP.FREQ": 0.4773
+    },
+    {
+      "COMMON.NAME": "Golden-breasted Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 0.4773
+    },
+    {
+      "COMMON.NAME": "Gray-chinned Minivet",
+      "REGION1": "East",
+      "REP.FREQ": 0.4773
+    },
+    {
+      "COMMON.NAME": "Purple Cochoa",
+      "REGION1": "East",
+      "REP.FREQ": 0.4773
+    },
+    {
+      "COMMON.NAME": "Pygmy Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.4773
+    },
+    {
+      "COMMON.NAME": "Blyth's Paradise-Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.4662
+    },
+    {
+      "COMMON.NAME": "Cachar Wedge-billed Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.4662
+    },
+    {
+      "COMMON.NAME": "Himalayan Shortwing",
+      "REGION1": "East",
+      "REP.FREQ": 0.4662
+    },
+    {
+      "COMMON.NAME": "Citrine Wagtail",
+      "REGION1": "East",
+      "REP.FREQ": 0.4525
+    },
+    {
+      "COMMON.NAME": "Mountain Scops-Owl",
+      "REGION1": "East",
+      "REP.FREQ": 0.4525
+    },
+    {
+      "COMMON.NAME": "Alexandrine Parakeet",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Brown-cheeked Fulvetta",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Indian Bushlark",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Jerdon's Leafbird",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Jungle Owlet",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Laughing Dove",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Lesser Adjutant",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Tawny-bellied Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Tickell's Blue Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "White-bellied Drongo",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Yellow-eyed Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Sparrow",
+      "REGION1": "East",
+      "REP.FREQ": 0.4274
+    },
+    {
+      "COMMON.NAME": "Black-tailed Crake",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Coal Tit",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Eurasian Wren",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Green Shrike-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Hoary-throated Barwing",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Red-headed Bullfinch",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Rufous-breasted Accentor",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Russet Bush Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Snow Partridge",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "White Wagtail",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "White-breasted Parrotbill",
+      "REGION1": "East",
+      "REP.FREQ": 0.3663
+    },
+    {
+      "COMMON.NAME": "Large Blue Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.3552
+    },
+    {
+      "COMMON.NAME": "Lemon-rumped Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.3552
+    },
+    {
+      "COMMON.NAME": "Common Greenshank",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Common Tern",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Gray-headed Swamphen",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Great Crested Tern",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Pallas's Grasshopper Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Pheasant-tailed Jacana",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Purple Heron",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Streak-throated Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Whiskered Tern",
+      "REGION1": "East",
+      "REP.FREQ": 0.2747
+    },
+    {
+      "COMMON.NAME": "Jerdon's Baza",
+      "REGION1": "East",
+      "REP.FREQ": 0.2564
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.2564
+    },
+    {
+      "COMMON.NAME": "Bearded Vulture",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Blood Pheasant",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Buff-throated Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Bugun Liocichla",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Chestnut-breasted Partridge",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Crested Kingfisher",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Gray-crested Tit",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Green-crowned Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Greenish Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Long-billed Wren-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Pin-tailed Green-Pigeon",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Rufous-backed Sibia",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Woodpecker",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "White-browed Bush-Robin",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "White-spectacled Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2442
+    },
+    {
+      "COMMON.NAME": "Bengal Florican",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Blue Rock-Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Chestnut-crowned Bush Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Collared Treepie",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Golden-headed Cisticola",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Hill Blue Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Oriental Skylark",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Red-billed Scimitar-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Ruddy Kingfisher",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Slaty-blue Flycatcher",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Striated Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "White-browed Scimitar-Babbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.2331
+    },
+    {
+      "COMMON.NAME": "Alpine Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Brown Bush Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Brown Dipper",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Eurasian Sparrowhawk",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Gray Peacock-Pheasant",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Himalayan Bluetail",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Himalayan Thrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Hume's Bush Warbler",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Pale-billed Parrotbill",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Eagle",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Rufous-chinned Laughingthrush",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Rusty-flanked Treecreeper",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Sikkim Treecreeper",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Silver-backed Needletail",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "White-bellied Redstart",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "White-throated Dipper",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Yellow-breasted Greenfinch",
+      "REGION1": "East",
+      "REP.FREQ": 0.1221
+    },
+    {
+      "COMMON.NAME": "Large-billed Crow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 43.9431
+    },
+    {
+      "COMMON.NAME": "Himalayan Bulbul",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 42.6868
+    },
+    {
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 35.609
+    },
+    {
+      "COMMON.NAME": "Gray Bushchat",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 33.3054
+    },
+    {
+      "COMMON.NAME": "Great Barbet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 31.3237
+    },
+    {
+      "COMMON.NAME": "Asian Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 31.2732
+    },
+    {
+      "COMMON.NAME": "Red-vented Bulbul",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 31.1267
+    },
+    {
+      "COMMON.NAME": "Blue Whistling-Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 30.6688
+    },
+    {
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 30.0368
+    },
+    {
+      "COMMON.NAME": "Spotted Dove",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 29.8958
+    },
+    {
+      "COMMON.NAME": "House Sparrow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 27.8724
+    },
+    {
+      "COMMON.NAME": "Streaked Laughingthrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 26.4398
+    },
+    {
+      "COMMON.NAME": "Verditer Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 25.9285
+    },
+    {
+      "COMMON.NAME": "Common Myna",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 25.6531
+    },
+    {
+      "COMMON.NAME": "Asian Koel",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 25.5932
+    },
+    {
+      "COMMON.NAME": "Blue-throated Barbet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 25.2531
+    },
+    {
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 24.4622
+    },
+    {
+      "COMMON.NAME": "Black Kite",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 23.7103
+    },
+    {
+      "COMMON.NAME": "Plum-headed Parakeet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 22.9629
+    },
+    {
+      "COMMON.NAME": "Indian White-eye",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 22.5709
+    },
+    {
+      "COMMON.NAME": "Green-backed Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 21.4592
+    },
+    {
+      "COMMON.NAME": "Purple Sunbird",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 20.5724
+    },
+    {
+      "COMMON.NAME": "Russet Sparrow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 19.5214
+    },
+    {
+      "COMMON.NAME": "Black Bulbul",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 18.8222
+    },
+    {
+      "COMMON.NAME": "Ashy Drongo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 18.6443
+    },
+    {
+      "COMMON.NAME": "Barn Swallow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 16.4987
+    },
+    {
+      "COMMON.NAME": "Rose-ringed Parakeet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 16.376
+    },
+    {
+      "COMMON.NAME": "Common Tailorbird",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 16.2236
+    },
+    {
+      "COMMON.NAME": "Brown-fronted Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 15.9237
+    },
+    {
+      "COMMON.NAME": "Asian Barred Owlet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 15.7367
+    },
+    {
+      "COMMON.NAME": "Kalij Pheasant",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 15.6838
+    },
+    {
+      "COMMON.NAME": "White-throated Fantail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 15.4897
+    },
+    {
+      "COMMON.NAME": "Gray Treepie",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 15.397
+    },
+    {
+      "COMMON.NAME": "Pied Bushchat",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 15.3522
+    },
+    {
+      "COMMON.NAME": "Hume's Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 14.7892
+    },
+    {
+      "COMMON.NAME": "Black-chinned Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 14.7132
+    },
+    {
+      "COMMON.NAME": "Himalayan Griffon",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 14.6967
+    },
+    {
+      "COMMON.NAME": "Common Rosefinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 13.4985
+    },
+    {
+      "COMMON.NAME": "Black-throated Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 13.4835
+    },
+    {
+      "COMMON.NAME": "Jungle Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 13.4332
+    },
+    {
+      "COMMON.NAME": "Jungle Myna",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 13.037
+    },
+    {
+      "COMMON.NAME": "Alexandrine Parakeet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 12.8389
+    },
+    {
+      "COMMON.NAME": "Himalayan Prinia",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 12.7451
+    },
+    {
+      "COMMON.NAME": "White-throated Kingfisher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 12.4785
+    },
+    {
+      "COMMON.NAME": "Gray-headed Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 12.2609
+    },
+    {
+      "COMMON.NAME": "Rusty-cheeked Scimitar-Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 12.2533
+    },
+    {
+      "COMMON.NAME": "Common Hoopoe",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 11.7905
+    },
+    {
+      "COMMON.NAME": "Red-wattled Lapwing",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 11.6929
+    },
+    {
+      "COMMON.NAME": "Indian Paradise-Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 11.6357
+    },
+    {
+      "COMMON.NAME": "Red Junglefowl",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 11.0868
+    },
+    {
+      "COMMON.NAME": "Red-billed Blue-Magpie",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 10.9749
+    },
+    {
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 10.3824
+    },
+    {
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 10.3486
+    },
+    {
+      "COMMON.NAME": "Black Francolin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 10.2683
+    },
+    {
+      "COMMON.NAME": "Common Cuckoo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 9.9925
+    },
+    {
+      "COMMON.NAME": "Coal Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 9.9858
+    },
+    {
+      "COMMON.NAME": "Bar-tailed Treecreeper",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 9.6513
+    },
+    {
+      "COMMON.NAME": "Gray-winged Blackbird",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 9.5895
+    },
+    {
+      "COMMON.NAME": "Rufous Treepie",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 9.2728
+    },
+    {
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 9.2402
+    },
+    {
+      "COMMON.NAME": "Indian Gray Hornbill",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 9.1858
+    },
+    {
+      "COMMON.NAME": "Eastern Red-rumped Swallow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 8.9766
+    },
+    {
+      "COMMON.NAME": "Yellow-billed Blue-Magpie",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 8.9574
+    },
+    {
+      "COMMON.NAME": "Slaty-headed Parakeet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 8.8942
+    },
+    {
+      "COMMON.NAME": "Long-tailed Minivet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 8.8102
+    },
+    {
+      "COMMON.NAME": "Crimson Sunbird",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 8.7013
+    },
+    {
+      "COMMON.NAME": "Rufous Sibia",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 8.3924
+    },
+    {
+      "COMMON.NAME": "Rock Bunting",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 8.386
+    },
+    {
+      "COMMON.NAME": "Shikra",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 8.3712
+    },
+    {
+      "COMMON.NAME": "Ultramarine Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 7.7955
+    },
+    {
+      "COMMON.NAME": "Blue-capped Rock-Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 7.7396
+    },
+    {
+      "COMMON.NAME": "Western Crowned Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 7.7275
+    },
+    {
+      "COMMON.NAME": "White-capped Redstart",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 7.6801
+    },
+    {
+      "COMMON.NAME": "Greater Coucal",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 7.3335
+    },
+    {
+      "COMMON.NAME": "Nepal House-Martin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 7.2727
+    },
+    {
+      "COMMON.NAME": "Large Hawk-Cuckoo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 7.2548
+    },
+    {
+      "COMMON.NAME": "Plumbeous Redstart",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 6.8685
+    },
+    {
+      "COMMON.NAME": "Black-headed Jay",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 6.7043
+    },
+    {
+      "COMMON.NAME": "Indian Peafowl",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 6.6728
+    },
+    {
+      "COMMON.NAME": "Brown-headed Barbet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 6.2999
+    },
+    {
+      "COMMON.NAME": "Eurasian Kestrel",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 6.2954
+    },
+    {
+      "COMMON.NAME": "Indian Golden Oriole",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 6.2623
+    },
+    {
+      "COMMON.NAME": "Gray Wagtail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 6.1963
+    },
+    {
+      "COMMON.NAME": "Greenish Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 6.037
+    },
+    {
+      "COMMON.NAME": "Blyth's Reed Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 5.9457
+    },
+    {
+      "COMMON.NAME": "Mountain Chiffchaff",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 5.9091
+    },
+    {
+      "COMMON.NAME": "Hair-crested Drongo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 5.3344
+    },
+    {
+      "COMMON.NAME": "Eurasian Collared-Dove",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 5.3176
+    },
+    {
+      "COMMON.NAME": "Asian Green Bee-eater",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 5.2629
+    },
+    {
+      "COMMON.NAME": "Brown Rock Chat",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 5.1592
+    },
+    {
+      "COMMON.NAME": "Black Redstart",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 5
+    },
+    {
+      "COMMON.NAME": "Siberian Stonechat",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.9689
+    },
+    {
+      "COMMON.NAME": "Long-tailed Shrike",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.9552
+    },
+    {
+      "COMMON.NAME": "Dark-sided Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.8776
+    },
+    {
+      "COMMON.NAME": "Fire-fronted Serin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.7594
+    },
+    {
+      "COMMON.NAME": "Lemon-rumped Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.6863
+    },
+    {
+      "COMMON.NAME": "Whiskered Yuhina",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.5261
+    },
+    {
+      "COMMON.NAME": "Ashy Prinia",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.4731
+    },
+    {
+      "COMMON.NAME": "Egyptian Vulture",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.4214
+    },
+    {
+      "COMMON.NAME": "Himalayan Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.2976
+    },
+    {
+      "COMMON.NAME": "White-breasted Waterhen",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.2972
+    },
+    {
+      "COMMON.NAME": "Chestnut-bellied Nuthatch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.2789
+    },
+    {
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.229
+    },
+    {
+      "COMMON.NAME": "Upland Pipit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.1449
+    },
+    {
+      "COMMON.NAME": "Eurasian Magpie",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.0909
+    },
+    {
+      "COMMON.NAME": "Eurasian Jay",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.058
+    },
+    {
+      "COMMON.NAME": "Indian Cuckoo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 4.0181
+    },
+    {
+      "COMMON.NAME": "Indian Blue Robin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.9529
+    },
+    {
+      "COMMON.NAME": "Red-billed Chough",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.9305
+    },
+    {
+      "COMMON.NAME": "White-tailed Nuthatch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.913
+    },
+    {
+      "COMMON.NAME": "Rufous-naped Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.8235
+    },
+    {
+      "COMMON.NAME": "Gray-crowned Goldfinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.6353
+    },
+    {
+      "COMMON.NAME": "Pink-browed Rosefinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.6028
+    },
+    {
+      "COMMON.NAME": "House Crow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.5763
+    },
+    {
+      "COMMON.NAME": "Eastern Cattle-Egret",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.5217
+    },
+    {
+      "COMMON.NAME": "Chukar",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.3734
+    },
+    {
+      "COMMON.NAME": "Crested Kingfisher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.3656
+    },
+    {
+      "COMMON.NAME": "Blue-capped Redstart",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.3137
+    },
+    {
+      "COMMON.NAME": "Indian Robin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.2837
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.2464
+    },
+    {
+      "COMMON.NAME": "White-cheeked Nuthatch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.2353
+    },
+    {
+      "COMMON.NAME": "Ruddy Shelduck",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.1818
+    },
+    {
+      "COMMON.NAME": "Variegated Laughingthrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.1734
+    },
+    {
+      "COMMON.NAME": "Black Drongo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.1611
+    },
+    {
+      "COMMON.NAME": "Himalayan Black-lored Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.1198
+    },
+    {
+      "COMMON.NAME": "Wedge-tailed Green-Pigeon",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 3.0335
+    },
+    {
+      "COMMON.NAME": "Mistle Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.9608
+    },
+    {
+      "COMMON.NAME": "Laughing Dove",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.9592
+    },
+    {
+      "COMMON.NAME": "Himalayan Bluetail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.9216
+    },
+    {
+      "COMMON.NAME": "Common Hawk-Cuckoo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.8867
+    },
+    {
+      "COMMON.NAME": "Red-billed Leiothrix",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.8492
+    },
+    {
+      "COMMON.NAME": "Koklass Pheasant",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.8148
+    },
+    {
+      "COMMON.NAME": "Tickell's Leaf Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.8039
+    },
+    {
+      "COMMON.NAME": "Blue-throated Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.761
+    },
+    {
+      "COMMON.NAME": "Scaly-bellied Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.7506
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Sparrow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.7384
+    },
+    {
+      "COMMON.NAME": "Rock Pigeon",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.737
+    },
+    {
+      "COMMON.NAME": "Citrine Wagtail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.7273
+    },
+    {
+      "COMMON.NAME": "Desert Wheatear",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.7273
+    },
+    {
+      "COMMON.NAME": "Lesser Whitethroat",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.7273
+    },
+    {
+      "COMMON.NAME": "White-crested Laughingthrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.7028
+    },
+    {
+      "COMMON.NAME": "Rosy Pipit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.7005
+    },
+    {
+      "COMMON.NAME": "Chestnut-crowned Laughingthrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.6888
+    },
+    {
+      "COMMON.NAME": "Chestnut-tailed Starling",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.6268
+    },
+    {
+      "COMMON.NAME": "Puff-throated Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.5245
+    },
+    {
+      "COMMON.NAME": "Indian Pied Starling",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.4864
+    },
+    {
+      "COMMON.NAME": "Speckled Piculet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.4728
+    },
+    {
+      "COMMON.NAME": "Collared Owlet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.4538
+    },
+    {
+      "COMMON.NAME": "Common Kingfisher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.4538
+    },
+    {
+      "COMMON.NAME": "Scarlet Minivet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.4538
+    },
+    {
+      "COMMON.NAME": "Brown Dipper",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.4263
+    },
+    {
+      "COMMON.NAME": "White-browed Wagtail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.3904
+    },
+    {
+      "COMMON.NAME": "Tytler's Leaf Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.3529
+    },
+    {
+      "COMMON.NAME": "Eurasian Coot",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.3445
+    },
+    {
+      "COMMON.NAME": "Asian Emerald Dove",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.3369
+    },
+    {
+      "COMMON.NAME": "Slaty-blue Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.3039
+    },
+    {
+      "COMMON.NAME": "Orange-headed Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.2881
+    },
+    {
+      "COMMON.NAME": "Black-necked Crane",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.2727
+    },
+    {
+      "COMMON.NAME": "Common Redshank",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.2727
+    },
+    {
+      "COMMON.NAME": "White Wagtail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.2727
+    },
+    {
+      "COMMON.NAME": "Eurasian Moorhen",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.2178
+    },
+    {
+      "COMMON.NAME": "Black-winged Stilt",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.1988
+    },
+    {
+      "COMMON.NAME": "Bearded Vulture",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.1714
+    },
+    {
+      "COMMON.NAME": "Spotted Forktail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.1331
+    },
+    {
+      "COMMON.NAME": "Coppersmith Barbet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.1086
+    },
+    {
+      "COMMON.NAME": "Indian Pitta",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.0671
+    },
+    {
+      "COMMON.NAME": "Blue-fronted Redstart",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 2.0588
+    },
+    {
+      "COMMON.NAME": "White-throated Laughingthrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.99
+    },
+    {
+      "COMMON.NAME": "Striated Laughingthrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.971
+    },
+    {
+      "COMMON.NAME": "Black-rumped Flameback",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.9067
+    },
+    {
+      "COMMON.NAME": "Gray Heron",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.89
+    },
+    {
+      "COMMON.NAME": "Brahminy Starling",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.8722
+    },
+    {
+      "COMMON.NAME": "Blyth's Leaf Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.8667
+    },
+    {
+      "COMMON.NAME": "Bar-headed Goose",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.8182
+    },
+    {
+      "COMMON.NAME": "Booted Eagle",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.8182
+    },
+    {
+      "COMMON.NAME": "Hill Pigeon",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.8182
+    },
+    {
+      "COMMON.NAME": "Horned Lark",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.8182
+    },
+    {
+      "COMMON.NAME": "Temminck's Stint",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.8182
+    },
+    {
+      "COMMON.NAME": "Wood Sandpiper",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.8182
+    },
+    {
+      "COMMON.NAME": "White-browed Shrike-Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.7871
+    },
+    {
+      "COMMON.NAME": "Blue-tailed Bee-eater",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.7773
+    },
+    {
+      "COMMON.NAME": "Chestnut-bellied Rock-Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.7727
+    },
+    {
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.7681
+    },
+    {
+      "COMMON.NAME": "Himalayan Beautiful Rosefinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.7647
+    },
+    {
+      "COMMON.NAME": "Crested Bunting",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.6612
+    },
+    {
+      "COMMON.NAME": "Greater Yellownape",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.6232
+    },
+    {
+      "COMMON.NAME": "Indian Pond-Heron",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.5978
+    },
+    {
+      "COMMON.NAME": "White-rumped Vulture",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.5789
+    },
+    {
+      "COMMON.NAME": "Greater Flameback",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.5633
+    },
+    {
+      "COMMON.NAME": "Yellow-breasted Greenfinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.5405
+    },
+    {
+      "COMMON.NAME": "Gray Francolin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.5254
+    },
+    {
+      "COMMON.NAME": "Maroon Oriole",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.4783
+    },
+    {
+      "COMMON.NAME": "Goldcrest",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.4706
+    },
+    {
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.4683
+    },
+    {
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.4529
+    },
+    {
+      "COMMON.NAME": "Square-tailed Drongo-Cuckoo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.4374
+    },
+    {
+      "COMMON.NAME": "Spotted Owlet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.4339
+    },
+    {
+      "COMMON.NAME": "Oriental Pied-Hornbill",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.4184
+    },
+    {
+      "COMMON.NAME": "Himalayan Monal",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3882
+    },
+    {
+      "COMMON.NAME": "Chestnut-headed Bee-eater",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3804
+    },
+    {
+      "COMMON.NAME": "Bluethroat",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3636
+    },
+    {
+      "COMMON.NAME": "Brown-headed Gull",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3636
+    },
+    {
+      "COMMON.NAME": "Hume's Lark",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3636
+    },
+    {
+      "COMMON.NAME": "Red-crested Pochard",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3636
+    },
+    {
+      "COMMON.NAME": "Tibetan Sand-Plover",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3636
+    },
+    {
+      "COMMON.NAME": "Twite",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3636
+    },
+    {
+      "COMMON.NAME": "Upland Buzzard",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3636
+    },
+    {
+      "COMMON.NAME": "Black-hooded Oriole",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3614
+    },
+    {
+      "COMMON.NAME": "Gray-sided Bush Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.3333
+    },
+    {
+      "COMMON.NAME": "Little Egret",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.308
+    },
+    {
+      "COMMON.NAME": "Himalayan Cuckoo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.2464
+    },
+    {
+      "COMMON.NAME": "Jungle Owlet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.1784
+    },
+    {
+      "COMMON.NAME": "Lesser Yellownape",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.1395
+    },
+    {
+      "COMMON.NAME": "Little Swift",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.1285
+    },
+    {
+      "COMMON.NAME": "Blue Rock-Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.1212
+    },
+    {
+      "COMMON.NAME": "Small Minivet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.106
+    },
+    {
+      "COMMON.NAME": "Bronzed Drongo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.1014
+    },
+    {
+      "COMMON.NAME": "Fulvous-breasted Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.0745
+    },
+    {
+      "COMMON.NAME": "Lineated Barbet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.0715
+    },
+    {
+      "COMMON.NAME": "Wire-tailed Swallow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.0715
+    },
+    {
+      "COMMON.NAME": "Himalayan Swiftlet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.0667
+    },
+    {
+      "COMMON.NAME": "White-browed Scimitar-Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.0526
+    },
+    {
+      "COMMON.NAME": "Indian Spot-billed Duck",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 1.0181
+    },
+    {
+      "COMMON.NAME": "Little Cormorant",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9991
+    },
+    {
+      "COMMON.NAME": "Gray-headed Swamphen",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9809
+    },
+    {
+      "COMMON.NAME": "Common Iora",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9801
+    },
+    {
+      "COMMON.NAME": "Hill Partridge",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9797
+    },
+    {
+      "COMMON.NAME": "Blue-winged Minla",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9565
+    },
+    {
+      "COMMON.NAME": "Common Green-Magpie",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9565
+    },
+    {
+      "COMMON.NAME": "White-collared Blackbird",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9449
+    },
+    {
+      "COMMON.NAME": "White-rumped Shama",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9266
+    },
+    {
+      "COMMON.NAME": "Black-winged Snowfinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Common Redstart",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Common Sandpiper",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Eurasian Crag-Martin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Eurasian Hobby",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Eurasian Wigeon",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Great Rosefinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Mallard",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Red-throated Pipit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Western House-Martin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Whiskered Tern",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "White-winged Redstart",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.9091
+    },
+    {
+      "COMMON.NAME": "Himalayan Buzzard",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8824
+    },
+    {
+      "COMMON.NAME": "Rufous-breasted Accentor",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8824
+    },
+    {
+      "COMMON.NAME": "White-throated Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8824
+    },
+    {
+      "COMMON.NAME": "Black-naped Monarch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8696
+    },
+    {
+      "COMMON.NAME": "Thick-billed Flowerpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8542
+    },
+    {
+      "COMMON.NAME": "Chestnut-eared Bunting",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8333
+    },
+    {
+      "COMMON.NAME": "Yellow-billed Chough",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8333
+    },
+    {
+      "COMMON.NAME": "Pale-billed Flowerpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8197
+    },
+    {
+      "COMMON.NAME": "Black Eagle",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8116
+    },
+    {
+      "COMMON.NAME": "Black-throated Sunbird",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8116
+    },
+    {
+      "COMMON.NAME": "Tickell's Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8116
+    },
+    {
+      "COMMON.NAME": "Golden Eagle",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8
+    },
+    {
+      "COMMON.NAME": "Speckled Wood-Pigeon",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.8
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.7967
+    },
+    {
+      "COMMON.NAME": "Paddyfield Pipit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.7246
+    },
+    {
+      "COMMON.NAME": "Small Niltava",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.7246
+    },
+    {
+      "COMMON.NAME": "Southern Nutcracker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6941
+    },
+    {
+      "COMMON.NAME": "Black-crowned Night Heron",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6903
+    },
+    {
+      "COMMON.NAME": "Purple Heron",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6903
+    },
+    {
+      "COMMON.NAME": "River Tern",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6903
+    },
+    {
+      "COMMON.NAME": "Aberrant Bush Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Black-throated Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Black-winged Cuckooshrike",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Buff-barred Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Cheer Pheasant",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Chestnut-headed Tesia",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Mountain Hawk-Eagle",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Cupwing",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Wallcreeper",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Whistler's Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6667
+    },
+    {
+      "COMMON.NAME": "Bar-winged Flycatcher-shrike",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6367
+    },
+    {
+      "COMMON.NAME": "Gray-capped Pygmy Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6367
+    },
+    {
+      "COMMON.NAME": "Stork-billed Kingfisher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.6177
+    },
+    {
+      "COMMON.NAME": "Large-tailed Nightjar",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5987
+    },
+    {
+      "COMMON.NAME": "Little Ringed Plover",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5987
+    },
+    {
+      "COMMON.NAME": "Yellow-footed Green-Pigeon",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5987
+    },
+    {
+      "COMMON.NAME": "Plain Mountain Finch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5882
+    },
+    {
+      "COMMON.NAME": "Blue-bearded Bee-eater",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5797
+    },
+    {
+      "COMMON.NAME": "Great Hornbill",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5797
+    },
+    {
+      "COMMON.NAME": "Indian Thick-knee",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5797
+    },
+    {
+      "COMMON.NAME": "Red Collared-Dove",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5797
+    },
+    {
+      "COMMON.NAME": "Streak-throated Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5797
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Niltava",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5449
+    },
+    {
+      "COMMON.NAME": "Black-winged Kite",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5263
+    },
+    {
+      "COMMON.NAME": "Common Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5263
+    },
+    {
+      "COMMON.NAME": "Little Grebe",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5263
+    },
+    {
+      "COMMON.NAME": "Red Avadavat",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.5263
+    },
+    {
+      "COMMON.NAME": "Bank Swallow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Black Stork",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Black-headed Mountain Finch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Black-tailed Godwit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Blanford's Snowfinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Carrion Crow",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Common Merganser",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Common Pochard",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Common Raven",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Common Snipe",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Common Tern",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Eurasian Curlew",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Eurasian Eagle-Owl",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Eurasian Skylark",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Eurasian Wren",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "European Starling",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Gadwall",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Garganey",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Great Crested Grebe",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Green Sandpiper",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Ground Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Ibisbill",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Lesser Black-backed Gull",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Little Stint",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Moustached Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Northern Pintail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Pallas's Gull",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Robin Accentor",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Streaked Rosefinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Tibetan Lark",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Tibetan Sandgrouse",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Tree Pipit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Water Pipit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Western Yellow Wagtail",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4545
+    },
+    {
+      "COMMON.NAME": "Rufous Woodpecker",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4538
+    },
+    {
+      "COMMON.NAME": "Rufous-chinned Laughingthrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4538
+    },
+    {
+      "COMMON.NAME": "Asian Woolly-necked Stork",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4348
+    },
+    {
+      "COMMON.NAME": "Changeable Hawk-Eagle",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4348
+    },
+    {
+      "COMMON.NAME": "Dollarbird",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4348
+    },
+    {
+      "COMMON.NAME": "Gray-throated Martin",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4348
+    },
+    {
+      "COMMON.NAME": "Indian Scops-Owl",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4348
+    },
+    {
+      "COMMON.NAME": "Long-tailed Broadbill",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4348
+    },
+    {
+      "COMMON.NAME": "Zitting Cisticola",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4348
+    },
+    {
+      "COMMON.NAME": "Red-headed Bullfinch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.4
+    },
+    {
+      "COMMON.NAME": "Banded Bay Cuckoo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.3089
+    },
+    {
+      "COMMON.NAME": "Baya Weaver",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.3089
+    },
+    {
+      "COMMON.NAME": "Black-headed Cuckooshrike",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.3089
+    },
+    {
+      "COMMON.NAME": "Gray-bellied Cuckoo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.3089
+    },
+    {
+      "COMMON.NAME": "Gray-crowned Prinia",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.3089
+    },
+    {
+      "COMMON.NAME": "Large Gray Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.3089
+    },
+    {
+      "COMMON.NAME": "Medium Egret",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.3089
+    },
+    {
+      "COMMON.NAME": "Oriental Cuckooshrike",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.3089
+    },
+    {
+      "COMMON.NAME": "Black-and-yellow Grosbeak",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2941
+    },
+    {
+      "COMMON.NAME": "Himalayan Owl",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2941
+    },
+    {
+      "COMMON.NAME": "Himalayan Snowcock",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2941
+    },
+    {
+      "COMMON.NAME": "Rufous-vented Tit",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2941
+    },
+    {
+      "COMMON.NAME": "Snow Pigeon",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2941
+    },
+    {
+      "COMMON.NAME": "Spot-winged Grosbeak",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2941
+    },
+    {
+      "COMMON.NAME": "White-capped Bunting",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2941
+    },
+    {
+      "COMMON.NAME": "Black-crested Bulbul",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Brown Wood-Owl",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Chestnut-crowned Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Crested Treeswift",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Himalayan Flameback",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Indian Roller",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Red-breasted Parakeet",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "River Lapwing",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Savanna Nightjar",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Scaly Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "White-bellied Drongo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Yellow-eyed Babbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.2899
+    },
+    {
+      "COMMON.NAME": "Asian Openbill",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "Black-necked Stork",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "Brown Boobook",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "Great Egret",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "Orange-bellied Leafbird",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "Tickell's Blue Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "Velvet-fronted Nuthatch",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "White-rumped Munia",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "Yellow-wattled Lapwing",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1639
+    },
+    {
+      "COMMON.NAME": "Ashy Bulbul",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Asian Brown Flycatcher",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Bengal Bushlark",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Black-chinned Yuhina",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Black-faced Warbler",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Common Woodshrike",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Greater Racket-tailed Drongo",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Green-billed Malkoha",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Indian Silverbill",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Mountain Bulbul",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Mountain Scops-Owl",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Pied Thrush",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Red-headed Vulture",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Red-naped Ibis",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Sirkeer Malkoha",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Stripe-throated Yuhina",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "White-bellied Erpornis",
+      "REGION1": "Himalaya",
+      "REP.FREQ": 0.1449
+    },
+    {
+      "COMMON.NAME": "Red-vented Bulbul",
+      "REGION1": "North",
+      "REP.FREQ": 66.5556
+    },
+    {
+      "COMMON.NAME": "Asian Koel",
+      "REGION1": "North",
+      "REP.FREQ": 66.0111
+    },
+    {
+      "COMMON.NAME": "Purple Sunbird",
+      "REGION1": "North",
+      "REP.FREQ": 59.7333
+    },
+    {
+      "COMMON.NAME": "Common Myna",
+      "REGION1": "North",
+      "REP.FREQ": 58.8278
+    },
+    {
+      "COMMON.NAME": "Common Tailorbird",
+      "REGION1": "North",
+      "REP.FREQ": 55.7444
+    },
+    {
+      "COMMON.NAME": "Jungle Babbler",
+      "REGION1": "North",
+      "REP.FREQ": 55.5
+    },
+    {
+      "COMMON.NAME": "House Crow",
+      "REGION1": "North",
+      "REP.FREQ": 52.4667
+    },
+    {
+      "COMMON.NAME": "Eurasian Collared-Dove",
+      "REGION1": "North",
+      "REP.FREQ": 50.5389
+    },
+    {
+      "COMMON.NAME": "Laughing Dove",
+      "REGION1": "North",
+      "REP.FREQ": 49.7333
+    },
+    {
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "REGION1": "North",
+      "REP.FREQ": 49.0778
+    },
+    {
+      "COMMON.NAME": "Rose-ringed Parakeet",
+      "REGION1": "North",
+      "REP.FREQ": 48.8889
+    },
+    {
+      "COMMON.NAME": "Ashy Prinia",
+      "REGION1": "North",
+      "REP.FREQ": 46.25
+    },
+    {
+      "COMMON.NAME": "Red-wattled Lapwing",
+      "REGION1": "North",
+      "REP.FREQ": 46.2167
+    },
+    {
+      "COMMON.NAME": "Black Drongo",
+      "REGION1": "North",
+      "REP.FREQ": 41.4833
+    },
+    {
+      "COMMON.NAME": "Brown-headed Barbet",
+      "REGION1": "North",
+      "REP.FREQ": 40.7056
+    },
+    {
+      "COMMON.NAME": "Black Kite",
+      "REGION1": "North",
+      "REP.FREQ": 35.2444
+    },
+    {
+      "COMMON.NAME": "Coppersmith Barbet",
+      "REGION1": "North",
+      "REP.FREQ": 34.5944
+    },
+    {
+      "COMMON.NAME": "Asian Green Bee-eater",
+      "REGION1": "North",
+      "REP.FREQ": 34.1667
+    },
+    {
+      "COMMON.NAME": "Indian Robin",
+      "REGION1": "North",
+      "REP.FREQ": 33.5778
+    },
+    {
+      "COMMON.NAME": "Indian Peafowl",
+      "REGION1": "North",
+      "REP.FREQ": 32.7778
+    },
+    {
+      "COMMON.NAME": "Yellow-footed Green-Pigeon",
+      "REGION1": "North",
+      "REP.FREQ": 32.1889
+    },
+    {
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "REGION1": "North",
+      "REP.FREQ": 31.6
+    },
+    {
+      "COMMON.NAME": "Rufous Treepie",
+      "REGION1": "North",
+      "REP.FREQ": 30.1111
+    },
+    {
+      "COMMON.NAME": "White-throated Kingfisher",
+      "REGION1": "North",
+      "REP.FREQ": 29.9722
+    },
+    {
+      "COMMON.NAME": "Common Hawk-Cuckoo",
+      "REGION1": "North",
+      "REP.FREQ": 29.2889
+    },
+    {
+      "COMMON.NAME": "Greater Coucal",
+      "REGION1": "North",
+      "REP.FREQ": 27.5056
+    },
+    {
+      "COMMON.NAME": "Gray Francolin",
+      "REGION1": "North",
+      "REP.FREQ": 27.2222
+    },
+    {
+      "COMMON.NAME": "Eastern Cattle-Egret",
+      "REGION1": "North",
+      "REP.FREQ": 26.1833
+    },
+    {
+      "COMMON.NAME": "Indian Pied Starling",
+      "REGION1": "North",
+      "REP.FREQ": 24.4111
+    },
+    {
+      "COMMON.NAME": "House Sparrow",
+      "REGION1": "North",
+      "REP.FREQ": 22.9167
+    },
+    {
+      "COMMON.NAME": "Indian Golden Oriole",
+      "REGION1": "North",
+      "REP.FREQ": 22.9
+    },
+    {
+      "COMMON.NAME": "Brahminy Starling",
+      "REGION1": "North",
+      "REP.FREQ": 21.0167
+    },
+    {
+      "COMMON.NAME": "White-breasted Waterhen",
+      "REGION1": "North",
+      "REP.FREQ": 19.4111
+    },
+    {
+      "COMMON.NAME": "Alexandrine Parakeet",
+      "REGION1": "North",
+      "REP.FREQ": 19.1722
+    },
+    {
+      "COMMON.NAME": "Indian Gray Hornbill",
+      "REGION1": "North",
+      "REP.FREQ": 16.6667
+    },
+    {
+      "COMMON.NAME": "Indian Pond-Heron",
+      "REGION1": "North",
+      "REP.FREQ": 16.6333
+    },
+    {
+      "COMMON.NAME": "Spotted Dove",
+      "REGION1": "North",
+      "REP.FREQ": 14.8
+    },
+    {
+      "COMMON.NAME": "Indian White-eye",
+      "REGION1": "North",
+      "REP.FREQ": 14.6889
+    },
+    {
+      "COMMON.NAME": "Red-naped Ibis",
+      "REGION1": "North",
+      "REP.FREQ": 13.7167
+    },
+    {
+      "COMMON.NAME": "Indian Paradise-Flycatcher",
+      "REGION1": "North",
+      "REP.FREQ": 13.2778
+    },
+    {
+      "COMMON.NAME": "Purple Heron",
+      "REGION1": "North",
+      "REP.FREQ": 12.7778
+    },
+    {
+      "COMMON.NAME": "Shikra",
+      "REGION1": "North",
+      "REP.FREQ": 12.7778
+    },
+    {
+      "COMMON.NAME": "Black-rumped Flameback",
+      "REGION1": "North",
+      "REP.FREQ": 11.6722
+    },
+    {
+      "COMMON.NAME": "Brown Rock Chat",
+      "REGION1": "North",
+      "REP.FREQ": 11.6667
+    },
+    {
+      "COMMON.NAME": "Wire-tailed Swallow",
+      "REGION1": "North",
+      "REP.FREQ": 11.5278
+    },
+    {
+      "COMMON.NAME": "Black-hooded Oriole",
+      "REGION1": "North",
+      "REP.FREQ": 11.3333
+    },
+    {
+      "COMMON.NAME": "Bank Myna",
+      "REGION1": "North",
+      "REP.FREQ": 10.4167
+    },
+    {
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "REGION1": "North",
+      "REP.FREQ": 10.2833
+    },
+    {
+      "COMMON.NAME": "Asian Openbill",
+      "REGION1": "North",
+      "REP.FREQ": 10.2444
+    },
+    {
+      "COMMON.NAME": "Great Egret",
+      "REGION1": "North",
+      "REP.FREQ": 9.7222
+    },
+    {
+      "COMMON.NAME": "Spotted Owlet",
+      "REGION1": "North",
+      "REP.FREQ": 8.9944
+    },
+    {
+      "COMMON.NAME": "Eurasian Moorhen",
+      "REGION1": "North",
+      "REP.FREQ": 8.75
+    },
+    {
+      "COMMON.NAME": "Indian Silverbill",
+      "REGION1": "North",
+      "REP.FREQ": 8.75
+    },
+    {
+      "COMMON.NAME": "Gray Heron",
+      "REGION1": "North",
+      "REP.FREQ": 8.3333
+    },
+    {
+      "COMMON.NAME": "Asian Palm Swift",
+      "REGION1": "North",
+      "REP.FREQ": 8.1333
+    },
+    {
+      "COMMON.NAME": "Large-billed Crow",
+      "REGION1": "North",
+      "REP.FREQ": 7.7778
+    },
+    {
+      "COMMON.NAME": "Little Cormorant",
+      "REGION1": "North",
+      "REP.FREQ": 7.7444
+    },
+    {
+      "COMMON.NAME": "Common Hoopoe",
+      "REGION1": "North",
+      "REP.FREQ": 7.7111
+    },
+    {
+      "COMMON.NAME": "Painted Stork",
+      "REGION1": "North",
+      "REP.FREQ": 7.5
+    },
+    {
+      "COMMON.NAME": "Little Egret",
+      "REGION1": "North",
+      "REP.FREQ": 7.4333
+    },
+    {
+      "COMMON.NAME": "Large Gray Babbler",
+      "REGION1": "North",
+      "REP.FREQ": 7.2222
+    },
+    {
+      "COMMON.NAME": "Indian Spot-billed Duck",
+      "REGION1": "North",
+      "REP.FREQ": 6.9444
+    },
+    {
+      "COMMON.NAME": "Common Woodshrike",
+      "REGION1": "North",
+      "REP.FREQ": 6.6722
+    },
+    {
+      "COMMON.NAME": "Glossy Ibis",
+      "REGION1": "North",
+      "REP.FREQ": 6.6667
+    },
+    {
+      "COMMON.NAME": "Lesser Whistling-Duck",
+      "REGION1": "North",
+      "REP.FREQ": 6.6667
+    },
+    {
+      "COMMON.NAME": "Black-headed Ibis",
+      "REGION1": "North",
+      "REP.FREQ": 6.6667
+    },
+    {
+      "COMMON.NAME": "Plum-headed Parakeet",
+      "REGION1": "North",
+      "REP.FREQ": 6.5667
+    },
+    {
+      "COMMON.NAME": "Black-winged Stilt",
+      "REGION1": "North",
+      "REP.FREQ": 6.3889
+    },
+    {
+      "COMMON.NAME": "Medium Egret",
+      "REGION1": "North",
+      "REP.FREQ": 6.3889
+    },
+    {
+      "COMMON.NAME": "Red Collared-Dove",
+      "REGION1": "North",
+      "REP.FREQ": 6.3556
+    },
+    {
+      "COMMON.NAME": "Black-crowned Night Heron",
+      "REGION1": "North",
+      "REP.FREQ": 6.1111
+    },
+    {
+      "COMMON.NAME": "Long-tailed Shrike",
+      "REGION1": "North",
+      "REP.FREQ": 5.8333
+    },
+    {
+      "COMMON.NAME": "Plain Prinia",
+      "REGION1": "North",
+      "REP.FREQ": 5.5556
+    },
+    {
+      "COMMON.NAME": "Baya Weaver",
+      "REGION1": "North",
+      "REP.FREQ": 5.2778
+    },
+    {
+      "COMMON.NAME": "Little Grebe",
+      "REGION1": "North",
+      "REP.FREQ": 5.2778
+    },
+    {
+      "COMMON.NAME": "Pied Kingfisher",
+      "REGION1": "North",
+      "REP.FREQ": 5.2778
+    },
+    {
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "REGION1": "North",
+      "REP.FREQ": 4.8611
+    },
+    {
+      "COMMON.NAME": "Indian Pitta",
+      "REGION1": "North",
+      "REP.FREQ": 4.8
+    },
+    {
+      "COMMON.NAME": "Jungle Owlet",
+      "REGION1": "North",
+      "REP.FREQ": 4.8
+    },
+    {
+      "COMMON.NAME": "Common Babbler",
+      "REGION1": "North",
+      "REP.FREQ": 4.5833
+    },
+    {
+      "COMMON.NAME": "Blue-tailed Bee-eater",
+      "REGION1": "North",
+      "REP.FREQ": 4.4444
+    },
+    {
+      "COMMON.NAME": "Indian Cormorant",
+      "REGION1": "North",
+      "REP.FREQ": 4.4444
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "REGION1": "North",
+      "REP.FREQ": 4.4111
+    },
+    {
+      "COMMON.NAME": "Black-winged Kite",
+      "REGION1": "North",
+      "REP.FREQ": 4.3056
+    },
+    {
+      "COMMON.NAME": "Gray-headed Swamphen",
+      "REGION1": "North",
+      "REP.FREQ": 4.1667
+    },
+    {
+      "COMMON.NAME": "Bronze-winged Jacana",
+      "REGION1": "North",
+      "REP.FREQ": 4.1667
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Sparrow",
+      "REGION1": "North",
+      "REP.FREQ": 4.1333
+    },
+    {
+      "COMMON.NAME": "Indian Thick-knee",
+      "REGION1": "North",
+      "REP.FREQ": 4.0278
+    },
+    {
+      "COMMON.NAME": "Paddyfield Pipit",
+      "REGION1": "North",
+      "REP.FREQ": 3.8889
+    },
+    {
+      "COMMON.NAME": "Bay-backed Shrike",
+      "REGION1": "North",
+      "REP.FREQ": 3.8222
+    },
+    {
+      "COMMON.NAME": "Yellow-eyed Babbler",
+      "REGION1": "North",
+      "REP.FREQ": 3.6111
+    },
+    {
+      "COMMON.NAME": "Eurasian Spoonbill",
+      "REGION1": "North",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Knob-billed Duck",
+      "REGION1": "North",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Little Swift",
+      "REGION1": "North",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Pied Bushchat",
+      "REGION1": "North",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Streaked Weaver",
+      "REGION1": "North",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "White-bellied Drongo",
+      "REGION1": "North",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Asian Woolly-necked Stork",
+      "REGION1": "North",
+      "REP.FREQ": 3.0556
+    },
+    {
+      "COMMON.NAME": "Oriental Darter",
+      "REGION1": "North",
+      "REP.FREQ": 3.0556
+    },
+    {
+      "COMMON.NAME": "Sarus Crane",
+      "REGION1": "North",
+      "REP.FREQ": 2.7778
+    },
+    {
+      "COMMON.NAME": "Indian Roller",
+      "REGION1": "North",
+      "REP.FREQ": 2.4667
+    },
+    {
+      "COMMON.NAME": "Amur Falcon",
+      "REGION1": "North",
+      "REP.FREQ": 2.4
+    },
+    {
+      "COMMON.NAME": "Indian Cuckooshrike",
+      "REGION1": "North",
+      "REP.FREQ": 2.4
+    },
+    {
+      "COMMON.NAME": "Blyth's Reed Warbler",
+      "REGION1": "North",
+      "REP.FREQ": 2.3611
+    },
+    {
+      "COMMON.NAME": "Asian Tit",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Black Francolin",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Black-breasted Weaver",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Black-necked Stork",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Common Redshank",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Gray-throated Martin",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Little Stint",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Oriental Pratincole",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Temminck's Stint",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Terek Sandpiper",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Western Yellow Wagtail",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Wood Sandpiper",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Zitting Cisticola",
+      "REGION1": "North",
+      "REP.FREQ": 2.2222
+    },
+    {
+      "COMMON.NAME": "Egyptian Vulture",
+      "REGION1": "North",
+      "REP.FREQ": 2.0833
+    },
+    {
+      "COMMON.NAME": "Ashy-crowned Sparrow-Lark",
+      "REGION1": "North",
+      "REP.FREQ": 1.9444
+    },
+    {
+      "COMMON.NAME": "Small Minivet",
+      "REGION1": "North",
+      "REP.FREQ": 1.9111
+    },
+    {
+      "COMMON.NAME": "Green Sandpiper",
+      "REGION1": "North",
+      "REP.FREQ": 1.6667
+    },
+    {
+      "COMMON.NAME": "Pheasant-tailed Jacana",
+      "REGION1": "North",
+      "REP.FREQ": 1.6667
+    },
+    {
+      "COMMON.NAME": "Pale-billed Flowerpecker",
+      "REGION1": "North",
+      "REP.FREQ": 1.6
+    },
+    {
+      "COMMON.NAME": "Black-tailed Godwit",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Citrine Wagtail",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Common Sandpiper",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Eurasian Coot",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Greater Flamingo",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Greater Painted-Snipe",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Oriental Skylark",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Pied Avocet",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Red-necked Falcon",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Savanna Nightjar",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Spotted Redshank",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Whiskered Tern",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Yellow-bellied Prinia",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "Yellow-wattled Lapwing",
+      "REGION1": "North",
+      "REP.FREQ": 1.1111
+    },
+    {
+      "COMMON.NAME": "River Lapwing",
+      "REGION1": "North",
+      "REP.FREQ": 0.8333
+    },
+    {
+      "COMMON.NAME": "Common Iora",
+      "REGION1": "North",
+      "REP.FREQ": 0.8
+    },
+    {
+      "COMMON.NAME": "Thick-billed Flowerpecker",
+      "REGION1": "North",
+      "REP.FREQ": 0.8
+    },
+    {
+      "COMMON.NAME": "Asian Koel",
+      "REGION1": "South",
+      "REP.FREQ": 48.4848
+    },
+    {
+      "COMMON.NAME": "Common Myna",
+      "REGION1": "South",
+      "REP.FREQ": 46.1732
+    },
+    {
+      "COMMON.NAME": "House Crow",
+      "REGION1": "South",
+      "REP.FREQ": 45.8807
+    },
+    {
+      "COMMON.NAME": "White-throated Kingfisher",
+      "REGION1": "South",
+      "REP.FREQ": 45.3465
+    },
+    {
+      "COMMON.NAME": "Red-vented Bulbul",
+      "REGION1": "South",
+      "REP.FREQ": 42.4209
+    },
+    {
+      "COMMON.NAME": "Common Tailorbird",
+      "REGION1": "South",
+      "REP.FREQ": 39.2139
+    },
+    {
+      "COMMON.NAME": "Rose-ringed Parakeet",
+      "REGION1": "South",
+      "REP.FREQ": 37.7521
+    },
+    {
+      "COMMON.NAME": "Indian Pond-Heron",
+      "REGION1": "South",
+      "REP.FREQ": 33.8318
+    },
+    {
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "REGION1": "South",
+      "REP.FREQ": 33.3259
+    },
+    {
+      "COMMON.NAME": "Ashy Prinia",
+      "REGION1": "South",
+      "REP.FREQ": 32.8896
+    },
+    {
+      "COMMON.NAME": "Greater Coucal",
+      "REGION1": "South",
+      "REP.FREQ": 32.5282
+    },
+    {
+      "COMMON.NAME": "Large-billed Crow",
+      "REGION1": "South",
+      "REP.FREQ": 30.4543
+    },
+    {
+      "COMMON.NAME": "Red-wattled Lapwing",
+      "REGION1": "South",
+      "REP.FREQ": 30.4295
+    },
+    {
+      "COMMON.NAME": "Indian Peafowl",
+      "REGION1": "South",
+      "REP.FREQ": 30.1269
+    },
+    {
+      "COMMON.NAME": "White-cheeked Barbet",
+      "REGION1": "South",
+      "REP.FREQ": 29.776
+    },
+    {
+      "COMMON.NAME": "Black Drongo",
+      "REGION1": "South",
+      "REP.FREQ": 29.3376
+    },
+    {
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "REGION1": "South",
+      "REP.FREQ": 28.7515
+    },
+    {
+      "COMMON.NAME": "Eastern Cattle-Egret",
+      "REGION1": "South",
+      "REP.FREQ": 28.281
+    },
+    {
+      "COMMON.NAME": "Purple-rumped Sunbird",
+      "REGION1": "South",
+      "REP.FREQ": 28.0634
+    },
+    {
+      "COMMON.NAME": "Purple Sunbird",
+      "REGION1": "South",
+      "REP.FREQ": 26.9027
+    },
+    {
+      "COMMON.NAME": "Spotted Dove",
+      "REGION1": "South",
+      "REP.FREQ": 26.1777
+    },
+    {
+      "COMMON.NAME": "Brahminy Kite",
+      "REGION1": "South",
+      "REP.FREQ": 23.5826
+    },
+    {
+      "COMMON.NAME": "Little Cormorant",
+      "REGION1": "South",
+      "REP.FREQ": 22.1166
+    },
+    {
+      "COMMON.NAME": "White-breasted Waterhen",
+      "REGION1": "South",
+      "REP.FREQ": 22.0085
+    },
+    {
+      "COMMON.NAME": "Asian Palm Swift",
+      "REGION1": "South",
+      "REP.FREQ": 20.8508
+    },
+    {
+      "COMMON.NAME": "Coppersmith Barbet",
+      "REGION1": "South",
+      "REP.FREQ": 20.2765
+    },
+    {
+      "COMMON.NAME": "Little Egret",
+      "REGION1": "South",
+      "REP.FREQ": 19.9432
+    },
+    {
+      "COMMON.NAME": "Yellow-billed Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 19.7861
+    },
+    {
+      "COMMON.NAME": "Indian Robin",
+      "REGION1": "South",
+      "REP.FREQ": 19.0337
+    },
+    {
+      "COMMON.NAME": "Black Kite",
+      "REGION1": "South",
+      "REP.FREQ": 18.943
+    },
+    {
+      "COMMON.NAME": "Asian Green Bee-eater",
+      "REGION1": "South",
+      "REP.FREQ": 18.9228
+    },
+    {
+      "COMMON.NAME": "Pale-billed Flowerpecker",
+      "REGION1": "South",
+      "REP.FREQ": 18.4821
+    },
+    {
+      "COMMON.NAME": "Rufous Treepie",
+      "REGION1": "South",
+      "REP.FREQ": 18.377
+    },
+    {
+      "COMMON.NAME": "Common Hawk-Cuckoo",
+      "REGION1": "South",
+      "REP.FREQ": 17.6056
+    },
+    {
+      "COMMON.NAME": "Common Iora",
+      "REGION1": "South",
+      "REP.FREQ": 17.1495
+    },
+    {
+      "COMMON.NAME": "Indian White-eye",
+      "REGION1": "South",
+      "REP.FREQ": 16.5449
+    },
+    {
+      "COMMON.NAME": "Black-winged Stilt",
+      "REGION1": "South",
+      "REP.FREQ": 14.6626
+    },
+    {
+      "COMMON.NAME": "Black-headed Ibis",
+      "REGION1": "South",
+      "REP.FREQ": 14.5396
+    },
+    {
+      "COMMON.NAME": "Black-rumped Flameback",
+      "REGION1": "South",
+      "REP.FREQ": 14.5021
+    },
+    {
+      "COMMON.NAME": "Gray Heron",
+      "REGION1": "South",
+      "REP.FREQ": 14.3518
+    },
+    {
+      "COMMON.NAME": "White-browed Wagtail",
+      "REGION1": "South",
+      "REP.FREQ": 14.327
+    },
+    {
+      "COMMON.NAME": "Purple Heron",
+      "REGION1": "South",
+      "REP.FREQ": 13.9144
+    },
+    {
+      "COMMON.NAME": "Pied Bushchat",
+      "REGION1": "South",
+      "REP.FREQ": 13.6578
+    },
+    {
+      "COMMON.NAME": "White-browed Bulbul",
+      "REGION1": "South",
+      "REP.FREQ": 13.1621
+    },
+    {
+      "COMMON.NAME": "Tickell's Blue Flycatcher",
+      "REGION1": "South",
+      "REP.FREQ": 13.1287
+    },
+    {
+      "COMMON.NAME": "Greater Racket-tailed Drongo",
+      "REGION1": "South",
+      "REP.FREQ": 12.7125
+    },
+    {
+      "COMMON.NAME": "Indian Spot-billed Duck",
+      "REGION1": "South",
+      "REP.FREQ": 12.219
+    },
+    {
+      "COMMON.NAME": "Asian Openbill",
+      "REGION1": "South",
+      "REP.FREQ": 12.0298
+    },
+    {
+      "COMMON.NAME": "House Sparrow",
+      "REGION1": "South",
+      "REP.FREQ": 11.6897
+    },
+    {
+      "COMMON.NAME": "Gray Junglefowl",
+      "REGION1": "South",
+      "REP.FREQ": 11.3202
+    },
+    {
+      "COMMON.NAME": "Common Kingfisher",
+      "REGION1": "South",
+      "REP.FREQ": 11.1917
+    },
+    {
+      "COMMON.NAME": "Jungle Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 11.1047
+    },
+    {
+      "COMMON.NAME": "Medium Egret",
+      "REGION1": "South",
+      "REP.FREQ": 11.0961
+    },
+    {
+      "COMMON.NAME": "Eastern Red-rumped Swallow",
+      "REGION1": "South",
+      "REP.FREQ": 11.0835
+    },
+    {
+      "COMMON.NAME": "Jungle Myna",
+      "REGION1": "South",
+      "REP.FREQ": 11.0193
+    },
+    {
+      "COMMON.NAME": "Great Egret",
+      "REGION1": "South",
+      "REP.FREQ": 10.563
+    },
+    {
+      "COMMON.NAME": "Gray Francolin",
+      "REGION1": "South",
+      "REP.FREQ": 10.1919
+    },
+    {
+      "COMMON.NAME": "Plain Prinia",
+      "REGION1": "South",
+      "REP.FREQ": 10.0571
+    },
+    {
+      "COMMON.NAME": "Glossy Ibis",
+      "REGION1": "South",
+      "REP.FREQ": 9.989
+    },
+    {
+      "COMMON.NAME": "Shikra",
+      "REGION1": "South",
+      "REP.FREQ": 9.5445
+    },
+    {
+      "COMMON.NAME": "Paddyfield Pipit",
+      "REGION1": "South",
+      "REP.FREQ": 9.3209
+    },
+    {
+      "COMMON.NAME": "Black-hooded Oriole",
+      "REGION1": "South",
+      "REP.FREQ": 9.0722
+    },
+    {
+      "COMMON.NAME": "Laughing Dove",
+      "REGION1": "South",
+      "REP.FREQ": 8.8187
+    },
+    {
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "REGION1": "South",
+      "REP.FREQ": 8.4937
+    },
+    {
+      "COMMON.NAME": "Gray-headed Swamphen",
+      "REGION1": "South",
+      "REP.FREQ": 8.3638
+    },
+    {
+      "COMMON.NAME": "Oriental Darter",
+      "REGION1": "South",
+      "REP.FREQ": 8.0679
+    },
+    {
+      "COMMON.NAME": "Lesser Whistling-Duck",
+      "REGION1": "South",
+      "REP.FREQ": 8.0405
+    },
+    {
+      "COMMON.NAME": "Bronze-winged Jacana",
+      "REGION1": "South",
+      "REP.FREQ": 8.0038
+    },
+    {
+      "COMMON.NAME": "Little Grebe",
+      "REGION1": "South",
+      "REP.FREQ": 7.6004
+    },
+    {
+      "COMMON.NAME": "Plum-headed Parakeet",
+      "REGION1": "South",
+      "REP.FREQ": 7.528
+    },
+    {
+      "COMMON.NAME": "Puff-throated Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 7.2076
+    },
+    {
+      "COMMON.NAME": "Painted Stork",
+      "REGION1": "South",
+      "REP.FREQ": 7.0881
+    },
+    {
+      "COMMON.NAME": "Ashy Woodswallow",
+      "REGION1": "South",
+      "REP.FREQ": 6.6988
+    },
+    {
+      "COMMON.NAME": "Pied Kingfisher",
+      "REGION1": "South",
+      "REP.FREQ": 6.6927
+    },
+    {
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "REGION1": "South",
+      "REP.FREQ": 6.6036
+    },
+    {
+      "COMMON.NAME": "Jerdon's Bushlark",
+      "REGION1": "South",
+      "REP.FREQ": 6.4866
+    },
+    {
+      "COMMON.NAME": "Vernal Hanging-Parrot",
+      "REGION1": "South",
+      "REP.FREQ": 6.3333
+    },
+    {
+      "COMMON.NAME": "Baya Weaver",
+      "REGION1": "South",
+      "REP.FREQ": 6.3008
+    },
+    {
+      "COMMON.NAME": "Indian Cormorant",
+      "REGION1": "South",
+      "REP.FREQ": 6.2018
+    },
+    {
+      "COMMON.NAME": "Little Swift",
+      "REGION1": "South",
+      "REP.FREQ": 5.9354
+    },
+    {
+      "COMMON.NAME": "Eurasian Coot",
+      "REGION1": "South",
+      "REP.FREQ": 5.8654
+    },
+    {
+      "COMMON.NAME": "Eurasian Moorhen",
+      "REGION1": "South",
+      "REP.FREQ": 5.8396
+    },
+    {
+      "COMMON.NAME": "Indian Golden Oriole",
+      "REGION1": "South",
+      "REP.FREQ": 5.7503
+    },
+    {
+      "COMMON.NAME": "Malabar Whistling-Thrush",
+      "REGION1": "South",
+      "REP.FREQ": 5.7389
+    },
+    {
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "REGION1": "South",
+      "REP.FREQ": 5.5974
+    },
+    {
+      "COMMON.NAME": "Spot-billed Pelican",
+      "REGION1": "South",
+      "REP.FREQ": 5.5028
+    },
+    {
+      "COMMON.NAME": "Loten's Sunbird",
+      "REGION1": "South",
+      "REP.FREQ": 5.4888
+    },
+    {
+      "COMMON.NAME": "Spot-breasted Fantail",
+      "REGION1": "South",
+      "REP.FREQ": 5.4097
+    },
+    {
+      "COMMON.NAME": "Yellow-browed Bulbul",
+      "REGION1": "South",
+      "REP.FREQ": 5.3901
+    },
+    {
+      "COMMON.NAME": "Crimson-backed Sunbird",
+      "REGION1": "South",
+      "REP.FREQ": 5.156
+    },
+    {
+      "COMMON.NAME": "Small Minivet",
+      "REGION1": "South",
+      "REP.FREQ": 5.1129
+    },
+    {
+      "COMMON.NAME": "Pheasant-tailed Jacana",
+      "REGION1": "South",
+      "REP.FREQ": 5.0249
+    },
+    {
+      "COMMON.NAME": "Asian Tit",
+      "REGION1": "South",
+      "REP.FREQ": 4.9042
+    },
+    {
+      "COMMON.NAME": "Stork-billed Kingfisher",
+      "REGION1": "South",
+      "REP.FREQ": 4.8958
+    },
+    {
+      "COMMON.NAME": "Indian Scimitar-Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 4.8769
+    },
+    {
+      "COMMON.NAME": "Great Cormorant",
+      "REGION1": "South",
+      "REP.FREQ": 4.6562
+    },
+    {
+      "COMMON.NAME": "Indian Roller",
+      "REGION1": "South",
+      "REP.FREQ": 4.5445
+    },
+    {
+      "COMMON.NAME": "Gray-bellied Cuckoo",
+      "REGION1": "South",
+      "REP.FREQ": 4.5362
+    },
+    {
+      "COMMON.NAME": "Common Hoopoe",
+      "REGION1": "South",
+      "REP.FREQ": 4.5354
+    },
+    {
+      "COMMON.NAME": "Pied Cuckoo",
+      "REGION1": "South",
+      "REP.FREQ": 4.502
+    },
+    {
+      "COMMON.NAME": "Wood Sandpiper",
+      "REGION1": "South",
+      "REP.FREQ": 4.4473
+    },
+    {
+      "COMMON.NAME": "Common Redshank",
+      "REGION1": "South",
+      "REP.FREQ": 4.4458
+    },
+    {
+      "COMMON.NAME": "Golden-fronted Leafbird",
+      "REGION1": "South",
+      "REP.FREQ": 4.4199
+    },
+    {
+      "COMMON.NAME": "Nilgiri Flowerpecker",
+      "REGION1": "South",
+      "REP.FREQ": 4.1749
+    },
+    {
+      "COMMON.NAME": "Bronzed Drongo",
+      "REGION1": "South",
+      "REP.FREQ": 3.8896
+    },
+    {
+      "COMMON.NAME": "Red-naped Ibis",
+      "REGION1": "South",
+      "REP.FREQ": 3.8558
+    },
+    {
+      "COMMON.NAME": "Brahminy Starling",
+      "REGION1": "South",
+      "REP.FREQ": 3.8497
+    },
+    {
+      "COMMON.NAME": "Asian Fairy-bluebird",
+      "REGION1": "South",
+      "REP.FREQ": 3.8338
+    },
+    {
+      "COMMON.NAME": "White-rumped Munia",
+      "REGION1": "South",
+      "REP.FREQ": 3.8135
+    },
+    {
+      "COMMON.NAME": "Yellow-wattled Lapwing",
+      "REGION1": "South",
+      "REP.FREQ": 3.737
+    },
+    {
+      "COMMON.NAME": "Jungle Prinia",
+      "REGION1": "South",
+      "REP.FREQ": 3.7324
+    },
+    {
+      "COMMON.NAME": "Malabar Barbet",
+      "REGION1": "South",
+      "REP.FREQ": 3.6983
+    },
+    {
+      "COMMON.NAME": "Jungle Owlet",
+      "REGION1": "South",
+      "REP.FREQ": 3.6535
+    },
+    {
+      "COMMON.NAME": "Whiskered Tern",
+      "REGION1": "South",
+      "REP.FREQ": 3.6164
+    },
+    {
+      "COMMON.NAME": "Southern Hill Myna",
+      "REGION1": "South",
+      "REP.FREQ": 3.5456
+    },
+    {
+      "COMMON.NAME": "Common Woodshrike",
+      "REGION1": "South",
+      "REP.FREQ": 3.5234
+    },
+    {
+      "COMMON.NAME": "Yellow-footed Green-Pigeon",
+      "REGION1": "South",
+      "REP.FREQ": 3.4883
+    },
+    {
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "REGION1": "South",
+      "REP.FREQ": 3.4748
+    },
+    {
+      "COMMON.NAME": "Wire-tailed Swallow",
+      "REGION1": "South",
+      "REP.FREQ": 3.4464
+    },
+    {
+      "COMMON.NAME": "Brown-headed Barbet",
+      "REGION1": "South",
+      "REP.FREQ": 3.3382
+    },
+    {
+      "COMMON.NAME": "Spotted Owlet",
+      "REGION1": "South",
+      "REP.FREQ": 3.2761
+    },
+    {
+      "COMMON.NAME": "Yellow-eyed Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 3.2197
+    },
+    {
+      "COMMON.NAME": "Dusky Crag-Martin",
+      "REGION1": "South",
+      "REP.FREQ": 3.1957
+    },
+    {
+      "COMMON.NAME": "Black-winged Kite",
+      "REGION1": "South",
+      "REP.FREQ": 3.1774
+    },
+    {
+      "COMMON.NAME": "Long-tailed Shrike",
+      "REGION1": "South",
+      "REP.FREQ": 3.1041
+    },
+    {
+      "COMMON.NAME": "River Tern",
+      "REGION1": "South",
+      "REP.FREQ": 3.0001
+    },
+    {
+      "COMMON.NAME": "Zitting Cisticola",
+      "REGION1": "South",
+      "REP.FREQ": 2.9648
+    },
+    {
+      "COMMON.NAME": "Eurasian Collared-Dove",
+      "REGION1": "South",
+      "REP.FREQ": 2.8345
+    },
+    {
+      "COMMON.NAME": "Indian Pied Starling",
+      "REGION1": "South",
+      "REP.FREQ": 2.8089
+    },
+    {
+      "COMMON.NAME": "Malabar Gray Hornbill",
+      "REGION1": "South",
+      "REP.FREQ": 2.7412
+    },
+    {
+      "COMMON.NAME": "Tibetan Sand-Plover",
+      "REGION1": "South",
+      "REP.FREQ": 2.7412
+    },
+    {
+      "COMMON.NAME": "Black-crowned Night Heron",
+      "REGION1": "South",
+      "REP.FREQ": 2.7155
+    },
+    {
+      "COMMON.NAME": "Blue-faced Malkoha",
+      "REGION1": "South",
+      "REP.FREQ": 2.7088
+    },
+    {
+      "COMMON.NAME": "Indian Silverbill",
+      "REGION1": "South",
+      "REP.FREQ": 2.6608
+    },
+    {
+      "COMMON.NAME": "Common Sandpiper",
+      "REGION1": "South",
+      "REP.FREQ": 2.5593
+    },
+    {
+      "COMMON.NAME": "Indian Blackbird",
+      "REGION1": "South",
+      "REP.FREQ": 2.5
+    },
+    {
+      "COMMON.NAME": "Indian Gray Hornbill",
+      "REGION1": "South",
+      "REP.FREQ": 2.4383
+    },
+    {
+      "COMMON.NAME": "Orange Minivet",
+      "REGION1": "South",
+      "REP.FREQ": 2.3182
+    },
+    {
+      "COMMON.NAME": "Asian Emerald Dove",
+      "REGION1": "South",
+      "REP.FREQ": 2.2322
+    },
+    {
+      "COMMON.NAME": "Black-bellied Plover",
+      "REGION1": "South",
+      "REP.FREQ": 2.2204
+    },
+    {
+      "COMMON.NAME": "Indian Paradise-Flycatcher",
+      "REGION1": "South",
+      "REP.FREQ": 2.1127
+    },
+    {
+      "COMMON.NAME": "Red Spurfowl",
+      "REGION1": "South",
+      "REP.FREQ": 2.0113
+    },
+    {
+      "COMMON.NAME": "Velvet-fronted Nuthatch",
+      "REGION1": "South",
+      "REP.FREQ": 1.957
+    },
+    {
+      "COMMON.NAME": "Brown-capped Pygmy Woodpecker",
+      "REGION1": "South",
+      "REP.FREQ": 1.9532
+    },
+    {
+      "COMMON.NAME": "Malabar Parakeet",
+      "REGION1": "South",
+      "REP.FREQ": 1.9483
+    },
+    {
+      "COMMON.NAME": "Caspian Tern",
+      "REGION1": "South",
+      "REP.FREQ": 1.9388
+    },
+    {
+      "COMMON.NAME": "Great Crested Tern",
+      "REGION1": "South",
+      "REP.FREQ": 1.9388
+    },
+    {
+      "COMMON.NAME": "Indian Scops-Owl",
+      "REGION1": "South",
+      "REP.FREQ": 1.9036
+    },
+    {
+      "COMMON.NAME": "Oriental Skylark",
+      "REGION1": "South",
+      "REP.FREQ": 1.9018
+    },
+    {
+      "COMMON.NAME": "Black-naped Monarch",
+      "REGION1": "South",
+      "REP.FREQ": 1.8917
+    },
+    {
+      "COMMON.NAME": "Yellow Bittern",
+      "REGION1": "South",
+      "REP.FREQ": 1.8409
+    },
+    {
+      "COMMON.NAME": "Small Pratincole",
+      "REGION1": "South",
+      "REP.FREQ": 1.8076
+    },
+    {
+      "COMMON.NAME": "Streak-throated Woodpecker",
+      "REGION1": "South",
+      "REP.FREQ": 1.7967
+    },
+    {
+      "COMMON.NAME": "Little Heron",
+      "REGION1": "South",
+      "REP.FREQ": 1.7362
+    },
+    {
+      "COMMON.NAME": "Tawny-bellied Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 1.7028
+    },
+    {
+      "COMMON.NAME": "Greater Flamingo",
+      "REGION1": "South",
+      "REP.FREQ": 1.6996
+    },
+    {
+      "COMMON.NAME": "Large Gray Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 1.6558
+    },
+    {
+      "COMMON.NAME": "Jerdon's Nightjar",
+      "REGION1": "South",
+      "REP.FREQ": 1.6298
+    },
+    {
+      "COMMON.NAME": "Asian Woolly-necked Stork",
+      "REGION1": "South",
+      "REP.FREQ": 1.623
+    },
+    {
+      "COMMON.NAME": "Malabar Flameback",
+      "REGION1": "South",
+      "REP.FREQ": 1.609
+    },
+    {
+      "COMMON.NAME": "Cinnamon Bittern",
+      "REGION1": "South",
+      "REP.FREQ": 1.6029
+    },
+    {
+      "COMMON.NAME": "Malabar Starling",
+      "REGION1": "South",
+      "REP.FREQ": 1.5938
+    },
+    {
+      "COMMON.NAME": "Malabar Imperial-Pigeon",
+      "REGION1": "South",
+      "REP.FREQ": 1.5738
+    },
+    {
+      "COMMON.NAME": "Green Imperial-Pigeon",
+      "REGION1": "South",
+      "REP.FREQ": 1.5653
+    },
+    {
+      "COMMON.NAME": "Kentish Plover",
+      "REGION1": "South",
+      "REP.FREQ": 1.555
+    },
+    {
+      "COMMON.NAME": "Rufous Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 1.5535
+    },
+    {
+      "COMMON.NAME": "Watercock",
+      "REGION1": "South",
+      "REP.FREQ": 1.5327
+    },
+    {
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "REGION1": "South",
+      "REP.FREQ": 1.5104
+    },
+    {
+      "COMMON.NAME": "Jerdon's Leafbird",
+      "REGION1": "South",
+      "REP.FREQ": 1.5086
+    },
+    {
+      "COMMON.NAME": "Eurasian Spoonbill",
+      "REGION1": "South",
+      "REP.FREQ": 1.4935
+    },
+    {
+      "COMMON.NAME": "Gray-fronted Green-Pigeon",
+      "REGION1": "South",
+      "REP.FREQ": 1.4921
+    },
+    {
+      "COMMON.NAME": "Lesser Crested Tern",
+      "REGION1": "South",
+      "REP.FREQ": 1.418
+    },
+    {
+      "COMMON.NAME": "Chestnut-headed Bee-eater",
+      "REGION1": "South",
+      "REP.FREQ": 1.4177
+    },
+    {
+      "COMMON.NAME": "Blue-tailed Bee-eater",
+      "REGION1": "South",
+      "REP.FREQ": 1.3341
+    },
+    {
+      "COMMON.NAME": "Little Ringed Plover",
+      "REGION1": "South",
+      "REP.FREQ": 1.3291
+    },
+    {
+      "COMMON.NAME": "Indian Cuckooshrike",
+      "REGION1": "South",
+      "REP.FREQ": 1.3032
+    },
+    {
+      "COMMON.NAME": "Pacific Golden-Plover",
+      "REGION1": "South",
+      "REP.FREQ": 1.2962
+    },
+    {
+      "COMMON.NAME": "Tricolored Munia",
+      "REGION1": "South",
+      "REP.FREQ": 1.2889
+    },
+    {
+      "COMMON.NAME": "Eastern Barn Owl",
+      "REGION1": "South",
+      "REP.FREQ": 1.2809
+    },
+    {
+      "COMMON.NAME": "Lesser Yellownape",
+      "REGION1": "South",
+      "REP.FREQ": 1.27
+    },
+    {
+      "COMMON.NAME": "Hill Swallow",
+      "REGION1": "South",
+      "REP.FREQ": 1.25
+    },
+    {
+      "COMMON.NAME": "Nilgiri Flycatcher",
+      "REGION1": "South",
+      "REP.FREQ": 1.25
+    },
+    {
+      "COMMON.NAME": "White-rumped Shama",
+      "REGION1": "South",
+      "REP.FREQ": 1.2494
+    },
+    {
+      "COMMON.NAME": "Ashy-crowned Sparrow-Lark",
+      "REGION1": "South",
+      "REP.FREQ": 1.2361
+    },
+    {
+      "COMMON.NAME": "Common Greenshank",
+      "REGION1": "South",
+      "REP.FREQ": 1.2261
+    },
+    {
+      "COMMON.NAME": "Little Tern",
+      "REGION1": "South",
+      "REP.FREQ": 1.2261
+    },
+    {
+      "COMMON.NAME": "Orange-headed Thrush",
+      "REGION1": "South",
+      "REP.FREQ": 1.2049
+    },
+    {
+      "COMMON.NAME": "Common Tern",
+      "REGION1": "South",
+      "REP.FREQ": 1.1787
+    },
+    {
+      "COMMON.NAME": "Gull-billed Tern",
+      "REGION1": "South",
+      "REP.FREQ": 1.1787
+    },
+    {
+      "COMMON.NAME": "Cotton Pygmy-Goose",
+      "REGION1": "South",
+      "REP.FREQ": 1.1569
+    },
+    {
+      "COMMON.NAME": "White-bellied Treepie",
+      "REGION1": "South",
+      "REP.FREQ": 1.1569
+    },
+    {
+      "COMMON.NAME": "Lesser Adjutant",
+      "REGION1": "South",
+      "REP.FREQ": 1.1364
+    },
+    {
+      "COMMON.NAME": "Orange-breasted Green-Pigeon",
+      "REGION1": "South",
+      "REP.FREQ": 1.1364
+    },
+    {
+      "COMMON.NAME": "White-bellied Drongo",
+      "REGION1": "South",
+      "REP.FREQ": 1.1266
+    },
+    {
+      "COMMON.NAME": "Ruddy Turnstone",
+      "REGION1": "South",
+      "REP.FREQ": 1.089
+    },
+    {
+      "COMMON.NAME": "Little Spiderhunter",
+      "REGION1": "South",
+      "REP.FREQ": 1.0417
+    },
+    {
+      "COMMON.NAME": "Crested Goshawk",
+      "REGION1": "South",
+      "REP.FREQ": 1.0312
+    },
+    {
+      "COMMON.NAME": "Nilgiri Wood-Pigeon",
+      "REGION1": "South",
+      "REP.FREQ": 1.0104
+    },
+    {
+      "COMMON.NAME": "Square-tailed Bulbul",
+      "REGION1": "South",
+      "REP.FREQ": 1.0104
+    },
+    {
+      "COMMON.NAME": "Thick-billed Flowerpecker",
+      "REGION1": "South",
+      "REP.FREQ": 1.0064
+    },
+    {
+      "COMMON.NAME": "Red Avadavat",
+      "REGION1": "South",
+      "REP.FREQ": 1.005
+    },
+    {
+      "COMMON.NAME": "Black-and-orange Flycatcher",
+      "REGION1": "South",
+      "REP.FREQ": 1
+    },
+    {
+      "COMMON.NAME": "Nilgiri Laughingthrush",
+      "REGION1": "South",
+      "REP.FREQ": 1
+    },
+    {
+      "COMMON.NAME": "Curlew Sandpiper",
+      "REGION1": "South",
+      "REP.FREQ": 0.9868
+    },
+    {
+      "COMMON.NAME": "Indian Cuckoo",
+      "REGION1": "South",
+      "REP.FREQ": 0.9797
+    },
+    {
+      "COMMON.NAME": "Bar-winged Flycatcher-shrike",
+      "REGION1": "South",
+      "REP.FREQ": 0.9398
+    },
+    {
+      "COMMON.NAME": "Brown Fish-Owl",
+      "REGION1": "South",
+      "REP.FREQ": 0.9362
+    },
+    {
+      "COMMON.NAME": "Indian Nightjar",
+      "REGION1": "South",
+      "REP.FREQ": 0.9133
+    },
+    {
+      "COMMON.NAME": "Brown-cheeked Fulvetta",
+      "REGION1": "South",
+      "REP.FREQ": 0.9108
+    },
+    {
+      "COMMON.NAME": "Indian Thick-knee",
+      "REGION1": "South",
+      "REP.FREQ": 0.8971
+    },
+    {
+      "COMMON.NAME": "Black-tailed Godwit",
+      "REGION1": "South",
+      "REP.FREQ": 0.8929
+    },
+    {
+      "COMMON.NAME": "Fulvous Whistling-Duck",
+      "REGION1": "South",
+      "REP.FREQ": 0.8929
+    },
+    {
+      "COMMON.NAME": "Black Bittern",
+      "REGION1": "South",
+      "REP.FREQ": 0.8662
+    },
+    {
+      "COMMON.NAME": "Barn Swallow",
+      "REGION1": "South",
+      "REP.FREQ": 0.8547
+    },
+    {
+      "COMMON.NAME": "Asian Brown Flycatcher",
+      "REGION1": "South",
+      "REP.FREQ": 0.8507
+    },
+    {
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "REGION1": "South",
+      "REP.FREQ": 0.8399
+    },
+    {
+      "COMMON.NAME": "Flame-throated Bulbul",
+      "REGION1": "South",
+      "REP.FREQ": 0.8286
+    },
+    {
+      "COMMON.NAME": "Greater Painted-Snipe",
+      "REGION1": "South",
+      "REP.FREQ": 0.8237
+    },
+    {
+      "COMMON.NAME": "Black-headed Cuckooshrike",
+      "REGION1": "South",
+      "REP.FREQ": 0.8126
+    },
+    {
+      "COMMON.NAME": "Rufous Woodpecker",
+      "REGION1": "South",
+      "REP.FREQ": 0.8118
+    },
+    {
+      "COMMON.NAME": "Dark-fronted Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 0.7812
+    },
+    {
+      "COMMON.NAME": "Barred Buttonquail",
+      "REGION1": "South",
+      "REP.FREQ": 0.7793
+    },
+    {
+      "COMMON.NAME": "White-winged Tern",
+      "REGION1": "South",
+      "REP.FREQ": 0.7754
+    },
+    {
+      "COMMON.NAME": "Yellow-throated Sparrow",
+      "REGION1": "South",
+      "REP.FREQ": 0.775
+    },
+    {
+      "COMMON.NAME": "Greenish Warbler",
+      "REGION1": "South",
+      "REP.FREQ": 0.7604
+    },
+    {
+      "COMMON.NAME": "Crested Treeswift",
+      "REGION1": "South",
+      "REP.FREQ": 0.6862
+    },
+    {
+      "COMMON.NAME": "Black Eagle",
+      "REGION1": "South",
+      "REP.FREQ": 0.6749
+    },
+    {
+      "COMMON.NAME": "Brown-headed Gull",
+      "REGION1": "South",
+      "REP.FREQ": 0.6668
+    },
+    {
+      "COMMON.NAME": "Changeable Hawk-Eagle",
+      "REGION1": "South",
+      "REP.FREQ": 0.6602
+    },
+    {
+      "COMMON.NAME": "Little Stint",
+      "REGION1": "South",
+      "REP.FREQ": 0.6579
+    },
+    {
+      "COMMON.NAME": "Black-throated Munia",
+      "REGION1": "South",
+      "REP.FREQ": 0.646
+    },
+    {
+      "COMMON.NAME": "Eurasian Whimbrel",
+      "REGION1": "South",
+      "REP.FREQ": 0.5682
+    },
+    {
+      "COMMON.NAME": "Malabar Pied-Hornbill",
+      "REGION1": "South",
+      "REP.FREQ": 0.5682
+    },
+    {
+      "COMMON.NAME": "White-bellied Woodpecker",
+      "REGION1": "South",
+      "REP.FREQ": 0.5435
+    },
+    {
+      "COMMON.NAME": "Blue-cheeked Bee-eater",
+      "REGION1": "South",
+      "REP.FREQ": 0.5208
+    },
+    {
+      "COMMON.NAME": "Gray-headed Bulbul",
+      "REGION1": "South",
+      "REP.FREQ": 0.5208
+    },
+    {
+      "COMMON.NAME": "Indian Yellow Tit",
+      "REGION1": "South",
+      "REP.FREQ": 0.5208
+    },
+    {
+      "COMMON.NAME": "Knob-billed Duck",
+      "REGION1": "South",
+      "REP.FREQ": 0.5208
+    },
+    {
+      "COMMON.NAME": "Pin-tailed Snipe",
+      "REGION1": "South",
+      "REP.FREQ": 0.5208
+    },
+    {
+      "COMMON.NAME": "Banded Bay Cuckoo",
+      "REGION1": "South",
+      "REP.FREQ": 0.5032
+    },
+    {
+      "COMMON.NAME": "Ruddy-breasted Crake",
+      "REGION1": "South",
+      "REP.FREQ": 0.5032
+    },
+    {
+      "COMMON.NAME": "Oriental Scops-Owl",
+      "REGION1": "South",
+      "REP.FREQ": 0.5023
+    },
+    {
+      "COMMON.NAME": "Brown Wood-Owl",
+      "REGION1": "South",
+      "REP.FREQ": 0.5
+    },
+    {
+      "COMMON.NAME": "Indian Swiftlet",
+      "REGION1": "South",
+      "REP.FREQ": 0.5
+    },
+    {
+      "COMMON.NAME": "Bay-backed Shrike",
+      "REGION1": "South",
+      "REP.FREQ": 0.4696
+    },
+    {
+      "COMMON.NAME": "Speckled Piculet",
+      "REGION1": "South",
+      "REP.FREQ": 0.4249
+    },
+    {
+      "COMMON.NAME": "Alexandrine Parakeet",
+      "REGION1": "South",
+      "REP.FREQ": 0.4167
+    },
+    {
+      "COMMON.NAME": "Indian Pitta",
+      "REGION1": "South",
+      "REP.FREQ": 0.396
+    },
+    {
+      "COMMON.NAME": "Peregrine Falcon",
+      "REGION1": "South",
+      "REP.FREQ": 0.396
+    },
+    {
+      "COMMON.NAME": "Mottled Wood-Owl",
+      "REGION1": "South",
+      "REP.FREQ": 0.3885
+    },
+    {
+      "COMMON.NAME": "Lesser Coucal",
+      "REGION1": "South",
+      "REP.FREQ": 0.3728
+    },
+    {
+      "COMMON.NAME": "Clamorous Reed Warbler",
+      "REGION1": "South",
+      "REP.FREQ": 0.3313
+    },
+    {
+      "COMMON.NAME": "Great Thick-knee",
+      "REGION1": "South",
+      "REP.FREQ": 0.3289
+    },
+    {
+      "COMMON.NAME": "Greater Sand-Plover",
+      "REGION1": "South",
+      "REP.FREQ": 0.3289
+    },
+    {
+      "COMMON.NAME": "Marsh Sandpiper",
+      "REGION1": "South",
+      "REP.FREQ": 0.3289
+    },
+    {
+      "COMMON.NAME": "Pied Avocet",
+      "REGION1": "South",
+      "REP.FREQ": 0.3289
+    },
+    {
+      "COMMON.NAME": "Spot-bellied Eagle-Owl",
+      "REGION1": "South",
+      "REP.FREQ": 0.3289
+    },
+    {
+      "COMMON.NAME": "Temminck's Stint",
+      "REGION1": "South",
+      "REP.FREQ": 0.3289
+    },
+    {
+      "COMMON.NAME": "Western Reef-Heron",
+      "REGION1": "South",
+      "REP.FREQ": 0.3289
+    },
+    {
+      "COMMON.NAME": "Yellow-crowned Woodpecker",
+      "REGION1": "South",
+      "REP.FREQ": 0.3095
+    },
+    {
+      "COMMON.NAME": "Jungle Bush-Quail",
+      "REGION1": "South",
+      "REP.FREQ": 0.2976
+    },
+    {
+      "COMMON.NAME": "Streak-throated Swallow",
+      "REGION1": "South",
+      "REP.FREQ": 0.291
+    },
+    {
+      "COMMON.NAME": "Alpine Swift",
+      "REGION1": "South",
+      "REP.FREQ": 0.2717
+    },
+    {
+      "COMMON.NAME": "Hair-crested Drongo",
+      "REGION1": "South",
+      "REP.FREQ": 0.2717
+    },
+    {
+      "COMMON.NAME": "White-bellied Minivet",
+      "REGION1": "South",
+      "REP.FREQ": 0.2717
+    },
+    {
+      "COMMON.NAME": "Golden-headed Cisticola",
+      "REGION1": "South",
+      "REP.FREQ": 0.2604
+    },
+    {
+      "COMMON.NAME": "Malabar Trogon",
+      "REGION1": "South",
+      "REP.FREQ": 0.2604
+    },
+    {
+      "COMMON.NAME": "Malabar Woodshrike",
+      "REGION1": "South",
+      "REP.FREQ": 0.2604
+    },
+    {
+      "COMMON.NAME": "Sri Lanka Frogmouth",
+      "REGION1": "South",
+      "REP.FREQ": 0.2604
+    },
+    {
+      "COMMON.NAME": "White-bellied Blue Flycatcher",
+      "REGION1": "South",
+      "REP.FREQ": 0.2604
+    },
+    {
+      "COMMON.NAME": "Large-billed Leaf Warbler",
+      "REGION1": "South",
+      "REP.FREQ": 0.25
+    },
+    {
+      "COMMON.NAME": "Nilgiri Sholakili",
+      "REGION1": "South",
+      "REP.FREQ": 0.25
+    },
+    {
+      "COMMON.NAME": "Painted Bush-Quail",
+      "REGION1": "South",
+      "REP.FREQ": 0.25
+    },
+    {
+      "COMMON.NAME": "Short-toed Snake-Eagle",
+      "REGION1": "South",
+      "REP.FREQ": 0.2381
+    },
+    {
+      "COMMON.NAME": "Brown Shrike",
+      "REGION1": "South",
+      "REP.FREQ": 0.2315
+    },
+    {
+      "COMMON.NAME": "Brown-backed Needletail",
+      "REGION1": "South",
+      "REP.FREQ": 0.2315
+    },
+    {
+      "COMMON.NAME": "Slaty-breasted Rail",
+      "REGION1": "South",
+      "REP.FREQ": 0.2315
+    },
+    {
+      "COMMON.NAME": "White-tailed Iora",
+      "REGION1": "South",
+      "REP.FREQ": 0.2315
+    },
+    {
+      "COMMON.NAME": "Streaked Weaver",
+      "REGION1": "South",
+      "REP.FREQ": 0.2083
+    },
+    {
+      "COMMON.NAME": "Malayan Night Heron",
+      "REGION1": "South",
+      "REP.FREQ": 0.1689
+    },
+    {
+      "COMMON.NAME": "Singing Bushlark",
+      "REGION1": "South",
+      "REP.FREQ": 0.1689
+    },
+    {
+      "COMMON.NAME": "Dollarbird",
+      "REGION1": "South",
+      "REP.FREQ": 0.1645
+    },
+    {
+      "COMMON.NAME": "Heart-spotted Woodpecker",
+      "REGION1": "South",
+      "REP.FREQ": 0.1645
+    },
+    {
+      "COMMON.NAME": "Terek Sandpiper",
+      "REGION1": "South",
+      "REP.FREQ": 0.1645
+    },
+    {
+      "COMMON.NAME": "Rufous-bellied Eagle",
+      "REGION1": "South",
+      "REP.FREQ": 0.119
+    },
+    {
+      "COMMON.NAME": "Blue-bearded Bee-eater",
+      "REGION1": "South",
+      "REP.FREQ": 0.0595
+    },
+    {
+      "COMMON.NAME": "Common Babbler",
+      "REGION1": "South",
+      "REP.FREQ": 0.0595
+    },
+    {
+      "COMMON.NAME": "Eastern Yellow Wagtail",
+      "REGION1": "South",
+      "REP.FREQ": 0.0595
+    },
+    {
+      "COMMON.NAME": "Fork-tailed Drongo-Cuckoo",
+      "REGION1": "South",
+      "REP.FREQ": 0.0595
+    },
+    {
+      "COMMON.NAME": "White-eyed Buzzard",
+      "REGION1": "South",
+      "REP.FREQ": 0.0595
+    },
+    {
+      "COMMON.NAME": "Asian Koel",
+      "REGION1": "West",
+      "REP.FREQ": 70
+    },
+    {
+      "COMMON.NAME": "Black Kite",
+      "REGION1": "West",
+      "REP.FREQ": 66.6667
+    },
+    {
+      "COMMON.NAME": "Common Myna",
+      "REGION1": "West",
+      "REP.FREQ": 60
+    },
+    {
+      "COMMON.NAME": "Eurasian Collared-Dove",
+      "REGION1": "West",
+      "REP.FREQ": 60
+    },
+    {
+      "COMMON.NAME": "House Crow",
+      "REGION1": "West",
+      "REP.FREQ": 56.6667
+    },
+    {
+      "COMMON.NAME": "Rose-ringed Parakeet",
+      "REGION1": "West",
+      "REP.FREQ": 56.6667
+    },
+    {
+      "COMMON.NAME": "Common Tailorbird",
+      "REGION1": "West",
+      "REP.FREQ": 50
+    },
+    {
+      "COMMON.NAME": "Purple Sunbird",
+      "REGION1": "West",
+      "REP.FREQ": 46.6667
+    },
+    {
+      "COMMON.NAME": "Jungle Babbler",
+      "REGION1": "West",
+      "REP.FREQ": 36.6667
+    },
+    {
+      "COMMON.NAME": "Indian Peafowl",
+      "REGION1": "West",
+      "REP.FREQ": 26.6667
+    },
+    {
+      "COMMON.NAME": "Large-billed Crow",
+      "REGION1": "West",
+      "REP.FREQ": 26.6667
+    },
+    {
+      "COMMON.NAME": "Red-vented Bulbul",
+      "REGION1": "West",
+      "REP.FREQ": 26.6667
+    },
+    {
+      "COMMON.NAME": "Red-wattled Lapwing",
+      "REGION1": "West",
+      "REP.FREQ": 26.6667
+    },
+    {
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "REGION1": "West",
+      "REP.FREQ": 16.6667
+    },
+    {
+      "COMMON.NAME": "Ashy Prinia",
+      "REGION1": "West",
+      "REP.FREQ": 13.3333
+    },
+    {
+      "COMMON.NAME": "Black Drongo",
+      "REGION1": "West",
+      "REP.FREQ": 13.3333
+    },
+    {
+      "COMMON.NAME": "House Sparrow",
+      "REGION1": "West",
+      "REP.FREQ": 13.3333
+    },
+    {
+      "COMMON.NAME": "Laughing Dove",
+      "REGION1": "West",
+      "REP.FREQ": 13.3333
+    },
+    {
+      "COMMON.NAME": "Red-naped Ibis",
+      "REGION1": "West",
+      "REP.FREQ": 13.3333
+    },
+    {
+      "COMMON.NAME": "Shikra",
+      "REGION1": "West",
+      "REP.FREQ": 13.3333
+    },
+    {
+      "COMMON.NAME": "Indian Robin",
+      "REGION1": "West",
+      "REP.FREQ": 10
+    },
+    {
+      "COMMON.NAME": "Eastern Cattle-Egret",
+      "REGION1": "West",
+      "REP.FREQ": 6.6667
+    },
+    {
+      "COMMON.NAME": "Greater Coucal",
+      "REGION1": "West",
+      "REP.FREQ": 6.6667
+    },
+    {
+      "COMMON.NAME": "Little Swift",
+      "REGION1": "West",
+      "REP.FREQ": 6.6667
+    },
+    {
+      "COMMON.NAME": "Black-rumped Flameback",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Black-winged Kite",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Common Iora",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Coppersmith Barbet",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Dusky Crag-Martin",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Gray Francolin",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Indian Gray Hornbill",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Indian Silverbill",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Indian Thick-knee",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Indian White-eye",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Rufous Treepie",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "Spotted Owlet",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "White-breasted Waterhen",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    },
+    {
+      "COMMON.NAME": "White-throated Kingfisher",
+      "REGION1": "West",
+      "REP.FREQ": 3.3333
+    }
+  ]
+}

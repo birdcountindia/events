@@ -1,0 +1,914 @@
+{
+  "Summary per day": [
+    {
+      "DAY.M": 45,
+      "NO.LISTS": 16273,
+      "NO.BIRDERS": 3936
+    },
+    {
+      "DAY.M": 46,
+      "NO.LISTS": 16230,
+      "NO.BIRDERS": 4076
+    },
+    {
+      "DAY.M": 44,
+      "NO.LISTS": 15290,
+      "NO.BIRDERS": 3403
+    },
+    {
+      "DAY.M": 47,
+      "NO.LISTS": 14220,
+      "NO.BIRDERS": 3033
+    }
+  ],
+  "Summary per state-day": [
+    {
+      "STATE.NAME": "Andaman and Nicobar Islands",
+      "DAY.M": 44,
+      "NO.LISTS": 183,
+      "NO.BIRDERS": 30
+    },
+    {
+      "STATE.NAME": "Andaman and Nicobar Islands",
+      "DAY.M": 45,
+      "NO.LISTS": 162,
+      "NO.BIRDERS": 41
+    },
+    {
+      "STATE.NAME": "Andaman and Nicobar Islands",
+      "DAY.M": 46,
+      "NO.LISTS": 274,
+      "NO.BIRDERS": 48
+    },
+    {
+      "STATE.NAME": "Andaman and Nicobar Islands",
+      "DAY.M": 47,
+      "NO.LISTS": 355,
+      "NO.BIRDERS": 50
+    },
+    {
+      "STATE.NAME": "Andhra Pradesh",
+      "DAY.M": 44,
+      "NO.LISTS": 468,
+      "NO.BIRDERS": 85
+    },
+    {
+      "STATE.NAME": "Andhra Pradesh",
+      "DAY.M": 45,
+      "NO.LISTS": 428,
+      "NO.BIRDERS": 99
+    },
+    {
+      "STATE.NAME": "Andhra Pradesh",
+      "DAY.M": 46,
+      "NO.LISTS": 233,
+      "NO.BIRDERS": 69
+    },
+    {
+      "STATE.NAME": "Andhra Pradesh",
+      "DAY.M": 47,
+      "NO.LISTS": 211,
+      "NO.BIRDERS": 66
+    },
+    {
+      "STATE.NAME": "Arunachal Pradesh",
+      "DAY.M": 44,
+      "NO.LISTS": 84,
+      "NO.BIRDERS": 35
+    },
+    {
+      "STATE.NAME": "Arunachal Pradesh",
+      "DAY.M": 45,
+      "NO.LISTS": 47,
+      "NO.BIRDERS": 31
+    },
+    {
+      "STATE.NAME": "Arunachal Pradesh",
+      "DAY.M": 46,
+      "NO.LISTS": 53,
+      "NO.BIRDERS": 25
+    },
+    {
+      "STATE.NAME": "Arunachal Pradesh",
+      "DAY.M": 47,
+      "NO.LISTS": 73,
+      "NO.BIRDERS": 22
+    },
+    {
+      "STATE.NAME": "Assam",
+      "DAY.M": 44,
+      "NO.LISTS": 305,
+      "NO.BIRDERS": 127
+    },
+    {
+      "STATE.NAME": "Assam",
+      "DAY.M": 45,
+      "NO.LISTS": 324,
+      "NO.BIRDERS": 128
+    },
+    {
+      "STATE.NAME": "Assam",
+      "DAY.M": 46,
+      "NO.LISTS": 301,
+      "NO.BIRDERS": 146
+    },
+    {
+      "STATE.NAME": "Assam",
+      "DAY.M": 47,
+      "NO.LISTS": 188,
+      "NO.BIRDERS": 110
+    },
+    {
+      "STATE.NAME": "Bihar",
+      "DAY.M": 44,
+      "NO.LISTS": 176,
+      "NO.BIRDERS": 28
+    },
+    {
+      "STATE.NAME": "Bihar",
+      "DAY.M": 45,
+      "NO.LISTS": 144,
+      "NO.BIRDERS": 28
+    },
+    {
+      "STATE.NAME": "Bihar",
+      "DAY.M": 46,
+      "NO.LISTS": 174,
+      "NO.BIRDERS": 26
+    },
+    {
+      "STATE.NAME": "Bihar",
+      "DAY.M": 47,
+      "NO.LISTS": 176,
+      "NO.BIRDERS": 25
+    },
+    {
+      "STATE.NAME": "Chandigarh",
+      "DAY.M": 44,
+      "NO.LISTS": 5,
+      "NO.BIRDERS": 5
+    },
+    {
+      "STATE.NAME": "Chandigarh",
+      "DAY.M": 45,
+      "NO.LISTS": 10,
+      "NO.BIRDERS": 6
+    },
+    {
+      "STATE.NAME": "Chandigarh",
+      "DAY.M": 46,
+      "NO.LISTS": 3,
+      "NO.BIRDERS": 3
+    },
+    {
+      "STATE.NAME": "Chandigarh",
+      "DAY.M": 47,
+      "NO.LISTS": 3,
+      "NO.BIRDERS": 3
+    },
+    {
+      "STATE.NAME": "Chhattisgarh",
+      "DAY.M": 44,
+      "NO.LISTS": 350,
+      "NO.BIRDERS": 111
+    },
+    {
+      "STATE.NAME": "Chhattisgarh",
+      "DAY.M": 45,
+      "NO.LISTS": 377,
+      "NO.BIRDERS": 145
+    },
+    {
+      "STATE.NAME": "Chhattisgarh",
+      "DAY.M": 46,
+      "NO.LISTS": 471,
+      "NO.BIRDERS": 129
+    },
+    {
+      "STATE.NAME": "Chhattisgarh",
+      "DAY.M": 47,
+      "NO.LISTS": 450,
+      "NO.BIRDERS": 138
+    },
+    {
+      "STATE.NAME": "Dadra and Nagar Haveli",
+      "DAY.M": 44,
+      "NO.LISTS": 1,
+      "NO.BIRDERS": 1
+    },
+    {
+      "STATE.NAME": "Dadra and Nagar Haveli",
+      "DAY.M": 45,
+      "NO.LISTS": 0,
+      "NO.BIRDERS": 0
+    },
+    {
+      "STATE.NAME": "Dadra and Nagar Haveli",
+      "DAY.M": 46,
+      "NO.LISTS": 0,
+      "NO.BIRDERS": 0
+    },
+    {
+      "STATE.NAME": "Dadra and Nagar Haveli",
+      "DAY.M": 47,
+      "NO.LISTS": 0,
+      "NO.BIRDERS": 0
+    },
+    {
+      "STATE.NAME": "Daman and Diu",
+      "DAY.M": 44,
+      "NO.LISTS": 18,
+      "NO.BIRDERS": 2
+    },
+    {
+      "STATE.NAME": "Daman and Diu",
+      "DAY.M": 45,
+      "NO.LISTS": 1,
+      "NO.BIRDERS": 1
+    },
+    {
+      "STATE.NAME": "Daman and Diu",
+      "DAY.M": 46,
+      "NO.LISTS": 1,
+      "NO.BIRDERS": 1
+    },
+    {
+      "STATE.NAME": "Daman and Diu",
+      "DAY.M": 47,
+      "NO.LISTS": 1,
+      "NO.BIRDERS": 1
+    },
+    {
+      "STATE.NAME": "Delhi",
+      "DAY.M": 44,
+      "NO.LISTS": 98,
+      "NO.BIRDERS": 67
+    },
+    {
+      "STATE.NAME": "Delhi",
+      "DAY.M": 45,
+      "NO.LISTS": 67,
+      "NO.BIRDERS": 56
+    },
+    {
+      "STATE.NAME": "Delhi",
+      "DAY.M": 46,
+      "NO.LISTS": 105,
+      "NO.BIRDERS": 74
+    },
+    {
+      "STATE.NAME": "Delhi",
+      "DAY.M": 47,
+      "NO.LISTS": 80,
+      "NO.BIRDERS": 62
+    },
+    {
+      "STATE.NAME": "Goa",
+      "DAY.M": 44,
+      "NO.LISTS": 134,
+      "NO.BIRDERS": 65
+    },
+    {
+      "STATE.NAME": "Goa",
+      "DAY.M": 45,
+      "NO.LISTS": 141,
+      "NO.BIRDERS": 78
+    },
+    {
+      "STATE.NAME": "Goa",
+      "DAY.M": 46,
+      "NO.LISTS": 77,
+      "NO.BIRDERS": 49
+    },
+    {
+      "STATE.NAME": "Goa",
+      "DAY.M": 47,
+      "NO.LISTS": 52,
+      "NO.BIRDERS": 33
+    },
+    {
+      "STATE.NAME": "Gujarat",
+      "DAY.M": 44,
+      "NO.LISTS": 525,
+      "NO.BIRDERS": 162
+    },
+    {
+      "STATE.NAME": "Gujarat",
+      "DAY.M": 45,
+      "NO.LISTS": 644,
+      "NO.BIRDERS": 258
+    },
+    {
+      "STATE.NAME": "Gujarat",
+      "DAY.M": 46,
+      "NO.LISTS": 981,
+      "NO.BIRDERS": 321
+    },
+    {
+      "STATE.NAME": "Gujarat",
+      "DAY.M": 47,
+      "NO.LISTS": 575,
+      "NO.BIRDERS": 131
+    },
+    {
+      "STATE.NAME": "Haryana",
+      "DAY.M": 44,
+      "NO.LISTS": 73,
+      "NO.BIRDERS": 27
+    },
+    {
+      "STATE.NAME": "Haryana",
+      "DAY.M": 45,
+      "NO.LISTS": 99,
+      "NO.BIRDERS": 61
+    },
+    {
+      "STATE.NAME": "Haryana",
+      "DAY.M": 46,
+      "NO.LISTS": 117,
+      "NO.BIRDERS": 70
+    },
+    {
+      "STATE.NAME": "Haryana",
+      "DAY.M": 47,
+      "NO.LISTS": 102,
+      "NO.BIRDERS": 50
+    },
+    {
+      "STATE.NAME": "Himachal Pradesh",
+      "DAY.M": 44,
+      "NO.LISTS": 130,
+      "NO.BIRDERS": 70
+    },
+    {
+      "STATE.NAME": "Himachal Pradesh",
+      "DAY.M": 45,
+      "NO.LISTS": 106,
+      "NO.BIRDERS": 57
+    },
+    {
+      "STATE.NAME": "Himachal Pradesh",
+      "DAY.M": 46,
+      "NO.LISTS": 160,
+      "NO.BIRDERS": 123
+    },
+    {
+      "STATE.NAME": "Himachal Pradesh",
+      "DAY.M": 47,
+      "NO.LISTS": 70,
+      "NO.BIRDERS": 46
+    },
+    {
+      "STATE.NAME": "Jammu and Kashmir",
+      "DAY.M": 44,
+      "NO.LISTS": 50,
+      "NO.BIRDERS": 13
+    },
+    {
+      "STATE.NAME": "Jammu and Kashmir",
+      "DAY.M": 45,
+      "NO.LISTS": 79,
+      "NO.BIRDERS": 21
+    },
+    {
+      "STATE.NAME": "Jammu and Kashmir",
+      "DAY.M": 46,
+      "NO.LISTS": 61,
+      "NO.BIRDERS": 18
+    },
+    {
+      "STATE.NAME": "Jammu and Kashmir",
+      "DAY.M": 47,
+      "NO.LISTS": 31,
+      "NO.BIRDERS": 12
+    },
+    {
+      "STATE.NAME": "Jharkhand",
+      "DAY.M": 44,
+      "NO.LISTS": 26,
+      "NO.BIRDERS": 12
+    },
+    {
+      "STATE.NAME": "Jharkhand",
+      "DAY.M": 45,
+      "NO.LISTS": 37,
+      "NO.BIRDERS": 21
+    },
+    {
+      "STATE.NAME": "Jharkhand",
+      "DAY.M": 46,
+      "NO.LISTS": 39,
+      "NO.BIRDERS": 18
+    },
+    {
+      "STATE.NAME": "Jharkhand",
+      "DAY.M": 47,
+      "NO.LISTS": 25,
+      "NO.BIRDERS": 15
+    },
+    {
+      "STATE.NAME": "Karnataka",
+      "DAY.M": 44,
+      "NO.LISTS": 722,
+      "NO.BIRDERS": 337
+    },
+    {
+      "STATE.NAME": "Karnataka",
+      "DAY.M": 45,
+      "NO.LISTS": 875,
+      "NO.BIRDERS": 450
+    },
+    {
+      "STATE.NAME": "Karnataka",
+      "DAY.M": 46,
+      "NO.LISTS": 823,
+      "NO.BIRDERS": 445
+    },
+    {
+      "STATE.NAME": "Karnataka",
+      "DAY.M": 47,
+      "NO.LISTS": 534,
+      "NO.BIRDERS": 272
+    },
+    {
+      "STATE.NAME": "Kerala",
+      "DAY.M": 44,
+      "NO.LISTS": 3417,
+      "NO.BIRDERS": 408
+    },
+    {
+      "STATE.NAME": "Kerala",
+      "DAY.M": 45,
+      "NO.LISTS": 2921,
+      "NO.BIRDERS": 360
+    },
+    {
+      "STATE.NAME": "Kerala",
+      "DAY.M": 46,
+      "NO.LISTS": 2994,
+      "NO.BIRDERS": 360
+    },
+    {
+      "STATE.NAME": "Kerala",
+      "DAY.M": 47,
+      "NO.LISTS": 3725,
+      "NO.BIRDERS": 339
+    },
+    {
+      "STATE.NAME": "Ladakh",
+      "DAY.M": 44,
+      "NO.LISTS": 21,
+      "NO.BIRDERS": 9
+    },
+    {
+      "STATE.NAME": "Ladakh",
+      "DAY.M": 45,
+      "NO.LISTS": 58,
+      "NO.BIRDERS": 21
+    },
+    {
+      "STATE.NAME": "Ladakh",
+      "DAY.M": 46,
+      "NO.LISTS": 39,
+      "NO.BIRDERS": 15
+    },
+    {
+      "STATE.NAME": "Ladakh",
+      "DAY.M": 47,
+      "NO.LISTS": 32,
+      "NO.BIRDERS": 13
+    },
+    {
+      "STATE.NAME": "Lakshadweep",
+      "DAY.M": 44,
+      "NO.LISTS": 3,
+      "NO.BIRDERS": 1
+    },
+    {
+      "STATE.NAME": "Lakshadweep",
+      "DAY.M": 45,
+      "NO.LISTS": 2,
+      "NO.BIRDERS": 1
+    },
+    {
+      "STATE.NAME": "Lakshadweep",
+      "DAY.M": 46,
+      "NO.LISTS": 10,
+      "NO.BIRDERS": 2
+    },
+    {
+      "STATE.NAME": "Lakshadweep",
+      "DAY.M": 47,
+      "NO.LISTS": 9,
+      "NO.BIRDERS": 2
+    },
+    {
+      "STATE.NAME": "Madhya Pradesh",
+      "DAY.M": 44,
+      "NO.LISTS": 284,
+      "NO.BIRDERS": 109
+    },
+    {
+      "STATE.NAME": "Madhya Pradesh",
+      "DAY.M": 45,
+      "NO.LISTS": 256,
+      "NO.BIRDERS": 115
+    },
+    {
+      "STATE.NAME": "Madhya Pradesh",
+      "DAY.M": 46,
+      "NO.LISTS": 220,
+      "NO.BIRDERS": 104
+    },
+    {
+      "STATE.NAME": "Madhya Pradesh",
+      "DAY.M": 47,
+      "NO.LISTS": 261,
+      "NO.BIRDERS": 103
+    },
+    {
+      "STATE.NAME": "Maharashtra",
+      "DAY.M": 44,
+      "NO.LISTS": 1636,
+      "NO.BIRDERS": 494
+    },
+    {
+      "STATE.NAME": "Maharashtra",
+      "DAY.M": 45,
+      "NO.LISTS": 1839,
+      "NO.BIRDERS": 564
+    },
+    {
+      "STATE.NAME": "Maharashtra",
+      "DAY.M": 46,
+      "NO.LISTS": 1861,
+      "NO.BIRDERS": 593
+    },
+    {
+      "STATE.NAME": "Maharashtra",
+      "DAY.M": 47,
+      "NO.LISTS": 1556,
+      "NO.BIRDERS": 427
+    },
+    {
+      "STATE.NAME": "Manipur",
+      "DAY.M": 44,
+      "NO.LISTS": 4,
+      "NO.BIRDERS": 2
+    },
+    {
+      "STATE.NAME": "Manipur",
+      "DAY.M": 45,
+      "NO.LISTS": 5,
+      "NO.BIRDERS": 4
+    },
+    {
+      "STATE.NAME": "Manipur",
+      "DAY.M": 46,
+      "NO.LISTS": 2,
+      "NO.BIRDERS": 2
+    },
+    {
+      "STATE.NAME": "Manipur",
+      "DAY.M": 47,
+      "NO.LISTS": 7,
+      "NO.BIRDERS": 6
+    },
+    {
+      "STATE.NAME": "Meghalaya",
+      "DAY.M": 44,
+      "NO.LISTS": 67,
+      "NO.BIRDERS": 26
+    },
+    {
+      "STATE.NAME": "Meghalaya",
+      "DAY.M": 45,
+      "NO.LISTS": 116,
+      "NO.BIRDERS": 24
+    },
+    {
+      "STATE.NAME": "Meghalaya",
+      "DAY.M": 46,
+      "NO.LISTS": 183,
+      "NO.BIRDERS": 28
+    },
+    {
+      "STATE.NAME": "Meghalaya",
+      "DAY.M": 47,
+      "NO.LISTS": 167,
+      "NO.BIRDERS": 29
+    },
+    {
+      "STATE.NAME": "Mizoram",
+      "DAY.M": 44,
+      "NO.LISTS": 76,
+      "NO.BIRDERS": 19
+    },
+    {
+      "STATE.NAME": "Mizoram",
+      "DAY.M": 45,
+      "NO.LISTS": 91,
+      "NO.BIRDERS": 15
+    },
+    {
+      "STATE.NAME": "Mizoram",
+      "DAY.M": 46,
+      "NO.LISTS": 41,
+      "NO.BIRDERS": 14
+    },
+    {
+      "STATE.NAME": "Mizoram",
+      "DAY.M": 47,
+      "NO.LISTS": 48,
+      "NO.BIRDERS": 12
+    },
+    {
+      "STATE.NAME": "Nagaland",
+      "DAY.M": 44,
+      "NO.LISTS": 8,
+      "NO.BIRDERS": 6
+    },
+    {
+      "STATE.NAME": "Nagaland",
+      "DAY.M": 45,
+      "NO.LISTS": 8,
+      "NO.BIRDERS": 7
+    },
+    {
+      "STATE.NAME": "Nagaland",
+      "DAY.M": 46,
+      "NO.LISTS": 16,
+      "NO.BIRDERS": 6
+    },
+    {
+      "STATE.NAME": "Nagaland",
+      "DAY.M": 47,
+      "NO.LISTS": 23,
+      "NO.BIRDERS": 13
+    },
+    {
+      "STATE.NAME": "Odisha",
+      "DAY.M": 44,
+      "NO.LISTS": 1080,
+      "NO.BIRDERS": 142
+    },
+    {
+      "STATE.NAME": "Odisha",
+      "DAY.M": 45,
+      "NO.LISTS": 986,
+      "NO.BIRDERS": 176
+    },
+    {
+      "STATE.NAME": "Odisha",
+      "DAY.M": 46,
+      "NO.LISTS": 1031,
+      "NO.BIRDERS": 122
+    },
+    {
+      "STATE.NAME": "Odisha",
+      "DAY.M": 47,
+      "NO.LISTS": 761,
+      "NO.BIRDERS": 112
+    },
+    {
+      "STATE.NAME": "Puducherry",
+      "DAY.M": 44,
+      "NO.LISTS": 78,
+      "NO.BIRDERS": 24
+    },
+    {
+      "STATE.NAME": "Puducherry",
+      "DAY.M": 45,
+      "NO.LISTS": 153,
+      "NO.BIRDERS": 30
+    },
+    {
+      "STATE.NAME": "Puducherry",
+      "DAY.M": 46,
+      "NO.LISTS": 4,
+      "NO.BIRDERS": 4
+    },
+    {
+      "STATE.NAME": "Puducherry",
+      "DAY.M": 47,
+      "NO.LISTS": 83,
+      "NO.BIRDERS": 19
+    },
+    {
+      "STATE.NAME": "Punjab",
+      "DAY.M": 44,
+      "NO.LISTS": 37,
+      "NO.BIRDERS": 21
+    },
+    {
+      "STATE.NAME": "Punjab",
+      "DAY.M": 45,
+      "NO.LISTS": 36,
+      "NO.BIRDERS": 23
+    },
+    {
+      "STATE.NAME": "Punjab",
+      "DAY.M": 46,
+      "NO.LISTS": 54,
+      "NO.BIRDERS": 28
+    },
+    {
+      "STATE.NAME": "Punjab",
+      "DAY.M": 47,
+      "NO.LISTS": 21,
+      "NO.BIRDERS": 15
+    },
+    {
+      "STATE.NAME": "Rajasthan",
+      "DAY.M": 44,
+      "NO.LISTS": 205,
+      "NO.BIRDERS": 101
+    },
+    {
+      "STATE.NAME": "Rajasthan",
+      "DAY.M": 45,
+      "NO.LISTS": 214,
+      "NO.BIRDERS": 116
+    },
+    {
+      "STATE.NAME": "Rajasthan",
+      "DAY.M": 46,
+      "NO.LISTS": 219,
+      "NO.BIRDERS": 135
+    },
+    {
+      "STATE.NAME": "Rajasthan",
+      "DAY.M": 47,
+      "NO.LISTS": 184,
+      "NO.BIRDERS": 90
+    },
+    {
+      "STATE.NAME": "Sikkim",
+      "DAY.M": 44,
+      "NO.LISTS": 214,
+      "NO.BIRDERS": 18
+    },
+    {
+      "STATE.NAME": "Sikkim",
+      "DAY.M": 45,
+      "NO.LISTS": 158,
+      "NO.BIRDERS": 27
+    },
+    {
+      "STATE.NAME": "Sikkim",
+      "DAY.M": 46,
+      "NO.LISTS": 95,
+      "NO.BIRDERS": 20
+    },
+    {
+      "STATE.NAME": "Sikkim",
+      "DAY.M": 47,
+      "NO.LISTS": 91,
+      "NO.BIRDERS": 20
+    },
+    {
+      "STATE.NAME": "Tamil Nadu",
+      "DAY.M": 44,
+      "NO.LISTS": 2771,
+      "NO.BIRDERS": 255
+    },
+    {
+      "STATE.NAME": "Tamil Nadu",
+      "DAY.M": 45,
+      "NO.LISTS": 3090,
+      "NO.BIRDERS": 334
+    },
+    {
+      "STATE.NAME": "Tamil Nadu",
+      "DAY.M": 46,
+      "NO.LISTS": 3080,
+      "NO.BIRDERS": 363
+    },
+    {
+      "STATE.NAME": "Tamil Nadu",
+      "DAY.M": 47,
+      "NO.LISTS": 2268,
+      "NO.BIRDERS": 209
+    },
+    {
+      "STATE.NAME": "Telangana",
+      "DAY.M": 44,
+      "NO.LISTS": 329,
+      "NO.BIRDERS": 100
+    },
+    {
+      "STATE.NAME": "Telangana",
+      "DAY.M": 45,
+      "NO.LISTS": 624,
+      "NO.BIRDERS": 158
+    },
+    {
+      "STATE.NAME": "Telangana",
+      "DAY.M": 46,
+      "NO.LISTS": 550,
+      "NO.BIRDERS": 136
+    },
+    {
+      "STATE.NAME": "Telangana",
+      "DAY.M": 47,
+      "NO.LISTS": 258,
+      "NO.BIRDERS": 60
+    },
+    {
+      "STATE.NAME": "Tripura",
+      "DAY.M": 44,
+      "NO.LISTS": 207,
+      "NO.BIRDERS": 28
+    },
+    {
+      "STATE.NAME": "Tripura",
+      "DAY.M": 45,
+      "NO.LISTS": 235,
+      "NO.BIRDERS": 28
+    },
+    {
+      "STATE.NAME": "Tripura",
+      "DAY.M": 46,
+      "NO.LISTS": 200,
+      "NO.BIRDERS": 42
+    },
+    {
+      "STATE.NAME": "Tripura",
+      "DAY.M": 47,
+      "NO.LISTS": 201,
+      "NO.BIRDERS": 27
+    },
+    {
+      "STATE.NAME": "Uttar Pradesh",
+      "DAY.M": 44,
+      "NO.LISTS": 208,
+      "NO.BIRDERS": 94
+    },
+    {
+      "STATE.NAME": "Uttar Pradesh",
+      "DAY.M": 45,
+      "NO.LISTS": 296,
+      "NO.BIRDERS": 139
+    },
+    {
+      "STATE.NAME": "Uttar Pradesh",
+      "DAY.M": 46,
+      "NO.LISTS": 324,
+      "NO.BIRDERS": 174
+    },
+    {
+      "STATE.NAME": "Uttar Pradesh",
+      "DAY.M": 47,
+      "NO.LISTS": 272,
+      "NO.BIRDERS": 105
+    },
+    {
+      "STATE.NAME": "Uttarakhand",
+      "DAY.M": 44,
+      "NO.LISTS": 773,
+      "NO.BIRDERS": 200
+    },
+    {
+      "STATE.NAME": "Uttarakhand",
+      "DAY.M": 45,
+      "NO.LISTS": 1007,
+      "NO.BIRDERS": 202
+    },
+    {
+      "STATE.NAME": "Uttarakhand",
+      "DAY.M": 46,
+      "NO.LISTS": 793,
+      "NO.BIRDERS": 205
+    },
+    {
+      "STATE.NAME": "Uttarakhand",
+      "DAY.M": 47,
+      "NO.LISTS": 932,
+      "NO.BIRDERS": 294
+    },
+    {
+      "STATE.NAME": "West Bengal",
+      "DAY.M": 44,
+      "NO.LISTS": 524,
+      "NO.BIRDERS": 210
+    },
+    {
+      "STATE.NAME": "West Bengal",
+      "DAY.M": 45,
+      "NO.LISTS": 637,
+      "NO.BIRDERS": 166
+    },
+    {
+      "STATE.NAME": "West Bengal",
+      "DAY.M": 46,
+      "NO.LISTS": 641,
+      "NO.BIRDERS": 210
+    },
+    {
+      "STATE.NAME": "West Bengal",
+      "DAY.M": 47,
+      "NO.LISTS": 395,
+      "NO.BIRDERS": 127
+    }
+  ]
+}

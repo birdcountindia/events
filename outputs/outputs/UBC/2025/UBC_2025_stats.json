@@ -1,0 +1,621 @@
+{
+  "Participation (overall)": [
+    {
+      "REGION": "IN-UL",
+      "REGION.NAME": "Uttarakhand",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 213,
+      "DAY2": 237,
+      "ALL.DAYS": 297
+    },
+    {
+      "REGION": "IN-UL",
+      "REGION.NAME": "Uttarakhand",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 639,
+      "DAY2": 692,
+      "ALL.DAYS": 1331
+    },
+    {
+      "REGION": "IN-UL",
+      "REGION.NAME": "Uttarakhand",
+      "TOTAL": "SPECIES",
+      "DAY1": 375,
+      "DAY2": 361,
+      "ALL.DAYS": 412
+    }
+  ],
+  "Participation (subregions)": [
+    {
+      "REGION": "IN-UL-AL",
+      "REGION.NAME": "Almora",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 12,
+      "DAY2": 6,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-UL-AL",
+      "REGION.NAME": "Almora",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 38,
+      "DAY2": 20,
+      "ALL.DAYS": 58
+    },
+    {
+      "REGION": "IN-UL-AL",
+      "REGION.NAME": "Almora",
+      "TOTAL": "SPECIES",
+      "DAY1": 121,
+      "DAY2": 104,
+      "ALL.DAYS": 136
+    },
+    {
+      "REGION": "IN-UL-BA",
+      "REGION.NAME": "Bageshwar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-UL-BA",
+      "REGION.NAME": "Bageshwar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 6,
+      "DAY2": 9,
+      "ALL.DAYS": 15
+    },
+    {
+      "REGION": "IN-UL-BA",
+      "REGION.NAME": "Bageshwar",
+      "TOTAL": "SPECIES",
+      "DAY1": 27,
+      "DAY2": 37,
+      "ALL.DAYS": 45
+    },
+    {
+      "REGION": "IN-UL-CL",
+      "REGION.NAME": "Chamoli",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 8,
+      "DAY2": 6,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-UL-CL",
+      "REGION.NAME": "Chamoli",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 8,
+      "DAY2": 8,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-UL-CL",
+      "REGION.NAME": "Chamoli",
+      "TOTAL": "SPECIES",
+      "DAY1": 97,
+      "DAY2": 69,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-UL-CP",
+      "REGION.NAME": "Champawat",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-UL-CP",
+      "REGION.NAME": "Champawat",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 4,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-UL-CP",
+      "REGION.NAME": "Champawat",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 32,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-UL-DD",
+      "REGION.NAME": "Dehradun",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 71,
+      "DAY2": 67,
+      "ALL.DAYS": 91
+    },
+    {
+      "REGION": "IN-UL-DD",
+      "REGION.NAME": "Dehradun",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 262,
+      "DAY2": 216,
+      "ALL.DAYS": 478
+    },
+    {
+      "REGION": "IN-UL-DD",
+      "REGION.NAME": "Dehradun",
+      "TOTAL": "SPECIES",
+      "DAY1": 234,
+      "DAY2": 221,
+      "ALL.DAYS": 274
+    },
+    {
+      "REGION": "IN-UL-HA",
+      "REGION.NAME": "Haridwar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 9,
+      "DAY2": 13,
+      "ALL.DAYS": 17
+    },
+    {
+      "REGION": "IN-UL-HA",
+      "REGION.NAME": "Haridwar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 15,
+      "DAY2": 22,
+      "ALL.DAYS": 37
+    },
+    {
+      "REGION": "IN-UL-HA",
+      "REGION.NAME": "Haridwar",
+      "TOTAL": "SPECIES",
+      "DAY1": 94,
+      "DAY2": 95,
+      "ALL.DAYS": 118
+    },
+    {
+      "REGION": "IN-UL-NA",
+      "REGION.NAME": "Nainital",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 71,
+      "DAY2": 67,
+      "ALL.DAYS": 88
+    },
+    {
+      "REGION": "IN-UL-NA",
+      "REGION.NAME": "Nainital",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 166,
+      "DAY2": 128,
+      "ALL.DAYS": 294
+    },
+    {
+      "REGION": "IN-UL-NA",
+      "REGION.NAME": "Nainital",
+      "TOTAL": "SPECIES",
+      "DAY1": 280,
+      "DAY2": 264,
+      "ALL.DAYS": 315
+    },
+    {
+      "REGION": "IN-UL-PG",
+      "REGION.NAME": "Pauri Garhwal",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 13,
+      "DAY2": 17,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-UL-PG",
+      "REGION.NAME": "Pauri Garhwal",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 33,
+      "DAY2": 48,
+      "ALL.DAYS": 81
+    },
+    {
+      "REGION": "IN-UL-PG",
+      "REGION.NAME": "Pauri Garhwal",
+      "TOTAL": "SPECIES",
+      "DAY1": 126,
+      "DAY2": 155,
+      "ALL.DAYS": 181
+    },
+    {
+      "REGION": "IN-UL-PI",
+      "REGION.NAME": "Pithoragarh",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 7,
+      "DAY2": 13,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-UL-PI",
+      "REGION.NAME": "Pithoragarh",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 52,
+      "DAY2": 93,
+      "ALL.DAYS": 145
+    },
+    {
+      "REGION": "IN-UL-PI",
+      "REGION.NAME": "Pithoragarh",
+      "TOTAL": "SPECIES",
+      "DAY1": 73,
+      "DAY2": 90,
+      "ALL.DAYS": 112
+    },
+    {
+      "REGION": "IN-UL-RP",
+      "REGION.NAME": "Rudraprayag",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 5,
+      "DAY2": 3,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-UL-RP",
+      "REGION.NAME": "Rudraprayag",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 6,
+      "DAY2": 4,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-UL-RP",
+      "REGION.NAME": "Rudraprayag",
+      "TOTAL": "SPECIES",
+      "DAY1": 109,
+      "DAY2": 48,
+      "ALL.DAYS": 113
+    },
+    {
+      "REGION": "IN-UL-TG",
+      "REGION.NAME": "Tehri Garhwal",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 33,
+      "ALL.DAYS": 34
+    },
+    {
+      "REGION": "IN-UL-TG",
+      "REGION.NAME": "Tehri Garhwal",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 15,
+      "DAY2": 88,
+      "ALL.DAYS": 103
+    },
+    {
+      "REGION": "IN-UL-TG",
+      "REGION.NAME": "Tehri Garhwal",
+      "TOTAL": "SPECIES",
+      "DAY1": 80,
+      "DAY2": 101,
+      "ALL.DAYS": 127
+    },
+    {
+      "REGION": "IN-UL-US",
+      "REGION.NAME": "Udham Singh Nagar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 16,
+      "DAY2": 10,
+      "ALL.DAYS": 21
+    },
+    {
+      "REGION": "IN-UL-US",
+      "REGION.NAME": "Udham Singh Nagar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 22,
+      "DAY2": 44,
+      "ALL.DAYS": 66
+    },
+    {
+      "REGION": "IN-UL-US",
+      "REGION.NAME": "Udham Singh Nagar",
+      "TOTAL": "SPECIES",
+      "DAY1": 110,
+      "DAY2": 113,
+      "ALL.DAYS": 133
+    },
+    {
+      "REGION": "IN-UL-UT",
+      "REGION.NAME": "Uttarkashi",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 5,
+      "DAY2": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-UL-UT",
+      "REGION.NAME": "Uttarkashi",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 16,
+      "DAY2": 8,
+      "ALL.DAYS": 24
+    },
+    {
+      "REGION": "IN-UL-UT",
+      "REGION.NAME": "Uttarkashi",
+      "TOTAL": "SPECIES",
+      "DAY1": 44,
+      "DAY2": 39,
+      "ALL.DAYS": 60
+    }
+  ],
+  "Checklists per subregion": [
+    {
+      "REGION": "IN-UL-DD",
+      "REGION.NAME": "Dehradun",
+      "DAY1": 262,
+      "DAY2": 216,
+      "ALL.DAYS": 478
+    },
+    {
+      "REGION": "IN-UL-NA",
+      "REGION.NAME": "Nainital",
+      "DAY1": 166,
+      "DAY2": 128,
+      "ALL.DAYS": 294
+    },
+    {
+      "REGION": "IN-UL-PI",
+      "REGION.NAME": "Pithoragarh",
+      "DAY1": 52,
+      "DAY2": 93,
+      "ALL.DAYS": 145
+    },
+    {
+      "REGION": "IN-UL-TG",
+      "REGION.NAME": "Tehri Garhwal",
+      "DAY1": 15,
+      "DAY2": 88,
+      "ALL.DAYS": 103
+    },
+    {
+      "REGION": "IN-UL-PG",
+      "REGION.NAME": "Pauri Garhwal",
+      "DAY1": 33,
+      "DAY2": 48,
+      "ALL.DAYS": 81
+    },
+    {
+      "REGION": "IN-UL-US",
+      "REGION.NAME": "Udham Singh Nagar",
+      "DAY1": 22,
+      "DAY2": 44,
+      "ALL.DAYS": 66
+    },
+    {
+      "REGION": "IN-UL-AL",
+      "REGION.NAME": "Almora",
+      "DAY1": 38,
+      "DAY2": 20,
+      "ALL.DAYS": 58
+    },
+    {
+      "REGION": "IN-UL-HA",
+      "REGION.NAME": "Haridwar",
+      "DAY1": 15,
+      "DAY2": 22,
+      "ALL.DAYS": 37
+    },
+    {
+      "REGION": "IN-UL-UT",
+      "REGION.NAME": "Uttarkashi",
+      "DAY1": 16,
+      "DAY2": 8,
+      "ALL.DAYS": 24
+    },
+    {
+      "REGION": "IN-UL-CL",
+      "REGION.NAME": "Chamoli",
+      "DAY1": 8,
+      "DAY2": 8,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-UL-BA",
+      "REGION.NAME": "Bageshwar",
+      "DAY1": 6,
+      "DAY2": 9,
+      "ALL.DAYS": 15
+    },
+    {
+      "REGION": "IN-UL-RP",
+      "REGION.NAME": "Rudraprayag",
+      "DAY1": 6,
+      "DAY2": 4,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-UL-CP",
+      "REGION.NAME": "Champawat",
+      "DAY1": 0,
+      "DAY2": 4,
+      "ALL.DAYS": 4
+    }
+  ],
+  "Species per subregion": [
+    {
+      "REGION": "IN-UL-NA",
+      "REGION.NAME": "Nainital",
+      "DAY1": 280,
+      "DAY2": 264,
+      "ALL.DAYS": 315
+    },
+    {
+      "REGION": "IN-UL-DD",
+      "REGION.NAME": "Dehradun",
+      "DAY1": 234,
+      "DAY2": 221,
+      "ALL.DAYS": 274
+    },
+    {
+      "REGION": "IN-UL-PG",
+      "REGION.NAME": "Pauri Garhwal",
+      "DAY1": 126,
+      "DAY2": 155,
+      "ALL.DAYS": 181
+    },
+    {
+      "REGION": "IN-UL-AL",
+      "REGION.NAME": "Almora",
+      "DAY1": 121,
+      "DAY2": 104,
+      "ALL.DAYS": 136
+    },
+    {
+      "REGION": "IN-UL-US",
+      "REGION.NAME": "Udham Singh Nagar",
+      "DAY1": 110,
+      "DAY2": 113,
+      "ALL.DAYS": 133
+    },
+    {
+      "REGION": "IN-UL-TG",
+      "REGION.NAME": "Tehri Garhwal",
+      "DAY1": 80,
+      "DAY2": 101,
+      "ALL.DAYS": 127
+    },
+    {
+      "REGION": "IN-UL-HA",
+      "REGION.NAME": "Haridwar",
+      "DAY1": 94,
+      "DAY2": 95,
+      "ALL.DAYS": 118
+    },
+    {
+      "REGION": "IN-UL-CL",
+      "REGION.NAME": "Chamoli",
+      "DAY1": 97,
+      "DAY2": 69,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-UL-RP",
+      "REGION.NAME": "Rudraprayag",
+      "DAY1": 109,
+      "DAY2": 48,
+      "ALL.DAYS": 113
+    },
+    {
+      "REGION": "IN-UL-PI",
+      "REGION.NAME": "Pithoragarh",
+      "DAY1": 73,
+      "DAY2": 90,
+      "ALL.DAYS": 112
+    },
+    {
+      "REGION": "IN-UL-UT",
+      "REGION.NAME": "Uttarkashi",
+      "DAY1": 44,
+      "DAY2": 39,
+      "ALL.DAYS": 60
+    },
+    {
+      "REGION": "IN-UL-BA",
+      "REGION.NAME": "Bageshwar",
+      "DAY1": 27,
+      "DAY2": 37,
+      "ALL.DAYS": 45
+    },
+    {
+      "REGION": "IN-UL-CP",
+      "REGION.NAME": "Champawat",
+      "DAY1": 0,
+      "DAY2": 32,
+      "ALL.DAYS": 32
+    }
+  ],
+  "Observers per subregion": [
+    {
+      "REGION": "IN-UL-DD",
+      "REGION.NAME": "Dehradun",
+      "DAY1": 71,
+      "DAY2": 67,
+      "ALL.DAYS": 91
+    },
+    {
+      "REGION": "IN-UL-NA",
+      "REGION.NAME": "Nainital",
+      "DAY1": 71,
+      "DAY2": 67,
+      "ALL.DAYS": 88
+    },
+    {
+      "REGION": "IN-UL-TG",
+      "REGION.NAME": "Tehri Garhwal",
+      "DAY1": 4,
+      "DAY2": 33,
+      "ALL.DAYS": 34
+    },
+    {
+      "REGION": "IN-UL-US",
+      "REGION.NAME": "Udham Singh Nagar",
+      "DAY1": 16,
+      "DAY2": 10,
+      "ALL.DAYS": 21
+    },
+    {
+      "REGION": "IN-UL-PG",
+      "REGION.NAME": "Pauri Garhwal",
+      "DAY1": 13,
+      "DAY2": 17,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-UL-HA",
+      "REGION.NAME": "Haridwar",
+      "DAY1": 9,
+      "DAY2": 13,
+      "ALL.DAYS": 17
+    },
+    {
+      "REGION": "IN-UL-PI",
+      "REGION.NAME": "Pithoragarh",
+      "DAY1": 7,
+      "DAY2": 13,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-UL-AL",
+      "REGION.NAME": "Almora",
+      "DAY1": 12,
+      "DAY2": 6,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-UL-CL",
+      "REGION.NAME": "Chamoli",
+      "DAY1": 8,
+      "DAY2": 6,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-UL-RP",
+      "REGION.NAME": "Rudraprayag",
+      "DAY1": 5,
+      "DAY2": 3,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-UL-UT",
+      "REGION.NAME": "Uttarkashi",
+      "DAY1": 5,
+      "DAY2": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-UL-BA",
+      "REGION.NAME": "Bageshwar",
+      "DAY1": 1,
+      "DAY2": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-UL-CP",
+      "REGION.NAME": "Champawat",
+      "DAY1": 0,
+      "DAY2": 1,
+      "ALL.DAYS": 1
+    }
+  ]
+}

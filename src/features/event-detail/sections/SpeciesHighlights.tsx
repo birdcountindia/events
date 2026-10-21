@@ -5,31 +5,30 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { SpeciesTile } from '@/components/species/SpeciesTile';
 import { PhotoGallery } from '@/components/report/PhotoGallery';
+import { NotableSpeciesList } from '@/components/report/NotableSpeciesList';
 import { Section, WithResults, type ResultsQuery } from './Section';
 
-/** "What did they find?": most-reported species and a gallery preview. */
+/** "What did they find?": the most frequently reported species and flagged species. */
 export function SpeciesHighlights({ event, query }: { event: BCIEvent; query: ResultsQuery }) {
   return (
     <Section
       id="species"
       title="What did they find?"
-      description="The species reported on the most checklists."
+      description="The species reported on the highest share of checklists."
       aside={
         <Link
-          to={`/events/${event.slug}/results#gallery`}
+          to={`/events/${event.slug}/results#species-highlights`}
           className="inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
         >
-          Species & gallery <ArrowRight className="size-4" />
+          All species <ArrowRight className="size-4" />
         </Link>
       }
     >
       <WithResults query={query} skeleton={<Skeleton className="h-48 w-full" />}>
         {(results) =>
           results.topSpecies.length === 0 ? (
-            <EmptyState compact title="No species yet">
-              {event.dataStage === 'none'
-                ? 'Species will appear here as soon as the first checklists arrive.'
-                : 'Species highlights haven’t been published yet. Detailed reporting coming soon.'}
+            <EmptyState compact title="No species list">
+              The outputs for this count don’t include a species list.
             </EmptyState>
           ) : (
             <div className="space-y-10">
@@ -40,6 +39,7 @@ export function SpeciesHighlights({ event, query }: { event: BCIEvent; query: Re
                   </li>
                 ))}
               </ol>
+              <NotableSpeciesList species={results.notableSpecies} />
               {results.gallery.length > 0 && (
                 <div>
                   <h3 className="mb-4 font-display text-xl">From the gallery</h3>

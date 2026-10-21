@@ -5,25 +5,22 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { LoadingRegion, Skeleton } from '@/components/ui/Skeleton';
 import { HandNote } from '@/components/collage/HandNote';
 import { YearBarChart } from '@/components/charts/YearBarChart';
-import { useHomeSummary, useToday } from '@/hooks/queries';
+import { useHomeSummary } from '@/hooks/queries';
 
-/** eBirders per year, all events. Lazy-loaded with Recharts. */
+/**
+ * eBirders per year for the count with the longest history in the outputs
+ * (each year is a finished edition). Lazy-loaded with Recharts.
+ */
 export default function ParticipationPanel() {
   const { data, isPending, isError, refetch, isRefetching } = useHomeSummary();
-  const currentYear = Number(useToday().slice(0, 4));
   const series = useMemo(
-    () =>
-      (data?.participationByYear ?? []).map((p) => ({
-        year: p.year,
-        value: p.eBirders,
-        partial: p.year === currentYear,
-      })),
-    [data, currentYear],
+    () => (data?.participationByYear ?? []).map((p) => ({ year: p.year, value: p.eBirders })),
+    [data],
   );
-  // Only claim growth when the data shows it (complete years only).
-  const complete = series.filter((s) => !s.partial);
+  const source = data?.participationSource?.name;
+  // Only claim "growing every year" when every edition beat the one before.
   const growing =
-    complete.length >= 2 && (complete[complete.length - 1]?.value ?? 0) > (complete[0]?.value ?? 0);
+    series.length >= 3 && series.every((s, i) => i === 0 || s.value > (series[i - 1]?.value ?? 0));
 
   return (
     <section
@@ -37,7 +34,7 @@ export default function ParticipationPanel() {
         sparks
       />
       <p className="mt-1 text-xs text-muted">
-        eBirders across all BCI events{series.some((s) => s.partial) ? ' · * year in progress' : ''}
+        {source ? `eBirders per year, ${source}` : 'eBirders per year'}
       </p>
       <div className="mt-4 grid grid-cols-[1fr_auto] items-center gap-2">
         {isError ? (
@@ -60,7 +57,7 @@ export default function ParticipationPanel() {
             <YearBarChart
               data={series}
               valueLabel="eBirders"
-              title="eBirders per year, all events"
+              title={source ? `eBirders per year, ${source}` : 'eBirders per year'}
             />
             {growing && (
               <HandNote

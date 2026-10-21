@@ -1,0 +1,1008 @@
+{
+  "Participation (overall)": [
+    {
+      "REGION": "IN-OR",
+      "REGION.NAME": "Odisha",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 46,
+      "DAY2": 39,
+      "DAY3": 26,
+      "ALL.DAYS": 61
+    },
+    {
+      "REGION": "IN-OR",
+      "REGION.NAME": "Odisha",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 281,
+      "DAY2": 272,
+      "DAY3": 106,
+      "ALL.DAYS": 659
+    },
+    {
+      "REGION": "IN-OR",
+      "REGION.NAME": "Odisha",
+      "TOTAL": "SPECIES",
+      "DAY1": 172,
+      "DAY2": 158,
+      "DAY3": 94,
+      "ALL.DAYS": 199
+    }
+  ],
+  "Participation (subregions)": [
+    {
+      "REGION": "IN-OR-AN",
+      "REGION.NAME": "Angul",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-OR-AN",
+      "REGION.NAME": "Angul",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-AN",
+      "REGION.NAME": "Angul",
+      "TOTAL": "SPECIES",
+      "DAY1": 8,
+      "DAY2": 0,
+      "DAY3": 11,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-OR-BH",
+      "REGION.NAME": "Bhadrak",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-OR-BH",
+      "REGION.NAME": "Bhadrak",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-OR-BH",
+      "REGION.NAME": "Bhadrak",
+      "TOTAL": "SPECIES",
+      "DAY1": 9,
+      "DAY2": 5,
+      "DAY3": 5,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-OR-BL",
+      "REGION.NAME": "Balangir",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-BL",
+      "REGION.NAME": "Balangir",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 0
+    },
+    {
+      "REGION": "IN-OR-BL",
+      "REGION.NAME": "Balangir",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 4,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-BW",
+      "REGION.NAME": "Baleswar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 6,
+      "DAY2": 5,
+      "DAY3": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-OR-BW",
+      "REGION.NAME": "Baleswar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 19,
+      "DAY2": 5,
+      "DAY3": 0,
+      "ALL.DAYS": 24
+    },
+    {
+      "REGION": "IN-OR-BW",
+      "REGION.NAME": "Baleswar",
+      "TOTAL": "SPECIES",
+      "DAY1": 62,
+      "DAY2": 48,
+      "DAY3": 0,
+      "ALL.DAYS": 72
+    },
+    {
+      "REGION": "IN-OR-CU",
+      "REGION.NAME": "Cuttack",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 10,
+      "DAY2": 5,
+      "DAY3": 5,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-OR-CU",
+      "REGION.NAME": "Cuttack",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 70,
+      "DAY2": 13,
+      "DAY3": 9,
+      "ALL.DAYS": 92
+    },
+    {
+      "REGION": "IN-OR-CU",
+      "REGION.NAME": "Cuttack",
+      "TOTAL": "SPECIES",
+      "DAY1": 92,
+      "DAY2": 65,
+      "DAY3": 51,
+      "ALL.DAYS": 101
+    },
+    {
+      "REGION": "IN-OR-DH",
+      "REGION.NAME": "Dhenkanal",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-DH",
+      "REGION.NAME": "Dhenkanal",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-DH",
+      "REGION.NAME": "Dhenkanal",
+      "TOTAL": "SPECIES",
+      "DAY1": 12,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-OR-JP",
+      "REGION.NAME": "Jajpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-OR-JP",
+      "REGION.NAME": "Jajpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 5,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-OR-JP",
+      "REGION.NAME": "Jajpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 27,
+      "DAY2": 27,
+      "DAY3": 0,
+      "ALL.DAYS": 37
+    },
+    {
+      "REGION": "IN-OR-JS",
+      "REGION.NAME": "Jagatsinghpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 3,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-OR-JS",
+      "REGION.NAME": "Jagatsinghpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 40,
+      "DAY3": 36,
+      "ALL.DAYS": 76
+    },
+    {
+      "REGION": "IN-OR-JS",
+      "REGION.NAME": "Jagatsinghpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 42,
+      "DAY3": 60,
+      "ALL.DAYS": 64
+    },
+    {
+      "REGION": "IN-OR-KH",
+      "REGION.NAME": "Khordha",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 22,
+      "DAY2": 19,
+      "DAY3": 16,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-OR-KH",
+      "REGION.NAME": "Khordha",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 151,
+      "DAY2": 96,
+      "DAY3": 54,
+      "ALL.DAYS": 301
+    },
+    {
+      "REGION": "IN-OR-KH",
+      "REGION.NAME": "Khordha",
+      "TOTAL": "SPECIES",
+      "DAY1": 89,
+      "DAY2": 75,
+      "DAY3": 81,
+      "ALL.DAYS": 104
+    },
+    {
+      "REGION": "IN-OR-KL",
+      "REGION.NAME": "Kalahandi",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-KL",
+      "REGION.NAME": "Kalahandi",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-KL",
+      "REGION.NAME": "Kalahandi",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 4,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-KN",
+      "REGION.NAME": "Kandhamal",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-KN",
+      "REGION.NAME": "Kandhamal",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-KN",
+      "REGION.NAME": "Kandhamal",
+      "TOTAL": "SPECIES",
+      "DAY1": 8,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 8
+    },
+    {
+      "REGION": "IN-OR-KO",
+      "REGION.NAME": "Koraput",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-KO",
+      "REGION.NAME": "Koraput",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-KO",
+      "REGION.NAME": "Koraput",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 24,
+      "DAY3": 22,
+      "ALL.DAYS": 39
+    },
+    {
+      "REGION": "IN-OR-MY",
+      "REGION.NAME": "Mayurbhanj",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 5,
+      "DAY2": 4,
+      "DAY3": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-OR-MY",
+      "REGION.NAME": "Mayurbhanj",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 14,
+      "DAY2": 4,
+      "DAY3": 0,
+      "ALL.DAYS": 18
+    },
+    {
+      "REGION": "IN-OR-MY",
+      "REGION.NAME": "Mayurbhanj",
+      "TOTAL": "SPECIES",
+      "DAY1": 94,
+      "DAY2": 65,
+      "DAY3": 0,
+      "ALL.DAYS": 104
+    },
+    {
+      "REGION": "IN-OR-NU",
+      "REGION.NAME": "Nuapada",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-NU",
+      "REGION.NAME": "Nuapada",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-OR-NU",
+      "REGION.NAME": "Nuapada",
+      "TOTAL": "SPECIES",
+      "DAY1": 22,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 22
+    },
+    {
+      "REGION": "IN-OR-NY",
+      "REGION.NAME": "Nayagarh",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 7,
+      "DAY3": 1,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-OR-NY",
+      "REGION.NAME": "Nayagarh",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 10,
+      "DAY2": 102,
+      "DAY3": 2,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-OR-NY",
+      "REGION.NAME": "Nayagarh",
+      "TOTAL": "SPECIES",
+      "DAY1": 71,
+      "DAY2": 82,
+      "DAY3": 28,
+      "ALL.DAYS": 103
+    },
+    {
+      "REGION": "IN-OR-PU",
+      "REGION.NAME": "Puri",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-PU",
+      "REGION.NAME": "Puri",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-PU",
+      "REGION.NAME": "Puri",
+      "TOTAL": "SPECIES",
+      "DAY1": 31,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-OR-RA",
+      "REGION.NAME": "Rayagada",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-RA",
+      "REGION.NAME": "Rayagada",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 2,
+      "DAY2": 4,
+      "DAY3": 1,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-OR-RA",
+      "REGION.NAME": "Rayagada",
+      "TOTAL": "SPECIES",
+      "DAY1": 8,
+      "DAY2": 18,
+      "DAY3": 4,
+      "ALL.DAYS": 21
+    },
+    {
+      "REGION": "IN-OR-SA",
+      "REGION.NAME": "Sambalpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 3,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-SA",
+      "REGION.NAME": "Sambalpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 3,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-SA",
+      "REGION.NAME": "Sambalpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 4,
+      "DAY2": 18,
+      "DAY3": 0,
+      "ALL.DAYS": 22
+    },
+    {
+      "REGION": "IN-OR-SO",
+      "REGION.NAME": "Subarnapur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-SO",
+      "REGION.NAME": "Subarnapur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-OR-SO",
+      "REGION.NAME": "Subarnapur",
+      "TOTAL": "SPECIES",
+      "DAY1": 65,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 65
+    }
+  ],
+  "Checklists per subregion": [
+    {
+      "REGION": "IN-OR-KH",
+      "REGION.NAME": "Khordha",
+      "DAY1": 151,
+      "DAY2": 96,
+      "DAY3": 54,
+      "ALL.DAYS": 301
+    },
+    {
+      "REGION": "IN-OR-NY",
+      "REGION.NAME": "Nayagarh",
+      "DAY1": 10,
+      "DAY2": 102,
+      "DAY3": 2,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-OR-CU",
+      "REGION.NAME": "Cuttack",
+      "DAY1": 70,
+      "DAY2": 13,
+      "DAY3": 9,
+      "ALL.DAYS": 92
+    },
+    {
+      "REGION": "IN-OR-JS",
+      "REGION.NAME": "Jagatsinghpur",
+      "DAY1": 0,
+      "DAY2": 40,
+      "DAY3": 36,
+      "ALL.DAYS": 76
+    },
+    {
+      "REGION": "IN-OR-BW",
+      "REGION.NAME": "Baleswar",
+      "DAY1": 19,
+      "DAY2": 5,
+      "DAY3": 0,
+      "ALL.DAYS": 24
+    },
+    {
+      "REGION": "IN-OR-MY",
+      "REGION.NAME": "Mayurbhanj",
+      "DAY1": 14,
+      "DAY2": 4,
+      "DAY3": 0,
+      "ALL.DAYS": 18
+    },
+    {
+      "REGION": "IN-OR-RA",
+      "REGION.NAME": "Rayagada",
+      "DAY1": 2,
+      "DAY2": 4,
+      "DAY3": 1,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-OR-JP",
+      "REGION.NAME": "Jajpur",
+      "DAY1": 5,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-OR-KO",
+      "REGION.NAME": "Koraput",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-SA",
+      "REGION.NAME": "Sambalpur",
+      "DAY1": 1,
+      "DAY2": 3,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-BH",
+      "REGION.NAME": "Bhadrak",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-OR-SO",
+      "REGION.NAME": "Subarnapur",
+      "DAY1": 3,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-OR-NU",
+      "REGION.NAME": "Nuapada",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-OR-AN",
+      "REGION.NAME": "Angul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-DH",
+      "REGION.NAME": "Dhenkanal",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-KL",
+      "REGION.NAME": "Kalahandi",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-KN",
+      "REGION.NAME": "Kandhamal",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-PU",
+      "REGION.NAME": "Puri",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-BL",
+      "REGION.NAME": "Balangir",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 0
+    }
+  ],
+  "Species per subregion": [
+    {
+      "REGION": "IN-OR-KH",
+      "REGION.NAME": "Khordha",
+      "DAY1": 89,
+      "DAY2": 75,
+      "DAY3": 81,
+      "ALL.DAYS": 104
+    },
+    {
+      "REGION": "IN-OR-MY",
+      "REGION.NAME": "Mayurbhanj",
+      "DAY1": 94,
+      "DAY2": 65,
+      "DAY3": 0,
+      "ALL.DAYS": 104
+    },
+    {
+      "REGION": "IN-OR-NY",
+      "REGION.NAME": "Nayagarh",
+      "DAY1": 71,
+      "DAY2": 82,
+      "DAY3": 28,
+      "ALL.DAYS": 103
+    },
+    {
+      "REGION": "IN-OR-CU",
+      "REGION.NAME": "Cuttack",
+      "DAY1": 92,
+      "DAY2": 65,
+      "DAY3": 51,
+      "ALL.DAYS": 101
+    },
+    {
+      "REGION": "IN-OR-BW",
+      "REGION.NAME": "Baleswar",
+      "DAY1": 62,
+      "DAY2": 48,
+      "DAY3": 0,
+      "ALL.DAYS": 72
+    },
+    {
+      "REGION": "IN-OR-SO",
+      "REGION.NAME": "Subarnapur",
+      "DAY1": 65,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 65
+    },
+    {
+      "REGION": "IN-OR-JS",
+      "REGION.NAME": "Jagatsinghpur",
+      "DAY1": 0,
+      "DAY2": 42,
+      "DAY3": 60,
+      "ALL.DAYS": 64
+    },
+    {
+      "REGION": "IN-OR-KO",
+      "REGION.NAME": "Koraput",
+      "DAY1": 0,
+      "DAY2": 24,
+      "DAY3": 22,
+      "ALL.DAYS": 39
+    },
+    {
+      "REGION": "IN-OR-JP",
+      "REGION.NAME": "Jajpur",
+      "DAY1": 27,
+      "DAY2": 27,
+      "DAY3": 0,
+      "ALL.DAYS": 37
+    },
+    {
+      "REGION": "IN-OR-PU",
+      "REGION.NAME": "Puri",
+      "DAY1": 31,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-OR-NU",
+      "REGION.NAME": "Nuapada",
+      "DAY1": 22,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 22
+    },
+    {
+      "REGION": "IN-OR-SA",
+      "REGION.NAME": "Sambalpur",
+      "DAY1": 4,
+      "DAY2": 18,
+      "DAY3": 0,
+      "ALL.DAYS": 22
+    },
+    {
+      "REGION": "IN-OR-RA",
+      "REGION.NAME": "Rayagada",
+      "DAY1": 8,
+      "DAY2": 18,
+      "DAY3": 4,
+      "ALL.DAYS": 21
+    },
+    {
+      "REGION": "IN-OR-AN",
+      "REGION.NAME": "Angul",
+      "DAY1": 8,
+      "DAY2": 0,
+      "DAY3": 11,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-OR-BH",
+      "REGION.NAME": "Bhadrak",
+      "DAY1": 9,
+      "DAY2": 5,
+      "DAY3": 5,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-OR-DH",
+      "REGION.NAME": "Dhenkanal",
+      "DAY1": 12,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-OR-KN",
+      "REGION.NAME": "Kandhamal",
+      "DAY1": 8,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 8
+    },
+    {
+      "REGION": "IN-OR-BL",
+      "REGION.NAME": "Balangir",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 4,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-KL",
+      "REGION.NAME": "Kalahandi",
+      "DAY1": 0,
+      "DAY2": 4,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    }
+  ],
+  "Observers per subregion": [
+    {
+      "REGION": "IN-OR-KH",
+      "REGION.NAME": "Khordha",
+      "DAY1": 22,
+      "DAY2": 19,
+      "DAY3": 16,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-OR-CU",
+      "REGION.NAME": "Cuttack",
+      "DAY1": 10,
+      "DAY2": 5,
+      "DAY3": 5,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-OR-NY",
+      "REGION.NAME": "Nayagarh",
+      "DAY1": 1,
+      "DAY2": 7,
+      "DAY3": 1,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-OR-BW",
+      "REGION.NAME": "Baleswar",
+      "DAY1": 6,
+      "DAY2": 5,
+      "DAY3": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-OR-MY",
+      "REGION.NAME": "Mayurbhanj",
+      "DAY1": 5,
+      "DAY2": 4,
+      "DAY3": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-OR-KO",
+      "REGION.NAME": "Koraput",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 2,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-SA",
+      "REGION.NAME": "Sambalpur",
+      "DAY1": 1,
+      "DAY2": 3,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-OR-JS",
+      "REGION.NAME": "Jagatsinghpur",
+      "DAY1": 0,
+      "DAY2": 2,
+      "DAY3": 3,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-OR-AN",
+      "REGION.NAME": "Angul",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-OR-BH",
+      "REGION.NAME": "Bhadrak",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-OR-JP",
+      "REGION.NAME": "Jajpur",
+      "DAY1": 2,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-OR-BL",
+      "REGION.NAME": "Balangir",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-DH",
+      "REGION.NAME": "Dhenkanal",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-KL",
+      "REGION.NAME": "Kalahandi",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-KN",
+      "REGION.NAME": "Kandhamal",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-NU",
+      "REGION.NAME": "Nuapada",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-PU",
+      "REGION.NAME": "Puri",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-RA",
+      "REGION.NAME": "Rayagada",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-OR-SO",
+      "REGION.NAME": "Subarnapur",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    }
+  ]
+}

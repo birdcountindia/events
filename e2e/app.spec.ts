@@ -15,7 +15,7 @@ test.describe('home', () => {
       await expect(
         page
           .locator('section[aria-labelledby="featured-title"] article')
-          .filter({ hasText: 'Wild Bird Day 2026' }),
+          .filter({ hasText: 'Onam Bird Count 2026' }),
       ).toBeVisible();
     });
   }
@@ -48,7 +48,8 @@ test.describe('events explorer', () => {
     await page.goto('/events');
     await page.getByRole('searchbox', { name: /search for an event/i }).fill('onam');
     await expect(page).toHaveURL(/q=onam/);
-    await expect(page.getByRole('heading', { level: 3 })).toHaveCount(1);
+    // Two Onam editions in the outputs: 2025 and 2026.
+    await expect(page.getByRole('heading', { level: 3 })).toHaveCount(2);
     await expect(page.getByRole('link', { name: 'Onam Bird Count 2026' })).toBeVisible();
 
     await page.getByText('Upcoming', { exact: true }).click();
@@ -66,8 +67,9 @@ test.describe('events explorer', () => {
   });
 
   test('month filter includes events that span months', async ({ page }) => {
-    await page.goto('/events?month=10');
-    await expect(page.getByRole('link', { name: /karnataka rajyotsava/i })).toBeVisible();
+    // Bihu Bird Count 2026 runs January (Magh) to April (Bohag): it shows in March.
+    await page.goto('/events?month=2');
+    await expect(page.getByRole('link', { name: 'Bihu Bird Count 2026' })).toBeVisible();
   });
 });
 
@@ -108,9 +110,9 @@ test.describe('event detail variants', () => {
 
   test('Bihu sub-event navigation', async ({ page }) => {
     await page.goto('/events/bihu-bird-count-2026');
-    await page.getByRole('link', { name: /rongali bihu/i }).click();
+    await page.getByRole('link', { name: /bohag bihu bird count/i }).click();
     await expect(
-      page.getByRole('heading', { level: 1, name: /rongali bihu bird count 2026/i }),
+      page.getByRole('heading', { level: 1, name: /bohag bihu bird count 2026/i }),
     ).toBeVisible();
     await page.getByRole('link', { name: /part of bihu bird count 2026/i }).click();
     await expect(page.getByRole('heading', { name: /select a sub-event/i })).toBeVisible();
@@ -118,39 +120,38 @@ test.describe('event detail variants', () => {
 });
 
 test.describe('results', () => {
-  test('downloads the current summary as CSV', async ({ page }) => {
+  test('downloads come from the event’s own output folder', async ({ page }) => {
     await page.goto('/events/gbbc-2026/results');
     await expect(page.getByText('Final results', { exact: true })).toBeVisible();
-    const [download] = await Promise.all([
-      page.waitForEvent('download'),
-      page.locator('[data-download="summary"]').click(),
-    ]);
-    expect(download.suggestedFilename()).toBe('gbbc-2026-summary.csv');
-    const path = await download.path();
+    const link = page.getByRole('link', {
+      name: /overall statistics.*GBBC_2026_stats_overall.json/i,
+    });
+    await expect(link).toHaveAttribute(
+      'href',
+      '/outputs/outputs/GBBC/2026/GBBC_2026_stats_overall.json',
+    );
+    const [download] = await Promise.all([page.waitForEvent('download'), link.click()]);
+    expect(download.suggestedFilename()).toBe('GBBC_2026_stats_overall.json');
     const { readFileSync } = await import('node:fs');
-    const text = readFileSync(path, 'utf8');
-    expect(text).toContain('Event,Metric,Value');
-    expect(text).toContain('Great Backyard Bird Count 2026,eBirders,7512');
+    const json = JSON.parse(readFileSync(await download.path(), 'utf8'));
+    expect(json['Overall stats'][0]).toEqual({ 'Number of': 'eBirders', Values: 7518 });
   });
 
-  test('disables downloads with an explanation when there is no data', async ({ page }) => {
-    await page.goto('/events/wild-bird-day-2026/results');
-    await expect(page.locator('[data-download="raw"]')).toBeDisabled();
-    await expect(page.getByText(/detailed data will be available/i)).toBeVisible();
+  test('raw records and participant lists are not offered or served', async ({ page, request }) => {
+    await page.goto('/events/gbbc-2026/results#download');
+    await expect(page.getByRole('heading', { name: 'Download data' })).toBeVisible();
+    await expect(page.getByRole('link', { name: /full_data|participants/i })).toHaveCount(0);
+    for (const f of ['GBBC_2026_full_data.csv', 'GBBC_2026_stats_participants.json']) {
+      expect((await request.get(`/outputs/outputs/GBBC/2026/${f}`)).status()).toBe(404);
+    }
   });
 
-  test('gallery lightbox is keyboard accessible', async ({ page }) => {
-    await page.goto('/events/gbbc-2026/results#gallery');
-    await page
-      .getByRole('button', { name: /open photo/i })
-      .first()
-      .click();
-    const dialog = page.getByRole('dialog');
-    await expect(dialog).toBeVisible();
-    await page.keyboard.press('ArrowRight');
-    await expect(dialog).toContainText('2 /');
-    await page.keyboard.press('Escape');
-    await expect(dialog).toBeHidden();
+  test('the Bihu festival page has no combined results and points to its counts', async ({
+    page,
+  }) => {
+    await page.goto('/events/bihu-bird-count-2026/results');
+    await expect(page.getByText(/each count has its own results/i)).toBeVisible();
+    await expect(page.getByRole('link', { name: /magh bihu bird count results/i })).toBeVisible();
   });
 });
 

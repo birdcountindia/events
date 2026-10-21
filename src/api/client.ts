@@ -1,11 +1,12 @@
 /**
  * Single entry point for data. Hooks call `api.*`; nothing else imports an
  * adapter. VITE_DATA_SOURCE picks the source:
- *   mock (default) → bundled mock data, loaded lazily in its own chunk
- *   api            → the BCI backend at VITE_API_BASE_URL
+ *   outputs (default) → the R pipeline's outputs, built into /data/bci by `npm run data`
+ *   api               → the BCI backend at VITE_API_BASE_URL
  */
 import type { DataAdapter } from './adapters/DataAdapter';
 import { createHttpAdapter } from './adapters/httpAdapter';
+import { createOutputsAdapter } from './adapters/outputsAdapter';
 import type { BCIEvent, SearchResult, SpeciesSummary } from './types';
 import { INDIA_STATES } from './reference/states';
 import { cleanText } from './normalize';
@@ -14,11 +15,12 @@ let adapterPromise: Promise<DataAdapter> | null = null;
 
 function resolveAdapter(): Promise<DataAdapter> {
   if (!adapterPromise) {
-    const source = import.meta.env.VITE_DATA_SOURCE ?? 'mock';
-    adapterPromise =
+    const source = import.meta.env.VITE_DATA_SOURCE ?? 'outputs';
+    adapterPromise = Promise.resolve(
       source === 'api'
-        ? Promise.resolve(createHttpAdapter(import.meta.env.VITE_API_BASE_URL ?? '/api'))
-        : import('./adapters/mockAdapter').then((m) => m.mockAdapter);
+        ? createHttpAdapter(import.meta.env.VITE_API_BASE_URL ?? '/api')
+        : createOutputsAdapter(),
+    );
   }
   return adapterPromise;
 }

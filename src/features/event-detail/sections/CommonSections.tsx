@@ -1,4 +1,6 @@
-import type { BCIEvent } from '@/api/types';
+import type { BCIEvent, OutputAsset } from '@/api/types';
+import { DailyFigures } from '@/components/report/DailyFigures';
+import { OutputVisuals } from '@/components/report/OutputVisuals';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PartnerGrid } from '@/components/report/PartnerGrid';
 import { TrendsPanel } from '@/components/report/TrendsPanel';
@@ -31,9 +33,46 @@ export function LookingBackSection({
   return (
     <Section id="trends" title={title} description="How this count has grown, edition by edition.">
       <WithResults query={query} skeleton={<Skeleton className="h-64 w-full" />}>
-        {(results) => <TrendsPanel history={results.history} year={event.year} />}
+        {(results) => (
+          <div className="space-y-10">
+            <TrendsPanel history={results.history} year={event.year} />
+            <OutputVisuals
+              assets={results.assets}
+              section="trends"
+              title="Plots from the analysis"
+            />
+          </div>
+        )}
       </WithResults>
     </Section>
+  );
+}
+
+/** Day-by-day figures for multi-day counts; nothing for single-day counts or when absent. */
+export function DayByDaySection({ query }: { query: ResultsQuery }) {
+  const days = query.data?.daily ?? [];
+  if (days.length < 2) return null;
+  return (
+    <Section id="days" title="Day by day" description="Participation on each day of the count.">
+      <DailyFigures days={days} />
+    </Section>
+  );
+}
+
+/** The pipeline's own maps for a section (static images and interactive maps). */
+export function GeneratedMaps({
+  query,
+  section = 'where',
+}: {
+  query: ResultsQuery;
+  section?: OutputAsset['section'];
+}) {
+  const assets = query.data?.assets ?? [];
+  if (!assets.some((a) => a.section === section)) return null;
+  return (
+    <div className="mt-10">
+      <OutputVisuals assets={assets} section={section} title="Maps from the analysis" />
+    </div>
   );
 }
 

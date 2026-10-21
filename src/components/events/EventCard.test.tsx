@@ -1,71 +1,57 @@
 import { screen } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
 import type { BCIEvent } from '@/api/types';
-import { MOCK_EVENTS } from '@/mocks/events';
 import { withStatus } from '@/lib/status';
 import { renderWithProviders } from '@/test/render';
+import { outputEvent } from '@/test/outputsData';
 import { EventCard } from './EventCard';
 
 const TODAY = '2026-10-01';
-const card = (slug: string, patch: Partial<BCIEvent> = {}) => {
-  const base = MOCK_EVENTS.find((e) => e.slug === slug);
-  if (!base) throw new Error(slug);
-  const [event] = withStatus([{ ...base, ...patch }], TODAY);
+const card = (slug: string, patch: Partial<BCIEvent> = {}, today = TODAY) => {
+  const [event] = withStatus([{ ...outputEvent(slug), ...patch }], today);
   return renderWithProviders(<EventCard event={event!} />);
 };
 
-describe('EventCard', () => {
-  it('shows an ongoing event with stats and a results CTA', () => {
-    card('bihu-bird-count-2026');
-    expect(screen.getByText('Ongoing')).toBeInTheDocument();
-    expect(screen.getByText('3,974')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /view results/i })).toHaveAttribute(
-      'href',
-      '/events/bihu-bird-count-2026/results',
-    );
-  });
-
-  it('shows a countdown instead of N/A for an upcoming event without data', () => {
-    card('wild-bird-day-2026');
-    expect(screen.getByText('Upcoming')).toBeInTheDocument();
-    expect(screen.getByText('Starts in 9 days')).toBeInTheDocument();
-    expect(screen.queryByText('N/A')).not.toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /learn more/i })).toHaveAttribute(
-      'href',
-      '/events/wild-bird-day-2026',
-    );
-  });
-
-  it('labels a completed final event "View report"', () => {
+describe('EventCard (on the pipeline outputs)', () => {
+  it('labels a completed event with final results "View report"', () => {
     card('gbbc-2026');
     expect(screen.getByText('Past')).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /view report/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /view report/i })).toHaveAttribute(
+      'href',
+      '/events/gbbc-2026/results',
+    );
   });
 
-  it('renders missing and pending stats without NaN', () => {
-    card('rajo-bird-count-2026');
-    expect(screen.getAllByText('Pending')).toHaveLength(3);
+  it('shows the real headline figures with Indian digit grouping', () => {
+    card('gbbc-2026');
+    expect(screen.getByText('7,518')).toBeInTheDocument();
+    expect(screen.getByText('62,013')).toBeInTheDocument();
+    expect(screen.getByText('1,082')).toBeInTheDocument();
+  });
+
+  it('shows the figures even before the dates come round (no countdown over real data)', () => {
+    card('wild-bird-day-2025', {}, '2025-10-02');
+    expect(screen.getByText('Upcoming')).toBeInTheDocument();
+    expect(screen.getByText('1,634')).toBeInTheDocument();
+  });
+
+  it('renders a missing figure as unavailable, never as 0 or NaN', () => {
+    card('onam-bird-count-2026', {
+      stats: [{ key: 'checklists', label: 'Checklists', value: null }],
+    });
+    expect(screen.queryByText('0')).not.toBeInTheDocument();
     expect(document.body.textContent).not.toMatch(/NaN|undefined/);
   });
 
-  it('uses Indian digit grouping', () => {
-    card('gbbc-2026');
-    expect(screen.getByText('63,418')).toBeInTheDocument();
-    card('india-bird-count-2025', {
-      stats: [{ key: 'checklists', label: 'Checklists', value: 148932 }],
+  it('shows a genuine zero as 0', () => {
+    card('onam-bird-count-2026', {
+      stats: [{ key: 'checklists', label: 'Checklists', value: 0 }],
     });
-    expect(screen.getByText('1,48,932')).toBeInTheDocument();
+    expect(screen.getByText('0')).toBeInTheDocument();
   });
 
-  it('uses the short name for very long event names', () => {
-    card('all-women-nature-walks-2026');
-    expect(
-      screen.getByRole('heading', { name: 'All Women Nature Walks 2026' }),
-    ).toBeInTheDocument();
-  });
-
-  it('describes dates in full for screen readers', () => {
-    card('karnataka-rajyotsava-bird-count-2026');
-    expect(screen.getAllByText(/30 October – 2 November 2026/).length).toBeGreaterThan(0);
+  it('describes dates in full', () => {
+    card('onam-bird-count-2026');
+    expect(screen.getAllByText(/21–24 August 2026/).length).toBeGreaterThan(0);
   });
 });

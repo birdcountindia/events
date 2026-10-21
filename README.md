@@ -4,7 +4,7 @@ One place for the reports from every Bird Count India (BCI) and partner event: G
 
 The look is _an interactive digital birding magazine that also works as a data dashboard_: paper and ink, thick borders, editorial type, and light collage touches that stay at the edges of the information.
 
-**Current phase:** frontend only, running on realistic mock data. The data layer is built so the real sources (EPE database, eBird API, Google Sheets) can be connected without touching UI components.
+**Data:** every figure comes from the Bird Count India R analysis pipeline's outputs in `outputs/outputs/` (see [Data from the analysis outputs](#data-from-the-analysis-outputs)). There is no mock or sample data. A backend that merges EPE DB, eBird and Google Sheets can still be plugged in later without touching UI components.
 
 ![Home, light](docs/screenshots/home-light.png)
 ![Home, dark](docs/screenshots/home-dark.png)
@@ -15,11 +15,13 @@ Requires Node 20 or later.
 
 ```bash
 npm install
+npm run data           # outputs/outputs → public/data/bci (rerun when the outputs change)
 npm run dev            # http://localhost:5173
 ```
 
 | Script                | What it does                                                                     |
 | --------------------- | -------------------------------------------------------------------------------- |
+| `npm run data`        | Rebuild the dashboard data from `outputs/outputs/`                               |
 | `npm run dev`         | Start the dev server                                                             |
 | `npm run build`       | Type-check and build to `dist/`                                                  |
 | `npm run preview`     | Serve the production build                                                       |
@@ -31,11 +33,17 @@ npm run dev            # http://localhost:5173
 | `npm run screenshots` | Regenerate `docs/screenshots/*.png`                                              |
 | `npm run check`       | Typecheck, lint, test and build in one go                                        |
 
-### Demo switches (mock data only)
+`VITE_REFERENCE_DATE=2026-10-01` pins "today", so event statuses come out the same every time (tests use it).
 
-- `?mockSlow=1` makes every request take about 3 s, so you can see the loading skeletons.
-- `?mockFail=1` makes every request fail, so you can see the error and retry states.
-- `VITE_REFERENCE_DATE=2026-10-01` pins "today", so event statuses come out the same every time.
+## Data from the analysis outputs
+
+`outputs/outputs/<CODE>/<YEAR>/` holds the R pipeline's files, untouched. `npm run data` ([`scripts/bci-data/build.mjs`](scripts/bci-data/build.mjs)) reads them and writes `public/data/bci/`: `events.json`, `results/<slug>.json`, `species.json`, `home.json`, `files.json` and `build-info.json` (with any warnings). The browser only ever loads those small JSON files.
+
+- **Three output layouts** are recognised by the files present: regional counts (`<CODE>_<Y>_stats.json` + `spec_list.json`), national counts (`_stats_overall`, `_stats_daywise`, `_stats_geo`, `_regions`, `_overtime`) and the Himalayan count (adds `_stats_yoy` and countries). Campus Bird Count comes from GBBC's `_CBC` files.
+- **Names and layouts** that the outputs don't state live in [`scripts/bci-data/catalog.mjs`](scripts/bci-data/catalog.mjs). A new folder code needs an entry there; unknown codes are skipped with a warning.
+- **Missing is never zero:** a value absent from the outputs is `null` and shows as "Not available".
+- **Downloads** link to the original files at the same nested path (`/outputs/outputs/…`), served in dev and copied into `dist/` at build time by [`build/bciOutputsPlugin.ts`](build/bciOutputsPlugin.ts). Raw `*_full_data.csv` records and any file containing observer names or IDs are never published.
+- [`src/test/outputsData.test.ts`](src/test/outputsData.test.ts) cross-checks the dashboard data against the source files on every `npm test`.
 
 ## Tech stack
 
@@ -52,12 +60,11 @@ src/
     reference/states.ts   36 states/UTs with IDs matching the map files
     adapters/
       DataAdapter.ts      the interface every source implements
-      mockAdapter.ts      default: mock data with 300–700 ms simulated latency
+      outputsAdapter.ts   default: the JSON built from outputs/outputs (public/data/bci)
       httpAdapter.ts      production: calls the BCI backend (docs/BACKEND_CONTRACT.md)
       epeDbAdapter.ts     stub: EPE DB row shapes → domain (backend-side)
       ebirdAdapter.ts     stub: eBird API 2.0 payloads → domain (backend-side)
       googleSheetsAdapter.ts  stub: Sheets values → domain (backend-side)
-  mocks/                  mock catalogue, history, regions, species, stories, campus sheet
   hooks/                  TanStack Query hooks (queries.ts) and small UI hooks
   lib/                    pure logic: status, formatting (en-IN), filters, buckets, downloads
   theme/                  theme provider, persisted light/dark
@@ -77,7 +84,7 @@ e2e/                      Playwright specs
 docs/                     BACKEND_CONTRACT.md, DECISIONS.md, screenshots/
 ```
 
-**Rule:** components consume **hooks and domain types only**. They never import from `api/adapters` or `mocks`.
+**Rule:** components consume **hooks and domain types only**. They never import from `api/adapters`.
 
 ## Routes
 
@@ -118,8 +125,8 @@ All colours are CSS variables in [`src/styles/tokens.css`](src/styles/tokens.css
 
 Every image goes through `BirdImage`, which shows a skeleton while loading and an illustrated placeholder when there's no photo. Adding a real photo is a one-line change:
 
-- **Event photos:** `image.src` in [`src/mocks/events.ts`](src/mocks/events.ts) (or `hero_image_url` from EPE later)
-- **Species photos:** `photo` in [`src/mocks/species.ts`](src/mocks/species.ts), or drop a file into the species photo library (below)
+- **Event photos:** none yet; event cards show an illustrated placeholder. Set `image.src` in the data (e.g. `hero_image_url` from EPE later).
+- **Species photos:** the species photo library (below) is used on every species tile.
 - **Credited site photos** (home banner, About page hornbill): [`src/content/photos.ts`](src/content/photos.ts) holds each file path with its author, licence and source link; `PhotoCredit` renders the attribution wherever the photo appears.
 
 Only use photos you have the rights to, and fill in `credit`.
@@ -149,12 +156,12 @@ Photo credits come from [`public/data/image-contributors.xlsx`](public/data/imag
    VITE_DATA_SOURCE=api
    VITE_API_BASE_URL=https://api.birdcount.in/v1
    ```
-   `httpAdapter` takes over and no UI code changes. Mock data is then not loaded at all (it's a lazy chunk).
-4. **Check** with `npm run e2e`. The specs only rely on routes and visible text, so they also work against real data, apart from the few that assert specific mock numbers.
+   `httpAdapter` takes over and no UI code changes.
+4. **Check** with `npm run e2e`. Some specs assert figures from the current outputs (e.g. GBBC 2026's 7,518 eBirders).
 
 ## Adding things
 
-**A new event:** add a record (via EPE, or `src/mocks/events.ts` for now) with a `layoutType`, `stats` and `scope`, plus a series history if it repeats yearly. Its status, chip and card follow from its dates.
+**A new event:** add its folder under `outputs/outputs/<CODE>/<YEAR>/`, give `<CODE>` an entry in `scripts/bci-data/catalog.mjs` if it's new, and run `npm run data`. Its status, chip and card follow from the dates in the outputs.
 
 **A new layout variant:**
 
@@ -198,7 +205,7 @@ Photo credits come from [`public/data/image-contributors.xlsx`](public/data/imag
   - tabs and the search combobox follow WAI-ARIA patterns
 - Colour is never the only signal: status chips have text and a glyph, the map legend has labels and a hatched "no data" pattern, every map and chart has a table view, and partial years are textured.
 - `prefers-reduced-motion` turns off count-ups, entrance animations and smooth scrolling.
-- Every route is code-split. The map (d3-geo plus boundaries), the charts (Recharts) and the mock data are separate lazy chunks, and images are lazy-loaded.
+- Every route is code-split. The map (d3-geo plus boundaries) and the charts (Recharts) are separate lazy chunks; event data is fetched per page as small JSON files, and images are lazy-loaded.
 
 ## Map data and licences
 
@@ -212,7 +219,9 @@ Photo credits come from [`public/data/image-contributors.xlsx`](public/data/imag
 
 ## Known limitations
 
-- Mock data only. Partner groups other than BCI, eBird India and NCF, and all photographer names, are fictional placeholders. eBird species codes are illustrative.
+- Partners: the outputs name none, so partner sections show empty logo slots. Event photos are placeholders.
+- Names marked `verify: true` in `scripts/bci-data/catalog.mjs` (WBD, RBC, TEBC, UBC, PBBC) were inferred from the folder code, state and dates; confirm them.
+- District maps exist only for Kerala; other states show their district figures as a table.
 - Only Kerala has a district boundary file. Other state-level events show a labelled placeholder and a district table.
 - Apart from the home banner and the About page hornbill, image slots (events, species, gallery) still show illustrated placeholders.
 - Search and filtering run in the browser. That's fine for hundreds of events; the backend should paginate if the catalogue grows far beyond that.

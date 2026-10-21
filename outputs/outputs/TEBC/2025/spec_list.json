@@ -1,0 +1,7735 @@
+{
+  "Overall": [
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rufous-throated Partridge",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.6358
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Kalij Pheasant",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Mountain Bamboo-Partridge",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.947
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.9801
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Wedge-tailed Green-Pigeon",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.6424
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Asian Palm Swift",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.3046
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Collared Scops-Owl",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Asian Barred Owlet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Great Barbet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 17.8808
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Golden-throated Barbet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.6358
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blue-throated Barbet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 15.5629
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Amur Falcon",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Maroon Oriole",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.3046
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.2848
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Ashy Drongo",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 8.6093
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray-backed Shrike",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.9669
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 8.6093
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Yellow-bellied Fairy-Fantail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.2649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Green-backed Tit",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 11.5894
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Common Tailorbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 16.5563
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.6159
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Striated Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Ashy Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.3113
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Mountain Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.9735
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.2649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-crested Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.947
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Crested Finchbill",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 14.2384
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Flavescent Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.947
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.6225
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 13.9073
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Ashy-throated Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.9801
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Buff-barred Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.6026
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 25.1656
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blyth's Leaf Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 5.298
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 11.2583
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Mountain Tailorbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.3113
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.947
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-throated Tit",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.9801
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Whiskered Yuhina",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.2848
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Stripe-throated Yuhina",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 14.9007
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Golden Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 8.6093
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Slender-billed Scimitar-Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Streak-breasted Scimitar-Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.3113
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Spot-breasted Scimitar-Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 5.298
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Puff-throated Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Nepal Fulvetta",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 5.9603
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blue-winged Laughingthrush",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.9536
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Striped Laughingthrush",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 5.6291
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray Sibia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20.1987
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blue-winged Minla",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.2914
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rusty-fronted Barwing",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.9735
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Silver-eared Mesia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 8.9404
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Red-tailed Minla",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.6556
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Red-faced Liocichla",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.2848
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.6424
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Verditer Flycatcher",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.6225
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray Bushchat",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 11.9205
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.2649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Mrs. Gould's Sunbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.9536
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Green-tailed Sunbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "House Sparrow",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.6159
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 15.5629
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray Wagtail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.2848
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White Wagtail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.2914
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Olive-backed Pipit",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 8.2781
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Yellow-breasted Greenfinch",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.3113
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Little Bunting",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.3113
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Red Junglefowl",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 8.2781
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Large-billed Crow",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Barn Swallow",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-crested Laughingthrush",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Little Spiderhunter",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Common Rosefinch",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Dark-rumped Swift",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.9801
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black Eagle",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Long-tailed Minivet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.6556
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Naga Wren-Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.9801
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rusty-capped Fulvetta",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 5.6291
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Beautiful Sibia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-rumped Shama",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Fire-tailed Sunbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.3113
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Mountain Imperial-Pigeon",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-throated Sunbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Brown Shrike",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Scaly-breasted Cupwing",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rufous-capped Babbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Spot-breasted Laughingthrush",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Chestnut-vented Nuthatch",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.6556
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Eyebrowed Thrush",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Little Pied Flycatcher",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Chestnut-bellied Rock-Thrush",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Dusky Warbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Purple Sunbird",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Hill Partridge",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray-cheeked Warbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Brown Wood-Owl",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Common Myna",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Long-tailed Thrush",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Barred Cuckoo-Dove",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Himalayan Swiftlet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.6556
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "House Swift",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Eurasian Kestrel",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.6556
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Scarlet Minivet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.6424
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Bronzed Drongo",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.3113
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Long-tailed Shrike",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.6026
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Nepal House-Martin",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.6358
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Lemon-rumped Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-faced Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Assam Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.9669
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Large Niltava",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.9801
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blue Whistling-Thrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.2848
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-capped Redstart",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blue Rock-Thrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Siberian Stonechat",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.6556
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-rumped Munia",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Eastern Red-rumped Swallow",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blyth's Tragopan",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Mountain Scops-Owl",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-bellied Erpornis",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Pygmy Cupwing",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-browed Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Spotted Forktail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Scarlet-backed Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Crimson Sunbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Mountain Hawk-Eagle",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.3179
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Eurasian Sparrowhawk",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Himalayan Buzzard",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.6556
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Bay Woodpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Yellow-cheeked Tit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Asian House-Martin",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.9868
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Chestnut-crowned Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Chestnut-tailed Minla",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.6556
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Plumbeous Redstart",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Streaked Spiderhunter",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.3245
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Little Egret",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Red-headed Trogon",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rufous-bellied Woodpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray-throated Babbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Himalayan Cutia",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Brown-capped Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Yellow-throated Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Common Hill Myna",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-backed Forktail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Yellow-vented Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Orange-bellied Leafbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Chestnut Munia",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Brown Bullfinch",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Common Hoopoe",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Green-billed Malkoha",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Collared Owlet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Long-tailed Broadbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-naped Monarch",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Red-billed Blue-Magpie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rufous-winged Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rufous-backed Sibia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Spotted Elachura",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Dark-sided Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Spotted Dove",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Asian Emerald Dove",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Hodgson's Frogmouth",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-crowned Night Heron",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Brown Boobook",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blue-bearded Bee-eater",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Lesser Yellownape",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-winged Cuckooshrike",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-browed Shrike-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Common Iora",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Lesser Racket-tailed Drongo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Hair-crested Drongo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Whistler's Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Golden-breasted Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Chestnut-capped Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Pin-striped Tit-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Brown-cheeked Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Spot-winged Starling",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rufous-bellied Niltava",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Blue-fronted Redstart",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Ruby-cheeked Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Golden-fronted Leafbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Chestnut Bunting",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Greater Coucal",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Large Hawk-Cuckoo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-breasted Waterhen",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-tailed Crake",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Crested Goshawk",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-browed Piculet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Crimson-naped Woodpecker",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Greater Yellownape",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Short-billed Minivet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-headed Shrike-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-eared Shrike-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Bar-winged Flycatcher-shrike",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Common Green-Magpie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Tickell's Leaf Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-spectacled Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Chestnut-headed Tesia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Manipur Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Spot-breasted Parrotbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-browed Scimitar-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Streak-throated Barwing",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Greater Necklaced Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Gray-sided Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "White-tailed Nuthatch",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-breasted Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.9934
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Black-throated Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Golden Bush-Robin",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Slaty-backed Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.6623
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Slaty-blue Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Pygmy Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Rufous-gorgeted Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Sapphire Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Taiga Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.9801
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Hodgson's Redstart",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Plain Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 0.3311
+    },
+    {
+      "REGION": "IN-NL",
+      "REGION.NAME": "Nagaland",
+      "COMMON.NAME": "Asian Tit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.649
+    }
+  ],
+  "Subregions": [
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Asian Palm Swift",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 26
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Common Tailorbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 78
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 14
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "House Sparrow",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 46
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 62
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Amur Falcon",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 4
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Brown Shrike",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 34
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Purple Sunbird",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 4
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Common Myna",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Little Spiderhunter",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 4
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "White Wagtail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "House Swift",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Long-tailed Shrike",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Gray-backed Shrike",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Dusky Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Gray Wagtail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "White-breasted Waterhen",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Asian Barred Owlet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Black-naped Monarch",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "White-rumped Shama",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Taiga Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 18
+    },
+    {
+      "REGION": "IN-NL-DI",
+      "REGION.NAME": "Dimapur",
+      "COMMON.NAME": "Asian Tit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 16
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Great Barbet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 37.8378
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Golden-throated Barbet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 27.027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Blue-throated Barbet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 29.7297
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Maroon Oriole",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 18.9189
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Ashy Drongo",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 40.5405
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 29.7297
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Green-backed Tit",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 35.1351
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 21.6216
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Ashy Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 21.6216
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Black Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 24.3243
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Crested Finchbill",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 21.6216
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Flavescent Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 27.027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 16.2162
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 18.9189
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Buff-barred Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 40.5405
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 21.6216
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 16.2162
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Whiskered Yuhina",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 37.8378
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Stripe-throated Yuhina",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 13.5135
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 40.5405
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Slender-billed Scimitar-Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 16.2162
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Gray Sibia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 32.4324
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Blue-winged Minla",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 27.027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Silver-eared Mesia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 29.7297
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Gray Bushchat",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 29.7297
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 24.3243
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Mrs. Gould's Sunbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 24.3243
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Barn Swallow",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10.8108
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Rusty-fronted Barwing",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Red-tailed Minla",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10.8108
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Little Bunting",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 16.2162
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Wedge-tailed Green-Pigeon",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10.8108
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Yellow-bellied Fairy-Fantail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 16.2162
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Mountain Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 18.9189
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Black-crested Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 24.3243
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Rusty-capped Fulvetta",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 16.2162
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Beautiful Sibia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10.8108
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Red-faced Liocichla",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 18.9189
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Fire-tailed Sunbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10.8108
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "White Wagtail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Rufous-throated Partridge",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Mountain Bamboo-Partridge",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Mountain Imperial-Pigeon",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Asian Barred Owlet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Long-tailed Minivet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Black-throated Tit",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "White-crested Laughingthrush",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Common Rosefinch",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Red Junglefowl",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Hill Partridge",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Streak-breasted Scimitar-Babbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Puff-throated Babbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Long-tailed Thrush",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.8108
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Black-faced Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Nepal Fulvetta",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 32.4324
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Assam Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Blue Whistling-Thrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Barred Cuckoo-Dove",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10.8108
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Striated Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10.8108
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Spotted Forktail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 13.5135
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Scarlet Minivet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Lemon-rumped Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Chestnut-tailed Minla",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Green-tailed Sunbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Mountain Hawk-Eagle",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Rufous-bellied Woodpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Long-tailed Shrike",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Yellow-cheeked Tit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Asian House-Martin",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Ashy-throated Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Golden Babbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Naga Wren-Babbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Himalayan Cutia",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Striped Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Streaked Spiderhunter",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Chestnut Munia",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Olive-backed Pipit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 8.1081
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Brown Bullfinch",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Common Hoopoe",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Red-billed Blue-Magpie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Common Tailorbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Eyebrowed Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 5.4054
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Long-tailed Broadbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Blue-winged Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Rufous-backed Sibia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KI",
+      "REGION.NAME": "Kiphire",
+      "COMMON.NAME": "Spotted Elachura",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 2.7027
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Rufous-throated Partridge",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 18.75
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Mountain Bamboo-Partridge",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.9375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Great Barbet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 39.0625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 15.625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Ashy Drongo",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray-backed Shrike",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 14.0625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Yellow-bellied Fairy-Fantail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 35.9375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 17.1875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Striated Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Crested Finchbill",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 43.75
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.9375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20.3125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Blyth's Leaf Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20.3125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 14.0625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Whiskered Yuhina",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.9375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 14.0625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Streak-breasted Scimitar-Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Spot-breasted Scimitar-Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Blue-winged Laughingthrush",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 31.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Striped Laughingthrush",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 18.75
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray Sibia",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 62.5
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Verditer Flycatcher",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray Bushchat",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 29.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray Wagtail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 17.1875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Olive-backed Pipit",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 18.75
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Wedge-tailed Green-Pigeon",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Nepal Fulvetta",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Common Rosefinch",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Kalij Pheasant",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Dark-rumped Swift",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 14.0625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black Eagle",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Flavescent Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Naga Wren-Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Collared Scops-Owl",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Scaly-breasted Cupwing",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Ashy-throated Warbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Mountain Tailorbird",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Rufous-capped Babbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Blue-winged Minla",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Rusty-fronted Barwing",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 14.0625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Silver-eared Mesia",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20.3125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Red-faced Liocichla",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20.3125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Spot-breasted Laughingthrush",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Chestnut-vented Nuthatch",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Eyebrowed Thrush",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Little Pied Flycatcher",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Chestnut-bellied Rock-Thrush",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Yellow-breasted Greenfinch",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.9375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Golden-throated Barbet",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray-cheeked Warbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Rusty-capped Fulvetta",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 15.625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Green-tailed Sunbird",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Brown Wood-Owl",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black-throated Sunbird",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Green-backed Tit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 10.9375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 14.0625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Lemon-rumped Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black-throated Tit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Large Niltava",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Blue Whistling-Thrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "White-capped Redstart",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Siberian Stonechat",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 23.4375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Blyth's Tragopan",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Himalayan Swiftlet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Pygmy Cupwing",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Barred Cuckoo-Dove",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "House Swift",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Eurasian Sparrowhawk",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Himalayan Buzzard",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Blue-throated Barbet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Bay Woodpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Eurasian Kestrel",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Yellow-cheeked Tit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Nepal House-Martin",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 20.3125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Chestnut-crowned Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Assam Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 18.75
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Plumbeous Redstart",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Mrs. Gould's Sunbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 9.375
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "White Wagtail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Little Bunting",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Eastern Red-rumped Swallow",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Bronzed Drongo",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Brown-capped Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "White-browed Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Spotted Forktail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Maroon Oriole",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Long-tailed Shrike",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Mountain Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 6.25
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Buff-barred Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20.3125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Golden Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Rufous-winged Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Puff-throated Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Spotted Elachura",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Dark-sided Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Spotted Dove",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Hodgson's Frogmouth",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Mountain Scops-Owl",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Collared Owlet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "White-bellied Erpornis",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Ashy Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Whistler's Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Golden-breasted Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "White-crested Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Blue Rock-Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Hill Partridge",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Large Hawk-Cuckoo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black-tailed Crake",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Mountain Hawk-Eagle",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Crested Goshawk",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Asian Barred Owlet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Crimson-naped Woodpecker",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Amur Falcon",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Short-billed Minivet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Long-tailed Minivet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black-headed Shrike-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black-eared Shrike-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Bar-winged Flycatcher-shrike",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Red-billed Blue-Magpie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Common Green-Magpie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Asian House-Martin",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Tickell's Leaf Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "White-spectacled Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Chestnut-headed Tesia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Manipur Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Spot-breasted Parrotbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Stripe-throated Yuhina",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Beautiful Sibia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Streak-throated Barwing",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Chestnut-tailed Minla",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Gray-sided Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "White-tailed Nuthatch",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black-breasted Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 4.6875
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Black-throated Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Golden Bush-Robin",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Slaty-backed Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 3.125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Slaty-blue Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Pygmy Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Rufous-gorgeted Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Sapphire Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Hodgson's Redstart",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Fire-tailed Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.8125
+    },
+    {
+      "REGION": "IN-NL-KO",
+      "REGION.NAME": "Kohima",
+      "COMMON.NAME": "Streaked Spiderhunter",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 1.5625
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Red Junglefowl",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 33.8462
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Blue-throated Barbet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 43.0769
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 6.1538
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Bronzed Drongo",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 9.2308
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 36.9231
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 4.6154
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 44.6154
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 16.9231
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 13.8462
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 13.8462
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Golden Babbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 24.6154
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 4.6154
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Great Barbet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 15.3846
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Amur Falcon",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "White-bellied Erpornis",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Gray-backed Shrike",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Common Tailorbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Black Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 4.6154
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Black-crested Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Mountain Tailorbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Gray-throated Babbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Verditer Flycatcher",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 3.0769
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Blue Whistling-Thrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 3.0769
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Blue Rock-Thrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 3.0769
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Black-throated Sunbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Mrs. Gould's Sunbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 4.6154
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Little Spiderhunter",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Common Hoopoe",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Asian Emerald Dove",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 3.0769
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Black-crowned Night Heron",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 4.6154
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Collared Scops-Owl",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 3.0769
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Maroon Oriole",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10.7692
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Large-billed Crow",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Pygmy Cupwing",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 3.0769
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Blyth's Leaf Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 4.6154
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Puff-throated Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MK",
+      "REGION.NAME": "Mokokchung",
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 1.5385
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Large-billed Crow",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 33.3333
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Himalayan Swiftlet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Gray-backed Shrike",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Green-backed Tit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 44.4444
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Yellow-breasted Greenfinch",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Wedge-tailed Green-Pigeon",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Little Egret",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Scarlet Minivet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Bronzed Drongo",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Flavescent Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Mountain Tailorbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Common Hill Myna",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Oriental Magpie-Robin",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "White-rumped Shama",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Verditer Flycatcher",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Siberian Stonechat",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Yellow-vented Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Scarlet-backed Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Crimson Sunbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Little Spiderhunter",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Streaked Spiderhunter",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Orange-bellied Leafbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "White Wagtail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Olive-backed Pipit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Nepal House-Martin",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Green-billed Malkoha",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-MN",
+      "REGION.NAME": "Mon",
+      "COMMON.NAME": "Great Barbet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Collared Owlet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Eurasian Kestrel",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 30
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Crested Finchbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 30
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Flavescent Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 60
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Striped Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 30
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Gray Sibia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 80
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Large Niltava",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 30
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Chestnut-bellied Rock-Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 30
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Blue Rock-Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Olive-backed Pipit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 50
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Kalij Pheasant",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "White-browed Shrike-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Black Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Silver-eared Mesia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Rufous-backed Sibia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Spot-breasted Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Verditer Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Blue Whistling-Thrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Little Pied Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Blue-fronted Redstart",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "White-capped Redstart",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Gray Bushchat",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Mrs. Gould's Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Gray Wagtail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 30
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "White Wagtail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 30
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Common Rosefinch",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Little Bunting",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Mountain Bamboo-Partridge",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Mountain Hawk-Eagle",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Eurasian Sparrowhawk",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Golden-throated Barbet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Common Green-Magpie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Spot-breasted Parrotbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 50
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Golden Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Blue-winged Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Red-faced Liocichla",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PE",
+      "REGION.NAME": "Peren",
+      "COMMON.NAME": "Scaly-breasted Munia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Black Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Black-crested Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 30
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Crested Finchbill",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Golden Babbler",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Gray Wagtail",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Great Barbet",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Scarlet Minivet",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 15
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Green-backed Tit",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 27.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 32.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 17.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "White Wagtail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 17.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 12.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "White-browed Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Crested Serpent-Eagle",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Red-headed Trogon",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "House Swift",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Mountain Bamboo-Partridge",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Himalayan Swiftlet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Blue-throated Barbet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Amur Falcon",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Ashy Drongo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Lesser Racket-tailed Drongo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Hair-crested Drongo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Common Tailorbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Gray-breasted Prinia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Buff-barred Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 10
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Mountain Tailorbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Streak-breasted Scimitar-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Puff-throated Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Striped Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Red-faced Liocichla",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Green-tailed Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Olive-backed Pipit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 5
+    },
+    {
+      "REGION": "IN-NL-PH",
+      "REGION.NAME": "Phek",
+      "COMMON.NAME": "Chestnut Bunting",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 2.5
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Great Barbet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Blue-throated Barbet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 33.3333
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Gray-hooded Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 22.2222
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Common Tailorbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Silver-eared Mesia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Golden-throated Barbet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Greater Yellownape",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Long-tailed Broadbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Scarlet Minivet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Black-eared Shrike-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Maroon Oriole",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Ashy Drongo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Bronzed Drongo",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Black-naped Monarch",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Yellow-bellied Fairy-Fantail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Green-backed Tit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Yellow-cheeked Tit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Rufous-crowned Prinia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Ashy Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Mountain Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Black Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Black-crested Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Crested Finchbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Flavescent Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Black-faced Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Spot-breasted Parrotbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Whiskered Yuhina",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Stripe-throated Yuhina",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Slender-billed Scimitar-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Rusty-capped Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Nepal Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Beautiful Sibia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Gray Sibia",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Blue-winged Minla",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Chestnut-tailed Minla",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Red-tailed Minla",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Gray Bushchat",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Plain Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Fire-breasted Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Fire-tailed Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Mrs. Gould's Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Green-tailed Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Streaked Spiderhunter",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Eurasian Tree Sparrow",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Olive-backed Pipit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Yellow-breasted Greenfinch",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-TU",
+      "REGION.NAME": "Tuensang",
+      "COMMON.NAME": "Little Bunting",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 11.1111
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Common Tailorbird",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 46.1538
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 38.4615
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Black-crested Bulbul",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 15.3846
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Gray Wagtail",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 15.3846
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Red Junglefowl",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Dusky Warbler",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "White-rumped Shama",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Amur Falcon",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 15.3846
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "White-rumped Munia",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 1,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Oriental Honey-buzzard",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Large-billed Crow",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Puff-throated Babbler",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "House Swift",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Mountain Scops-Owl",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Yellow-throated Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Black-backed Forktail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Asian Barred Owlet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Blue-bearded Bee-eater",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Lesser Yellownape",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Long-tailed Broadbill",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Maroon Oriole",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Common Iora",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Black-naped Monarch",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Chestnut-capped Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Pin-striped Tit-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Brown-cheeked Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Nepal Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Spot-winged Starling",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Rufous-bellied Niltava",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Siberian Stonechat",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Scarlet-backed Flowerpecker",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Ruby-cheeked Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Crimson Sunbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Little Spiderhunter",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Golden-fronted Leafbird",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Greater Coucal",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "White-browed Piculet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Brownish-flanked Bush Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "White-browed Scimitar-Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-WO",
+      "REGION.NAME": "Wokha",
+      "COMMON.NAME": "Greater Necklaced Laughingthrush",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 1,
+      "REP.FREQ": 7.6923
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Red-vented Bulbul",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 60
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Gray Bushchat",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 80
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Amur Falcon",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Common Tailorbird",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 40
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Collared Scops-Owl",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "White-throated Fantail",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Large-billed Crow",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Gray-headed Canary-Flycatcher",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Indian White-eye",
+      "DAY1": 0,
+      "DAY2": 1,
+      "DAY3": 0,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Mountain Bamboo-Partridge",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Oriental Turtle-Dove",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Spotted Dove",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Green-billed Malkoha",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Asian Barred Owlet",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Brown Boobook",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Black-winged Cuckooshrike",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Gray-backed Shrike",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Gray Treepie",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Yellow-bellied Fairy-Fantail",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Green-backed Tit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Red-whiskered Bulbul",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 40
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Yellow-browed Warbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Golden Babbler",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Nepal Fulvetta",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Olive-backed Pipit",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    },
+    {
+      "REGION": "IN-NL-ZU",
+      "REGION.NAME": "Zunheboto",
+      "COMMON.NAME": "Eastern Red-rumped Swallow",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "DAY4": 0,
+      "REP.FREQ": 20
+    }
+  ]
+}

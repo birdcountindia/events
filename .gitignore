@@ -10,3 +10,7 @@ test-results
 
 # Local Netlify folder
 .netlify
+
+# Raw eBird records from the R pipeline (400 MB, observer names; never published).
+# The rest of outputs/outputs/ is committed so the site builds anywhere.
+outputs/outputs/**/*_full_data.csv

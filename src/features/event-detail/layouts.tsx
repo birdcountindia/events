@@ -8,7 +8,12 @@ import { DistrictMapSection } from './sections/DistrictMapSection';
 import { CountriesSection } from './sections/CountriesSection';
 import { SubEventsSection } from './sections/SubEventsSection';
 import { SpeciesHighlights } from './sections/SpeciesHighlights';
-import { LookingBackSection, PartnersSection, StoriesSection } from './sections/CommonSections';
+import {
+  DayByDaySection,
+  LookingBackSection,
+  PartnersSection,
+  StoriesSection,
+} from './sections/CommonSections';
 import type { ResultsQuery } from './sections/Section';
 
 export interface LayoutProps {
@@ -22,6 +27,7 @@ function NationalStateMapLayout({ event, results }: LayoutProps) {
     <>
       <EventHero event={event} />
       <CountAtAGlance event={event} query={results} />
+      <DayByDaySection query={results} />
       <StateMapSection event={event} query={results} />
       <LookingBackSection event={event} query={results} title="Trends" />
       <SpeciesHighlights event={event} query={results} />
@@ -37,6 +43,7 @@ function MultiCountryLayout({ event, results }: LayoutProps) {
     <>
       <EventHero event={event} />
       <CountAtAGlance event={event} query={results} />
+      <DayByDaySection query={results} />
       <CountriesSection event={event} query={results} />
       <SpeciesHighlights event={event} query={results} />
       <StoriesSection query={results} />
@@ -52,6 +59,7 @@ function StateDistrictMapLayout({ event, results }: LayoutProps) {
     <>
       <EventHero event={event} />
       <CountAtAGlance event={event} query={results} />
+      <DayByDaySection query={results} />
       <DistrictMapSection event={event} query={results} />
       <SpeciesHighlights event={event} query={results} />
       <StoriesSection query={results} />
@@ -61,13 +69,26 @@ function StateDistrictMapLayout({ event, results }: LayoutProps) {
   );
 }
 
-/** Bihu Bird Count: festival overview, sub-events, cumulative results (wireframe 6). */
+/**
+ * Bihu Bird Count: festival overview and sub-events (wireframe 6). The
+ * cumulative sections show only when the festival has results of its own.
+ */
 function ParentWithSubeventsLayout({ event, results }: LayoutProps) {
+  if (event.hasResults === false) {
+    return (
+      <>
+        <EventHero event={event} subtitle={event.tagline} />
+        <SubEventsSection event={event} />
+        <PartnersSection event={event} />
+      </>
+    );
+  }
   return (
     <>
       <EventHero event={event} subtitle={event.tagline} />
       <SubEventsSection event={event} />
       <CountAtAGlance event={event} query={results} />
+      <DayByDaySection query={results} />
       <LookingBackSection event={event} query={results} />
       <StoriesSection query={results} />
       <PartnersSection event={event} />

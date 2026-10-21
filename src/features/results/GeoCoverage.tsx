@@ -20,7 +20,7 @@ export function GeoCoverage({ event, results }: { event: BCIEvent; results: Even
   const max = Math.max(...results.regions.map((r) => r.checklists ?? 0), 1);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">
       <div className="space-y-5">
         <StatRow>
           <StatBlock label={`${noun} reporting`} value={reporting.length} size="lg" />

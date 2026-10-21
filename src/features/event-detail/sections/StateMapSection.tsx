@@ -11,20 +11,13 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { ArrowRight, CampusIcon, PinIcon } from '@/components/icons';
 import { HandNote } from '@/components/collage/HandNote';
 import { Section, WithResults, type ResultsQuery } from './Section';
+import { GeneratedMaps } from './CommonSections';
 
 const RegionMap = lazy(() =>
   import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })),
 );
 
-function CampusList({
-  campuses,
-  slug,
-  stateCode,
-}: {
-  campuses: Campus[];
-  slug: string;
-  stateCode: string;
-}) {
+function CampusList({ campuses, slug }: { campuses: Campus[]; slug: string }) {
   const sorted = [...campuses].sort((a, b) => (b.species ?? -1) - (a.species ?? -1));
   if (sorted.length === 0) {
     return <p className="text-sm text-muted">No campuses from this state have reported yet.</p>;
@@ -52,12 +45,50 @@ function CampusList({
       </ul>
       {sorted.length > 8 && (
         <Link
-          to={`/events/${slug}/results?state=${stateCode}#data-table`}
+          to={`/events/${slug}/results#data-table`}
           className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
         >
           See all {formatNumber(sorted.length)} campuses <ArrowRight className="size-4" />
         </Link>
       )}
+    </div>
+  );
+}
+
+/** Campus counts without state figures: the campuses with the most species. */
+function CampusLeaders({ campuses, slug }: { campuses: Campus[]; slug: string }) {
+  const top = [...campuses].sort((a, b) => (b.species ?? -1) - (a.species ?? -1)).slice(0, 10);
+  return (
+    <div className="space-y-4">
+      <p className="text-sm text-muted">
+        The outputs give figures per campus, not per state, so there’s no state map for this count.
+      </p>
+      <h3 className="flex items-center gap-2 font-display text-xl">
+        <CampusIcon className="size-5" /> Campuses with the most species
+      </h3>
+      <ol className="divide-y divide-hairline border-y border-hairline text-sm">
+        {top.map((c, i) => (
+          <li key={c.id} className="grid grid-cols-[2rem_1fr_auto] items-baseline gap-3 py-2">
+            <span className="text-muted tabular">{i + 1}</span>
+            <span className="min-w-0 break-words">
+              {c.name}
+              {c.mostCommonSpecies && (
+                <span className="block text-xs text-muted">Most common: {c.mostCommonSpecies}</span>
+              )}
+            </span>
+            <span className="text-right tabular">
+              <span className="font-semibold">{formatNumber(c.species, 'Not available')}</span>
+              <span className="block text-xs text-muted">species</span>
+            </span>
+          </li>
+        ))}
+      </ol>
+      <Link
+        to={`/events/${slug}/results#data-table`}
+        className="inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
+      >
+        All {formatNumber(campuses.length)} campuses <ArrowRight className="size-4" />
+      </Link>
     </div>
   );
 }
@@ -104,9 +135,7 @@ function SelectedStatePanel({
           No checklists were submitted from {region.name} for this count.
         </p>
       )}
-      {results.campuses.length > 0 && (
-        <CampusList campuses={campuses} slug={slug} stateCode={region.id} />
-      )}
+      {results.campuses.length > 0 && <CampusList campuses={campuses} slug={slug} />}
     </div>
   );
 }
@@ -122,6 +151,7 @@ export function StateMapSection({ event, query }: { event: BCIEvent; query: Resu
       <WithResults query={query} skeleton={<Skeleton className="aspect-[16/9] w-full" />}>
         {(results) => <StateMapBody event={event} results={results} />}
       </WithResults>
+      <GeneratedMaps query={query} />
     </Section>
   );
 }
@@ -132,6 +162,10 @@ function StateMapBody({ event, results }: { event: BCIEvent; results: EventResul
     () => results.regions.find((r) => r.id === selectedId),
     [results.regions, selectedId],
   );
+
+  if (results.regions.length === 0 && results.campuses.length > 0) {
+    return <CampusLeaders campuses={results.campuses} slug={event.slug} />;
+  }
 
   if (results.regions.length === 0) {
     return (
@@ -144,7 +178,7 @@ function StateMapBody({ event, results }: { event: BCIEvent; results: EventResul
   }
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
       <div className="relative">
         {region && (
           <p className="mb-3 inline-flex items-center gap-2 border-2 border-line bg-[var(--chip-ongoing)] px-3 py-1.5 text-sm font-semibold text-[var(--chip-ongoing-ink)]">

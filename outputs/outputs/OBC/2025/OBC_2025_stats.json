@@ -1,0 +1,840 @@
+{
+  "Participation (overall)": [
+    {
+      "REGION": "IN-KL",
+      "REGION.NAME": "Kerala",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 199,
+      "DAY2": 186,
+      "DAY3": 147,
+      "DAY4": 165,
+      "ALL.DAYS": 322
+    },
+    {
+      "REGION": "IN-KL",
+      "REGION.NAME": "Kerala",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 715,
+      "DAY2": 798,
+      "DAY3": 618,
+      "DAY4": 2441,
+      "ALL.DAYS": 4572
+    },
+    {
+      "REGION": "IN-KL",
+      "REGION.NAME": "Kerala",
+      "TOTAL": "SPECIES",
+      "DAY1": 230,
+      "DAY2": 217,
+      "DAY3": 214,
+      "DAY4": 197,
+      "ALL.DAYS": 264
+    }
+  ],
+  "Participation (subregions)": [
+    {
+      "REGION": "IN-KL-AL",
+      "REGION.NAME": "Alappuzha",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 16,
+      "DAY2": 11,
+      "DAY3": 11,
+      "DAY4": 8,
+      "ALL.DAYS": 25
+    },
+    {
+      "REGION": "IN-KL-AL",
+      "REGION.NAME": "Alappuzha",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 38,
+      "DAY2": 59,
+      "DAY3": 56,
+      "DAY4": 28,
+      "ALL.DAYS": 181
+    },
+    {
+      "REGION": "IN-KL-AL",
+      "REGION.NAME": "Alappuzha",
+      "TOTAL": "SPECIES",
+      "DAY1": 78,
+      "DAY2": 60,
+      "DAY3": 56,
+      "DAY4": 60,
+      "ALL.DAYS": 90
+    },
+    {
+      "REGION": "IN-KL-ER",
+      "REGION.NAME": "Ernakulam",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 15,
+      "DAY2": 17,
+      "DAY3": 15,
+      "DAY4": 11,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-KL-ER",
+      "REGION.NAME": "Ernakulam",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 28,
+      "DAY2": 35,
+      "DAY3": 33,
+      "DAY4": 16,
+      "ALL.DAYS": 112
+    },
+    {
+      "REGION": "IN-KL-ER",
+      "REGION.NAME": "Ernakulam",
+      "TOTAL": "SPECIES",
+      "DAY1": 104,
+      "DAY2": 117,
+      "DAY3": 123,
+      "DAY4": 73,
+      "ALL.DAYS": 159
+    },
+    {
+      "REGION": "IN-KL-ID",
+      "REGION.NAME": "Idukki",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 5,
+      "DAY2": 6,
+      "DAY3": 5,
+      "DAY4": 7,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-KL-ID",
+      "REGION.NAME": "Idukki",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 6,
+      "DAY2": 5,
+      "DAY3": 4,
+      "DAY4": 42,
+      "ALL.DAYS": 57
+    },
+    {
+      "REGION": "IN-KL-ID",
+      "REGION.NAME": "Idukki",
+      "TOTAL": "SPECIES",
+      "DAY1": 41,
+      "DAY2": 49,
+      "DAY3": 77,
+      "DAY4": 80,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-KL-KL",
+      "REGION.NAME": "Kollam",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 24,
+      "DAY2": 19,
+      "DAY3": 13,
+      "DAY4": 12,
+      "ALL.DAYS": 39
+    },
+    {
+      "REGION": "IN-KL-KL",
+      "REGION.NAME": "Kollam",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 61,
+      "DAY2": 64,
+      "DAY3": 40,
+      "DAY4": 20,
+      "ALL.DAYS": 185
+    },
+    {
+      "REGION": "IN-KL-KL",
+      "REGION.NAME": "Kollam",
+      "TOTAL": "SPECIES",
+      "DAY1": 88,
+      "DAY2": 63,
+      "DAY3": 80,
+      "DAY4": 55,
+      "ALL.DAYS": 117
+    },
+    {
+      "REGION": "IN-KL-KN",
+      "REGION.NAME": "Kannur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 17,
+      "DAY2": 18,
+      "DAY3": 7,
+      "DAY4": 12,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-KL-KN",
+      "REGION.NAME": "Kannur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 49,
+      "DAY2": 75,
+      "DAY3": 20,
+      "DAY4": 21,
+      "ALL.DAYS": 165
+    },
+    {
+      "REGION": "IN-KL-KN",
+      "REGION.NAME": "Kannur",
+      "TOTAL": "SPECIES",
+      "DAY1": 95,
+      "DAY2": 111,
+      "DAY3": 63,
+      "DAY4": 64,
+      "ALL.DAYS": 138
+    },
+    {
+      "REGION": "IN-KL-KS",
+      "REGION.NAME": "Kasaragod",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 8,
+      "DAY2": 6,
+      "DAY3": 5,
+      "DAY4": 4,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-KL-KS",
+      "REGION.NAME": "Kasaragod",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 35,
+      "DAY2": 30,
+      "DAY3": 23,
+      "DAY4": 13,
+      "ALL.DAYS": 101
+    },
+    {
+      "REGION": "IN-KL-KS",
+      "REGION.NAME": "Kasaragod",
+      "TOTAL": "SPECIES",
+      "DAY1": 76,
+      "DAY2": 59,
+      "DAY3": 50,
+      "DAY4": 42,
+      "ALL.DAYS": 98
+    },
+    {
+      "REGION": "IN-KL-KT",
+      "REGION.NAME": "Kottayam",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 13,
+      "DAY2": 15,
+      "DAY3": 16,
+      "DAY4": 13,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-KL-KT",
+      "REGION.NAME": "Kottayam",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 45,
+      "DAY2": 69,
+      "DAY3": 93,
+      "DAY4": 56,
+      "ALL.DAYS": 263
+    },
+    {
+      "REGION": "IN-KL-KT",
+      "REGION.NAME": "Kottayam",
+      "TOTAL": "SPECIES",
+      "DAY1": 65,
+      "DAY2": 63,
+      "DAY3": 96,
+      "DAY4": 86,
+      "ALL.DAYS": 109
+    },
+    {
+      "REGION": "IN-KL-KZ",
+      "REGION.NAME": "Kozhikode",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 9,
+      "DAY2": 18,
+      "DAY3": 5,
+      "DAY4": 11,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-KL-KZ",
+      "REGION.NAME": "Kozhikode",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 28,
+      "DAY2": 91,
+      "DAY3": 5,
+      "DAY4": 17,
+      "ALL.DAYS": 141
+    },
+    {
+      "REGION": "IN-KL-KZ",
+      "REGION.NAME": "Kozhikode",
+      "TOTAL": "SPECIES",
+      "DAY1": 97,
+      "DAY2": 83,
+      "DAY3": 40,
+      "DAY4": 85,
+      "ALL.DAYS": 129
+    },
+    {
+      "REGION": "IN-KL-MA",
+      "REGION.NAME": "Malappuram",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 9,
+      "DAY2": 6,
+      "DAY3": 6,
+      "DAY4": 6,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-KL-MA",
+      "REGION.NAME": "Malappuram",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 20,
+      "DAY2": 22,
+      "DAY3": 14,
+      "DAY4": 10,
+      "ALL.DAYS": 66
+    },
+    {
+      "REGION": "IN-KL-MA",
+      "REGION.NAME": "Malappuram",
+      "TOTAL": "SPECIES",
+      "DAY1": 54,
+      "DAY2": 75,
+      "DAY3": 71,
+      "DAY4": 60,
+      "ALL.DAYS": 105
+    },
+    {
+      "REGION": "IN-KL-PL",
+      "REGION.NAME": "Palakkad",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 18,
+      "DAY2": 15,
+      "DAY3": 10,
+      "DAY4": 8,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-KL-PL",
+      "REGION.NAME": "Palakkad",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 54,
+      "DAY2": 52,
+      "DAY3": 41,
+      "DAY4": 28,
+      "ALL.DAYS": 175
+    },
+    {
+      "REGION": "IN-KL-PL",
+      "REGION.NAME": "Palakkad",
+      "TOTAL": "SPECIES",
+      "DAY1": 120,
+      "DAY2": 85,
+      "DAY3": 96,
+      "DAY4": 77,
+      "ALL.DAYS": 144
+    },
+    {
+      "REGION": "IN-KL-PT",
+      "REGION.NAME": "Pathanamthitta",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 6,
+      "DAY2": 6,
+      "DAY3": 4,
+      "DAY4": 4,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-KL-PT",
+      "REGION.NAME": "Pathanamthitta",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 15,
+      "DAY2": 16,
+      "DAY3": 4,
+      "DAY4": 16,
+      "ALL.DAYS": 51
+    },
+    {
+      "REGION": "IN-KL-PT",
+      "REGION.NAME": "Pathanamthitta",
+      "TOTAL": "SPECIES",
+      "DAY1": 53,
+      "DAY2": 74,
+      "DAY3": 32,
+      "DAY4": 50,
+      "ALL.DAYS": 90
+    },
+    {
+      "REGION": "IN-KL-TS",
+      "REGION.NAME": "Thrissur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 16,
+      "DAY2": 19,
+      "DAY3": 10,
+      "DAY4": 8,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-KL-TS",
+      "REGION.NAME": "Thrissur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 68,
+      "DAY2": 52,
+      "DAY3": 44,
+      "DAY4": 22,
+      "ALL.DAYS": 186
+    },
+    {
+      "REGION": "IN-KL-TS",
+      "REGION.NAME": "Thrissur",
+      "TOTAL": "SPECIES",
+      "DAY1": 88,
+      "DAY2": 74,
+      "DAY3": 83,
+      "DAY4": 81,
+      "ALL.DAYS": 129
+    },
+    {
+      "REGION": "IN-KL-TV",
+      "REGION.NAME": "Thiruvananthapuram",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 47,
+      "DAY2": 38,
+      "DAY3": 39,
+      "DAY4": 52,
+      "ALL.DAYS": 85
+    },
+    {
+      "REGION": "IN-KL-TV",
+      "REGION.NAME": "Thiruvananthapuram",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 242,
+      "DAY2": 202,
+      "DAY3": 195,
+      "DAY4": 2084,
+      "ALL.DAYS": 2723
+    },
+    {
+      "REGION": "IN-KL-TV",
+      "REGION.NAME": "Thiruvananthapuram",
+      "TOTAL": "SPECIES",
+      "DAY1": 113,
+      "DAY2": 85,
+      "DAY3": 87,
+      "DAY4": 91,
+      "ALL.DAYS": 141
+    },
+    {
+      "REGION": "IN-KL-WA",
+      "REGION.NAME": "Wayanad",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 15,
+      "DAY2": 14,
+      "DAY3": 14,
+      "DAY4": 15,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-KL-WA",
+      "REGION.NAME": "Wayanad",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 26,
+      "DAY2": 26,
+      "DAY3": 46,
+      "DAY4": 68,
+      "ALL.DAYS": 166
+    },
+    {
+      "REGION": "IN-KL-WA",
+      "REGION.NAME": "Wayanad",
+      "TOTAL": "SPECIES",
+      "DAY1": 83,
+      "DAY2": 87,
+      "DAY3": 56,
+      "DAY4": 74,
+      "ALL.DAYS": 114
+    }
+  ],
+  "Checklists per subregion": [
+    {
+      "REGION": "IN-KL-TV",
+      "REGION.NAME": "Thiruvananthapuram",
+      "DAY1": 242,
+      "DAY2": 202,
+      "DAY3": 195,
+      "DAY4": 2084,
+      "ALL.DAYS": 2723
+    },
+    {
+      "REGION": "IN-KL-KT",
+      "REGION.NAME": "Kottayam",
+      "DAY1": 45,
+      "DAY2": 69,
+      "DAY3": 93,
+      "DAY4": 56,
+      "ALL.DAYS": 263
+    },
+    {
+      "REGION": "IN-KL-TS",
+      "REGION.NAME": "Thrissur",
+      "DAY1": 68,
+      "DAY2": 52,
+      "DAY3": 44,
+      "DAY4": 22,
+      "ALL.DAYS": 186
+    },
+    {
+      "REGION": "IN-KL-KL",
+      "REGION.NAME": "Kollam",
+      "DAY1": 61,
+      "DAY2": 64,
+      "DAY3": 40,
+      "DAY4": 20,
+      "ALL.DAYS": 185
+    },
+    {
+      "REGION": "IN-KL-AL",
+      "REGION.NAME": "Alappuzha",
+      "DAY1": 38,
+      "DAY2": 59,
+      "DAY3": 56,
+      "DAY4": 28,
+      "ALL.DAYS": 181
+    },
+    {
+      "REGION": "IN-KL-PL",
+      "REGION.NAME": "Palakkad",
+      "DAY1": 54,
+      "DAY2": 52,
+      "DAY3": 41,
+      "DAY4": 28,
+      "ALL.DAYS": 175
+    },
+    {
+      "REGION": "IN-KL-WA",
+      "REGION.NAME": "Wayanad",
+      "DAY1": 26,
+      "DAY2": 26,
+      "DAY3": 46,
+      "DAY4": 68,
+      "ALL.DAYS": 166
+    },
+    {
+      "REGION": "IN-KL-KN",
+      "REGION.NAME": "Kannur",
+      "DAY1": 49,
+      "DAY2": 75,
+      "DAY3": 20,
+      "DAY4": 21,
+      "ALL.DAYS": 165
+    },
+    {
+      "REGION": "IN-KL-KZ",
+      "REGION.NAME": "Kozhikode",
+      "DAY1": 28,
+      "DAY2": 91,
+      "DAY3": 5,
+      "DAY4": 17,
+      "ALL.DAYS": 141
+    },
+    {
+      "REGION": "IN-KL-ER",
+      "REGION.NAME": "Ernakulam",
+      "DAY1": 28,
+      "DAY2": 35,
+      "DAY3": 33,
+      "DAY4": 16,
+      "ALL.DAYS": 112
+    },
+    {
+      "REGION": "IN-KL-KS",
+      "REGION.NAME": "Kasaragod",
+      "DAY1": 35,
+      "DAY2": 30,
+      "DAY3": 23,
+      "DAY4": 13,
+      "ALL.DAYS": 101
+    },
+    {
+      "REGION": "IN-KL-MA",
+      "REGION.NAME": "Malappuram",
+      "DAY1": 20,
+      "DAY2": 22,
+      "DAY3": 14,
+      "DAY4": 10,
+      "ALL.DAYS": 66
+    },
+    {
+      "REGION": "IN-KL-ID",
+      "REGION.NAME": "Idukki",
+      "DAY1": 6,
+      "DAY2": 5,
+      "DAY3": 4,
+      "DAY4": 42,
+      "ALL.DAYS": 57
+    },
+    {
+      "REGION": "IN-KL-PT",
+      "REGION.NAME": "Pathanamthitta",
+      "DAY1": 15,
+      "DAY2": 16,
+      "DAY3": 4,
+      "DAY4": 16,
+      "ALL.DAYS": 51
+    }
+  ],
+  "Species per subregion": [
+    {
+      "REGION": "IN-KL-ER",
+      "REGION.NAME": "Ernakulam",
+      "DAY1": 104,
+      "DAY2": 117,
+      "DAY3": 123,
+      "DAY4": 73,
+      "ALL.DAYS": 159
+    },
+    {
+      "REGION": "IN-KL-PL",
+      "REGION.NAME": "Palakkad",
+      "DAY1": 120,
+      "DAY2": 85,
+      "DAY3": 96,
+      "DAY4": 77,
+      "ALL.DAYS": 144
+    },
+    {
+      "REGION": "IN-KL-TV",
+      "REGION.NAME": "Thiruvananthapuram",
+      "DAY1": 113,
+      "DAY2": 85,
+      "DAY3": 87,
+      "DAY4": 91,
+      "ALL.DAYS": 141
+    },
+    {
+      "REGION": "IN-KL-KN",
+      "REGION.NAME": "Kannur",
+      "DAY1": 95,
+      "DAY2": 111,
+      "DAY3": 63,
+      "DAY4": 64,
+      "ALL.DAYS": 138
+    },
+    {
+      "REGION": "IN-KL-KZ",
+      "REGION.NAME": "Kozhikode",
+      "DAY1": 97,
+      "DAY2": 83,
+      "DAY3": 40,
+      "DAY4": 85,
+      "ALL.DAYS": 129
+    },
+    {
+      "REGION": "IN-KL-TS",
+      "REGION.NAME": "Thrissur",
+      "DAY1": 88,
+      "DAY2": 74,
+      "DAY3": 83,
+      "DAY4": 81,
+      "ALL.DAYS": 129
+    },
+    {
+      "REGION": "IN-KL-KL",
+      "REGION.NAME": "Kollam",
+      "DAY1": 88,
+      "DAY2": 63,
+      "DAY3": 80,
+      "DAY4": 55,
+      "ALL.DAYS": 117
+    },
+    {
+      "REGION": "IN-KL-ID",
+      "REGION.NAME": "Idukki",
+      "DAY1": 41,
+      "DAY2": 49,
+      "DAY3": 77,
+      "DAY4": 80,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-KL-WA",
+      "REGION.NAME": "Wayanad",
+      "DAY1": 83,
+      "DAY2": 87,
+      "DAY3": 56,
+      "DAY4": 74,
+      "ALL.DAYS": 114
+    },
+    {
+      "REGION": "IN-KL-KT",
+      "REGION.NAME": "Kottayam",
+      "DAY1": 65,
+      "DAY2": 63,
+      "DAY3": 96,
+      "DAY4": 86,
+      "ALL.DAYS": 109
+    },
+    {
+      "REGION": "IN-KL-MA",
+      "REGION.NAME": "Malappuram",
+      "DAY1": 54,
+      "DAY2": 75,
+      "DAY3": 71,
+      "DAY4": 60,
+      "ALL.DAYS": 105
+    },
+    {
+      "REGION": "IN-KL-KS",
+      "REGION.NAME": "Kasaragod",
+      "DAY1": 76,
+      "DAY2": 59,
+      "DAY3": 50,
+      "DAY4": 42,
+      "ALL.DAYS": 98
+    },
+    {
+      "REGION": "IN-KL-AL",
+      "REGION.NAME": "Alappuzha",
+      "DAY1": 78,
+      "DAY2": 60,
+      "DAY3": 56,
+      "DAY4": 60,
+      "ALL.DAYS": 90
+    },
+    {
+      "REGION": "IN-KL-PT",
+      "REGION.NAME": "Pathanamthitta",
+      "DAY1": 53,
+      "DAY2": 74,
+      "DAY3": 32,
+      "DAY4": 50,
+      "ALL.DAYS": 90
+    }
+  ],
+  "Observers per subregion": [
+    {
+      "REGION": "IN-KL-TV",
+      "REGION.NAME": "Thiruvananthapuram",
+      "DAY1": 47,
+      "DAY2": 38,
+      "DAY3": 39,
+      "DAY4": 52,
+      "ALL.DAYS": 85
+    },
+    {
+      "REGION": "IN-KL-KL",
+      "REGION.NAME": "Kollam",
+      "DAY1": 24,
+      "DAY2": 19,
+      "DAY3": 13,
+      "DAY4": 12,
+      "ALL.DAYS": 39
+    },
+    {
+      "REGION": "IN-KL-KN",
+      "REGION.NAME": "Kannur",
+      "DAY1": 17,
+      "DAY2": 18,
+      "DAY3": 7,
+      "DAY4": 12,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-KL-TS",
+      "REGION.NAME": "Thrissur",
+      "DAY1": 16,
+      "DAY2": 19,
+      "DAY3": 10,
+      "DAY4": 8,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-KL-ER",
+      "REGION.NAME": "Ernakulam",
+      "DAY1": 15,
+      "DAY2": 17,
+      "DAY3": 15,
+      "DAY4": 11,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-KL-WA",
+      "REGION.NAME": "Wayanad",
+      "DAY1": 15,
+      "DAY2": 14,
+      "DAY3": 14,
+      "DAY4": 15,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-KL-PL",
+      "REGION.NAME": "Palakkad",
+      "DAY1": 18,
+      "DAY2": 15,
+      "DAY3": 10,
+      "DAY4": 8,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-KL-KZ",
+      "REGION.NAME": "Kozhikode",
+      "DAY1": 9,
+      "DAY2": 18,
+      "DAY3": 5,
+      "DAY4": 11,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-KL-AL",
+      "REGION.NAME": "Alappuzha",
+      "DAY1": 16,
+      "DAY2": 11,
+      "DAY3": 11,
+      "DAY4": 8,
+      "ALL.DAYS": 25
+    },
+    {
+      "REGION": "IN-KL-KT",
+      "REGION.NAME": "Kottayam",
+      "DAY1": 13,
+      "DAY2": 15,
+      "DAY3": 16,
+      "DAY4": 13,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-KL-MA",
+      "REGION.NAME": "Malappuram",
+      "DAY1": 9,
+      "DAY2": 6,
+      "DAY3": 6,
+      "DAY4": 6,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-KL-ID",
+      "REGION.NAME": "Idukki",
+      "DAY1": 5,
+      "DAY2": 6,
+      "DAY3": 5,
+      "DAY4": 7,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-KL-PT",
+      "REGION.NAME": "Pathanamthitta",
+      "DAY1": 6,
+      "DAY2": 6,
+      "DAY3": 4,
+      "DAY4": 4,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-KL-KS",
+      "REGION.NAME": "Kasaragod",
+      "DAY1": 8,
+      "DAY2": 6,
+      "DAY3": 5,
+      "DAY4": 4,
+      "ALL.DAYS": 10
+    }
+  ]
+}

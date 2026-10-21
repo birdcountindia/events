@@ -68,18 +68,17 @@ function RegionTable({ regions, metric }: { regions: RegionStat[]; metric: MapMe
   );
 }
 
-/** Placeholder for states whose district boundary file hasn't been added yet. */
-function MissingGeo({ layerKey }: { layerKey: string }) {
+/**
+ * Shown for states whose district boundary file hasn't been added (see
+ * geoData.ts to add one). The figures are still listed in the table below.
+ */
+function MissingGeo() {
   return (
-    <div className="grid min-h-56 place-items-center border-2 border-dashed border-hairline p-6 text-center">
+    <div className="grid min-h-40 place-items-center border-2 border-dashed border-hairline p-6 text-center">
       <div className="max-w-sm">
         <MapIcon className="mx-auto mb-2 size-8 text-muted" />
-        <p className="font-semibold">District map coming soon</p>
-        <p className="mt-1 text-sm text-muted">
-          Boundary file for {layerKey} hasn’t been added yet. Add it under{' '}
-          <code className="text-xs">src/assets/geo/</code> and register it in{' '}
-          <code className="text-xs">geoData.ts</code>. District figures are in the table below.
-        </p>
+        <p className="font-semibold">District map not available yet</p>
+        <p className="mt-1 text-sm text-muted">The district figures are listed below.</p>
       </div>
     </div>
   );
@@ -127,7 +126,7 @@ export function RegionMap({
           </button>
         </div>
       )}
-      {!available && <MissingGeo layerKey={layerKey} />}
+      {!available && <MissingGeo />}
       {showTable ? (
         regions.length > 0 && (
           <div className={cn(!available && 'mt-4')}>

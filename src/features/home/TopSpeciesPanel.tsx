@@ -15,17 +15,13 @@ export function TopSpeciesPanel() {
     >
       <SectionHeading
         id="top-species-title"
-        title={
-          <>
-            Top 5 species{' '}
-            <span className="font-sans text-xs font-medium normal-case">(all events)</span>
-          </>
-        }
+        title="Top 5 species"
         size="sm"
         action={{ label: 'View all species', to: '/species' }}
       />
       <p className="mt-1 text-xs text-muted">
-        Ranked by number of checklists reporting the species
+        Most frequently reported
+        {data?.topSpeciesSource ? ` in ${data.topSpeciesSource.name}` : ''} (share of checklists)
       </p>
       <div className="mt-4">
         {isError ? (

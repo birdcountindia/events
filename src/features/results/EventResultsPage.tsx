@@ -14,6 +14,9 @@ import { TrendsPanel } from '@/components/report/TrendsPanel';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PhotoGallery } from '@/components/report/PhotoGallery';
 import { DownloadPanel } from '@/components/data/DownloadPanel';
+import { DailyFigures } from '@/components/report/DailyFigures';
+import { OutputVisuals } from '@/components/report/OutputVisuals';
+import { formatNumber } from '@/lib/format';
 import { NotFoundContent } from '@/features/not-found/NotFoundContent';
 import { StatusBanner } from './StatusBanner';
 import { GeoCoverage } from './GeoCoverage';
@@ -46,12 +49,56 @@ function Block({
   );
 }
 
-const COMING_SOON = 'Detailed reporting coming soon.';
+const NOT_IN_OUTPUTS = 'Not included in this count’s outputs.';
+
+/** BCI's broad regions (e.g. "Himalaya", "South"), as summarised in the outputs. */
+function BroadRegions({ results }: { results: EventResults }) {
+  const rows = results.broadRegions ?? [];
+  if (rows.length === 0) return null;
+  return (
+    <div className="mt-8">
+      <h3 className="mb-3 font-display text-xl">By broad region</h3>
+      <div className="overflow-x-auto border-2 border-line">
+        <table className="w-full text-sm tabular">
+          <caption className="sr-only">Figures by broad region</caption>
+          <thead className="bg-surface-2 text-left text-xs uppercase">
+            <tr>
+              <th scope="col" className="px-3 py-2">
+                Region
+              </th>
+              <th scope="col" className="px-3 py-2 text-right">
+                Checklists
+              </th>
+              <th scope="col" className="px-3 py-2 text-right">
+                Species
+              </th>
+              <th scope="col" className="px-3 py-2 text-right">
+                eBirders
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.name} className="border-t border-hairline bg-surface">
+                <th scope="row" className="px-3 py-1.5 text-left font-medium">
+                  {r.name}
+                </th>
+                <td className="px-3 py-1.5 text-right">{formatNumber(r.checklists)}</td>
+                <td className="px-3 py-1.5 text-right">{formatNumber(r.species)}</td>
+                <td className="px-3 py-1.5 text-right">{formatNumber(r.eBirders)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  );
+}
 
 function ResultsBody({ event, results }: { event: EventWithStatus; results: EventResults }) {
   const hasData = results.kpis.some((k) => k.value !== null);
   return (
-    <div className="grid gap-10 xl:grid-cols-[minmax(0,1fr)_20rem]">
+    <div className="grid grid-cols-1 gap-10 xl:grid-cols-[minmax(0,1fr)_20rem]">
       <div className="min-w-0 space-y-12">
         <div className="space-y-12">
           <h2 className="sr-only">Results visualisation</h2>
@@ -69,49 +116,67 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
               </EmptyState>
             )}
           </Block>
+          {results.daily.length > 1 && (
+            <Block id="days" title="Day by day">
+              <DailyFigures days={results.daily} />
+            </Block>
+          )}
           <Block id="trends" title="Year-wise comparison & trends">
-            <TrendsPanel history={results.history} year={event.year} />
+            <div className="space-y-10">
+              <TrendsPanel history={results.history} year={event.year} />
+              <OutputVisuals
+                assets={results.assets}
+                section="trends"
+                title="Plots from the analysis"
+              />
+            </div>
           </Block>
           <Block id="coverage" title="Geographic coverage">
             {results.regions.length > 0 ? (
               <GeoCoverage event={event} results={results} />
             ) : (
-              <p className="text-sm text-muted">
-                {hasData ? COMING_SOON : 'No regional data yet.'}
-              </p>
+              <p className="text-sm text-muted">{NOT_IN_OUTPUTS}</p>
             )}
+            <BroadRegions results={results} />
+            <div className="mt-8">
+              <OutputVisuals
+                assets={results.assets}
+                section="where"
+                title="Maps from the analysis"
+              />
+            </div>
           </Block>
           <Block id="species-highlights" title="Species highlights">
             {results.topSpecies.length > 0 ? (
               <SpeciesResults results={results} />
             ) : (
-              <p className="text-sm text-muted">
-                {hasData ? COMING_SOON : 'Species will appear once checklists arrive.'}
-              </p>
+              <p className="text-sm text-muted">{NOT_IN_OUTPUTS}</p>
             )}
           </Block>
           <Block
             id="data-table"
             title={results.campuses.length > 0 ? 'Campus table' : 'Data table'}
-            description={
-              results.campuses.length > 0
-                ? 'Every participating campus. Rows marked “Pending” are still being added.'
-                : undefined
-            }
+            description={results.campuses.length > 0 ? 'Every participating campus.' : undefined}
           >
             {results.regions.length > 0 || results.campuses.length > 0 ? (
               <ResultsDataTable results={results} />
             ) : (
-              <p className="text-sm text-muted">{COMING_SOON}</p>
+              <p className="text-sm text-muted">{NOT_IN_OUTPUTS}</p>
             )}
           </Block>
         </div>
 
-        <Block id="gallery" title="Photo gallery" description="Most rated photos from the event.">
-          <PhotoGallery photos={results.gallery} />
-        </Block>
+        {results.gallery.length > 0 && (
+          <Block id="gallery" title="Photo gallery" description="Most rated photos from the event.">
+            <PhotoGallery photos={results.gallery} />
+          </Block>
+        )}
 
-        <Block id="download" title="Download data">
+        <Block
+          id="download"
+          title="Download data"
+          description="This edition’s output files from the analysis pipeline."
+        >
           <DownloadPanel event={event} results={results} />
         </Block>
       </div>
@@ -180,9 +245,23 @@ export default function EventResultsPage() {
       ) : results.isError ? (
         <ErrorState onRetry={() => results.refetch()} retrying={results.isRefetching} />
       ) : !results.data ? (
-        <EmptyState title="No results yet">
-          Results for this event haven’t been published.
-        </EmptyState>
+        e.subEvents?.length ? (
+          <EmptyState title="Each count has its own results">
+            {e.name} has no combined results.{' '}
+            {e.subEvents.map((s, i) => (
+              <span key={s.slug}>
+                {i > 0 && ' · '}
+                <Link to={`/events/${s.slug}/results`} className="font-semibold underline">
+                  {s.name} results
+                </Link>
+              </span>
+            ))}
+          </EmptyState>
+        ) : (
+          <EmptyState title="No results">
+            The outputs don’t include results for this event.
+          </EmptyState>
+        )
       ) : (
         <ResultsBody event={e} results={results.data} />
       )}

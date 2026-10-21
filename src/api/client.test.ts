@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { matchesQuery, searchAll, searchKey } from './client';
-import { MOCK_EVENTS } from '@/mocks/events';
+import { OUTPUT_EVENTS as EVENTS } from '@/test/outputsData';
 import type { SpeciesSummary } from './types';
 
 const species: SpeciesSummary[] = [
@@ -33,23 +33,23 @@ describe('search helpers', () => {
 
 describe('searchAll', () => {
   it('finds events, species and locations', () => {
-    const results = searchAll('kerala', MOCK_EVENTS, species);
+    const results = searchAll('kerala', EVENTS, species);
     expect(results.some((r) => r.kind === 'location' && r.label === 'Kerala')).toBe(true);
 
-    const lapwing = searchAll('wattled', MOCK_EVENTS, species);
+    const lapwing = searchAll('wattled', EVENTS, species);
     expect(lapwing).toEqual([
       expect.objectContaining({ kind: 'species', label: 'Red-wattled Lapwing' }),
     ]);
 
-    const gbbc = searchAll('backyard', MOCK_EVENTS, species);
+    const gbbc = searchAll('backyard', EVENTS, species);
     expect(gbbc[0]).toMatchObject({ kind: 'event', to: '/events/gbbc-2026' });
   });
 
   it('matches scientific names', () => {
-    expect(searchAll('pavo', MOCK_EVENTS, species)[0]?.label).toBe('Indian Peafowl');
+    expect(searchAll('pavo', EVENTS, species)[0]?.label).toBe('Indian Peafowl');
   });
 
   it('ignores queries shorter than two characters', () => {
-    expect(searchAll('a', MOCK_EVENTS, species)).toEqual([]);
+    expect(searchAll('a', EVENTS, species)).toEqual([]);
   });
 });

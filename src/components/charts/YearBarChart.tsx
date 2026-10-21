@@ -86,23 +86,25 @@ export function YearBarChart({ data, valueLabel, height = 200, title }: YearBarC
           </BarChart>
         </ResponsiveContainer>
       </div>
-      <table className="sr-only">
-        <caption>{title}</caption>
-        <thead>
-          <tr>
-            <th scope="col">Year</th>
-            <th scope="col">{valueLabel}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {data.map((d) => (
-            <tr key={d.year}>
-              <th scope="row">{d.partial ? `${d.year} (so far)` : d.year}</th>
-              <td>{formatNumber(d.value)}</td>
+      <div className="sr-only">
+        <table>
+          <caption>{title}</caption>
+          <thead>
+            <tr>
+              <th scope="col">Year</th>
+              <th scope="col">{valueLabel}</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {data.map((d) => (
+              <tr key={d.year}>
+                <th scope="row">{d.partial ? `${d.year} (so far)` : d.year}</th>
+                <td>{formatNumber(d.value)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </figure>
   );
 }

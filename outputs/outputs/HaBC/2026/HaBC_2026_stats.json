@@ -1,0 +1,1416 @@
+{
+  "Participation (overall)": [
+    {
+      "REGION": "IN-CT",
+      "REGION.NAME": "Chhattisgarh",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 151,
+      "DAY2": 122,
+      "DAY3": 140,
+      "ALL.DAYS": 227
+    },
+    {
+      "REGION": "IN-CT",
+      "REGION.NAME": "Chhattisgarh",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 423,
+      "DAY2": 363,
+      "DAY3": 394,
+      "ALL.DAYS": 1180
+    },
+    {
+      "REGION": "IN-CT",
+      "REGION.NAME": "Chhattisgarh",
+      "TOTAL": "SPECIES",
+      "DAY1": 188,
+      "DAY2": 202,
+      "DAY3": 200,
+      "ALL.DAYS": 227
+    }
+  ],
+  "Participation (subregions)": [
+    {
+      "REGION": "IN-CT-BA",
+      "REGION.NAME": "Bastar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 13,
+      "DAY2": 10,
+      "DAY3": 9,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-CT-BA",
+      "REGION.NAME": "Bastar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 44,
+      "DAY2": 27,
+      "DAY3": 26,
+      "ALL.DAYS": 97
+    },
+    {
+      "REGION": "IN-CT-BA",
+      "REGION.NAME": "Bastar",
+      "TOTAL": "SPECIES",
+      "DAY1": 126,
+      "DAY2": 117,
+      "DAY3": 105,
+      "ALL.DAYS": 156
+    },
+    {
+      "REGION": "IN-CT-BB",
+      "REGION.NAME": "Baloda Bazar",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 34,
+      "DAY2": 34,
+      "DAY3": 16,
+      "ALL.DAYS": 42
+    },
+    {
+      "REGION": "IN-CT-BB",
+      "REGION.NAME": "Baloda Bazar",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 88,
+      "DAY2": 65,
+      "DAY3": 51,
+      "ALL.DAYS": 204
+    },
+    {
+      "REGION": "IN-CT-BB",
+      "REGION.NAME": "Baloda Bazar",
+      "TOTAL": "SPECIES",
+      "DAY1": 124,
+      "DAY2": 134,
+      "DAY3": 100,
+      "ALL.DAYS": 152
+    },
+    {
+      "REGION": "IN-CT-BD",
+      "REGION.NAME": "Balod",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-CT-BD",
+      "REGION.NAME": "Balod",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 4,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-CT-BD",
+      "REGION.NAME": "Balod",
+      "TOTAL": "SPECIES",
+      "DAY1": 19,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 19
+    },
+    {
+      "REGION": "IN-CT-BI",
+      "REGION.NAME": "Bilaspur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 11,
+      "DAY2": 5,
+      "DAY3": 19,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-CT-BI",
+      "REGION.NAME": "Bilaspur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 13,
+      "DAY2": 5,
+      "DAY3": 45,
+      "ALL.DAYS": 63
+    },
+    {
+      "REGION": "IN-CT-BI",
+      "REGION.NAME": "Bilaspur",
+      "TOTAL": "SPECIES",
+      "DAY1": 65,
+      "DAY2": 36,
+      "DAY3": 116,
+      "ALL.DAYS": 126
+    },
+    {
+      "REGION": "IN-CT-BJ",
+      "REGION.NAME": "Bijapur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-CT-BJ",
+      "REGION.NAME": "Bijapur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 7,
+      "DAY2": 20,
+      "DAY3": 16,
+      "ALL.DAYS": 43
+    },
+    {
+      "REGION": "IN-CT-BJ",
+      "REGION.NAME": "Bijapur",
+      "TOTAL": "SPECIES",
+      "DAY1": 38,
+      "DAY2": 72,
+      "DAY3": 68,
+      "ALL.DAYS": 99
+    },
+    {
+      "REGION": "IN-CT-BM",
+      "REGION.NAME": "Bemetara",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-CT-BM",
+      "REGION.NAME": "Bemetara",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 4,
+      "DAY2": 3,
+      "DAY3": 3,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-CT-BM",
+      "REGION.NAME": "Bemetara",
+      "TOTAL": "SPECIES",
+      "DAY1": 45,
+      "DAY2": 41,
+      "DAY3": 71,
+      "ALL.DAYS": 82
+    },
+    {
+      "REGION": "IN-CT-BP",
+      "REGION.NAME": "Balrampur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-CT-BP",
+      "REGION.NAME": "Balrampur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-CT-BP",
+      "REGION.NAME": "Balrampur",
+      "TOTAL": "SPECIES",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 26,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-CT-DA",
+      "REGION.NAME": "Dantewada",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 2,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-CT-DA",
+      "REGION.NAME": "Dantewada",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 6,
+      "ALL.DAYS": 11
+    },
+    {
+      "REGION": "IN-CT-DA",
+      "REGION.NAME": "Dantewada",
+      "TOTAL": "SPECIES",
+      "DAY1": 24,
+      "DAY2": 55,
+      "DAY3": 68,
+      "ALL.DAYS": 98
+    },
+    {
+      "REGION": "IN-CT-DH",
+      "REGION.NAME": "Dhamtari",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 14,
+      "DAY2": 9,
+      "DAY3": 14,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-CT-DH",
+      "REGION.NAME": "Dhamtari",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 20,
+      "DAY2": 13,
+      "DAY3": 23,
+      "ALL.DAYS": 56
+    },
+    {
+      "REGION": "IN-CT-DH",
+      "REGION.NAME": "Dhamtari",
+      "TOTAL": "SPECIES",
+      "DAY1": 57,
+      "DAY2": 46,
+      "DAY3": 90,
+      "ALL.DAYS": 100
+    },
+    {
+      "REGION": "IN-CT-DU",
+      "REGION.NAME": "Durg",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 21,
+      "DAY2": 7,
+      "DAY3": 11,
+      "ALL.DAYS": 28
+    },
+    {
+      "REGION": "IN-CT-DU",
+      "REGION.NAME": "Durg",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 49,
+      "DAY2": 22,
+      "DAY3": 17,
+      "ALL.DAYS": 88
+    },
+    {
+      "REGION": "IN-CT-DU",
+      "REGION.NAME": "Durg",
+      "TOTAL": "SPECIES",
+      "DAY1": 92,
+      "DAY2": 93,
+      "DAY3": 67,
+      "ALL.DAYS": 116
+    },
+    {
+      "REGION": "IN-CT-GA",
+      "REGION.NAME": "Gariaband",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 5,
+      "DAY2": 4,
+      "DAY3": 3,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-CT-GA",
+      "REGION.NAME": "Gariaband",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 29,
+      "DAY2": 20,
+      "DAY3": 8,
+      "ALL.DAYS": 57
+    },
+    {
+      "REGION": "IN-CT-GA",
+      "REGION.NAME": "Gariaband",
+      "TOTAL": "SPECIES",
+      "DAY1": 59,
+      "DAY2": 37,
+      "DAY3": 47,
+      "ALL.DAYS": 89
+    },
+    {
+      "REGION": "IN-CT-JA",
+      "REGION.NAME": "Jashpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 4,
+      "DAY3": 5,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-CT-JA",
+      "REGION.NAME": "Jashpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 11,
+      "DAY2": 28,
+      "DAY3": 14,
+      "ALL.DAYS": 53
+    },
+    {
+      "REGION": "IN-CT-JA",
+      "REGION.NAME": "Jashpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 65,
+      "DAY2": 62,
+      "DAY3": 59,
+      "ALL.DAYS": 87
+    },
+    {
+      "REGION": "IN-CT-JC",
+      "REGION.NAME": "Janjgir-Champa",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 2,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-CT-JC",
+      "REGION.NAME": "Janjgir-Champa",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 4,
+      "DAY2": 2,
+      "DAY3": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-CT-JC",
+      "REGION.NAME": "Janjgir-Champa",
+      "TOTAL": "SPECIES",
+      "DAY1": 17,
+      "DAY2": 22,
+      "DAY3": 0,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-CT-KB",
+      "REGION.NAME": "Korba",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-CT-KB",
+      "REGION.NAME": "Korba",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-CT-KB",
+      "REGION.NAME": "Korba",
+      "TOTAL": "SPECIES",
+      "DAY1": 14,
+      "DAY2": 26,
+      "DAY3": 53,
+      "ALL.DAYS": 61
+    },
+    {
+      "REGION": "IN-CT-KJ",
+      "REGION.NAME": "Korea",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 3,
+      "DAY3": 4,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-CT-KJ",
+      "REGION.NAME": "Korea",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 7,
+      "DAY2": 9,
+      "DAY3": 15,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-CT-KJ",
+      "REGION.NAME": "Korea",
+      "TOTAL": "SPECIES",
+      "DAY1": 26,
+      "DAY2": 21,
+      "DAY3": 42,
+      "ALL.DAYS": 53
+    },
+    {
+      "REGION": "IN-CT-KK",
+      "REGION.NAME": "Kanker",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 5,
+      "DAY2": 5,
+      "DAY3": 5,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-CT-KK",
+      "REGION.NAME": "Kanker",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 11,
+      "DAY2": 8,
+      "DAY3": 11,
+      "ALL.DAYS": 30
+    },
+    {
+      "REGION": "IN-CT-KK",
+      "REGION.NAME": "Kanker",
+      "TOTAL": "SPECIES",
+      "DAY1": 34,
+      "DAY2": 57,
+      "DAY3": 37,
+      "ALL.DAYS": 70
+    },
+    {
+      "REGION": "IN-CT-KO",
+      "REGION.NAME": "Kondagaon",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 5,
+      "DAY2": 2,
+      "DAY3": 2,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-CT-KO",
+      "REGION.NAME": "Kondagaon",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 16,
+      "DAY2": 3,
+      "DAY3": 10,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-CT-KO",
+      "REGION.NAME": "Kondagaon",
+      "TOTAL": "SPECIES",
+      "DAY1": 25,
+      "DAY2": 15,
+      "DAY3": 26,
+      "ALL.DAYS": 40
+    },
+    {
+      "REGION": "IN-CT-KW",
+      "REGION.NAME": "Kabirdham",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 2,
+      "DAY2": 2,
+      "DAY3": 3,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-CT-KW",
+      "REGION.NAME": "Kabirdham",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 5,
+      "DAY2": 8,
+      "DAY3": 10,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-CT-KW",
+      "REGION.NAME": "Kabirdham",
+      "TOTAL": "SPECIES",
+      "DAY1": 44,
+      "DAY2": 41,
+      "DAY3": 68,
+      "ALL.DAYS": 83
+    },
+    {
+      "REGION": "IN-CT-MA",
+      "REGION.NAME": "Mahasamund",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 5,
+      "DAY3": 10,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-CT-MA",
+      "REGION.NAME": "Mahasamund",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 10,
+      "DAY2": 28,
+      "DAY3": 23,
+      "ALL.DAYS": 61
+    },
+    {
+      "REGION": "IN-CT-MA",
+      "REGION.NAME": "Mahasamund",
+      "TOTAL": "SPECIES",
+      "DAY1": 47,
+      "DAY2": 60,
+      "DAY3": 69,
+      "ALL.DAYS": 96
+    },
+    {
+      "REGION": "IN-CT-MU",
+      "REGION.NAME": "Mungeli",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 6,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-CT-MU",
+      "REGION.NAME": "Mungeli",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 12,
+      "DAY2": 6,
+      "DAY3": 13,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-CT-MU",
+      "REGION.NAME": "Mungeli",
+      "TOTAL": "SPECIES",
+      "DAY1": 54,
+      "DAY2": 54,
+      "DAY3": 59,
+      "ALL.DAYS": 82
+    },
+    {
+      "REGION": "IN-CT-NA",
+      "REGION.NAME": "Narayanpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 3,
+      "DAY3": 1,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-CT-NA",
+      "REGION.NAME": "Narayanpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 9,
+      "DAY2": 17,
+      "DAY3": 8,
+      "ALL.DAYS": 34
+    },
+    {
+      "REGION": "IN-CT-NA",
+      "REGION.NAME": "Narayanpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 15,
+      "DAY2": 27,
+      "DAY3": 16,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-CT-RG",
+      "REGION.NAME": "Raigarh",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 8,
+      "DAY3": 8,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-CT-RG",
+      "REGION.NAME": "Raigarh",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 25,
+      "DAY2": 46,
+      "DAY3": 40,
+      "ALL.DAYS": 111
+    },
+    {
+      "REGION": "IN-CT-RG",
+      "REGION.NAME": "Raigarh",
+      "TOTAL": "SPECIES",
+      "DAY1": 80,
+      "DAY2": 100,
+      "DAY3": 90,
+      "ALL.DAYS": 125
+    },
+    {
+      "REGION": "IN-CT-RN",
+      "REGION.NAME": "Rajnandgaon",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 3,
+      "DAY2": 4,
+      "DAY3": 3,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-CT-RN",
+      "REGION.NAME": "Rajnandgaon",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 6,
+      "DAY2": 4,
+      "DAY3": 4,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-CT-RN",
+      "REGION.NAME": "Rajnandgaon",
+      "TOTAL": "SPECIES",
+      "DAY1": 47,
+      "DAY2": 66,
+      "DAY3": 35,
+      "ALL.DAYS": 77
+    },
+    {
+      "REGION": "IN-CT-RP",
+      "REGION.NAME": "Raipur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 13,
+      "DAY2": 8,
+      "DAY3": 18,
+      "ALL.DAYS": 25
+    },
+    {
+      "REGION": "IN-CT-RP",
+      "REGION.NAME": "Raipur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 24,
+      "DAY2": 15,
+      "DAY3": 30,
+      "ALL.DAYS": 69
+    },
+    {
+      "REGION": "IN-CT-RP",
+      "REGION.NAME": "Raipur",
+      "TOTAL": "SPECIES",
+      "DAY1": 66,
+      "DAY2": 59,
+      "DAY3": 84,
+      "ALL.DAYS": 96
+    },
+    {
+      "REGION": "IN-CT-SK",
+      "REGION.NAME": "Sukma",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 4,
+      "DAY2": 2,
+      "DAY3": 3,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-CT-SK",
+      "REGION.NAME": "Sukma",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 7,
+      "DAY2": 2,
+      "DAY3": 3,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-CT-SK",
+      "REGION.NAME": "Sukma",
+      "TOTAL": "SPECIES",
+      "DAY1": 33,
+      "DAY2": 15,
+      "DAY3": 25,
+      "ALL.DAYS": 45
+    },
+    {
+      "REGION": "IN-CT-SR",
+      "REGION.NAME": "Surajpur",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 2,
+      "DAY3": 2,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-CT-SR",
+      "REGION.NAME": "Surajpur",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 12,
+      "DAY2": 9,
+      "DAY3": 5,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-CT-SR",
+      "REGION.NAME": "Surajpur",
+      "TOTAL": "SPECIES",
+      "DAY1": 42,
+      "DAY2": 39,
+      "DAY3": 19,
+      "ALL.DAYS": 58
+    },
+    {
+      "REGION": "IN-CT-SU",
+      "REGION.NAME": "Surguja",
+      "TOTAL": "OBSERVERS",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-CT-SU",
+      "REGION.NAME": "Surguja",
+      "TOTAL": "CHECKLISTS",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 11,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-CT-SU",
+      "REGION.NAME": "Surguja",
+      "TOTAL": "SPECIES",
+      "DAY1": 17,
+      "DAY2": 0,
+      "DAY3": 47,
+      "ALL.DAYS": 51
+    }
+  ],
+  "Checklists per subregion": [
+    {
+      "REGION": "IN-CT-BB",
+      "REGION.NAME": "Baloda Bazar",
+      "DAY1": 88,
+      "DAY2": 65,
+      "DAY3": 51,
+      "ALL.DAYS": 204
+    },
+    {
+      "REGION": "IN-CT-RG",
+      "REGION.NAME": "Raigarh",
+      "DAY1": 25,
+      "DAY2": 46,
+      "DAY3": 40,
+      "ALL.DAYS": 111
+    },
+    {
+      "REGION": "IN-CT-BA",
+      "REGION.NAME": "Bastar",
+      "DAY1": 44,
+      "DAY2": 27,
+      "DAY3": 26,
+      "ALL.DAYS": 97
+    },
+    {
+      "REGION": "IN-CT-DU",
+      "REGION.NAME": "Durg",
+      "DAY1": 49,
+      "DAY2": 22,
+      "DAY3": 17,
+      "ALL.DAYS": 88
+    },
+    {
+      "REGION": "IN-CT-RP",
+      "REGION.NAME": "Raipur",
+      "DAY1": 24,
+      "DAY2": 15,
+      "DAY3": 30,
+      "ALL.DAYS": 69
+    },
+    {
+      "REGION": "IN-CT-BI",
+      "REGION.NAME": "Bilaspur",
+      "DAY1": 13,
+      "DAY2": 5,
+      "DAY3": 45,
+      "ALL.DAYS": 63
+    },
+    {
+      "REGION": "IN-CT-MA",
+      "REGION.NAME": "Mahasamund",
+      "DAY1": 10,
+      "DAY2": 28,
+      "DAY3": 23,
+      "ALL.DAYS": 61
+    },
+    {
+      "REGION": "IN-CT-GA",
+      "REGION.NAME": "Gariaband",
+      "DAY1": 29,
+      "DAY2": 20,
+      "DAY3": 8,
+      "ALL.DAYS": 57
+    },
+    {
+      "REGION": "IN-CT-DH",
+      "REGION.NAME": "Dhamtari",
+      "DAY1": 20,
+      "DAY2": 13,
+      "DAY3": 23,
+      "ALL.DAYS": 56
+    },
+    {
+      "REGION": "IN-CT-JA",
+      "REGION.NAME": "Jashpur",
+      "DAY1": 11,
+      "DAY2": 28,
+      "DAY3": 14,
+      "ALL.DAYS": 53
+    },
+    {
+      "REGION": "IN-CT-BJ",
+      "REGION.NAME": "Bijapur",
+      "DAY1": 7,
+      "DAY2": 20,
+      "DAY3": 16,
+      "ALL.DAYS": 43
+    },
+    {
+      "REGION": "IN-CT-NA",
+      "REGION.NAME": "Narayanpur",
+      "DAY1": 9,
+      "DAY2": 17,
+      "DAY3": 8,
+      "ALL.DAYS": 34
+    },
+    {
+      "REGION": "IN-CT-KJ",
+      "REGION.NAME": "Korea",
+      "DAY1": 7,
+      "DAY2": 9,
+      "DAY3": 15,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-CT-MU",
+      "REGION.NAME": "Mungeli",
+      "DAY1": 12,
+      "DAY2": 6,
+      "DAY3": 13,
+      "ALL.DAYS": 31
+    },
+    {
+      "REGION": "IN-CT-KK",
+      "REGION.NAME": "Kanker",
+      "DAY1": 11,
+      "DAY2": 8,
+      "DAY3": 11,
+      "ALL.DAYS": 30
+    },
+    {
+      "REGION": "IN-CT-KO",
+      "REGION.NAME": "Kondagaon",
+      "DAY1": 16,
+      "DAY2": 3,
+      "DAY3": 10,
+      "ALL.DAYS": 29
+    },
+    {
+      "REGION": "IN-CT-SR",
+      "REGION.NAME": "Surajpur",
+      "DAY1": 12,
+      "DAY2": 9,
+      "DAY3": 5,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-CT-KW",
+      "REGION.NAME": "Kabirdham",
+      "DAY1": 5,
+      "DAY2": 8,
+      "DAY3": 10,
+      "ALL.DAYS": 23
+    },
+    {
+      "REGION": "IN-CT-RN",
+      "REGION.NAME": "Rajnandgaon",
+      "DAY1": 6,
+      "DAY2": 4,
+      "DAY3": 4,
+      "ALL.DAYS": 14
+    },
+    {
+      "REGION": "IN-CT-SU",
+      "REGION.NAME": "Surguja",
+      "DAY1": 2,
+      "DAY2": 0,
+      "DAY3": 11,
+      "ALL.DAYS": 13
+    },
+    {
+      "REGION": "IN-CT-SK",
+      "REGION.NAME": "Sukma",
+      "DAY1": 7,
+      "DAY2": 2,
+      "DAY3": 3,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-CT-DA",
+      "REGION.NAME": "Dantewada",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 6,
+      "ALL.DAYS": 11
+    },
+    {
+      "REGION": "IN-CT-BM",
+      "REGION.NAME": "Bemetara",
+      "DAY1": 4,
+      "DAY2": 3,
+      "DAY3": 3,
+      "ALL.DAYS": 10
+    },
+    {
+      "REGION": "IN-CT-JC",
+      "REGION.NAME": "Janjgir-Champa",
+      "DAY1": 4,
+      "DAY2": 2,
+      "DAY3": 0,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-CT-BD",
+      "REGION.NAME": "Balod",
+      "DAY1": 4,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-CT-KB",
+      "REGION.NAME": "Korba",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-CT-BP",
+      "REGION.NAME": "Balrampur",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    }
+  ],
+  "Species per subregion": [
+    {
+      "REGION": "IN-CT-BA",
+      "REGION.NAME": "Bastar",
+      "DAY1": 126,
+      "DAY2": 117,
+      "DAY3": 105,
+      "ALL.DAYS": 156
+    },
+    {
+      "REGION": "IN-CT-BB",
+      "REGION.NAME": "Baloda Bazar",
+      "DAY1": 124,
+      "DAY2": 134,
+      "DAY3": 100,
+      "ALL.DAYS": 152
+    },
+    {
+      "REGION": "IN-CT-BI",
+      "REGION.NAME": "Bilaspur",
+      "DAY1": 65,
+      "DAY2": 36,
+      "DAY3": 116,
+      "ALL.DAYS": 126
+    },
+    {
+      "REGION": "IN-CT-RG",
+      "REGION.NAME": "Raigarh",
+      "DAY1": 80,
+      "DAY2": 100,
+      "DAY3": 90,
+      "ALL.DAYS": 125
+    },
+    {
+      "REGION": "IN-CT-DU",
+      "REGION.NAME": "Durg",
+      "DAY1": 92,
+      "DAY2": 93,
+      "DAY3": 67,
+      "ALL.DAYS": 116
+    },
+    {
+      "REGION": "IN-CT-DH",
+      "REGION.NAME": "Dhamtari",
+      "DAY1": 57,
+      "DAY2": 46,
+      "DAY3": 90,
+      "ALL.DAYS": 100
+    },
+    {
+      "REGION": "IN-CT-BJ",
+      "REGION.NAME": "Bijapur",
+      "DAY1": 38,
+      "DAY2": 72,
+      "DAY3": 68,
+      "ALL.DAYS": 99
+    },
+    {
+      "REGION": "IN-CT-DA",
+      "REGION.NAME": "Dantewada",
+      "DAY1": 24,
+      "DAY2": 55,
+      "DAY3": 68,
+      "ALL.DAYS": 98
+    },
+    {
+      "REGION": "IN-CT-MA",
+      "REGION.NAME": "Mahasamund",
+      "DAY1": 47,
+      "DAY2": 60,
+      "DAY3": 69,
+      "ALL.DAYS": 96
+    },
+    {
+      "REGION": "IN-CT-RP",
+      "REGION.NAME": "Raipur",
+      "DAY1": 66,
+      "DAY2": 59,
+      "DAY3": 84,
+      "ALL.DAYS": 96
+    },
+    {
+      "REGION": "IN-CT-GA",
+      "REGION.NAME": "Gariaband",
+      "DAY1": 59,
+      "DAY2": 37,
+      "DAY3": 47,
+      "ALL.DAYS": 89
+    },
+    {
+      "REGION": "IN-CT-JA",
+      "REGION.NAME": "Jashpur",
+      "DAY1": 65,
+      "DAY2": 62,
+      "DAY3": 59,
+      "ALL.DAYS": 87
+    },
+    {
+      "REGION": "IN-CT-KW",
+      "REGION.NAME": "Kabirdham",
+      "DAY1": 44,
+      "DAY2": 41,
+      "DAY3": 68,
+      "ALL.DAYS": 83
+    },
+    {
+      "REGION": "IN-CT-BM",
+      "REGION.NAME": "Bemetara",
+      "DAY1": 45,
+      "DAY2": 41,
+      "DAY3": 71,
+      "ALL.DAYS": 82
+    },
+    {
+      "REGION": "IN-CT-MU",
+      "REGION.NAME": "Mungeli",
+      "DAY1": 54,
+      "DAY2": 54,
+      "DAY3": 59,
+      "ALL.DAYS": 82
+    },
+    {
+      "REGION": "IN-CT-RN",
+      "REGION.NAME": "Rajnandgaon",
+      "DAY1": 47,
+      "DAY2": 66,
+      "DAY3": 35,
+      "ALL.DAYS": 77
+    },
+    {
+      "REGION": "IN-CT-KK",
+      "REGION.NAME": "Kanker",
+      "DAY1": 34,
+      "DAY2": 57,
+      "DAY3": 37,
+      "ALL.DAYS": 70
+    },
+    {
+      "REGION": "IN-CT-KB",
+      "REGION.NAME": "Korba",
+      "DAY1": 14,
+      "DAY2": 26,
+      "DAY3": 53,
+      "ALL.DAYS": 61
+    },
+    {
+      "REGION": "IN-CT-SR",
+      "REGION.NAME": "Surajpur",
+      "DAY1": 42,
+      "DAY2": 39,
+      "DAY3": 19,
+      "ALL.DAYS": 58
+    },
+    {
+      "REGION": "IN-CT-KJ",
+      "REGION.NAME": "Korea",
+      "DAY1": 26,
+      "DAY2": 21,
+      "DAY3": 42,
+      "ALL.DAYS": 53
+    },
+    {
+      "REGION": "IN-CT-SU",
+      "REGION.NAME": "Surguja",
+      "DAY1": 17,
+      "DAY2": 0,
+      "DAY3": 47,
+      "ALL.DAYS": 51
+    },
+    {
+      "REGION": "IN-CT-SK",
+      "REGION.NAME": "Sukma",
+      "DAY1": 33,
+      "DAY2": 15,
+      "DAY3": 25,
+      "ALL.DAYS": 45
+    },
+    {
+      "REGION": "IN-CT-KO",
+      "REGION.NAME": "Kondagaon",
+      "DAY1": 25,
+      "DAY2": 15,
+      "DAY3": 26,
+      "ALL.DAYS": 40
+    },
+    {
+      "REGION": "IN-CT-JC",
+      "REGION.NAME": "Janjgir-Champa",
+      "DAY1": 17,
+      "DAY2": 22,
+      "DAY3": 0,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-CT-NA",
+      "REGION.NAME": "Narayanpur",
+      "DAY1": 15,
+      "DAY2": 27,
+      "DAY3": 16,
+      "ALL.DAYS": 32
+    },
+    {
+      "REGION": "IN-CT-BP",
+      "REGION.NAME": "Balrampur",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 26,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-CT-BD",
+      "REGION.NAME": "Balod",
+      "DAY1": 19,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 19
+    }
+  ],
+  "Observers per subregion": [
+    {
+      "REGION": "IN-CT-BB",
+      "REGION.NAME": "Baloda Bazar",
+      "DAY1": 34,
+      "DAY2": 34,
+      "DAY3": 16,
+      "ALL.DAYS": 42
+    },
+    {
+      "REGION": "IN-CT-DU",
+      "REGION.NAME": "Durg",
+      "DAY1": 21,
+      "DAY2": 7,
+      "DAY3": 11,
+      "ALL.DAYS": 28
+    },
+    {
+      "REGION": "IN-CT-DH",
+      "REGION.NAME": "Dhamtari",
+      "DAY1": 14,
+      "DAY2": 9,
+      "DAY3": 14,
+      "ALL.DAYS": 27
+    },
+    {
+      "REGION": "IN-CT-BI",
+      "REGION.NAME": "Bilaspur",
+      "DAY1": 11,
+      "DAY2": 5,
+      "DAY3": 19,
+      "ALL.DAYS": 26
+    },
+    {
+      "REGION": "IN-CT-RP",
+      "REGION.NAME": "Raipur",
+      "DAY1": 13,
+      "DAY2": 8,
+      "DAY3": 18,
+      "ALL.DAYS": 25
+    },
+    {
+      "REGION": "IN-CT-BA",
+      "REGION.NAME": "Bastar",
+      "DAY1": 13,
+      "DAY2": 10,
+      "DAY3": 9,
+      "ALL.DAYS": 16
+    },
+    {
+      "REGION": "IN-CT-MA",
+      "REGION.NAME": "Mahasamund",
+      "DAY1": 3,
+      "DAY2": 5,
+      "DAY3": 10,
+      "ALL.DAYS": 12
+    },
+    {
+      "REGION": "IN-CT-KK",
+      "REGION.NAME": "Kanker",
+      "DAY1": 5,
+      "DAY2": 5,
+      "DAY3": 5,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-CT-RG",
+      "REGION.NAME": "Raigarh",
+      "DAY1": 4,
+      "DAY2": 8,
+      "DAY3": 8,
+      "ALL.DAYS": 9
+    },
+    {
+      "REGION": "IN-CT-GA",
+      "REGION.NAME": "Gariaband",
+      "DAY1": 5,
+      "DAY2": 4,
+      "DAY3": 3,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-CT-MU",
+      "REGION.NAME": "Mungeli",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 6,
+      "ALL.DAYS": 7
+    },
+    {
+      "REGION": "IN-CT-BM",
+      "REGION.NAME": "Bemetara",
+      "DAY1": 3,
+      "DAY2": 2,
+      "DAY3": 4,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-CT-JA",
+      "REGION.NAME": "Jashpur",
+      "DAY1": 4,
+      "DAY2": 4,
+      "DAY3": 5,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-CT-KO",
+      "REGION.NAME": "Kondagaon",
+      "DAY1": 5,
+      "DAY2": 2,
+      "DAY3": 2,
+      "ALL.DAYS": 6
+    },
+    {
+      "REGION": "IN-CT-DA",
+      "REGION.NAME": "Dantewada",
+      "DAY1": 3,
+      "DAY2": 1,
+      "DAY3": 2,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-CT-KJ",
+      "REGION.NAME": "Korea",
+      "DAY1": 3,
+      "DAY2": 3,
+      "DAY3": 4,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-CT-RN",
+      "REGION.NAME": "Rajnandgaon",
+      "DAY1": 3,
+      "DAY2": 4,
+      "DAY3": 3,
+      "ALL.DAYS": 5
+    },
+    {
+      "REGION": "IN-CT-JC",
+      "REGION.NAME": "Janjgir-Champa",
+      "DAY1": 4,
+      "DAY2": 2,
+      "DAY3": 0,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-CT-NA",
+      "REGION.NAME": "Narayanpur",
+      "DAY1": 3,
+      "DAY2": 3,
+      "DAY3": 1,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-CT-SK",
+      "REGION.NAME": "Sukma",
+      "DAY1": 4,
+      "DAY2": 2,
+      "DAY3": 3,
+      "ALL.DAYS": 4
+    },
+    {
+      "REGION": "IN-CT-KW",
+      "REGION.NAME": "Kabirdham",
+      "DAY1": 2,
+      "DAY2": 2,
+      "DAY3": 3,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-CT-SR",
+      "REGION.NAME": "Surajpur",
+      "DAY1": 1,
+      "DAY2": 2,
+      "DAY3": 2,
+      "ALL.DAYS": 3
+    },
+    {
+      "REGION": "IN-CT-KB",
+      "REGION.NAME": "Korba",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 2
+    },
+    {
+      "REGION": "IN-CT-BD",
+      "REGION.NAME": "Balod",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 0,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-CT-BJ",
+      "REGION.NAME": "Bijapur",
+      "DAY1": 1,
+      "DAY2": 1,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-CT-BP",
+      "REGION.NAME": "Balrampur",
+      "DAY1": 0,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    },
+    {
+      "REGION": "IN-CT-SU",
+      "REGION.NAME": "Surguja",
+      "DAY1": 1,
+      "DAY2": 0,
+      "DAY3": 1,
+      "ALL.DAYS": 1
+    }
+  ]
+}

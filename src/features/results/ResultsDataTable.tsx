@@ -1,35 +1,39 @@
-import { useSearchParams } from 'react-router-dom';
 import type { Campus, EventResults, RegionStat } from '@/api/types';
-import { stateName } from '@/api/reference/states';
 import { formatNumber } from '@/lib/format';
 import { DataTable, type Column } from '@/components/ui/DataTable';
-import { Select } from '@/components/ui/Select';
 
-const pendingCell = (v: number | null) =>
-  v === null ? <span className="text-muted">Pending</span> : formatNumber(v);
+/** Missing from the outputs (not zero). */
+const missingCell = (v: number | null | undefined) =>
+  v == null ? <span className="text-muted">Not available</span> : formatNumber(v);
 
 const CAMPUS_COLUMNS: Column<Campus>[] = [
   { key: 'name', header: 'Campus', value: (c) => c.name, rowHeader: true },
-  { key: 'state', header: 'State', value: (c) => stateName(c.stateCode) },
+  {
+    key: 'checklists',
+    header: 'Checklists',
+    value: (c) => c.checklists ?? null,
+    align: 'right',
+    render: (c) => missingCell(c.checklists),
+  },
   {
     key: 'species',
     header: 'Species',
     value: (c) => c.species,
     align: 'right',
-    render: (c) => pendingCell(c.species),
+    render: (c) => missingCell(c.species),
   },
   {
     key: 'ebirders',
     header: 'eBirders',
     value: (c) => c.eBirders,
     align: 'right',
-    render: (c) => pendingCell(c.eBirders),
+    render: (c) => missingCell(c.eBirders),
   },
   {
     key: 'common',
     header: 'Most common species',
     value: (c) => c.mostCommonSpecies,
-    render: (c) => c.mostCommonSpecies ?? <span className="text-muted">Not reported</span>,
+    render: (c) => c.mostCommonSpecies ?? <span className="text-muted">Not available</span>,
   },
 ];
 
@@ -40,65 +44,35 @@ const REGION_COLUMNS: Column<RegionStat>[] = [
     header: 'Checklists',
     value: (r) => r.checklists,
     align: 'right',
-    render: (r) => formatNumber(r.checklists, '–'),
+    render: (r) => missingCell(r.checklists),
   },
   {
     key: 'species',
     header: 'Species',
     value: (r) => r.species,
     align: 'right',
-    render: (r) => formatNumber(r.species, '–'),
+    render: (r) => missingCell(r.species),
   },
   {
     key: 'ebirders',
     header: 'eBirders',
     value: (r) => r.eBirders,
     align: 'right',
-    render: (r) => formatNumber(r.eBirders, '–'),
+    render: (r) => missingCell(r.eBirders),
   },
 ];
 
 /** Campus table (Campus Bird Count) or regional table for every other event. */
 export function ResultsDataTable({ results }: { results: EventResults }) {
-  const [params, setParams] = useSearchParams();
-
   if (results.campuses.length > 0) {
-    const states = [...new Set(results.campuses.map((c) => c.stateCode))].sort((a, b) =>
-      stateName(a).localeCompare(stateName(b)),
-    );
-    const requested = params.get('state');
-    const stateFilter = requested && states.includes(requested) ? requested : 'all';
-    const rows =
-      stateFilter === 'all'
-        ? results.campuses
-        : results.campuses.filter((c) => c.stateCode === stateFilter);
     return (
       <DataTable
-        // Re-mount on filter change so pagination resets.
-        key={stateFilter}
-        rows={rows}
+        rows={results.campuses}
         columns={CAMPUS_COLUMNS}
         rowKey={(c) => c.id}
         caption="Participating campuses"
         searchLabel="Search campuses"
         initialSort={{ key: 'species', dir: 'desc' }}
-        toolbar={
-          <Select
-            label="State"
-            className="w-52"
-            value={stateFilter}
-            options={[
-              { value: 'all', label: 'All states' },
-              ...states.map((s) => ({ value: s, label: stateName(s) })),
-            ]}
-            onChange={(v) => {
-              const next = new URLSearchParams(params);
-              if (v === 'all') next.delete('state');
-              else next.set('state', v);
-              setParams(next, { replace: true, preventScrollReset: true });
-            }}
-          />
-        }
       />
     );
   }
