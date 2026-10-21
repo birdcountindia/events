@@ -9,7 +9,6 @@ import { Skeleton } from '@/components/ui/Skeleton';
 import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ArrowRight, CampusIcon, PinIcon } from '@/components/icons';
-import { HandNote } from '@/components/collage/HandNote';
 import { Section, WithResults, type ResultsQuery } from './Section';
 import { GeneratedMaps } from './CommonSections';
 
@@ -194,9 +193,6 @@ function StateMapBody({ event, results }: { event: BCIEvent; results: EventResul
             onSelect={select}
           />
         </Suspense>
-        <HandNote className="mt-2 justify-end text-lg" rotate={-4} arrow="up-right">
-          tap a state
-        </HandNote>
       </div>
       <div>
         {unknownRequest && (

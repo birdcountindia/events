@@ -11,7 +11,6 @@ import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 import { StatusChip } from '@/components/events/StatusChip';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Tape } from '@/components/collage/Tape';
-import { HandNote } from '@/components/collage/HandNote';
 import { ArrowLeft, CalendarIcon } from '@/components/icons';
 
 const CATEGORY_LABEL = {
@@ -110,15 +109,6 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
                   />
                 ))}
               </StatRow>
-              {event.stats.some((s) => s.value) && (
-                <HandNote
-                  className="absolute -top-10 -right-4 hidden text-lg md:flex"
-                  arrow="down-left"
-                  rotate={-6}
-                >
-                  {'every list\ncounts!'}
-                </HandNote>
-              )}
               {event.lastUpdated && (
                 <p className="mt-3 text-xs text-muted">
                   {DATA_STAGE_LABEL[event.dataStage]} · Updated{' '}
