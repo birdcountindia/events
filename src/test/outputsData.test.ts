@@ -130,4 +130,38 @@ describe('dashboard data matches the R outputs', () => {
       }
     }
   });
+
+  it('species classifications are copied exactly from the SoIB reference sheet', async () => {
+    const readSheets = (await import('read-excel-file/node' as string)).default as (
+      f: string,
+    ) => Promise<{ sheet: string; data: unknown[][] }[]>;
+    const india = (await readSheets(`${cwd}/reference-data/02_SoIB_2026_main_v0.xlsx`)).find(
+      (x) => x.sheet === 'India',
+    )!;
+    const [header, ...rows] = india.data as string[][];
+    const col = (n: string) => header!.indexOf(n);
+    const byName = new Map(rows.map((r) => [r[col('eBird.English.Name.2025')], r]));
+    const species = JSON.parse(fs.readFileSync(`${cwd}/public/data/bci/species.json`, 'utf8')) as {
+      commonName: string;
+      eventSlugs: string[];
+      status?: Record<string, unknown>;
+    }[];
+    const recorded = species.filter((s) => s.eventSlugs.length);
+    expect(recorded.filter((s) => s.status)).toHaveLength(1140);
+    // Not on the India checklist: left unclassified, not guessed.
+    expect(
+      recorded
+        .filter((s) => !s.status)
+        .map((s) => s.commonName)
+        .sort(),
+    ).toEqual(['Black-tailed Gull', 'Spiny Babbler']);
+    for (const s of species.filter((x) => x.status)) {
+      const r = byName.get(s.commonName)!;
+      expect(r, s.commonName).toBeDefined();
+      expect(s.status!.iucn).toBe(r[col('IUCN Category')] ?? null);
+      expect(s.status!.soib).toBe(r[col('SoIB 2023 Priority Status')] ?? null);
+      expect(s.status!.migratory).toBe(r[col('Migratory Status within India')] ?? null);
+      expect(s.status!.endemicToIndia).toBe(String(r[col('Endemic to India')]) === 'true');
+    }
+  });
 });

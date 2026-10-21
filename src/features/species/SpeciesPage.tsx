@@ -23,6 +23,7 @@ import {
   parseSpeciesSort,
   sortSpecies,
   SPECIES_SORT_OPTIONS,
+  isClassificationSort,
   statusBadge,
 } from '@/lib/speciesSort';
 
@@ -165,6 +166,13 @@ export default function SpeciesPage() {
                 : ''
             }`}
       </p>
+      {isClassificationSort(sort) && (
+        <p className="-mt-6 text-xs text-muted">
+          IUCN category, SoIB 2023 priority, endemism and migratory status as listed for India in
+          the State of India’s Birds reference sheet. Species not on the India checklist show
+          “Classification unavailable”.
+        </p>
+      )}
 
       {isError ? (
         <ErrorState onRetry={() => refetch()} retrying={isRefetching} />

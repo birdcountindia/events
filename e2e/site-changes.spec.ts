@@ -352,12 +352,24 @@ test.describe('page features', () => {
       'Most reported',
       'Least reported',
       'Name (A–Z)',
+      'IUCN Red List',
       'SoIB priority',
+      'Endemic',
+      'Migratory',
     ]);
+    const first = page.locator('main figcaption').first();
+    await select.selectOption('iucn');
+    await expect(page).toHaveURL(/sort=iucn/);
+    await expect(first).toContainText('IUCN: Critically Endangered');
     await select.selectOption('soib');
-    await expect(page).toHaveURL(/sort=soib/);
-    // Only the SoIB status the outputs state is shown.
-    await expect(page.locator('main figcaption').first()).toContainText('SoIB: High priority');
+    await expect(first).toContainText('SoIB: High priority');
+    await select.selectOption('endemic');
+    await expect(first).toContainText('Endemic to India');
+    await select.selectOption('migratory');
+    await expect(first).toContainText('Winter Migrant');
+    // A species not on the India checklist is not given a classification.
+    await page.getByRole('searchbox', { name: /search species/i }).fill('Spiny Babbler');
+    await expect(first).toContainText('Classification unavailable');
   });
 
   test('About BCI downloads raw data as CSV and shows the credited hornbill', async ({ page }) => {

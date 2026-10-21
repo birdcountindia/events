@@ -98,27 +98,30 @@ export interface SpeciesSummary {
   /** % of checklists reporting it. */
   frequency?: number | null;
   image?: ImageRef;
-  /** Conservation and distribution status, when known. */
+  /** Classification from the SoIB reference sheet; absent when the species isn't in it. */
   status?: SpeciesStatus;
   /** Slugs of events where the species was recorded. */
   eventSlugs?: string[];
 }
 
-/** IUCN Red List categories relevant to Indian birds, most threatened first. */
-export type IucnCategory = 'CR' | 'EN' | 'VU' | 'NT' | 'LC';
-/** State of India's Birds (SoIB) conservation priority. */
-export type SoibPriority = 'High' | 'Moderate' | 'Low';
-export type Endemism = 'india' | 'subcontinent' | null;
-export type MigratoryStatus =
-  'Resident' | 'Winter visitor' | 'Local migrant' | 'Altitudinal migrant';
-
-/** Each field is present only when a data source states it. */
+/**
+ * Species classification from the SoIB reference sheet
+ * (reference-data/02_SoIB_2026_main_v0.xlsx, "India"). Values are copied
+ * exactly; null means the sheet leaves it blank (e.g. SoIB not assessed).
+ * A species with no `status` at all couldn't be matched to the sheet.
+ */
 export interface SpeciesStatus {
-  iucn?: IucnCategory;
-  soib?: SoibPriority;
-  /** Endemic to India, to the Indian subcontinent, or not endemic. */
-  endemic?: Endemism;
-  migratory?: MigratoryStatus;
+  /** SoIB 2023 Priority Status: "High" | "Moderate" | "Low", or null = not assessed. */
+  soib: string | null;
+  /** IUCN Category, e.g. "Least Concern", "Vulnerable", "Not recognized". */
+  iucn: string | null;
+  /** Endemicity region, e.g. "Western Ghats", or "Non-endemic". */
+  endemicity: string | null;
+  endemicToIndia: boolean;
+  endemicToSubcontinent: boolean;
+  endemicToHimalaya: boolean;
+  /** Migratory Status within India, e.g. "Resident & Altitudinal Migrant". */
+  migratory: string | null;
 }
 
 export interface YearPoint {

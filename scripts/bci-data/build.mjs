@@ -77,12 +77,17 @@ const MONTHS = [
 ];
 const fmtInt = (n) => (n === null ? null : Math.round(n).toLocaleString('en-IN'));
 
+/** Common name → scientific name, as written in the full_data CSVs (eBird taxonomy). */
+const CSV_SCIENTIFIC = new Map();
+
 /** Distinct OBSERVATION.DATE values in a full_data CSV (streamed; quoted fields may span lines). */
 async function csvDates(file) {
   const dates = new Set();
   const rl = createInterface({ input: createReadStream(file), crlfDelay: Infinity });
   let header = null;
   let col = -1;
+  let nameCol = -1;
+  let sciCol = -1;
   let pending = '';
   for await (const raw of rl) {
     const line = pending ? `${pending}\n${raw}` : raw;
@@ -108,10 +113,15 @@ async function csvDates(file) {
     if (!header) {
       header = cells;
       col = header.indexOf('OBSERVATION.DATE');
+      nameCol = header.indexOf('COMMON.NAME');
+      sciCol = header.indexOf('SCIENTIFIC.NAME');
       if (col < 0) throw new Error(`${file}: no OBSERVATION.DATE column`);
       continue;
     }
     if (cells[col]) dates.add(cells[col]);
+    if (nameCol >= 0 && cells[nameCol] && !CSV_SCIENTIFIC.has(cells[nameCol])) {
+      CSV_SCIENTIFIC.set(cells[nameCol], cells[sciCol] ?? '');
+    }
   }
   return [...dates].sort();
 }
@@ -336,6 +346,81 @@ const note = (slug, paragraphs, source) =>
         },
       ]
     : [];
+
+// ---------------------------------------------------------------- species reference
+
+const REFERENCE = join(ROOT, 'reference-data', '02_SoIB_2026_main_v0.xlsx');
+const REFERENCE_SHEET = 'India';
+const PHOTO_DIR = join(ROOT, 'public', 'images', 'cropped_480x320', 'cropped_480x320');
+
+/**
+ * The SoIB reference sheet's India rows, keyed by eBird 2025 English name
+ * (the outputs use eBird names). Values are copied as written; blanks become
+ * null (e.g. SoIB priority blank = not assessed).
+ */
+async function loadReference() {
+  if (!existsSync(REFERENCE)) {
+    warn(`${relative(ROOT, REFERENCE)} not found; species classifications unavailable`);
+    return null;
+  }
+  const sheet = (await readWorkbook(REFERENCE)).find((s) => s.sheet === REFERENCE_SHEET);
+  if (!sheet) throw new Error(`${REFERENCE}: no "${REFERENCE_SHEET}" sheet`);
+  const [header, ...rows] = sheet.data;
+  const col = (name) => {
+    const i = header.indexOf(name);
+    if (i < 0) throw new Error(`${REFERENCE}: column "${name}" missing`);
+    return i;
+  };
+  const C = {
+    name: col('eBird.English.Name.2025'),
+    sci: col('eBird.Scientific.Name.2025'),
+    soib: col('SoIB 2023 Priority Status'),
+    iucn: col('IUCN Category'),
+    endemicity: col('Endemicity'),
+    india: col('Endemic to India'),
+    sub: col('Endemic to Subcontinent'),
+    him: col('Endemic to Himalaya'),
+    migratory: col('Migratory Status within India'),
+  };
+  const text = (v) =>
+    v === null || v === undefined || String(v).trim() === '' ? null : String(v).trim();
+  const bool = (v) => v === true || v === 'TRUE' || v === 'true';
+  const map = new Map();
+  for (const r of rows) {
+    const name = text(r[C.name]);
+    if (!name) continue;
+    if (map.has(name)) warn(`reference: duplicate eBird name "${name}"`);
+    map.set(name, {
+      scientificName: text(r[C.sci]) ?? '',
+      status: {
+        soib: text(r[C.soib]),
+        iucn: text(r[C.iucn]),
+        endemicity: text(r[C.endemicity]),
+        endemicToIndia: bool(r[C.india]),
+        endemicToSubcontinent: bool(r[C.sub]),
+        endemicToHimalaya: bool(r[C.him]),
+        migratory: text(r[C.migratory]),
+      },
+    });
+  }
+  return map;
+}
+
+/**
+ * Classification for one species: exact eBird English name, and the
+ * scientific name must agree when the outputs give one. Otherwise none.
+ */
+function classify(reference, commonName, scientificName) {
+  const row = reference?.get(commonName);
+  if (!row) return null;
+  if (scientificName && key(scientificName) !== key(row.scientificName)) {
+    warn(
+      `reference: "${commonName}" is ${scientificName} in the outputs but ${row.scientificName} in the reference; not classified`,
+    );
+    return null;
+  }
+  return row;
+}
 
 // ---------------------------------------------------------------- per layout
 
@@ -960,19 +1045,49 @@ async function main() {
       species.set(k, entry);
     }
   }
-  const soib = new Map();
-  for (const r of results) for (const n of r.notableSpecies ?? []) soib.set(key(n.name), n.soib);
-  const speciesList = [...species.entries()].map(([k, s]) => ({
-    code: `sp-${k}`,
-    commonName: s.commonName,
-    scientificName: s.scientificName,
-    checklists: null,
-    frequency: s.frequencies.length
-      ? round(s.frequencies.reduce((a, b) => a + b, 0) / s.frequencies.length, 2)
-      : null,
-    eventSlugs: s.eventSlugs,
-    ...(soib.has(k) ? { status: { soib: soib.get(k) } } : {}),
-  }));
+  const reference = await loadReference();
+  const unmatched = [];
+  const speciesList = [...species.entries()].map(([k, s]) => {
+    const sci = s.scientificName || CSV_SCIENTIFIC.get(s.commonName) || '';
+    const ref = classify(reference, s.commonName, sci);
+    if (reference && !ref) unmatched.push(s.commonName);
+    return {
+      code: `sp-${k}`,
+      commonName: s.commonName,
+      scientificName: sci || ref?.scientificName || '',
+      checklists: null,
+      frequency: s.frequencies.length
+        ? round(s.frequencies.reduce((a, b) => a + b, 0) / s.frequencies.length, 2)
+        : null,
+      eventSlugs: s.eventSlugs,
+      ...(ref ? { status: ref.status } : {}),
+    };
+  });
+  // Photographed species no count recorded: listed (no counts) so their
+  // classification shows too. Names are the photo filenames.
+  if (existsSync(PHOTO_DIR)) {
+    const listed = new Set(speciesList.map((s) => key(s.commonName)));
+    for (const file of readdirSync(PHOTO_DIR).filter((f) => /.(jpe?g|png|webp)$/i.test(f))) {
+      const name = file.replace(/.[^.]+$/, '').trim();
+      if (listed.has(key(name))) continue;
+      const ref = classify(reference, name, '');
+      if (reference && !ref) unmatched.push(`${name} (photo only)`);
+      speciesList.push({
+        code: `sp-${key(name)}`,
+        commonName: name,
+        scientificName: ref?.scientificName ?? '',
+        checklists: null,
+        frequency: null,
+        eventSlugs: [],
+        ...(ref ? { status: ref.status } : {}),
+      });
+    }
+  }
+  if (unmatched.length) {
+    console.log(
+      `  ${unmatched.length} species not in the reference (classification unavailable): ${unmatched.join(', ')}`,
+    );
+  }
 
   // Homepage: the longest real series and its latest edition's top species.
   const flagship = results
@@ -1005,6 +1120,8 @@ async function main() {
     source: 'outputs/outputs',
     editions: editions.map((e) => `${e.code}/${e.year}`),
     warnings,
+    referenceFile: reference ? '/reference-data/02_SoIB_2026_main_v0.xlsx'.slice(1) : null,
+    speciesUnmatched: unmatched,
   });
 
   console.log(

@@ -43,6 +43,7 @@ npm run dev            # http://localhost:5173
 - **Names and layouts** that the outputs don't state live in [`scripts/bci-data/catalog.mjs`](scripts/bci-data/catalog.mjs). A new folder code needs an entry there; unknown codes are skipped with a warning.
 - **Missing is never zero:** a value absent from the outputs is `null` and shows as "Not available".
 - **Downloads** link to the original files at the same nested path (`/outputs/outputs/…`), served in dev and copied into `dist/` at build time by [`build/bciOutputsPlugin.ts`](build/bciOutputsPlugin.ts). Raw `*_full_data.csv` records and any file containing observer names or IDs are never published.
+- **Species classifications** (IUCN, SoIB, endemism, migratory status) come from `reference-data/02_SoIB_2026_main_v0.xlsx` (`India` sheet), joined by exact eBird 2025 name. Species not in the sheet show "Classification unavailable".
 - [`src/test/outputsData.test.ts`](src/test/outputsData.test.ts) cross-checks the dashboard data against the source files on every `npm test`.
 
 ## Tech stack
