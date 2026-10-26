@@ -16,6 +16,8 @@ import { PhotoGallery } from '@/components/report/PhotoGallery';
 import { DownloadPanel } from '@/components/data/DownloadPanel';
 import { DailyFigures } from '@/components/report/DailyFigures';
 import { OutputVisuals } from '@/components/report/OutputVisuals';
+import { DistrictRankings } from '@/components/report/DistrictRankings';
+import { ResultsCardDownload } from '@/components/report/ResultsCardDownload';
 import { formatNumber } from '@/lib/format';
 import { NotFoundContent } from '@/features/not-found/NotFoundContent';
 import { StatusBanner } from './StatusBanner';
@@ -146,6 +148,11 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
               />
             </div>
           </Block>
+          {(results.districts ?? []).some((d) => (d.checklists ?? 0) > 0) && (
+            <Block id="district-rankings" title="District rankings">
+              <DistrictRankings districts={results.districts!} />
+            </Block>
+          )}
           <Block id="species-highlights" title="Species highlights">
             {results.topSpecies.length > 0 ? (
               <SpeciesResults results={results} />
@@ -175,8 +182,12 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
         <Block
           id="download"
           title="Download data"
-          description="This edition’s output files from the analysis pipeline."
+          description="A shareable results card, and this edition’s output files from the analysis pipeline."
         >
+          <div className="mb-8">
+            <h3 className="mb-3 font-display text-lg">Results card</h3>
+            <ResultsCardDownload event={event} results={results} />
+          </div>
           <DownloadPanel event={event} results={results} />
         </Block>
       </div>

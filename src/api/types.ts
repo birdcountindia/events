@@ -165,6 +165,17 @@ export interface RegionStat {
   statesTotal?: number | null;
 }
 
+/** One district's figures in a count (for rankings). */
+export interface DistrictStat {
+  name: string;
+  state: string;
+  country?: string;
+  checklists: number | null;
+  species: number | null;
+  eBirders: number | null;
+  ebirdRegion?: string;
+}
+
 /** One day of a multi-day count. */
 export interface DayPoint {
   day: number;
@@ -273,6 +284,8 @@ export interface EventResults {
   gallery: GalleryPhoto[];
   /** Short line, e.g. "Figures may be revised when final results are published." */
   caveat?: string;
+  /** Every district in the count area, for rankings; absent when the outputs have none. */
+  districts?: DistrictStat[];
   /** Day-by-day figures; empty when the outputs have none. */
   daily: DayPoint[];
   broadRegions?: BroadRegionStat[];

@@ -1,6 +1,7 @@
 import type { BCIEvent, OutputAsset } from '@/api/types';
 import { DailyFigures } from '@/components/report/DailyFigures';
 import { OutputVisuals } from '@/components/report/OutputVisuals';
+import { DistrictRankings } from '@/components/report/DistrictRankings';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PartnerGrid } from '@/components/report/PartnerGrid';
 import { TrendsPanel } from '@/components/report/TrendsPanel';
@@ -55,6 +56,21 @@ export function DayByDaySection({ query }: { query: ResultsQuery }) {
   return (
     <Section id="days" title="Day by day" description="Participation on each day of the count.">
       <DailyFigures days={days} />
+    </Section>
+  );
+}
+
+/** District leaderboard; nothing when the outputs have no district figures. */
+export function DistrictRankingsSection({ query }: { query: ResultsQuery }) {
+  const districts = query.data?.districts ?? [];
+  if (!districts.some((d) => (d.checklists ?? 0) > 0)) return null;
+  return (
+    <Section
+      id="district-rankings"
+      title="District rankings"
+      description="Districts ranked by checklists, species or eBirders in this count."
+    >
+      <DistrictRankings districts={districts} />
     </Section>
   );
 }

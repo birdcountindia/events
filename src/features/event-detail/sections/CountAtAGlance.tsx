@@ -4,6 +4,7 @@ import { countdownLabel, daysBetween } from '@/lib/dates';
 import { formatDateRange, formatTimestampDate } from '@/lib/format';
 import { DATA_STAGE_LABEL } from '@/lib/eventPresentation';
 import { KpiGrid } from '@/components/report/KpiGrid';
+import { ResultsCardDownload } from '@/components/report/ResultsCardDownload';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { HandNote } from '@/components/collage/HandNote';
 import { Section, WithResults, type ResultsQuery } from './Section';
@@ -32,11 +33,14 @@ export function CountAtAGlance({ event, query }: { event: EventWithStatus; query
           {(results) => (
             <div className="space-y-3">
               <KpiGrid kpis={results.kpis} previous={results.previousYear} />
-              <p className="text-xs text-muted">
-                {DATA_STAGE_LABEL[results.dataStage]}
-                {results.asOf && <> · Updated {formatTimestampDate(results.asOf)}</>}
-                {results.caveat && <> · {results.caveat}</>}
-              </p>
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <p className="text-xs text-muted">
+                  {DATA_STAGE_LABEL[results.dataStage]}
+                  {results.asOf && <> · Updated {formatTimestampDate(results.asOf)}</>}
+                  {results.caveat && <> · {results.caveat}</>}
+                </p>
+                <ResultsCardDownload event={event} results={results} preview={false} />
+              </div>
             </div>
           )}
         </WithResults>

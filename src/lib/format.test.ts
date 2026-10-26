@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   formatCompact,
+  formatShort,
   formatDate,
   formatDateRange,
   formatMonthRangeShort,
@@ -85,5 +86,17 @@ describe('dates', () => {
     expect(monthsInRange('2026-10-30', '2026-11-02')).toEqual([9, 10]);
     expect(monthsInRange('2026-12-20', '2027-01-05')).toEqual([0, 11]);
     expect(monthsInRange('2026-01-01', '2026-12-31')).toHaveLength(12);
+  });
+});
+
+describe('formatShort', () => {
+  it('uses K and M above a thousand, the full number below', () => {
+    expect(formatShort(251)).toBe('251');
+    expect(formatShort(7518)).toBe('7.5K');
+    expect(formatShort(62013)).toBe('62K');
+    expect(formatShort(806136)).toBe('806.1K');
+    expect(formatShort(1234567)).toBe('1.2M');
+    expect(formatShort(0)).toBe('0');
+    expect(formatShort(null)).toBe('N/A');
   });
 });

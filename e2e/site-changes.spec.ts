@@ -465,3 +465,38 @@ test('species link to SoIB (or Birds of the World) and eBird; places link to eBi
     'https://ebird.org/region/IN-KL',
   );
 });
+
+test('count at a glance: three headline numbers in K/M, the rest below', async ({ page }) => {
+  await page.goto('/events/gbbc-2026');
+  const glance = page.locator('#glance');
+  await expect(glance.getByText('7.5K', { exact: true })).toBeVisible();
+  await expect(glance.getByText('7,518', { exact: true })).toBeVisible();
+  await expect(glance.getByRole('heading', { name: 'More numbers' })).toBeVisible();
+  await expect(glance.getByText('806.1K', { exact: true })).toBeVisible();
+});
+
+test('district rankings rank by the chosen figure, with ties sharing a rank', async ({ page }) => {
+  await page.goto('/events/onam-bird-count-2026');
+  const section = page.locator('#district-rankings');
+  // OBC_2026_stats.json: Thiruvananthapuram has the most checklists (405).
+  await expect(section.getByRole('listitem').first()).toContainText('Thiruvananthapuram');
+  await expect(section.getByRole('listitem').first()).toContainText('405');
+  await section.getByRole('button', { name: 'eBirders' }).click();
+  // ...and Thrissur the most observers (38).
+  await expect(section.getByRole('listitem').first()).toContainText('Thrissur');
+});
+
+test('each event has a downloadable JPG results card', async ({ page }) => {
+  await page.goto('/events/onam-bird-count-2026/results#download');
+  await expect(
+    page.getByRole('img', { name: /Results card for Onam Bird Count 2026/ }),
+  ).toBeVisible();
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('link', { name: /Download results card/ }).click(),
+  ]);
+  expect(download.suggestedFilename()).toBe('onam-bird-count-2026-results-card.jpg');
+  const { readFileSync } = await import('node:fs');
+  const bytes = readFileSync(await download.path());
+  expect(bytes.subarray(0, 3).toString('hex')).toBe('ffd8ff'); // JPEG signature
+});

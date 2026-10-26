@@ -588,6 +588,15 @@ async function regional(code, year, dir) {
       daily,
       regions,
       regionLevel: 'district',
+      // Every district of the state, for rankings (same figures as regions).
+      districts: regions.map((r) => ({
+        name: r.name,
+        state: stateName,
+        checklists: r.checklists,
+        species: r.species,
+        eBirders: r.eBirders,
+        ebirdRegion: r.ebirdRegion,
+      })),
       topSpecies: [...(species.Overall ?? [])]
         .sort((a, b) => (num(b['REP.FREQ']) ?? 0) - (num(a['REP.FREQ']) ?? 0))
         .map((r) => speciesEntry(r['COMMON.NAME'], r['REP.FREQ'])),
@@ -692,6 +701,15 @@ async function national(code, year, dir) {
       daily,
       regions,
       regionLevel: 'state',
+      // "Stats per district": every district in India (0 = listed, no checklists).
+      districts: districtRows.map((d) => ({
+        name: d['DISTRICT.NAME'],
+        state: d['STATE.NAME'],
+        checklists: num(d['LISTS.ALL']),
+        species: num(d.SPECIES),
+        eBirders: num(d.PARTICIPANTS),
+        ebirdRegion: EBIRD_REGIONS.districts[`${d['STATE.NAME']}|${d['DISTRICT.NAME']}`],
+      })),
       // The full species list (_speclist), with reporting frequency from
       // "Overall common species" where it has one (otherwise null, not 0).
       topSpecies: (() => {
@@ -799,6 +817,16 @@ async function himalayan(code, year, dir) {
       daily: [],
       regions,
       regionLevel: 'country',
+      // "Districtwise summary" across Bhutan, India and Nepal.
+      districts: (geo['Districtwise summary'] ?? []).map((d) => ({
+        name: d['DISTRICT.NAME'],
+        state: d['STATE.NAME'],
+        country: d.COUNTRY,
+        checklists: num(d['LISTS.ALL']),
+        species: num(d.SPECIES),
+        eBirders: num(d.PARTICIPANTS),
+        ebirdRegion: EBIRD_REGIONS.districts[`${d['STATE.NAME']}|${d['DISTRICT.NAME']}`],
+      })),
       topSpecies: [...(sp['All regions combined'] ?? [])]
         .sort((a, b) => b['REP.FREQ'] - a['REP.FREQ'])
         .map((r) => speciesEntry(r['COMMON.NAME'], r['REP.FREQ'], r['SCIENTIFIC.NAME'] ?? '')),

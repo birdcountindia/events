@@ -10,6 +10,7 @@ import { SubEventsSection } from './sections/SubEventsSection';
 import { SpeciesHighlights } from './sections/SpeciesHighlights';
 import {
   DayByDaySection,
+  DistrictRankingsSection,
   LookingBackSection,
   PartnersSection,
   StoriesSection,
@@ -29,6 +30,7 @@ function NationalStateMapLayout({ event, results }: LayoutProps) {
       <CountAtAGlance event={event} query={results} />
       <DayByDaySection query={results} />
       <StateMapSection event={event} query={results} />
+      <DistrictRankingsSection query={results} />
       <LookingBackSection event={event} query={results} title="Trends" />
       <SpeciesHighlights event={event} query={results} />
       <StoriesSection query={results} />
@@ -45,6 +47,7 @@ function MultiCountryLayout({ event, results }: LayoutProps) {
       <CountAtAGlance event={event} query={results} />
       <DayByDaySection query={results} />
       <CountriesSection event={event} query={results} />
+      <DistrictRankingsSection query={results} />
       <SpeciesHighlights event={event} query={results} />
       <StoriesSection query={results} />
       <LookingBackSection event={event} query={results} />
@@ -61,6 +64,7 @@ function StateDistrictMapLayout({ event, results }: LayoutProps) {
       <CountAtAGlance event={event} query={results} />
       <DayByDaySection query={results} />
       <DistrictMapSection event={event} query={results} />
+      <DistrictRankingsSection query={results} />
       <SpeciesHighlights event={event} query={results} />
       <StoriesSection query={results} />
       <LookingBackSection event={event} query={results} />

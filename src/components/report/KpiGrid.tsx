@@ -1,8 +1,7 @@
 import type { StatItem, YearPoint } from '@/api/types';
 import { cn } from '@/lib/cn';
-import { formatPercentChange, percentChange } from '@/lib/format';
+import { formatNumber, formatPercentChange, formatShort, percentChange } from '@/lib/format';
 import { ArrowDown, ArrowUp } from '@/components/icons';
-import { StatBlock } from '@/components/ui/StatBlock';
 
 const COMPARABLE: Partial<Record<StatItem['key'], keyof YearPoint>> = {
   eBirders: 'eBirders',
@@ -10,6 +9,9 @@ const COMPARABLE: Partial<Record<StatItem['key'], keyof YearPoint>> = {
   species: 'species',
   districts: 'districts',
 };
+
+/** The three headline numbers; everything else goes in the "More numbers" strip. */
+const PRIMARY_KPIS: StatItem['key'][] = ['eBirders', 'checklists', 'species'];
 
 function Change({ value }: { value: number | null }) {
   if (value === null) return null;
@@ -29,53 +31,88 @@ function Change({ value }: { value: number | null }) {
   );
 }
 
-/** Wide grids: the last tile stretches to fill an incomplete final row (no empty cells). */
-const LAST_SPAN_MD4: Record<number, string> = {
-  0: '',
-  1: 'md:col-span-4',
-  2: 'md:col-span-3',
-  3: 'md:col-span-2',
-};
+const missing = (k: StatItem) => (k.pending ? 'Pending' : 'Not available');
 
-/** Large editorial KPIs with year-on-year change where a comparable figure exists. */
+/**
+ * Headline numbers: eBirders, checklists and species as large tiles in K/M
+ * (exact figure underneath), and any other figures as a compact strip below.
+ * Year-on-year change shows where a comparable figure exists.
+ */
 export function KpiGrid({ kpis, previous }: { kpis: StatItem[]; previous?: YearPoint | null }) {
+  const primary = PRIMARY_KPIS.map((key) => kpis.find((k) => k.key === key)).filter(
+    (k): k is StatItem => Boolean(k),
+  );
+  // Counts without the usual three (e.g. Campus Bird Count) lead with what they have.
+  const lead = primary.length ? primary : kpis.slice(0, 3);
+  const rest = kpis.filter((k) => !lead.includes(k));
+  const change = (k: StatItem) => {
+    const field = COMPARABLE[k.key];
+    const prev = field && previous ? (previous[field] as number | null | undefined) : null;
+    return percentChange(k.value, prev);
+  };
+
   return (
-    <dl
-      className={cn(
-        'grid gap-px border-2 border-line bg-line',
-        kpis.length === 1 ? 'grid-cols-1' : 'grid-cols-2',
-        kpis.length === 3 ? 'sm:grid-cols-3' : kpis.length >= 4 ? 'md:grid-cols-4' : '',
-        // Odd counts on two columns: let the last tile span the row (wide grids
-        // handle their last row per tile, below).
-        kpis.length <= 4 &&
-          '[&>*:last-child:nth-child(odd)]:col-span-2 sm:[&>*:last-child:nth-child(odd)]:col-span-1',
-      )}
-    >
-      {kpis.map((k, i) => {
-        const field = COMPARABLE[k.key];
-        const prev = field && previous ? (previous[field] as number | null | undefined) : null;
-        return (
-          <div
-            key={k.key}
-            className={cn(
-              'flex flex-col gap-2 bg-surface p-4 sm:p-5',
-              kpis.length > 4 &&
-                i === kpis.length - 1 &&
-                cn(kpis.length % 2 === 1 && 'col-span-2', LAST_SPAN_MD4[kpis.length % 4]),
-            )}
-          >
-            <StatBlock
-              label={k.label}
-              value={k.value}
-              pending={k.pending}
-              // Seven-digit figures (e.g. 8,06,136) step down a size so they fit narrow tiles.
-              size={k.value !== null && Math.abs(k.value) >= 100_000 ? 'lg' : 'xl'}
-              countUp
-            />
-            <Change value={percentChange(k.value, prev)} />
+    <div className="space-y-3">
+      <dl
+        className={cn(
+          'grid gap-px border-2 border-line bg-line',
+          lead.length === 1 ? 'grid-cols-1' : lead.length === 2 ? 'grid-cols-2' : 'grid-cols-3',
+        )}
+      >
+        {lead.map((k) => (
+          <div key={k.key} className="flex min-w-0 flex-col gap-1 bg-surface p-3 sm:p-5">
+            <dt className="order-2 text-xs sm:text-base">{k.label}</dt>
+            <dd className="order-1 m-0">
+              <span
+                className="block font-display text-3xl tabular !leading-none sm:text-5xl lg:text-6xl"
+                title={k.value === null ? undefined : formatNumber(k.value)}
+              >
+                {k.value === null ? (
+                  <span className="text-base font-normal opacity-80">{missing(k)}</span>
+                ) : (
+                  formatShort(k.value)
+                )}
+              </span>
+              {k.value !== null && k.value >= 1000 && (
+                <span className="mt-1.5 block text-xs text-muted tabular">
+                  {formatNumber(k.value)}
+                </span>
+              )}
+            </dd>
+            <div className="order-3">
+              <Change value={change(k)} />
+            </div>
           </div>
-        );
-      })}
-    </dl>
+        ))}
+      </dl>
+
+      {rest.length > 0 && (
+        <div className="border-2 border-hairline bg-surface-2/50 px-4 py-3">
+          <h3 className="mb-2 text-xs font-bold tracking-wide text-muted uppercase">
+            More numbers
+          </h3>
+          <dl className="grid grid-cols-1 gap-x-6 gap-y-2 min-[480px]:grid-cols-2 lg:grid-cols-4">
+            {rest.map((k) => (
+              <div
+                key={k.key}
+                className="flex items-baseline justify-between gap-3 border-b border-hairline pb-1.5"
+              >
+                <dt className="text-sm text-muted">{k.label}</dt>
+                <dd
+                  className="m-0 font-display text-lg tabular"
+                  title={k.value === null ? undefined : formatNumber(k.value)}
+                >
+                  {k.value === null ? (
+                    <span className="text-sm font-normal text-muted">{missing(k)}</span>
+                  ) : (
+                    formatShort(k.value)
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      )}
+    </div>
   );
 }

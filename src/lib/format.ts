@@ -152,3 +152,17 @@ export function monthsInRange(startIso: string, endIso: string): number[] {
   }
   return [...months].sort((a, b) => a - b);
 }
+
+const shortFormatter = new Intl.NumberFormat('en', {
+  notation: 'compact',
+  maximumFractionDigits: 1,
+});
+
+/**
+ * Thousands/millions as K and M: 7,518 → "7.5K", 8,06,136 → "806.1K",
+ * 1,234,567 → "1.2M". Below 1,000 the number is shown in full.
+ */
+export function formatShort(value: number | null | undefined, fallback = NOT_AVAILABLE): string {
+  if (!isPresent(value)) return fallback;
+  return Math.abs(value) < 1000 ? formatNumber(value) : shortFormatter.format(value);
+}
