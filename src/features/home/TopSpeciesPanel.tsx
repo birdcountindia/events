@@ -41,7 +41,7 @@ export function TopSpeciesPanel() {
           <ol className="grid grid-cols-2 gap-3 @xs:grid-cols-3 @lg:grid-cols-5">
             {data.topSpecies.map((sp) => (
               <li key={sp.code}>
-                <SpeciesTile species={sp} showScientific={false} />
+                <SpeciesTile species={sp} showScientific={false} showLinks={false} />
               </li>
             ))}
           </ol>

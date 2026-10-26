@@ -6,6 +6,8 @@ import { ArrowRight, BirdIcon, ChartIcon, GlobeIcon } from '@/components/icons';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { Section, WithResults, type ResultsQuery } from './Section';
 import { GeneratedMaps } from './CommonSections';
+import { ExternalLink } from '@/components/ui/ExternalLink';
+import { ebirdRegionUrl } from '@/lib/externalLinks';
 
 /** Multi-country events: one card per country, then Results/Trends and Species links (wireframe 2). */
 export function CountriesSection({ event, query }: { event: BCIEvent; query: ResultsQuery }) {
@@ -76,6 +78,22 @@ export function CountriesSection({ event, query }: { event: BCIEvent; query: Res
             })}
           </ul>
         )}
+      </WithResults>
+      <WithResults query={query} skeleton={null}>
+        {(results) =>
+          results.regions.some((r) => r.ebirdRegion) && (
+            <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+              <span className="text-muted">On eBird:</span>
+              {results.regions
+                .filter((r) => r.ebirdRegion)
+                .map((r) => (
+                  <ExternalLink key={r.id} href={ebirdRegionUrl(r.ebirdRegion!)}>
+                    {r.name}
+                  </ExternalLink>
+                ))}
+            </p>
+          )
+        }
       </WithResults>
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <Link

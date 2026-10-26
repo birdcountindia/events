@@ -98,6 +98,8 @@ export interface SpeciesSummary {
   /** % of checklists reporting it. */
   frequency?: number | null;
   image?: ImageRef;
+  /** eBird species code (e.g. "houspa"), used for eBird, SoIB and Birds of the World links. */
+  ebirdCode?: string;
   /** Classification from the SoIB reference sheet; absent when the species isn't in it. */
   status?: SpeciesStatus;
   /** Slugs of events where the species was recorded. */
@@ -154,6 +156,8 @@ export interface RegionStat {
   eBirders: number | null;
   districtsCovered?: number | null;
   campuses?: string[]; // campus ids
+  /** eBird region code (e.g. "IN-KL", "IN-KL-TV", "NP"), for links to eBird. */
+  ebirdRegion?: string;
   /** Code used by the data source when it differs from `id` (e.g. eBird "IN-KL-TV"). */
   code?: string;
   /** Countries: states/provinces with checklists, of those in the count area. */
@@ -231,6 +235,10 @@ export interface BCIEvent {
     /** For state-level events, the state code (e.g. "IN-KL"). */
     stateCode?: string;
     countries?: string[];
+    /** State name as written in the outputs (state-level counts). */
+    stateName?: string;
+    /** eBird region covering the count (e.g. "IN", "IN-KL"). */
+    ebirdRegion?: string;
   };
   image: ImageRef;
   partners: Partner[];

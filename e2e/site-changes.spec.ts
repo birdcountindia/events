@@ -127,14 +127,16 @@ test('header and footer logos link to birdcount.in; sidebar logo stays on the da
 });
 
 test.describe('Out in the field carousel', () => {
-  test('sits above Featured events, which sits above Events through the year', async ({ page }) => {
+  test('Featured events come first, then the photo banner, this carousel and the year', async ({
+    page,
+  }) => {
     await page.goto('/');
     await expect(page.getByRole('heading', { name: /events through the year/i })).toBeVisible();
-    const headings = await page.locator('main h2').allInnerTexts();
+    const headings = await page.locator('main h1, main h2').allInnerTexts();
     const at = (re: RegExp) => headings.findIndex((h) => re.test(h));
-    expect(at(/out in the field/i)).toBeGreaterThanOrEqual(0);
-    expect(at(/out in the field/i)).toBeLessThan(at(/featured events/i));
-    expect(at(/featured events/i)).toBeLessThan(at(/events through the year/i));
+    expect(at(/featured events/i)).toBe(0);
+    expect(at(/featured events/i)).toBeLessThan(at(/count birds/i));
+    expect(at(/out in the field/i)).toBeLessThan(at(/events through the year/i));
   });
 
   test('arrows and the filmstrip change the photo, with event and credit shown', async ({
@@ -429,4 +431,37 @@ test.describe('page features', () => {
       'partners-title',
     );
   });
+});
+
+test('the Events page has a calendar view with every count on its dates', async ({ page }) => {
+  await page.goto('/events?view=calendar');
+  await expect(page.getByRole('heading', { name: '2026', level: 2 })).toBeVisible();
+  const august = page.locator('li').filter({ has: page.getByRole('heading', { name: /^August/ }) });
+  await expect(august.getByRole('link', { name: 'OBC 2026' })).toHaveAttribute(
+    'href',
+    '/events/onam-bird-count-2026',
+  );
+  await expect(august).toContainText('21–24 August 2026');
+  await page.getByRole('button', { name: 'Previous year' }).click();
+  await expect(page.getByRole('heading', { name: '2025', level: 2 })).toBeVisible();
+});
+
+test('species link to SoIB (or Birds of the World) and eBird; places link to eBird', async ({
+  page,
+}) => {
+  await page.goto('/species?q=House%20Sparrow');
+  const tile = page.locator('main figure').filter({ hasText: 'House Sparrow' }).first();
+  await expect(tile.getByRole('link', { name: /SoIB factsheet/ })).toHaveAttribute(
+    'href',
+    'https://stateofindiasbirds.in/species/houspa/',
+  );
+  await expect(tile.getByRole('link', { name: /eBird/ })).toHaveAttribute(
+    'href',
+    'https://ebird.org/species/houspa/IN',
+  );
+  await page.goto('/events/onam-bird-count-2026');
+  await expect(page.getByRole('link', { name: /Kerala on eBird/ })).toHaveAttribute(
+    'href',
+    'https://ebird.org/region/IN-KL',
+  );
 });

@@ -347,6 +347,43 @@ const note = (slug, paragraphs, source) =>
       ]
     : [];
 
+// ---------------------------------------------------------------- eBird references
+
+/** eBird region codes by name, as written in the raw CSVs (reference-data/ebird-regions.json). */
+const EBIRD_REGIONS = existsSync(join(ROOT, 'reference-data', 'ebird-regions.json'))
+  ? readJson(join(ROOT, 'reference-data', 'ebird-regions.json'))
+  : { countries: {}, states: {}, districts: {} };
+
+/**
+ * eBird species codes (reference-data/ebird-taxonomy-species.csv, from the
+ * public eBird taxonomy), by common name, with the scientific name to check.
+ */
+function loadEbirdTaxonomy() {
+  const file = join(ROOT, 'reference-data', 'ebird-taxonomy-species.csv');
+  const map = new Map();
+  if (!existsSync(file)) {
+    warn('reference-data/ebird-taxonomy-species.csv not found; no eBird/SoIB/BoW species links');
+    return map;
+  }
+  for (const line of readFileSync(file, 'utf8').split(/\r?\n/).slice(1)) {
+    if (!line) continue;
+    const cells = line
+      .match(/("([^"]|"")*"|[^,]*)(,|$)/g)
+      .map((c) => c.replace(/,$/, '').replace(/^"|"$/g, '').replace(/""/g, '"'));
+    map.set(cells[0], { scientificName: cells[1], code: cells[2] });
+  }
+  return map;
+}
+const EBIRD_TAXONOMY = loadEbirdTaxonomy();
+
+/** eBird species code for a common name; the scientific name must agree when known. */
+function ebirdCode(commonName, scientificName) {
+  const t = EBIRD_TAXONOMY.get(commonName);
+  if (!t) return undefined;
+  if (scientificName && key(scientificName) !== key(t.scientificName)) return undefined;
+  return t.code;
+}
+
 // ---------------------------------------------------------------- species reference
 
 const REFERENCE = join(ROOT, 'reference-data', '02_SoIB_2026_main_v0.xlsx');
@@ -470,6 +507,7 @@ async function regional(code, year, dir) {
   const regions = [...byRegion.values()].map((r) => ({
     id: layer?.get(key(r.name)) ?? r.code,
     code: r.code,
+    ebirdRegion: r.code,
     name: r.name,
     checklists: r.checklists ?? null,
     species: r.species ?? null,
@@ -515,7 +553,12 @@ async function regional(code, year, dir) {
     start,
     end,
     asOf,
-    scope: { level: 'state', stateCode: stateCode ?? undefined, stateName },
+    scope: {
+      level: 'state',
+      stateCode: stateCode ?? undefined,
+      stateName,
+      ebirdRegion: overall[0].REGION,
+    },
     headline: {
       eBirders,
       checklists,
@@ -599,6 +642,7 @@ async function national(code, year, dir) {
       warn(`${code} ${year}: "${r['STATE.NAME']}" isn't on the India map; listed in tables only`);
     return {
       id: id ?? `x-${slugify(r['STATE.NAME'])}`,
+      ebirdRegion: EBIRD_REGIONS.states[`India|${r['STATE.NAME']}`] ?? undefined,
       name: r['STATE.NAME'],
       checklists: num(r['LISTS.ALL']),
       species: num(r.SPECIES),
@@ -620,7 +664,7 @@ async function national(code, year, dir) {
     start: daily[0]?.date ?? null,
     end: daily.at(-1)?.date ?? null,
     asOf,
-    scope: { level: 'national' },
+    scope: { level: 'national', ebirdRegion: 'IN' },
     headline: {
       eBirders: o.eBirders,
       checklists: o.checklists,
@@ -708,6 +752,7 @@ async function himalayan(code, year, dir) {
   const countryCode = { India: 'IN', Nepal: 'NP', Bhutan: 'BT' };
   const regions = (rg['Stats (countries)'] ?? []).map((r) => ({
     id: countryCode[r.COUNTRY] ?? slugify(r.COUNTRY),
+    ebirdRegion: EBIRD_REGIONS.countries[r.COUNTRY] ?? countryCode[r.COUNTRY],
     name: r.COUNTRY,
     checklists: num(r['LISTS.ALL']),
     species: num(r.SPECIES),
@@ -1116,6 +1161,22 @@ async function main() {
         asOf: flagship.asOf,
       }
     : { participationByYear: [], topSpecies: [], asOf: null };
+
+  // eBird species codes (used for eBird, SoIB and Birds of the World links).
+  for (const s of speciesList) {
+    const code = ebirdCode(s.commonName, s.scientificName);
+    if (code) s.ebirdCode = code;
+  }
+  const codeByName = new Map(speciesList.map((s) => [s.commonName, s.ebirdCode]));
+  for (const r of results) {
+    for (const s of r.topSpecies) {
+      const code = codeByName.get(s.commonName) ?? ebirdCode(s.commonName, s.scientificName);
+      if (code) s.ebirdCode = code;
+    }
+  }
+  const noCode = speciesList.filter((s) => !s.ebirdCode).map((s) => s.commonName);
+  if (noCode.length)
+    console.log(`  ${noCode.length} species without an eBird code: ${noCode.join(', ')}`);
 
   const write = (file, value) => writeFileSync(join(DEST, file), JSON.stringify(value));
   write('events.json', events);

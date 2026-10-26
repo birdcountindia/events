@@ -26,7 +26,7 @@ describe('EventDetailPage layout variants', () => {
   it('multi-country: participating countries with their real figures', async () => {
     open('himalayan-bird-count-2026');
     expect(await heading(/participating countries/i)).toBeInTheDocument();
-    const bhutan = await screen.findByRole('link', { name: /bhutan/i }, WAIT);
+    const bhutan = await screen.findByRole('link', { name: /bhutan.*checklists/i }, WAIT);
     // HBC_2026_regions.json "Stats (countries)": 107 checklists, 303 species, 12 of 20 states.
     expect(bhutan).toHaveTextContent('107');
     expect(bhutan).toHaveTextContent('303');

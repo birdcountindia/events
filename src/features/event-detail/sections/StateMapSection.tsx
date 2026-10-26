@@ -10,6 +10,8 @@ import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { ArrowRight, CampusIcon, PinIcon } from '@/components/icons';
 import { Section, WithResults, type ResultsQuery } from './Section';
+import { ExternalLink } from '@/components/ui/ExternalLink';
+import { ebirdRegionUrl } from '@/lib/externalLinks';
 import { GeneratedMaps } from './CommonSections';
 
 const RegionMap = lazy(() =>
@@ -128,6 +130,13 @@ function SelectedStatePanel({
               <> · {formatNumber(region.districtsCovered)} districts covered</>
             ) : null}
           </p>
+          {region.ebirdRegion && (
+            <p className="-mt-2 mb-5 text-sm">
+              <ExternalLink href={ebirdRegionUrl(region.ebirdRegion)}>
+                {region.name} on eBird
+              </ExternalLink>
+            </p>
+          )}
         </>
       ) : (
         <p className="mb-4 text-sm text-muted">

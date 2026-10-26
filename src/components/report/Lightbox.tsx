@@ -4,12 +4,15 @@ import type { GalleryPhoto } from '@/api/types';
 import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { BirdImage } from '@/components/media/BirdImage';
 import { ChevronLeft, ChevronRight, CloseIcon } from '@/components/icons';
+import { ExternalLink } from '@/components/ui/ExternalLink';
 
 /** What the viewer needs; event gallery photos and species photos both fit. */
 export type LightboxPhoto = Pick<GalleryPhoto, 'speciesName' | 'image'> &
   Partial<Pick<GalleryPhoto, 'photographer' | 'location'>> & {
     /** Ready-made credit line (e.g. "Photo: Marco Valentini"); replaces "© photographer". */
     credit?: string;
+    /** Links shown under the credit (e.g. SoIB factsheet, eBird). */
+    links?: { label: string; href: string }[];
   };
 
 interface LightboxProps {
@@ -81,6 +84,15 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
                 {[photo.credit ?? (photo.photographer && `© ${photo.photographer}`), photo.location]
                   .filter(Boolean)
                   .join(' · ')}
+              </p>
+            )}
+            {photo.links && photo.links.length > 0 && (
+              <p className="mt-1 flex flex-wrap gap-x-3 text-sm">
+                {photo.links.map((l) => (
+                  <ExternalLink key={l.href} href={l.href}>
+                    {l.label}
+                  </ExternalLink>
+                ))}
               </p>
             )}
           </div>

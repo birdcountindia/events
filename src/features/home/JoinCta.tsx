@@ -4,6 +4,8 @@ import { formatDateRange } from '@/lib/format';
 import { eventLocation } from '@/lib/eventPresentation';
 import { useEvents } from '@/hooks/queries';
 import { ButtonLink } from '@/components/ui/Button';
+import { ExternalLink } from '@/components/ui/ExternalLink';
+import { EBIRD_SUBMIT_URL } from '@/lib/externalLinks';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { Tape } from '@/components/collage/Tape';
 import { FlyingBirds } from '@/components/collage/doodles';
@@ -107,10 +109,13 @@ export function JoinCta() {
           <p className="mt-3 max-w-[28ch] text-sm @2xl:text-base">
             Join an event near you and help us record India’s birds. No experience needed.
           </p>
-          <div className="mt-6">
+          <div className="mt-6 flex flex-wrap gap-3">
             <ButtonLink to="/events?status=upcoming" variant="primary" arrow>
               Explore events
             </ButtonLink>
+            <ExternalLink href={EBIRD_SUBMIT_URL} button>
+              Submit a checklist on eBird
+            </ExternalLink>
           </div>
         </div>
 

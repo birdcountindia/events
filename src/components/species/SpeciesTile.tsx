@@ -3,9 +3,12 @@ import { cn } from '@/lib/cn';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { photoCredit, photoForSpecies } from '@/content/speciesPhotos';
+import { speciesLinks } from '@/lib/externalLinks';
 
 interface SpeciesTileProps {
   species: SpeciesSummary;
+  /** Links to the species' SoIB/Birds of the World and eBird pages (default true). */
+  showLinks?: boolean;
   /** Show the scientific name under the common name (default true). */
   showScientific?: boolean;
   /** Small status label under the name (e.g. "IUCN: VU"). */
@@ -28,6 +31,7 @@ interface SpeciesTileProps {
 export function SpeciesTile({
   species,
   showScientific = true,
+  showLinks = true,
   badge,
   imageAspect = 'aspect-[5/4]',
   credit,
@@ -40,6 +44,8 @@ export function SpeciesTile({
   const src = species.image?.src ?? library?.thumb;
   const creditLine = credit ?? (library ? photoCredit(library.contributor) : undefined);
   const scientificName = species.scientificName || library?.scientificName;
+  // SoIB factsheet (or Birds of the World) and eBird, when the eBird code is known.
+  const links = showLinks ? speciesLinks(species) : [];
   const image = (
     <BirdImage
       src={src}
@@ -87,6 +93,22 @@ export function SpeciesTile({
             title={creditLine}
           >
             {creditLine}
+          </span>
+        )}
+        {links.length > 0 && (
+          <span className="mt-1 flex flex-wrap gap-x-2 text-[0.68rem] leading-tight font-semibold">
+            {links.map((l) => (
+              <a
+                key={l.href}
+                href={l.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-hairline underline-offset-2 hover:decoration-current"
+                aria-label={`${l.label}: ${species.commonName} (opens in a new tab)`}
+              >
+                {l.label} ↗
+              </a>
+            ))}
           </span>
         )}
         {badge && (

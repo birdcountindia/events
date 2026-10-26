@@ -18,6 +18,7 @@ import { Pagination } from '@/components/ui/Pagination';
 import { Lightbox, type LightboxPhoto } from '@/components/report/Lightbox';
 import { photoCredit, withSpeciesPhotos } from '@/content/speciesPhotos';
 import { pageCount, parsePage } from '@/lib/pagination';
+import { speciesLinks } from '@/lib/externalLinks';
 
 import {
   parseSpeciesSort,
@@ -111,6 +112,7 @@ export default function SpeciesPage() {
     speciesName: s.commonName,
     image: s.image!,
     credit: photoCredit(s.image?.credit),
+    links: speciesLinks(s),
   }));
 
   const goToPage = (next: number) => {

@@ -6,7 +6,7 @@ import type { EventStatus, WithStatus } from './status';
 
 export type StatusFilter = 'all' | EventStatus;
 export type CategoryFilter = 'all' | EventCategory;
-export type ViewMode = 'list' | 'grid';
+export type ViewMode = 'list' | 'grid' | 'calendar';
 
 export interface EventFilterState {
   q: string;
@@ -38,7 +38,7 @@ export function parseFilters(params: URLSearchParams): EventFilterState {
     type: type && CATEGORIES.includes(type) ? type : 'all',
     month,
     status: status && STATUSES.includes(status) ? status : 'all',
-    view: params.get('view') === 'grid' ? 'grid' : 'list',
+    view: (['grid', 'calendar'] as const).find((v) => v === params.get('view')) ?? 'list',
   };
 }
 

@@ -20,6 +20,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading';
 import { EventListItem } from '@/components/events/EventListItem';
 import { EventCard } from '@/components/events/EventCard';
 import { EventFiltersBar } from './EventFiltersBar';
+import { EventCalendar } from './EventCalendar';
 
 const GROUPS: { status: EventStatus; title: string }[] = [
   { status: 'ongoing', title: 'Happening now' },
@@ -40,7 +41,7 @@ function ViewToggle({
       aria-label="Layout"
       className="flex border-2 border-line text-xs font-bold uppercase"
     >
-      {(['list', 'grid'] as const).map((v) => (
+      {(['list', 'grid', 'calendar'] as const).map((v) => (
         <button
           key={v}
           type="button"
@@ -141,6 +142,8 @@ export default function EventsPage() {
         >
           Try another event, month or type of count.
         </EmptyState>
+      ) : filters.view === 'calendar' ? (
+        <EventCalendar events={results} />
       ) : (
         <div className="space-y-10">
           {grouped.map((g) => (

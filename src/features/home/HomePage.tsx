@@ -15,9 +15,9 @@ export default function HomePage() {
   usePageTitle(null);
   return (
     <div className="space-y-12">
+      <FeaturedEvents />
       <PhotoBanner />
       <BirdingMomentsCarousel />
-      <FeaturedEvents />
       <EventCarousel />
       <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-[1fr_1.25fr_0.8fr]">
         <Suspense

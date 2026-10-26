@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { cn } from '@/lib/cn';
 import { formatDateRange } from '@/lib/format';
@@ -142,7 +143,13 @@ export function EventCarousel() {
         className="mb-5"
       >
         {events && events.length > 0 && (
-          <div className="flex gap-2">
+          <div className="flex items-center gap-2">
+            <Link
+              to="/events?view=calendar"
+              className="mr-2 text-sm font-semibold underline underline-offset-4"
+            >
+              Calendar view
+            </Link>
             {arrow(-1)}
             {arrow(1)}
           </div>

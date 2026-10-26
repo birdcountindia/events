@@ -6,6 +6,8 @@ import type { EventWithStatus } from '@/hooks/queries';
 import { useEvent } from '@/hooks/queries';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { ButtonLink } from '@/components/ui/Button';
+import { ExternalLink } from '@/components/ui/ExternalLink';
+import { ebirdRegionUrl } from '@/lib/externalLinks';
 import { Chip } from '@/components/ui/Chip';
 import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 import { StatusChip } from '@/components/events/StatusChip';
@@ -118,11 +120,18 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
             </div>
           )}
 
-          {hasResults && (
-            <div className="mt-7">
-              <ButtonLink to={`/events/${event.slug}/results`} variant="primary" arrow>
-                View results
-              </ButtonLink>
+          {(hasResults || event.scope.ebirdRegion) && (
+            <div className="mt-7 flex flex-wrap gap-3">
+              {hasResults && (
+                <ButtonLink to={`/events/${event.slug}/results`} variant="primary" arrow>
+                  View results
+                </ButtonLink>
+              )}
+              {event.scope.ebirdRegion && (
+                <ExternalLink href={ebirdRegionUrl(event.scope.ebirdRegion)} button>
+                  {event.scope.stateName ?? 'India'} on eBird
+                </ExternalLink>
+              )}
             </div>
           )}
         </div>

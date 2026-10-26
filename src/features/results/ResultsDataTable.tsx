@@ -1,6 +1,8 @@
 import type { Campus, EventResults, RegionStat } from '@/api/types';
 import { formatNumber } from '@/lib/format';
 import { DataTable, type Column } from '@/components/ui/DataTable';
+import { ExternalLink } from '@/components/ui/ExternalLink';
+import { ebirdRegionUrl } from '@/lib/externalLinks';
 
 /** Missing from the outputs (not zero). */
 const missingCell = (v: number | null | undefined) =>
@@ -59,6 +61,18 @@ const REGION_COLUMNS: Column<RegionStat>[] = [
     value: (r) => r.eBirders,
     align: 'right',
     render: (r) => missingCell(r.eBirders),
+  },
+  {
+    key: 'ebird',
+    header: 'eBird',
+    value: () => null,
+    sortable: false,
+    render: (r) =>
+      r.ebirdRegion ? (
+        <ExternalLink href={ebirdRegionUrl(r.ebirdRegion)} className="text-xs">
+          View
+        </ExternalLink>
+      ) : null,
   },
 ];
 

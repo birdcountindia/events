@@ -28,7 +28,7 @@ const STEPS = [
   {
     icon: Feather,
     title: 'Share your list',
-    body: 'Upload a complete checklist to eBird. Every list adds to the picture.',
+    body: 'Upload a complete checklist to eBird (ebird.org/india). Every list adds to the picture.',
   },
 ];
 
