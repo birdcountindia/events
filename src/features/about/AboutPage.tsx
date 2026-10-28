@@ -88,7 +88,8 @@ export default function AboutPage() {
             height={HORNBILL_PHOTO.height}
             loading="lazy"
             decoding="async"
-            className="aspect-[4/3] w-full border-2 border-line object-cover shadow-brut"
+            style={{ aspectRatio: `${HORNBILL_PHOTO.width} / ${HORNBILL_PHOTO.height}` }}
+            className="h-auto w-full border-2 border-line object-cover shadow-brut"
           />
           <figcaption>
             <PhotoCredit photo={HORNBILL_PHOTO} className="mt-2" />

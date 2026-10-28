@@ -33,7 +33,6 @@ const DEFAULT_SERIES = 'gbbc';
 
 /** Species shown per page; only the current page's thumbnails are rendered. */
 export const SPECIES_PER_PAGE = 50;
-const TILE_ASPECT = 'aspect-[3/2]'; // matches the 480x320 / 960x640 photos
 
 /**
  * Species explorer: every species in the catalogue plus the local photo
@@ -205,7 +204,7 @@ export default function SpeciesPage() {
           className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-5"
         >
           {Array.from({ length: 10 }, (_, i) => (
-            <SpeciesTileSkeleton key={i} imageAspect={TILE_ASPECT} />
+            <SpeciesTileSkeleton key={i} />
           ))}
         </LoadingRegion>
       ) : species.length === 0 ? (
@@ -229,7 +228,6 @@ export default function SpeciesPage() {
                   <SpeciesTile
                     species={s}
                     badge={statusBadge(s, sort)}
-                    imageAspect={TILE_ASPECT}
                     loadWhenNear
                     credit={s.image?.src ? photoCredit(s.image.credit) : undefined}
                     onOpen={photoIndex >= 0 ? () => setOpenPhoto(photoIndex) : undefined}

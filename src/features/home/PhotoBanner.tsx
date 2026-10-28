@@ -28,7 +28,11 @@ export function PhotoBanner() {
             </ButtonLink>
           </div>
         </div>
-        <div className="relative order-1 h-64 sm:h-80 md:order-2 md:h-auto md:min-h-[26rem] lg:min-h-[30rem]">
+        <div
+          className="relative order-1 md:order-2 md:self-center"
+          // The frame takes the photo's own shape, so the photo isn't cropped.
+          style={{ aspectRatio: `${photo.width} / ${photo.height}` }}
+        >
           <img
             src={photo.src}
             alt={photo.alt}
@@ -37,7 +41,7 @@ export function PhotoBanner() {
             // React 18 only forwards the lowercase attribute.
             {...{ fetchpriority: 'high' }}
             decoding="async"
-            className="absolute inset-0 h-full w-full object-cover object-[45%_40%]"
+            className="absolute inset-0 h-full w-full object-cover"
           />
         </div>
       </div>

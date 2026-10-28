@@ -72,7 +72,7 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
           caption={photo.image.src ? undefined : photo.speciesName}
           silhouette={photo.image.placeholder?.silhouette}
           tone={photo.image.placeholder?.tone}
-          aspect="aspect-[16/10]"
+          aspect="aspect-[3/2]"
           priority
           imgClassName="object-contain bg-black"
         />

@@ -207,7 +207,11 @@ export function BirdingMomentsCarousel() {
         onPointerUp={onPointerUp}
         onPointerCancel={() => (swipeStart.current = null)}
       >
-        <div className="relative aspect-[16/10] bg-surface-2 md:aspect-auto md:min-h-[24rem]">
+        <div
+          className="relative bg-surface-2 md:self-center"
+          // The frame takes the photo's own shape, so the photo isn't cropped.
+          style={{ aspectRatio: `${moment.photo.width} / ${moment.photo.height}` }}
+        >
           <img
             key={moment.id}
             src={moment.photo.src}
@@ -293,7 +297,7 @@ export function BirdingMomentsCarousel() {
                   width={240}
                   height={160}
                   loading="lazy"
-                  className={cn('h-10 w-14 shrink-0 object-cover', !active && 'opacity-80')}
+                  className={cn('h-10 w-[3.75rem] shrink-0 object-cover', !active && 'opacity-80')}
                 />
                 {active && (
                   <span

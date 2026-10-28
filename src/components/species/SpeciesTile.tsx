@@ -5,6 +5,9 @@ import { Skeleton } from '@/components/ui/Skeleton';
 import { photoCredit, photoForSpecies } from '@/content/speciesPhotos';
 import { speciesLinks } from '@/lib/externalLinks';
 
+/** The species photos are 480×320 / 960×640 (3:2): frames match so nothing is cropped. */
+const SPECIES_PHOTO_ASPECT = 'aspect-[3/2]';
+
 interface SpeciesTileProps {
   species: SpeciesSummary;
   /** Links to the species' SoIB/Birds of the World and eBird pages (default true). */
@@ -13,7 +16,7 @@ interface SpeciesTileProps {
   showScientific?: boolean;
   /** Small status label under the name (e.g. "IUCN: VU"). */
   badge?: string | null;
-  /** Tailwind aspect utility for the photo (default 5:4). */
+  /** Tailwind aspect utility for the photo (default 3:2, the species photos' shape). */
   imageAspect?: string;
   /**
    * Photo credit line under the names, e.g. "Photo: Marco Valentini". Tiles
@@ -33,7 +36,7 @@ export function SpeciesTile({
   showScientific = true,
   showLinks = true,
   badge,
-  imageAspect = 'aspect-[5/4]',
+  imageAspect = SPECIES_PHOTO_ASPECT,
   credit,
   loadWhenNear,
   onOpen,
@@ -121,7 +124,11 @@ export function SpeciesTile({
   );
 }
 
-export function SpeciesTileSkeleton({ imageAspect = 'aspect-[5/4]' }: { imageAspect?: string }) {
+export function SpeciesTileSkeleton({
+  imageAspect = SPECIES_PHOTO_ASPECT,
+}: {
+  imageAspect?: string;
+}) {
   return (
     <div>
       <Skeleton className={cn(imageAspect, 'w-full')} />
