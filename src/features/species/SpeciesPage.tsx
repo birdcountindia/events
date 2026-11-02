@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { matchesQuery } from '@/api/client';
-import { useEvents, useSpecies } from '@/hooks/queries';
+import { useEventResults, useEvents, useSpecies } from '@/hooks/queries';
 import { useDebouncedValue } from '@/hooks/useDebouncedValue';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -52,7 +52,7 @@ export default function SpeciesPage() {
     if (urlQ !== debounced.trim()) setQuery(urlQ);
   }
   const sort = parseSpeciesSort(params.get('sort'));
-  const { data, isPending, isError, refetch, isRefetching } = useSpecies();
+  const { data, isPending: speciesPending, isError, refetch, isRefetching } = useSpecies();
   const catalogue = useMemo(() => (data ? withSpeciesPhotos(data) : undefined), [data]);
   const gridTop = useRef<HTMLParagraphElement>(null);
   const [openPhoto, setOpenPhoto] = useState<number | null>(null);
@@ -68,38 +68,84 @@ export default function SpeciesPage() {
     if (next.toString() !== params.toString()) setParams(next, { replace: true });
   }, [debounced, params, setParams]);
 
-  // Events whose name matches the search: their species are included too.
-  const matchedEvents = useMemo(
-    () =>
-      debounced.trim()
-        ? (events ?? []).filter((e) => matchesQuery(debounced, e.name, e.shortName))
-        : [],
-    [events, debounced],
-  );
-
-  // With no search, show the latest Great Backyard Bird Count's species.
-  const defaultEvent = useMemo(
+  // Counts with a species list, newest first, for the Event dropdown.
+  const eventOptions = useMemo(
     () =>
       [...(events ?? [])]
-        .filter((e) => e.seriesId === DEFAULT_SERIES && e.hasResults !== false)
-        .sort((a, b) => b.startDate.localeCompare(a.startDate))[0],
+        .filter(
+          (e) =>
+            e.hasResults !== false &&
+            !e.subEvents?.length &&
+            e.stats.some((k) => k.key === 'species'),
+        )
+        .sort((a, b) => b.startDate.localeCompare(a.startDate)),
     [events],
   );
+  // With nothing chosen and no search, show the latest Great Backyard Bird Count.
+  const defaultEvent = useMemo(
+    () => eventOptions.find((e) => e.seriesId === DEFAULT_SERIES),
+    [eventOptions],
+  );
   const searching = debounced.trim() !== '';
+  const eventParam = params.get('event');
+  // ?event=all → every species; ?event=<slug> → that count; nothing → GBBC
+  // (or, while searching without a choice, every count, as before).
+  const selectedEvent =
+    eventParam === 'all'
+      ? undefined
+      : eventParam
+        ? eventOptions.find((e) => e.slug === eventParam)
+        : searching
+          ? undefined
+          : defaultEvent;
+  const eventValue = selectedEvent?.slug ?? 'all';
+  // That count's own reporting frequencies, so "Most reported" ranks within it.
+  const selectedResults = useEventResults(selectedEvent?.slug, Boolean(selectedEvent));
+  const eventFrequency = useMemo(
+    () =>
+      new Map((selectedResults.data?.topSpecies ?? []).map((sp) => [sp.commonName, sp.frequency])),
+    [selectedResults.data],
+  );
+
+  // Searching across all counts also matches event names (their species are included).
+  const matchedEvents = useMemo(
+    () =>
+      searching && !selectedEvent
+        ? (events ?? []).filter((e) => matchesQuery(debounced, e.name, e.shortName))
+        : [],
+    [events, debounced, searching, selectedEvent],
+  );
 
   const species = useMemo(() => {
-    const eventSlugs = new Set(
-      searching ? matchedEvents.map((e) => e.slug) : defaultEvent ? [defaultEvent.slug] : [],
-    );
-    const hits = (catalogue ?? []).filter((s) =>
-      searching
-        ? matchesQuery(debounced, s.commonName, s.scientificName) ||
-          (s.eventSlugs ?? []).some((slug) => eventSlugs.has(slug))
-        : // Until the events load, nothing is filtered rather than everything hidden.
-          !defaultEvent || (s.eventSlugs ?? []).includes(defaultEvent.slug),
+    const matched = new Set(matchedEvents.map((e) => e.slug));
+    const pool = selectedEvent
+      ? (catalogue ?? [])
+          .filter((sp) => (sp.eventSlugs ?? []).includes(selectedEvent.slug))
+          .map((sp) => ({
+            ...sp,
+            // Rank by this count's own figures.
+            eventSlugs: [selectedEvent.slug],
+            frequency: eventFrequency.get(sp.commonName) ?? null,
+          }))
+      : (catalogue ?? []);
+    const hits = pool.filter(
+      (sp) =>
+        !searching ||
+        matchesQuery(debounced, sp.commonName, sp.scientificName) ||
+        (sp.eventSlugs ?? []).some((slug) => matched.has(slug)),
     );
     return sortSpecies(hits, sort);
-  }, [catalogue, debounced, sort, matchedEvents, searching, defaultEvent]);
+  }, [catalogue, debounced, sort, matchedEvents, searching, selectedEvent, eventFrequency]);
+
+  // Wait for the chosen count's own figures too, so the order doesn't jump.
+  const isPending = speciesPending || (Boolean(selectedEvent) && selectedResults.isPending);
+
+  const chooseEvent = (value: string) => {
+    const next = new URLSearchParams(params);
+    next.set('event', value);
+    next.delete('page');
+    setParams(next, { replace: true });
+  };
 
   const pages = pageCount(species.length, SPECIES_PER_PAGE);
   const page = parsePage(params.get('page'), pages);
@@ -147,15 +193,29 @@ export default function SpeciesPage() {
       <div className="flex flex-wrap items-end gap-3">
         <SearchInput
           label="Search species"
-          placeholder="Search by species or event name (e.g. Onam, GBBC)…"
+          placeholder={
+            selectedEvent
+              ? `Search species in ${selectedEvent.shortName ?? selectedEvent.name}…`
+              : 'Search by species or event name (e.g. Myna, Onam)…'
+          }
           value={query}
           onChange={setQuery}
           onClear={() => setQuery('')}
           className="min-w-0 flex-1 basis-72"
         />
         <Select
+          label="Event"
+          className="w-full sm:w-64"
+          value={eventValue}
+          options={[
+            { value: 'all', label: 'All events' },
+            ...eventOptions.map((e) => ({ value: e.slug, label: e.name })),
+          ]}
+          onChange={chooseEvent}
+        />
+        <Select
           label="Sort by"
-          className="w-52"
+          className="w-full sm:w-52"
           value={sort}
           options={SPECIES_SORT_OPTIONS}
           onChange={(v) => {
@@ -172,9 +232,7 @@ export default function SpeciesPage() {
         {isPending
           ? 'Loading species…'
           : `${species.length.toLocaleString('en-IN')} species${
-              !searching && defaultEvent
-                ? ` recorded at ${defaultEvent.shortName ?? defaultEvent.name}`
-                : ''
+              selectedEvent ? ` recorded at ${selectedEvent.shortName ?? selectedEvent.name}` : ''
             }${
               pages > 1
                 ? ` · showing ${start + 1}–${start + shown.length} (page ${page} of ${pages})`
@@ -186,7 +244,7 @@ export default function SpeciesPage() {
                     .map((e) => e.shortName ?? e.name)
                     .join(', ')}${matchedEvents.length > 3 ? ' and more' : ''}`
                 : ''
-            }${!searching && defaultEvent ? ' · search to see other events and species' : ''}`}
+            }`}
       </p>
       {isClassificationSort(sort) && (
         <p className="-mt-6 text-xs text-muted">

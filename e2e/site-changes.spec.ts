@@ -500,3 +500,21 @@ test('each event has a downloadable JPG results card', async ({ page }) => {
   const bytes = readFileSync(await download.path());
   expect(bytes.subarray(0, 3).toString('hex')).toBe('ffd8ff'); // JPEG signature
 });
+
+test('species: pick an event from the dropdown, then search within it', async ({ page }) => {
+  await page.goto('/species');
+  const event = page.getByLabel('Event', { exact: true });
+  await expect(event).toHaveValue('gbbc-2026');
+  await expect(event.locator('option')).toContainText(['All events', 'Onam Bird Count 2026']);
+  await event.selectOption('onam-bird-count-2026');
+  await expect(page).toHaveURL(/event=onam-bird-count-2026/);
+  const status = page.getByRole('status').first();
+  await expect(status).toContainText('251 species recorded at OBC 2026');
+  // Ranked by Onam's own reporting frequency: House Crow first, as on the event page.
+  await expect(page.locator('main figcaption').first()).toContainText('House Crow');
+  await page.getByRole('searchbox', { name: /search species/i }).fill('barbet');
+  await expect(status).toContainText('3 species recorded at OBC 2026');
+  await event.selectOption('all');
+  await page.getByRole('searchbox', { name: /search species/i }).fill('');
+  await expect(status).toContainText('1,381 species');
+});
