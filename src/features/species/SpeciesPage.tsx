@@ -191,6 +191,16 @@ export default function SpeciesPage() {
       </div>
 
       <div className="flex flex-wrap items-end gap-3">
+        <Select
+          label="Event"
+          className="w-full sm:w-80"
+          value={eventValue}
+          options={[
+            { value: 'all', label: 'All events' },
+            ...eventOptions.map((e) => ({ value: e.slug, label: e.name })),
+          ]}
+          onChange={chooseEvent}
+        />
         <SearchInput
           label="Search species"
           placeholder={
@@ -201,17 +211,7 @@ export default function SpeciesPage() {
           value={query}
           onChange={setQuery}
           onClear={() => setQuery('')}
-          className="min-w-0 flex-1 basis-72"
-        />
-        <Select
-          label="Event"
-          className="w-full sm:w-64"
-          value={eventValue}
-          options={[
-            { value: 'all', label: 'All events' },
-            ...eventOptions.map((e) => ({ value: e.slug, label: e.name })),
-          ]}
-          onChange={chooseEvent}
+          className="min-w-0 flex-1 basis-64"
         />
         <Select
           label="Sort by"
