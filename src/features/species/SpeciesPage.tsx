@@ -193,7 +193,7 @@ export default function SpeciesPage() {
       <div className="flex flex-wrap items-end gap-3">
         <Select
           label="Event"
-          className="w-full sm:w-80"
+          className="w-full sm:w-[28rem]"
           value={eventValue}
           options={[
             { value: 'all', label: 'All events' },
