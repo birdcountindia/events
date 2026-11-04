@@ -157,6 +157,7 @@ export default function SpeciesPage() {
     speciesName: s.commonName,
     image: s.image!,
     credit: photoCredit(s.image?.credit),
+    contributor: s.image?.credit,
     links: speciesLinks(s),
   }));
 
@@ -287,7 +288,6 @@ export default function SpeciesPage() {
                     species={s}
                     badge={statusBadge(s, sort)}
                     loadWhenNear
-                    credit={s.image?.src ? photoCredit(s.image.credit) : undefined}
                     onOpen={photoIndex >= 0 ? () => setOpenPhoto(photoIndex) : undefined}
                   />
                 </li>

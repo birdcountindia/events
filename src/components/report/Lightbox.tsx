@@ -11,6 +11,8 @@ export type LightboxPhoto = Pick<GalleryPhoto, 'speciesName' | 'image'> &
   Partial<Pick<GalleryPhoto, 'photographer' | 'location'>> & {
     /** Ready-made credit line (e.g. "Photo: Marco Valentini"); replaces "© photographer". */
     credit?: string;
+    /** Photographer's name for the label on the photo (falls back to `photographer`). */
+    contributor?: string | null;
     /** Links shown under the credit (e.g. SoIB factsheet, eBird). */
     links?: { label: string; href: string }[];
   };
@@ -74,6 +76,8 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
           tone={photo.image.placeholder?.tone}
           aspect="aspect-[3/2]"
           priority
+          credit={photo.contributor ?? photo.photographer}
+          creditSize="lg"
           imgClassName="object-contain bg-black"
         />
         <div className="flex flex-wrap items-center justify-between gap-3 p-4">

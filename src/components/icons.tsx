@@ -147,6 +147,12 @@ export const ImageIcon = (p: IconProps) => (
     <circle cx="15.5" cy="9" r="1.5" />
   </Icon>
 );
+export const CameraIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M4 8h3l1.5-2.5h7L17 8h3v11H4z" />
+    <circle cx="12" cy="13" r="3.2" />
+  </Icon>
+);
 export const ClipboardIcon = (p: IconProps) => (
   <Icon {...p}>
     <rect x="5" y="4.5" width="14" height="16.5" rx="1" />

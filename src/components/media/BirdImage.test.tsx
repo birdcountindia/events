@@ -47,3 +47,24 @@ describe('BirdImage loadWhenNear', () => {
     expect(imgs).toEqual(['/thumb.jpg', '/full.jpg']);
   });
 });
+
+describe('BirdImage credit', () => {
+  it('draws the photographer on the photo, hidden from screen readers', () => {
+    mockObserver();
+    const { container } = render(
+      <BirdImage src="/thumb.jpg" alt="Myna" credit="Marco Valentini" />,
+    );
+    const label = container.querySelector('[data-photo-credit]');
+    expect(label).toHaveTextContent('Marco Valentini');
+    expect(label).toHaveAttribute('aria-hidden', 'true');
+    expect(label).toHaveClass('pointer-events-none');
+  });
+
+  it('shows no label without a credit or on a placeholder', () => {
+    mockObserver();
+    const none = render(<BirdImage src="/thumb.jpg" alt="Myna" />);
+    expect(none.container.querySelector('[data-photo-credit]')).toBeNull();
+    const placeholder = render(<BirdImage alt="Myna" credit="Marco Valentini" />);
+    expect(placeholder.container.querySelector('[data-photo-credit]')).toBeNull();
+  });
+});

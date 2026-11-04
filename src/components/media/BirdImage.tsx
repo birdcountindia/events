@@ -3,6 +3,7 @@ import { cn } from '@/lib/cn';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { BirdSilhouette } from '@/components/collage/birds';
 import { useNearViewport } from '@/hooks/useNearViewport';
+import { CameraIcon } from '@/components/icons';
 
 import type { ImageTone, SilhouetteKind as Silhouette } from '@/api/types';
 
@@ -27,6 +28,14 @@ export interface BirdImageProps {
   loadWhenNear?: boolean;
   /** Already-loaded smaller image to show while `src` loads (e.g. a thumbnail). */
   placeholderSrc?: string | null;
+  /**
+   * Photographer's name, drawn as a small label in the bottom-right corner of
+   * the photo (not on placeholders). The label is hidden from screen readers:
+   * the surrounding component states the credit once in text.
+   */
+  credit?: string | null;
+  /** Label size: 'sm' for tiles, 'lg' for the enlarged view. */
+  creditSize?: 'sm' | 'lg';
   className?: string;
   imgClassName?: string;
   style?: CSSProperties;
@@ -93,6 +102,8 @@ export function BirdImage({
   priority,
   loadWhenNear,
   placeholderSrc,
+  credit,
+  creditSize = 'sm',
   className,
   imgClassName,
   style,
@@ -170,6 +181,23 @@ export function BirdImage({
               className="absolute inset-0 mix-blend-screen"
               style={{ background: DUOTONE_TINT[tone] }}
             />
+          )}
+          {credit && (
+            <span
+              aria-hidden
+              data-photo-credit
+              title={credit}
+              className={cn(
+                // Never blocks a click on the photo; readable on light and dark photos.
+                'pointer-events-none absolute flex max-w-[calc(100%-0.75rem)] items-center gap-1 bg-black/65 leading-tight text-white',
+                creditSize === 'lg'
+                  ? 'right-2 bottom-2 px-2 py-1 text-xs sm:text-sm'
+                  : 'right-1 bottom-1 px-1 py-0.5 text-[0.6rem]',
+              )}
+            >
+              <CameraIcon className="shrink-0" />
+              <span className="truncate">{credit}</span>
+            </span>
           )}
         </>
       )}

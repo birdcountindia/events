@@ -310,11 +310,10 @@ test.describe('page features', () => {
     const tile = page.getByRole('button', { name: /^Enlarge photo:/ }).nth(1);
     const name = (await tile.getAttribute('aria-label'))!.replace('Enlarge photo: ', '');
     const thumbSrc = (await tile.locator('img').getAttribute('src'))!;
-    // Each tile carries its photographer credit from the contributor sheet.
-    const credit = await tile
-      .locator('xpath=ancestor::figure')
-      .getByText(/^Photo: /)
-      .innerText();
+    // Each tile carries its photographer's name on the photo, from the contributor sheet.
+    const photographer = (await tile.locator('[data-photo-credit]').innerText()).trim();
+    expect(photographer).not.toBe('');
+    const credit = `Photo: ${photographer}`;
     await tile.click();
     const dialog = page.getByRole('dialog', { name: new RegExp(`^Photo .*: ${name}$`) });
     // (The thumbnail may sit behind it, unnamed, until the large file arrives.)
@@ -323,6 +322,8 @@ test.describe('page features', () => {
       thumbSrc.replace('cropped_480x320/cropped_480x320', 'cropped_960x640/cropped_960x640'),
     );
     await expect(dialog.getByText(credit, { exact: true })).toBeVisible();
+    // …and a larger label on the enlarged photo too.
+    await expect(dialog.locator('[data-photo-credit]')).toHaveText(photographer);
     await page.keyboard.press('Escape');
     await expect(dialog).toBeHidden();
 
@@ -334,7 +335,23 @@ test.describe('page features', () => {
         .getByRole('button', { name: 'Enlarge photo: Yellow-bellied Fairy-Fantail' })
         .locator('img'),
     ).toHaveAttribute('src', /Yellow-bellied%20Fairy-Fantail\.jpg$/);
-    await expect(page.locator('main figcaption').first()).toContainText('Photo: Rajkumar Das');
+    const fantail = page.locator('main figure').first();
+    // The name sits on the photo (bottom right), not as a line under it.
+    const label = fantail.locator('[data-photo-credit]');
+    await expect(label).toHaveText('Rajkumar Das');
+    await expect(label).toHaveCSS('pointer-events', 'none');
+    const [img, tag] = await Promise.all([
+      fantail.locator('img').boundingBox(),
+      label.boundingBox(),
+    ]);
+    expect(tag!.x + tag!.width).toBeLessThanOrEqual(img!.x + img!.width);
+    expect(tag!.y + tag!.height).toBeLessThanOrEqual(img!.y + img!.height);
+    expect(tag!.x).toBeGreaterThan(img!.x + img!.width / 2);
+    // Screen readers get the credit once, as text under the photo.
+    await expect(fantail.locator('figcaption')).toContainText('Photo: Rajkumar Das');
+    await expect(fantail.locator('figcaption').getByText('Photo: Rajkumar Das')).toHaveClass(
+      /sr-only/,
+    );
     await expect(page.locator('main')).not.toContainText(/undefined|null/);
   });
 
@@ -449,7 +466,9 @@ test('the Events page has a calendar view with every count on its dates', async 
   );
   await expect(august).toContainText('21–24 August 2026');
   // Magh Bihu (14–17 Jan) and PBC (15–18 Jan) overlap: those days split diagonally.
-  const january = page.locator('li').filter({ has: page.getByRole('heading', { name: /^January/ }) });
+  const january = page
+    .locator('li')
+    .filter({ has: page.getByRole('heading', { name: /^January/ }) });
   const shared = january.locator('[data-events="2"]');
   await expect(shared).toHaveCount(3);
   expect(await shared.first().evaluate((el) => getComputedStyle(el).backgroundImage)).toContain(
