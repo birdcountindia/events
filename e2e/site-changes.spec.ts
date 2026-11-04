@@ -310,10 +310,8 @@ test.describe('page features', () => {
     const tile = page.getByRole('button', { name: /^Enlarge photo:/ }).nth(1);
     const name = (await tile.getAttribute('aria-label'))!.replace('Enlarge photo: ', '');
     const thumbSrc = (await tile.locator('img').getAttribute('src'))!;
-    // Each tile carries its photographer's name on the photo, from the contributor sheet.
-    const photographer = (await tile.locator('[data-photo-credit]').innerText()).trim();
-    expect(photographer).not.toBe('');
-    const credit = `Photo: ${photographer}`;
+    // Thumbnails carry no credit label; the enlarged view does.
+    await expect(tile.locator('[data-photo-credit]')).toHaveCount(0);
     await tile.click();
     const dialog = page.getByRole('dialog', { name: new RegExp(`^Photo .*: ${name}$`) });
     // (The thumbnail may sit behind it, unnamed, until the large file arrives.)
@@ -321,9 +319,18 @@ test.describe('page features', () => {
       'src',
       thumbSrc.replace('cropped_480x320/cropped_480x320', 'cropped_960x640/cropped_960x640'),
     );
-    await expect(dialog.getByText(credit, { exact: true })).toBeVisible();
-    // …and a larger label on the enlarged photo too.
-    await expect(dialog.locator('[data-photo-credit]')).toHaveText(photographer);
+    await expect(dialog.locator('[data-photo-credit]')).toHaveText(/ \/ Macaulay Library$/);
+    // The details panel beside the photo.
+    await expect(dialog.getByRole('heading', { name, level: 2 })).toBeVisible();
+    await expect(dialog.getByText('Reporting frequency', { exact: true })).toBeVisible();
+    await expect(dialog.getByText('of checklists in GBBC 2026')).toBeVisible();
+    for (const term of ['IUCN Red List', 'SoIB priority', 'Endemic', 'Migratory status']) {
+      await expect(dialog.getByRole('term').filter({ hasText: term })).toBeVisible();
+    }
+    await expect(dialog.getByRole('link', { name: /eBird species page/ })).toHaveAttribute(
+      'href',
+      /^https:\/\/ebird\.org\/species\//,
+    );
     await page.keyboard.press('Escape');
     await expect(dialog).toBeHidden();
 
@@ -336,22 +343,31 @@ test.describe('page features', () => {
         .locator('img'),
     ).toHaveAttribute('src', /Yellow-bellied%20Fairy-Fantail\.jpg$/);
     const fantail = page.locator('main figure').first();
-    // The name sits on the photo (bottom right), not as a line under it.
-    const label = fantail.locator('[data-photo-credit]');
-    await expect(label).toHaveText('Rajkumar Das');
+    // Tiles: no label on the photo, no scientific name, no credit line.
+    await expect(fantail.locator('[data-photo-credit]')).toHaveCount(0);
+    await expect(fantail).not.toContainText('Chelidorhynx');
+    await expect(fantail).not.toContainText('Rajkumar Das');
+    // Enlarged: "Photographer / Macaulay Library" in the bottom-left corner of the photo.
+    await fantail.getByRole('button', { name: /^Enlarge photo:/ }).click();
+    const big = page.getByRole('dialog');
+    const label = big.locator('[data-photo-credit]');
+    await expect(label).toHaveText('Rajkumar Das / Macaulay Library');
+    await expect(label).toHaveAttribute('aria-hidden', 'true');
     await expect(label).toHaveCSS('pointer-events', 'none');
     const [img, tag] = await Promise.all([
-      fantail.locator('img').boundingBox(),
+      big.locator('img').last().boundingBox(),
       label.boundingBox(),
     ]);
-    expect(tag!.x + tag!.width).toBeLessThanOrEqual(img!.x + img!.width);
+    expect(tag!.x).toBeGreaterThanOrEqual(img!.x);
+    expect(tag!.x + tag!.width).toBeLessThan(img!.x + img!.width / 2 + tag!.width);
     expect(tag!.y + tag!.height).toBeLessThanOrEqual(img!.y + img!.height);
-    expect(tag!.x).toBeGreaterThan(img!.x + img!.width / 2);
-    // Screen readers get the credit once, as text under the photo.
-    await expect(fantail.locator('figcaption')).toContainText('Photo: Rajkumar Das');
-    await expect(fantail.locator('figcaption').getByText('Photo: Rajkumar Das')).toHaveClass(
-      /sr-only/,
-    );
+    expect(tag!.y).toBeGreaterThan(img!.y + img!.height / 2);
+    // The panel names the species in full and states the credit once, in text.
+    await expect(big.getByText('Chelidorhynx hypoxanthus')).toBeVisible();
+    await expect(
+      big.locator('section p').filter({ hasText: 'Rajkumar Das / Macaulay Library' }),
+    ).toBeVisible();
+    await page.keyboard.press('Escape');
     await expect(page.locator('main')).not.toContainText(/undefined|null/);
   });
 

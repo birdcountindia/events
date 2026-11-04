@@ -2,7 +2,7 @@ import type { SpeciesSummary } from '@/api/types';
 import { cn } from '@/lib/cn';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Skeleton } from '@/components/ui/Skeleton';
-import { CONTRIBUTOR_UNKNOWN, photoCredit, photoForSpecies } from '@/content/speciesPhotos';
+import { photoForSpecies } from '@/content/speciesPhotos';
 import { speciesLinks } from '@/lib/externalLinks';
 
 /** The species photos are 480×320 / 960×640 (3:2): frames match so nothing is cropped. */
@@ -12,7 +12,7 @@ interface SpeciesTileProps {
   species: SpeciesSummary;
   /** Links to the species' SoIB/Birds of the World and eBird pages (default true). */
   showLinks?: boolean;
-  /** Show the scientific name under the common name (default true). */
+  /** Show the scientific name under the common name (default false). */
   showScientific?: boolean;
   /** Small status label under the name (e.g. "IUCN: VU"). */
   badge?: string | null;
@@ -26,12 +26,12 @@ interface SpeciesTileProps {
 }
 
 /**
- * Photo tile: image (with the photographer's name on it), common name and
- * scientific name. The credit comes from the photo library's contributor sheet.
+ * Photo tile: image, common name and reference links. The photo credit and
+ * the full details appear in the enlarged view.
  */
 export function SpeciesTile({
   species,
-  showScientific = true,
+  showScientific = false,
   showLinks = true,
   badge,
   imageAspect = SPECIES_PHOTO_ASPECT,
@@ -42,9 +42,6 @@ export function SpeciesTile({
   // No photo from the data: use the species photo library (with its credit).
   const library = species.image?.src ? undefined : photoForSpecies(species);
   const src = species.image?.src ?? library?.thumb;
-  // Photographer: from the photo attached to the species, or the library photo.
-  const hasPhoto = Boolean(src);
-  const contributor = species.image?.src ? species.image.credit : library?.contributor;
   const scientificName = species.scientificName || library?.scientificName;
   // SoIB factsheet (or Birds of the World) and eBird, when the eBird code is known.
   const links = showLinks ? speciesLinks(species) : [];
@@ -56,7 +53,6 @@ export function SpeciesTile({
       tone={species.image?.placeholder?.tone}
       aspect={imageAspect}
       loadWhenNear={loadWhenNear}
-      credit={contributor}
       imgClassName={
         onOpen ? 'transition-[opacity,transform] duration-300 group-hover:scale-105' : undefined
       }
@@ -90,15 +86,6 @@ export function SpeciesTile({
             ({scientificName})
           </span>
         )}
-        {hasPhoto &&
-          (contributor ? (
-            // Shown on the photo; stated here once for screen readers.
-            <span className="sr-only">{photoCredit(contributor)}</span>
-          ) : (
-            <span className="mt-1 block text-[0.68rem] leading-tight text-muted">
-              {CONTRIBUTOR_UNKNOWN}
-            </span>
-          ))}
         {links.length > 0 && (
           <span className="mt-1 flex flex-wrap gap-x-2 text-[0.68rem] leading-tight font-semibold">
             {links.map((l) => (

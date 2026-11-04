@@ -29,6 +29,13 @@ export const CONTRIBUTOR_UNKNOWN = 'Contributor information unavailable.';
 export const photoCredit = (contributor?: string | null) =>
   contributor ? `Photo: ${contributor}` : CONTRIBUTOR_UNKNOWN;
 
+/** The species photos come from the Macaulay Library. */
+export const PHOTO_SOURCE = 'Macaulay Library';
+
+/** "Ramesh Desai / Macaulay Library", or just the source when the photographer is unknown. */
+export const photoSourceLabel = (contributor?: string | null) =>
+  contributor ? `${contributor} / ${PHOTO_SOURCE}` : PHOTO_SOURCE;
+
 /** URL for a file in a public folder; spaces, apostrophes etc. are encoded. */
 const urlFor = (dir: string, file: string) => `${dir}/${encodeURIComponent(file)}`;
 

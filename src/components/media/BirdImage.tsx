@@ -29,8 +29,8 @@ export interface BirdImageProps {
   /** Already-loaded smaller image to show while `src` loads (e.g. a thumbnail). */
   placeholderSrc?: string | null;
   /**
-   * Photographer's name, drawn as a small label in the bottom-right corner of
-   * the photo (not on placeholders). The label is hidden from screen readers:
+   * Photo credit, drawn as a small label in the bottom-left corner of the
+   * photo (not on placeholders). The label is hidden from screen readers:
    * the surrounding component states the credit once in text.
    */
   credit?: string | null;
@@ -191,8 +191,8 @@ export function BirdImage({
                 // Never blocks a click on the photo; readable on light and dark photos.
                 'pointer-events-none absolute flex max-w-[calc(100%-0.75rem)] items-center gap-1 bg-black/65 leading-tight text-white',
                 creditSize === 'lg'
-                  ? 'right-2 bottom-2 px-2 py-1 text-xs sm:text-sm'
-                  : 'right-1 bottom-1 px-1 py-0.5 text-[0.6rem]',
+                  ? 'bottom-2 left-2 px-2 py-1 text-xs sm:text-sm'
+                  : 'bottom-1 left-1 px-1 py-0.5 text-[0.6rem]',
               )}
             >
               <CameraIcon className="shrink-0" />

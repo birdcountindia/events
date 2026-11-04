@@ -16,9 +16,9 @@ import { SpeciesTile, SpeciesTileSkeleton } from '@/components/species/SpeciesTi
 import { HandNote } from '@/components/collage/HandNote';
 import { Pagination } from '@/components/ui/Pagination';
 import { Lightbox, type LightboxPhoto } from '@/components/report/Lightbox';
-import { photoCredit, withSpeciesPhotos } from '@/content/speciesPhotos';
+import { photoSourceLabel, withSpeciesPhotos } from '@/content/speciesPhotos';
+import { SpeciesInfoPanel } from '@/components/species/SpeciesInfoPanel';
 import { pageCount, parsePage } from '@/lib/pagination';
-import { speciesLinks } from '@/lib/externalLinks';
 
 import {
   parseSpeciesSort,
@@ -133,6 +133,33 @@ export default function SpeciesPage() {
     return sortSpecies(hits, sort);
   }, [catalogue, debounced, sort, searching, selectedEvent, eventFrequency]);
 
+  // For the details panel: every count each species was recorded at (newest
+  // first), and its rank by reporting frequency within the chosen count.
+  const eventNames = useMemo(() => {
+    const byStart = [...(events ?? [])].sort((a, b) => b.startDate.localeCompare(a.startDate));
+    return new Map(byStart.map((e, i) => [e.slug, { name: e.shortName ?? e.name, order: i }]));
+  }, [events]);
+  const recordedAt = useMemo(
+    () =>
+      new Map(
+        (catalogue ?? []).map((sp) => [
+          sp.code,
+          (sp.eventSlugs ?? [])
+            .filter((slug) => eventNames.has(slug))
+            .sort((a, b) => eventNames.get(a)!.order - eventNames.get(b)!.order)
+            .map((slug) => eventNames.get(slug)!.name),
+        ]),
+      ),
+    [catalogue, eventNames],
+  );
+  // Only species with a frequency are ranked (missing is not zero).
+  const frequencies = useMemo(
+    () => [...eventFrequency.values()].filter((f): f is number => f != null),
+    [eventFrequency],
+  );
+  const rankIn = (freq: number | null | undefined) =>
+    freq == null ? null : frequencies.filter((f) => f > freq).length + 1;
+
   // Wait for the chosen count's own figures too, so the order doesn't jump.
   const isPending = speciesPending || (Boolean(selectedEvent) && selectedResults.isPending);
 
@@ -156,9 +183,20 @@ export default function SpeciesPage() {
   const photos: LightboxPhoto[] = withPhoto.map((s) => ({
     speciesName: s.commonName,
     image: s.image!,
-    credit: photoCredit(s.image?.credit),
-    contributor: s.image?.credit,
-    links: speciesLinks(s),
+    // Bottom-left of the enlarged photo: "Photographer / Macaulay Library".
+    photoLabel: photoSourceLabel(s.image?.credit),
+    info: (
+      <SpeciesInfoPanel
+        species={s}
+        contributor={s.image?.credit}
+        reporting={{
+          eventName: selectedEvent ? (selectedEvent.shortName ?? selectedEvent.name) : undefined,
+          rank: selectedEvent ? rankIn(s.frequency) : null,
+          rankOf: frequencies.length,
+          recordedAt: recordedAt.get(s.code) ?? [],
+        }}
+      />
+    ),
   }));
 
   const goToPage = (next: number) => {
