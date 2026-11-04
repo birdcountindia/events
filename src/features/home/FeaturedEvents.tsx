@@ -37,6 +37,8 @@ export function FeaturedEvents() {
               key={event.slug}
               event={event}
               priority={i === 0}
+              // Numbers live on the event page; the home page just points to it.
+              showStats={false}
               className="animate-rise"
               style={{ animationDelay: `${i * 90}ms` }}
             />

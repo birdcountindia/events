@@ -338,13 +338,19 @@ test.describe('page features', () => {
     await expect(page.locator('main')).not.toContainText(/undefined|null/);
   });
 
-  test('species can be searched by event name and sorted by status', async ({ page }) => {
+  test('species: event from the dropdown, search by species name only, sort by status', async ({
+    page,
+  }) => {
     await page.goto('/species');
     await expect(page.locator('main figcaption').first()).toBeVisible();
-    await page.getByRole('searchbox', { name: /search species/i }).fill('Himalayan Bird');
+    await page.getByLabel('Event', { exact: true }).selectOption('himalayan-bird-count-2026');
     await expect(
       page.getByRole('status').filter({ hasText: /recorded at HBC 2026/ }),
     ).toBeVisible();
+    // The search box doesn't match event names any more.
+    await page.getByLabel('Event', { exact: true }).selectOption('all');
+    await page.getByRole('searchbox', { name: /search species/i }).fill('Onam');
+    await expect(page.getByText('No birds found')).toBeVisible();
     // Satyr Tragopan appears in HBC_2026_speclist.json.
     await page.getByRole('searchbox', { name: /search species/i }).fill('Tragopan');
     await expect(page.locator('main').getByText('Satyr Tragopan', { exact: true })).toBeVisible();
@@ -517,4 +523,14 @@ test('species: pick an event from the dropdown, then search within it', async ({
   await event.selectOption('all');
   await page.getByRole('searchbox', { name: /search species/i }).fill('');
   await expect(status).toContainText('1,381 species');
+});
+
+test('home Featured events cards show dates, not numbers', async ({ page }) => {
+  await page.goto('/');
+  const card = page
+    .locator('section[aria-labelledby="featured-title"] article')
+    .filter({ hasText: 'Onam Bird Count 2026' });
+  await expect(card).toContainText('21–24 August 2026');
+  await expect(card).not.toContainText('eBirders');
+  await expect(card).not.toContainText('1,845');
 });

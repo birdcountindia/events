@@ -59,13 +59,21 @@ export default function SpeciesPage() {
   const { data: events } = useEvents();
 
   // Keep ?q= in sync so searches can be shared (and global search can link here).
+  // Every address update builds on the latest one (functional form), so a
+  // search update can't undo an event or sort chosen a moment earlier.
   useEffect(() => {
-    const next = new URLSearchParams(params);
-    if (debounced.trim()) next.set('q', debounced.trim());
-    else next.delete('q');
-    // A new search starts again from page 1.
-    if ((next.get('q') ?? '') !== (params.get('q') ?? '')) next.delete('page');
-    if (next.toString() !== params.toString()) setParams(next, { replace: true });
+    const q = debounced.trim();
+    if (q === (params.get('q') ?? '')) return;
+    setParams(
+      (prev) => {
+        const next = new URLSearchParams(prev);
+        if (q) next.set('q', q);
+        else next.delete('q');
+        next.delete('page'); // a new search starts again from page 1
+        return next;
+      },
+      { replace: true },
+    );
   }, [debounced, params, setParams]);
 
   // Counts with a species list, newest first, for the Event dropdown.
@@ -107,17 +115,7 @@ export default function SpeciesPage() {
     [selectedResults.data],
   );
 
-  // Searching across all counts also matches event names (their species are included).
-  const matchedEvents = useMemo(
-    () =>
-      searching && !selectedEvent
-        ? (events ?? []).filter((e) => matchesQuery(debounced, e.name, e.shortName))
-        : [],
-    [events, debounced, searching, selectedEvent],
-  );
-
   const species = useMemo(() => {
-    const matched = new Set(matchedEvents.map((e) => e.slug));
     const pool = selectedEvent
       ? (catalogue ?? [])
           .filter((sp) => (sp.eventSlugs ?? []).includes(selectedEvent.slug))
@@ -128,24 +126,26 @@ export default function SpeciesPage() {
             frequency: eventFrequency.get(sp.commonName) ?? null,
           }))
       : (catalogue ?? []);
+    // The search box matches species names (common or scientific) only.
     const hits = pool.filter(
-      (sp) =>
-        !searching ||
-        matchesQuery(debounced, sp.commonName, sp.scientificName) ||
-        (sp.eventSlugs ?? []).some((slug) => matched.has(slug)),
+      (sp) => !searching || matchesQuery(debounced, sp.commonName, sp.scientificName),
     );
     return sortSpecies(hits, sort);
-  }, [catalogue, debounced, sort, matchedEvents, searching, selectedEvent, eventFrequency]);
+  }, [catalogue, debounced, sort, searching, selectedEvent, eventFrequency]);
 
   // Wait for the chosen count's own figures too, so the order doesn't jump.
   const isPending = speciesPending || (Boolean(selectedEvent) && selectedResults.isPending);
 
-  const chooseEvent = (value: string) => {
-    const next = new URLSearchParams(params);
-    next.set('event', value);
-    next.delete('page');
-    setParams(next, { replace: true });
-  };
+  const chooseEvent = (value: string) =>
+    setParams(
+      (prev) => {
+        const next = new URLSearchParams(prev);
+        next.set('event', value);
+        next.delete('page');
+        return next;
+      },
+      { replace: true },
+    );
 
   const pages = pageCount(species.length, SPECIES_PER_PAGE);
   const page = parsePage(params.get('page'), pages);
@@ -164,10 +164,12 @@ export default function SpeciesPage() {
     // Jump (not smooth-scroll) to the grid top before the new page renders, so
     // only its first rows count as near the viewport and start loading.
     gridTop.current?.scrollIntoView({ block: 'start', behavior: 'instant' });
-    const nextParams = new URLSearchParams(params);
-    if (next <= 1) nextParams.delete('page');
-    else nextParams.set('page', String(next));
-    setParams(nextParams);
+    setParams((prev) => {
+      const nextParams = new URLSearchParams(prev);
+      if (next <= 1) nextParams.delete('page');
+      else nextParams.set('page', String(next));
+      return nextParams;
+    });
     setOpenPhoto(null);
   };
 
@@ -206,7 +208,7 @@ export default function SpeciesPage() {
           placeholder={
             selectedEvent
               ? `Search species in ${selectedEvent.shortName ?? selectedEvent.name}…`
-              : 'Search by species or event name (e.g. Myna, Onam)…'
+              : 'Search by species name (e.g. Myna, Hornbill)…'
           }
           value={query}
           onChange={setQuery}
@@ -218,13 +220,18 @@ export default function SpeciesPage() {
           className="w-full sm:w-52"
           value={sort}
           options={SPECIES_SORT_OPTIONS}
-          onChange={(v) => {
-            const next = new URLSearchParams(params);
-            if (v === 'reported') next.delete('sort');
-            else next.set('sort', v);
-            next.delete('page');
-            setParams(next, { replace: true });
-          }}
+          onChange={(v) =>
+            setParams(
+              (prev) => {
+                const next = new URLSearchParams(prev);
+                if (v === 'reported') next.delete('sort');
+                else next.set('sort', v);
+                next.delete('page');
+                return next;
+              },
+              { replace: true },
+            )
+          }
         />
       </div>
 
@@ -236,13 +243,6 @@ export default function SpeciesPage() {
             }${
               pages > 1
                 ? ` · showing ${start + 1}–${start + shown.length} (page ${page} of ${pages})`
-                : ''
-            }${
-              matchedEvents.length
-                ? ` · including species recorded at ${matchedEvents
-                    .slice(0, 3)
-                    .map((e) => e.shortName ?? e.name)
-                    .join(', ')}${matchedEvents.length > 3 ? ' and more' : ''}`
                 : ''
             }`}
       </p>
@@ -274,7 +274,7 @@ export default function SpeciesPage() {
             </Button>
           }
         >
-          Try a different spelling, a scientific name, or an event name such as “Onam”.
+          Try a different spelling or a scientific name, or choose another event above.
         </EmptyState>
       ) : (
         <>

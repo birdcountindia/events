@@ -17,10 +17,12 @@ interface EventCardProps {
   className?: string;
   priority?: boolean;
   style?: React.CSSProperties;
+  /** Show the headline numbers (default). Without them the card shows the dates instead. */
+  showStats?: boolean;
 }
 
 /** Featured event card (mockup): photo, chips, name, audience, three stats, CTA. */
-export function EventCard({ event, className, priority, style }: EventCardProps) {
+export function EventCard({ event, className, priority, style, showStats = true }: EventCardProps) {
   const cta = eventCta(event, event.status);
   const stats = headlineStats(event.stats);
   const titleId = `event-card-${event.slug}`;
@@ -75,6 +77,10 @@ export function EventCard({ event, className, priority, style }: EventCardProps)
               {formatDateRange(event.startDate, event.endDate)}
             </p>
           </div>
+        ) : !showStats ? (
+          <p className="mb-5 text-sm font-semibold">
+            {formatDateRange(event.startDate, event.endDate)}
+          </p>
         ) : (
           <StatRow className="mb-5" label="Key numbers">
             {stats.map((s) => (
