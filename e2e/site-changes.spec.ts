@@ -448,6 +448,13 @@ test('the Events page has a calendar view with every count on its dates', async 
     '/events/onam-bird-count-2026',
   );
   await expect(august).toContainText('21–24 August 2026');
+  // Magh Bihu (14–17 Jan) and PBC (15–18 Jan) overlap: those days split diagonally.
+  const january = page.locator('li').filter({ has: page.getByRole('heading', { name: /^January/ }) });
+  const shared = january.locator('[data-events="2"]');
+  await expect(shared).toHaveCount(3);
+  expect(await shared.first().evaluate((el) => getComputedStyle(el).backgroundImage)).toContain(
+    'linear-gradient',
+  );
   await page.getByRole('button', { name: 'Previous year' }).click();
   await expect(page.getByRole('heading', { name: '2025', level: 2 })).toBeVisible();
 });

@@ -1,6 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useMemo, useState, type CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
-import type { EventCategory } from '@/api/types';
 import type { EventWithStatus } from '@/hooks/queries';
 import { useToday } from '@/hooks/queries';
 import { cn } from '@/lib/cn';
@@ -23,12 +22,48 @@ const MONTHS = [
 ];
 const WEEKDAYS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 
-/** One colour per kind of count (also used in the legend). */
-const CATEGORY_STYLE: Record<EventCategory, { cell: string; dot: string; label: string }> = {
-  main: { cell: 'bg-mustard text-on-accent', dot: 'bg-mustard', label: 'Main event' },
-  regional: { cell: 'bg-forest text-white', dot: 'bg-forest', label: 'Regional event' },
-  partner: { cell: 'bg-blue text-white', dot: 'bg-blue', label: 'Partner event' },
-};
+/**
+ * Event colours. Counts that share a day always get different colours, so the
+ * first two (deep forest green and bright mustard) contrast strongly; blue and
+ * coral are used only when three or more counts meet.
+ */
+const COLOURS = [
+  { bg: 'var(--forest)', fg: '#fff' },
+  { bg: 'var(--mustard)', fg: 'var(--on-accent)' },
+  { bg: 'var(--blue)', fg: '#fff' },
+  { bg: 'var(--coral)', fg: '#fff' },
+] as const;
+
+/**
+ * Colour index per event in a month: in date order, each takes the first
+ * colour not already used by a count it overlaps.
+ */
+function assignColours(events: EventWithStatus[]): Map<string, number> {
+  const colour = new Map<string, number>();
+  for (const e of events) {
+    const taken = new Set(
+      events
+        .filter((o) => colour.has(o.slug) && o.startDate <= e.endDate && e.startDate <= o.endDate)
+        .map((o) => colour.get(o.slug)!),
+    );
+    let i = 0;
+    while (taken.has(i) && i < COLOURS.length - 1) i++;
+    colour.set(e.slug, i);
+  }
+  return colour;
+}
+
+/** One colour fills the cell; two or more split it along the diagonal. */
+function cellStyle(indices: number[]): CSSProperties | undefined {
+  if (indices.length === 0) return undefined;
+  const first = COLOURS[indices[0]!]!;
+  if (indices.length === 1) return { background: first.bg, color: first.fg };
+  const step = 100 / indices.length;
+  const stops = indices
+    .map((c, i) => `${COLOURS[c]!.bg} ${i * step}% ${(i + 1) * step}%`)
+    .join(', ');
+  return { background: `linear-gradient(135deg, ${stops})` };
+}
 
 const pad = (n: number) => String(n).padStart(2, '0');
 const iso = (y: number, m: number, d: number) => `${y}-${pad(m + 1)}-${pad(d)}`;
@@ -39,7 +74,8 @@ const onDay = (events: EventWithStatus[], day: string) =>
 
 /**
  * Year calendar: every count on its dates, one month per card. Days with a
- * count are coloured by its kind; each month lists its counts as links.
+ * count take that count's colour (counts on the same day split the cell
+ * diagonally); each month lists its counts as links with matching colours.
  * Festival pages that span months (e.g. Bihu) are left out; their counts
  * appear on their own dates.
  */
@@ -88,12 +124,15 @@ export function EventCalendar({ events }: { events: EventWithStatus[] }) {
           </button>
         </div>
         <ul className="flex flex-wrap gap-x-4 gap-y-1 text-xs" aria-label="Legend">
-          {Object.values(CATEGORY_STYLE).map((c) => (
-            <li key={c.label} className="flex items-center gap-1.5">
-              <span aria-hidden className={cn('size-3 border border-line', c.dot)} />
-              {c.label}
-            </li>
-          ))}
+          <li className="flex items-center gap-1.5">
+            <span aria-hidden className="size-3 border border-line" style={cellStyle([0])} />
+            <span aria-hidden className="-ml-1 size-3 border border-line" style={cellStyle([1])} />
+            Each count has its own colour
+          </li>
+          <li className="flex items-center gap-1.5">
+            <span aria-hidden className="size-3 border border-line" style={cellStyle([0, 1])} />
+            Two counts on the same day
+          </li>
           <li className="flex items-center gap-1.5">
             <span aria-hidden className="size-3 border-2 border-coral" />
             Today
@@ -129,6 +168,7 @@ function MonthCard({
   const inMonth = events
     .filter((e) => e.startDate <= last && e.endDate >= first)
     .sort((a, b) => a.startDate.localeCompare(b.startDate));
+  const colours = assignColours(inMonth);
   // Monday-first offset of the 1st.
   const offset = (new Date(Date.UTC(year, month, 1)).getUTCDay() + 6) % 7;
 
@@ -156,20 +196,26 @@ function MonthCard({
         ))}
         {Array.from({ length: days }, (_, i) => {
           const day = iso(year, month, i + 1);
-          const hits = onDay(events, day);
-          const style = hits[0] ? CATEGORY_STYLE[hits[0].category].cell : '';
+          const hits = onDay(inMonth, day);
+          const shared = hits.length > 1;
           return (
             <span
               key={day}
-              title={hits.map((e) => e.name).join(', ') || undefined}
+              title={hits.map((e) => e.name).join(' + ') || undefined}
+              data-events={hits.length || undefined}
+              style={cellStyle(hits.map((e) => colours.get(e.slug) ?? 0))}
               className={cn(
                 'grid aspect-square place-items-center',
-                style,
-                hits.length > 1 && 'ring-2 ring-line ring-inset',
+                hits.length > 0 && 'font-semibold',
                 day === today && 'outline-2 outline-coral -outline-offset-2',
               )}
             >
-              {i + 1}
+              {shared ? (
+                // A small chip keeps the date readable over both colours.
+                <span className="bg-surface px-0.5 leading-tight text-ink">{i + 1}</span>
+              ) : (
+                i + 1
+              )}
             </span>
           );
         })}
@@ -180,7 +226,8 @@ function MonthCard({
             <li key={e.slug} className="flex items-start gap-2">
               <span
                 aria-hidden
-                className={cn('mt-1.5 size-2.5 shrink-0', CATEGORY_STYLE[e.category].dot)}
+                className="mt-1.5 size-2.5 shrink-0 border border-line"
+                style={{ background: COLOURS[colours.get(e.slug) ?? 0]!.bg }}
               />
               <span className="min-w-0">
                 <Link to={`/events/${e.slug}`} className="font-semibold hover:underline">
