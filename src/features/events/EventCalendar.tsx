@@ -23,9 +23,9 @@ const MONTHS = [
 const WEEKDAYS = ['M', 'T', 'W', 'T', 'F', 'S', 'S'];
 
 /**
- * Event colours. Counts that share a day always get different colours, so the
- * first two (deep forest green and bright mustard) contrast strongly; blue and
- * coral are used only when three or more counts meet.
+ * Event colours, given in this order to the counts in each month: deep forest
+ * green and bright mustard contrast strongly; blue and coral follow when a
+ * month has three or four counts.
  */
 const COLOURS = [
   { bg: 'var(--forest)', fg: '#fff' },
@@ -35,22 +35,12 @@ const COLOURS = [
 ] as const;
 
 /**
- * Colour index per event in a month: in date order, each takes the first
- * colour not already used by a count it overlaps.
+ * Colour index per event in a month: every count in the month gets its own
+ * colour, in date order (green, mustard, blue, coral), so neighbouring counts
+ * never look like one long event.
  */
 function assignColours(events: EventWithStatus[]): Map<string, number> {
-  const colour = new Map<string, number>();
-  for (const e of events) {
-    const taken = new Set(
-      events
-        .filter((o) => colour.has(o.slug) && o.startDate <= e.endDate && e.startDate <= o.endDate)
-        .map((o) => colour.get(o.slug)!),
-    );
-    let i = 0;
-    while (taken.has(i) && i < COLOURS.length - 1) i++;
-    colour.set(e.slug, i);
-  }
-  return colour;
+  return new Map(events.map((e, i) => [e.slug, i % COLOURS.length]));
 }
 
 /** One colour fills the cell; two or more split it along the diagonal. */
