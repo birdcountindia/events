@@ -7,6 +7,7 @@ import { EventCarousel } from './EventCarousel';
 import { FeaturedEvents } from './FeaturedEvents';
 import { TopSpeciesPanel } from './TopSpeciesPanel';
 import { JoinCta } from './JoinCta';
+import { DataDisclaimer } from '@/components/ui/Disclaimers';
 
 // Recharts loads in its own chunk.
 const ParticipationPanel = lazy(() => import('./ParticipationPanel'));
@@ -34,6 +35,7 @@ export default function HomePage() {
           <JoinCta />
         </div>
       </div>
+      <DataDisclaimer />
     </div>
   );
 }

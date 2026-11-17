@@ -13,6 +13,7 @@ import { Skeleton } from '@/components/ui/Skeleton';
 import type { Partner } from '@/api/types';
 import { Highlighter } from '@/components/collage/Highlighter';
 import { Binoculars, Feather, PinDoodle } from '@/components/collage/doodles';
+import { DataDisclaimer } from '@/components/ui/Disclaimers';
 
 const STEPS = [
   {
@@ -176,6 +177,7 @@ export default function AboutPage() {
           />
         )}
       </section>
+      <DataDisclaimer />
     </div>
   );
 }

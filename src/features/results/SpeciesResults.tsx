@@ -1,6 +1,8 @@
 import type { EventResults, SpeciesSummary } from '@/api/types';
 import { DataTable, type Column } from '@/components/ui/DataTable';
 import { SpeciesTile } from '@/components/species/SpeciesTile';
+import { PhotoRights } from '@/components/ui/Disclaimers';
+import { tileCredits } from '@/content/speciesPhotos';
 import { NotableSpeciesList } from '@/components/report/NotableSpeciesList';
 
 const COLUMNS: Column<SpeciesSummary & { rank: number }>[] = [
@@ -48,6 +50,7 @@ export function SpeciesResults({ results }: { results: EventResults }) {
           </li>
         ))}
       </ol>
+      <PhotoRights credits={tileCredits(ranked.slice(0, 5))} className="-mt-5" />
       <DataTable
         rows={ranked}
         columns={COLUMNS}

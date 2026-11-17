@@ -18,6 +18,7 @@ import { Pagination } from '@/components/ui/Pagination';
 import { Lightbox, type LightboxPhoto } from '@/components/report/Lightbox';
 import { photoSourceLabel, withSpeciesPhotos } from '@/content/speciesPhotos';
 import { SpeciesInfoPanel } from '@/components/species/SpeciesInfoPanel';
+import { DataDisclaimer, PhotoRights } from '@/components/ui/Disclaimers';
 import { pageCount, parsePage } from '@/lib/pagination';
 
 import {
@@ -332,6 +333,7 @@ export default function SpeciesPage() {
               );
             })}
           </ul>
+          <PhotoRights credits={withPhoto.map((s) => s.image?.credit)} className="-mt-2" />
           <Pagination
             label="Species pages"
             page={page}
@@ -342,6 +344,7 @@ export default function SpeciesPage() {
           <Lightbox photos={photos} index={openPhoto} onChange={setOpenPhoto} />
         </>
       )}
+      <DataDisclaimer />
     </div>
   );
 }

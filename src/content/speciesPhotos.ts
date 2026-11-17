@@ -144,3 +144,25 @@ export function withSpeciesPhotos(
   }
   return [...listed, ...extra];
 }
+
+/**
+ * The photo a species tile shows (the data's own, else the library's) and its
+ * photographer; null when the tile shows the illustrated placeholder.
+ */
+export function tilePhoto(
+  species: Pick<SpeciesSummary, 'commonName' | 'scientificName' | 'image'>,
+): { src: string; contributor: string | null } | null {
+  if (species.image?.src)
+    return { src: species.image.src, contributor: species.image.credit ?? null };
+  const library = photoForSpecies(species);
+  return library ? { src: library.thumb, contributor: library.contributor ?? null } : null;
+}
+
+/** Photographers of the tiles in a list, one entry per photo shown (for PhotoRights). */
+export const tileCredits = (
+  list: Pick<SpeciesSummary, 'commonName' | 'scientificName' | 'image'>[],
+) =>
+  list
+    .map(tilePhoto)
+    .filter((p) => p !== null)
+    .map((p) => p!.contributor);

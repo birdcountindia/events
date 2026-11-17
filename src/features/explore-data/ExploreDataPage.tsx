@@ -12,6 +12,7 @@ import { LoadingRegion, Skeleton } from '@/components/ui/Skeleton';
 import { DownloadPanel } from '@/components/data/DownloadPanel';
 import { ArrowRight } from '@/components/icons';
 import { PaperScrap } from '@/components/collage/PaperScrap';
+import { DataDisclaimer } from '@/components/ui/Disclaimers';
 
 const STAGES = [
   { stage: 'live', text: 'While a count is on, numbers update from eBird every few hours.' },
@@ -125,6 +126,7 @@ export default function ExploreDataPage() {
           shown as “Updated” are when those output files were produced.
         </p>
       </section>
+      <DataDisclaimer />
     </div>
   );
 }

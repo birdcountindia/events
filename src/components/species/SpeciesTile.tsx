@@ -2,7 +2,7 @@ import type { SpeciesSummary } from '@/api/types';
 import { cn } from '@/lib/cn';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Skeleton } from '@/components/ui/Skeleton';
-import { photoForSpecies } from '@/content/speciesPhotos';
+import { photoForSpecies, tilePhoto } from '@/content/speciesPhotos';
 import { speciesLinks } from '@/lib/externalLinks';
 
 /** The species photos are 480×320 / 960×640 (3:2): frames match so nothing is cropped. */
@@ -41,7 +41,7 @@ export function SpeciesTile({
 }: SpeciesTileProps) {
   // No photo from the data: use the species photo library (with its credit).
   const library = species.image?.src ? undefined : photoForSpecies(species);
-  const src = species.image?.src ?? library?.thumb;
+  const src = tilePhoto(species)?.src;
   const scientificName = species.scientificName || library?.scientificName;
   // SoIB factsheet (or Birds of the World) and eBird, when the eBird code is known.
   const links = showLinks ? speciesLinks(species) : [];

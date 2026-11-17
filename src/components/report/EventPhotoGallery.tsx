@@ -3,6 +3,7 @@ import type { EventPhoto } from '@/api/types';
 import { cn } from '@/lib/cn';
 import { ML_HOME, ML_NAME, mlSrcSet, photographerName, shortCredit } from '@/lib/macaulay';
 import { ExternalLink } from '@/components/ui/ExternalLink';
+import { PhotoRights } from '@/components/ui/Disclaimers';
 import { Button } from '@/components/ui/Button';
 import { Lightbox, type LightboxPhoto } from './Lightbox';
 
@@ -56,6 +57,10 @@ export function EventPhotoGallery({ photos, eventName }: EventPhotoGalleryProps)
         <ExternalLink href={ML_HOME}>{ML_NAME}</ExternalLink>, shown for non-commercial use. Select
         a photo for its details; each links to its original page.
       </p>
+      <PhotoRights
+        credits={shown.filter((p) => !p.license).map((p) => p.photographer)}
+        className="mt-1"
+      />
       <Lightbox photos={viewer} index={open} onChange={setOpen} />
     </div>
   );

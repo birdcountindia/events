@@ -2,6 +2,7 @@ import { useMemo, useState, type ReactNode } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import type { RegionStat } from '@/api/types';
 import { cn } from '@/lib/cn';
+import { MapDisclaimer } from '@/components/ui/Disclaimers';
 import { buildBuckets, type Bucket } from '@/lib/buckets';
 import { formatNumber } from '@/lib/format';
 import { Skeleton, LoadingRegion } from '@/components/ui/Skeleton';
@@ -200,6 +201,7 @@ export function RegionMap({
           contributors, CC BY 4.0
         </p>
       )}
+      {available && !showTable && <MapDisclaimer className="mt-1" />}
     </div>
   );
 }

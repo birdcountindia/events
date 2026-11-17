@@ -21,6 +21,7 @@ import { EventListItem } from '@/components/events/EventListItem';
 import { EventCard } from '@/components/events/EventCard';
 import { EventFiltersBar } from './EventFiltersBar';
 import { EventCalendar } from './EventCalendar';
+import { DataDisclaimer } from '@/components/ui/Disclaimers';
 
 const GROUPS: { status: EventStatus; title: string }[] = [
   { status: 'ongoing', title: 'Happening now' },
@@ -162,6 +163,7 @@ export default function EventsPage() {
           ))}
         </div>
       )}
+      <DataDisclaimer />
     </div>
   );
 }

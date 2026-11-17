@@ -721,3 +721,23 @@ test('event report: highlights up top (with locations), other figures in "More n
   await expect(more.locator('dt')).toHaveText(['Districts']);
   await expect(more).toContainText('14');
 });
+
+test('disclaimers: data at the bottom of data pages, under maps, and photo rights', async ({
+  page,
+}) => {
+  await page.goto('/events/onam-bird-count-2026');
+  const data = page.locator('[data-disclaimer="data"]');
+  await expect(data).toContainText('eBird. 2026. eBird: An online database');
+  // The data note is the page's last block.
+  const last = await page.locator('main article > *').last().getAttribute('data-disclaimer');
+  expect(last).toBe('data');
+  await expect(page.locator('#where [data-disclaimer="map"]').first()).toContainText(
+    'Boundaries are indicative',
+  );
+  await expect(page.locator('#species [data-disclaimer="photos"]')).toContainText(
+    'All rights reserved by the photographers',
+  );
+  await page.goto('/nope');
+  await expect(page.locator('main h1').first()).toBeVisible();
+  await expect(page.locator('[data-disclaimer]')).toHaveCount(0);
+});

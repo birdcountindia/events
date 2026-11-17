@@ -203,6 +203,10 @@ export function SpeciesInfoPanel({
           Photo
         </h3>
         <p>{contributor ? photoSourceLabel(contributor) : CONTRIBUTOR_UNKNOWN}</p>
+        <p className="mt-0.5 text-xs text-muted">
+          All rights reserved by {contributor ?? 'the photographer'}; not to be reused without
+          permission.
+        </p>
       </section>
 
       <p className="border-t border-hairline pt-3 text-xs text-muted">

@@ -3,6 +3,8 @@ import { ErrorState } from '@/components/ui/ErrorState';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { LoadingRegion } from '@/components/ui/Skeleton';
 import { SpeciesTile, SpeciesTileSkeleton } from '@/components/species/SpeciesTile';
+import { PhotoRights } from '@/components/ui/Disclaimers';
+import { tileCredits } from '@/content/speciesPhotos';
 import { useHomeSummary } from '@/hooks/queries';
 
 export function TopSpeciesPanel() {
@@ -38,13 +40,16 @@ export function TopSpeciesPanel() {
         ) : data.topSpecies.length === 0 ? (
           <EmptyState compact>No species reported yet.</EmptyState>
         ) : (
-          <ol className="grid grid-cols-2 gap-3 @xs:grid-cols-3 @lg:grid-cols-5">
-            {data.topSpecies.map((sp) => (
-              <li key={sp.code}>
-                <SpeciesTile species={sp} showScientific={false} showLinks={false} />
-              </li>
-            ))}
-          </ol>
+          <>
+            <ol className="grid grid-cols-2 gap-3 @xs:grid-cols-3 @lg:grid-cols-5">
+              {data.topSpecies.map((sp) => (
+                <li key={sp.code}>
+                  <SpeciesTile species={sp} showScientific={false} showLinks={false} />
+                </li>
+              ))}
+            </ol>
+            <PhotoRights credits={tileCredits(data.topSpecies)} className="mt-3" />
+          </>
         )}
       </div>
     </section>

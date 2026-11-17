@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { OutputAsset } from '@/api/types';
+import { MapDisclaimer } from '@/components/ui/Disclaimers';
 import { ExternalIcon, MapIcon } from '@/components/icons';
 
 /**
@@ -47,6 +48,7 @@ export function OutputVisuals({
                   />
                 </a>
                 <figcaption className="mt-1.5 text-xs text-muted">{a.title}</figcaption>
+                {a.kind === 'map' && <MapDisclaimer className="mt-1" />}
               </figure>
             </li>
           ))}
@@ -84,6 +86,7 @@ export function OutputVisuals({
               >
                 Open the map in a new tab <ExternalIcon className="size-3.5" />
               </a>
+              <MapDisclaimer className="border-t border-hairline px-3 py-2" />
             </div>
           )}
         </div>

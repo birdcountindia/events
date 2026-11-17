@@ -15,6 +15,7 @@ import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 import { Chip } from '@/components/ui/Chip';
 import { ArrowRight } from '@/components/icons';
 import { StatusChip } from '@/components/events/StatusChip';
+import { DataDisclaimer } from '@/components/ui/Disclaimers';
 
 type StageFilter = 'all' | Exclude<DataStage, 'none'>;
 
@@ -159,6 +160,7 @@ export default function ResultsIndexPage() {
           </ul>
         </section>
       )}
+      <DataDisclaimer />
     </div>
   );
 }

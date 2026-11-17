@@ -5,6 +5,7 @@ import { ErrorState } from '@/components/ui/ErrorState';
 import { PageSkeleton } from '@/components/ui/PageSkeleton';
 import { NotFoundContent } from '@/features/not-found/NotFoundContent';
 import { LAYOUTS } from './layouts';
+import { DataDisclaimer } from '@/components/ui/Disclaimers';
 
 /** Single flexible event page: picks the section layout from `event.layoutType`. */
 export default function EventDetailPage() {
@@ -37,6 +38,7 @@ export default function EventDetailPage() {
   return (
     <article className="mx-auto max-w-6xl space-y-12" data-layout={event.data.layoutType}>
       <Layout event={event.data} results={results} />
+      <DataDisclaimer />
     </article>
   );
 }

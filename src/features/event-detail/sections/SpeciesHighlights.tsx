@@ -4,6 +4,8 @@ import { ArrowRight } from '@/components/icons';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { SpeciesTile } from '@/components/species/SpeciesTile';
+import { PhotoRights } from '@/components/ui/Disclaimers';
+import { tileCredits } from '@/content/speciesPhotos';
 import { PhotoGallery } from '@/components/report/PhotoGallery';
 import { NotableSpeciesList } from '@/components/report/NotableSpeciesList';
 import { Section, WithResults, type ResultsQuery } from './Section';
@@ -39,6 +41,10 @@ export function SpeciesHighlights({ event, query }: { event: BCIEvent; query: Re
                   </li>
                 ))}
               </ol>
+              <PhotoRights
+                credits={tileCredits(results.topSpecies.slice(0, 10))}
+                className="-mt-7"
+              />
               <NotableSpeciesList species={results.notableSpecies} />
               {results.gallery.length > 0 && (
                 <div>
