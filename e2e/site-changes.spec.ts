@@ -844,7 +844,7 @@ test('trend charts are titled "eBirding over the years" on event and report page
   }
 });
 
-test('event banners: small on cards, large on event pages, placeholder without one', async ({
+test('event banners: large on the home page and event pages, small on the Events page', async ({
   page,
 }) => {
   // Home Featured events: the large banner of each count, uncropped (3:2).
@@ -886,8 +886,11 @@ test('event banners: small on cards, large on event pages, placeholder without o
     '/images/event_banners/drive-Banners/BBC_L.png',
   );
 
-  // No banner for Campus Bird Count: the usual placeholder.
+  // Campus Bird Count uses the GBBC banner for now.
   await page.goto('/events/campus-bird-count-2026');
-  await expect(page.locator('img[src*="event_banners"]')).toHaveCount(0);
-  await expect(page.getByText('Photo coming soon')).toBeVisible();
+  await expect(page.locator('main img[src*="event_banners"]').first()).toHaveAttribute(
+    'src',
+    '/images/event_banners/drive-Banners/GBBC_L.png',
+  );
+  await expect(page.getByText('Photo coming soon')).toHaveCount(0);
 });

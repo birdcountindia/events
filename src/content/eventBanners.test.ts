@@ -33,9 +33,9 @@ describe('event banners', () => {
     for (const f of files) expect(known, f).toContain(f.replace(/_(L|S)\.png$/, ''));
   });
 
-  it('every event has its own series’ banner, except Campus Bird Count', () => {
+  it('every event has a banner (Campus Bird Count uses GBBC’s for now)', () => {
     const without = events.filter((e) => !eventBanner(e, 'S')).map((e) => e.slug);
-    expect(without).toEqual(['campus-bird-count-2026']);
+    expect(without).toEqual([]);
     const code = (slug: string) =>
       eventBanner(
         events.find((e) => e.slug === slug)!,
@@ -49,6 +49,7 @@ describe('event banners', () => {
     expect(code('magh-bihu-bird-count-2026')).toBe('BBC_L.png');
     expect(code('bihu-bird-count-2026')).toBe('BBC_L.png');
     expect(code('gbbc-2026')).toBe('GBBC_L.png');
+    expect(code('campus-bird-count-2026')).toBe('GBBC_L.png');
   });
 
   it('gives each size its own file, shape and alt text', () => {
