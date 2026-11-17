@@ -39,6 +39,7 @@ export function FeaturedEvents() {
               priority={i === 0}
               // Numbers live on the event page; the home page just points to it.
               showStats={false}
+              bannerSize="L"
               className="animate-rise"
               style={{ animationDelay: `${i * 90}ms` }}
             />

@@ -17,7 +17,7 @@ import { CalendarIcon, ChevronLeft, ChevronRight, PinIcon } from '@/components/i
 
 function Slide({ event, index, total }: { event: EventWithStatus; index: number; total: number }) {
   const titleId = `carousel-${event.slug}`;
-  const banner = eventBanner(event, 'S');
+  const banner = eventBanner(event, 'L');
   return (
     <li
       role="group"
@@ -38,14 +38,25 @@ function Slide({ event, index, total }: { event: EventWithStatus; index: number;
             aspect={banner?.aspect ?? 'aspect-[16/10]'}
             className={banner ? 'border-b-2 border-line bg-white' : undefined}
           />
-          <StatusChip
-            status={event.status}
-            isNext={event.isNext}
-            wording="long"
-            className="absolute top-2.5 left-2.5"
-          />
+          {/* On photos the status sits on the image; on banners it moves below, off the lettering. */}
+          {!banner && (
+            <StatusChip
+              status={event.status}
+              isNext={event.isNext}
+              wording="long"
+              className="absolute top-2.5 left-2.5"
+            />
+          )}
         </div>
         <div className="flex flex-1 flex-col gap-2 p-4">
+          {banner && (
+            <StatusChip
+              status={event.status}
+              isNext={event.isNext}
+              wording="long"
+              className="self-start"
+            />
+          )}
           <h3
             id={titleId}
             className="line-clamp-2 text-lg leading-tight font-bold"

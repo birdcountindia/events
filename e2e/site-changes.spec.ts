@@ -847,18 +847,32 @@ test('trend charts are titled "eBirding over the years" on event and report page
 test('event banners: small on cards, large on event pages, placeholder without one', async ({
   page,
 }) => {
-  // Home Featured events: the small banner of each count, uncropped (4:3).
+  // Home Featured events: the large banner of each count, uncropped (3:2).
   await page.goto('/');
   const onamCard = page
     .locator('section[aria-labelledby="featured-title"] article')
     .filter({ hasText: 'Onam Bird Count 2026' });
   const cardImg = onamCard.getByRole('img', { name: 'Onam Bird Count banner' });
-  await expect(cardImg).toHaveAttribute('src', '/images/event_banners/drive-Banners/OBC_S.png');
+  await expect(cardImg).toHaveAttribute('src', '/images/event_banners/drive-Banners/OBC_L.png');
   await expect
     .poll(() => cardImg.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth))
-    .toBe(400);
+    .toBe(900);
   const box = (await cardImg.boundingBox())!;
-  expect(box.width / box.height).toBeCloseTo(4 / 3, 1);
+  expect(box.width / box.height).toBeCloseTo(3 / 2, 1);
+  // The home carousel uses the large banners too.
+  await expect(
+    page
+      .locator('#carousel-onam-bird-count-2026')
+      .locator('xpath=ancestor::article[1]')
+      .locator('img'),
+  ).toHaveAttribute('src', /OBC_L.png$/);
+
+  // The Events page keeps the small ones.
+  await page.goto('/events?view=grid');
+  await expect(page.getByRole('img', { name: 'Onam Bird Count banner' }).first()).toHaveAttribute(
+    'src',
+    /OBC_S.png$/,
+  );
 
   // Event page: the large banner; navigating to another count changes it.
   await page.goto('/events/onam-bird-count-2026');

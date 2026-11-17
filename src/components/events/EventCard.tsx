@@ -9,7 +9,7 @@ import { Chip } from '@/components/ui/Chip';
 import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 import { ButtonLink } from '@/components/ui/Button';
 import { BirdImage } from '@/components/media/BirdImage';
-import { eventBanner } from '@/content/eventBanners';
+import { eventBanner, type BannerSize } from '@/content/eventBanners';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { StatusChip } from './StatusChip';
 
@@ -20,11 +20,20 @@ interface EventCardProps {
   style?: React.CSSProperties;
   /** Show the headline numbers (default). Without them the card shows the dates instead. */
   showStats?: boolean;
+  /** Banner variant: small (default; Events page) or large (home page). */
+  bannerSize?: BannerSize;
 }
 
 /** Featured event card (mockup): photo, chips, name, audience, three stats, CTA. */
-export function EventCard({ event, className, priority, style, showStats = true }: EventCardProps) {
-  const banner = eventBanner(event, 'S');
+export function EventCard({
+  event,
+  className,
+  priority,
+  style,
+  showStats = true,
+  bannerSize = 'S',
+}: EventCardProps) {
+  const banner = eventBanner(event, bannerSize);
   const cta = eventCta(event, event.status);
   const stats = headlineStats(event.stats);
   const titleId = `event-card-${event.slug}`;
