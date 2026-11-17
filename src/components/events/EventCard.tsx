@@ -9,6 +9,7 @@ import { Chip } from '@/components/ui/Chip';
 import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 import { ButtonLink } from '@/components/ui/Button';
 import { BirdImage } from '@/components/media/BirdImage';
+import { eventBanner } from '@/content/eventBanners';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { StatusChip } from './StatusChip';
 
@@ -23,6 +24,7 @@ interface EventCardProps {
 
 /** Featured event card (mockup): photo, chips, name, audience, three stats, CTA. */
 export function EventCard({ event, className, priority, style, showStats = true }: EventCardProps) {
+  const banner = eventBanner(event, 'S');
   const cta = eventCta(event, event.status);
   const stats = headlineStats(event.stats);
   const titleId = `event-card-${event.slug}`;
@@ -38,13 +40,15 @@ export function EventCard({ event, className, priority, style, showStats = true 
     >
       <div className="relative">
         <BirdImage
-          src={event.image.src}
-          alt={event.image.alt}
+          src={banner?.src ?? event.image.src}
+          alt={banner?.alt ?? event.image.alt}
           silhouette={event.image.placeholder?.silhouette}
           tone={event.image.placeholder?.tone}
-          aspect="aspect-[16/9]"
-          torn
+          // A banner keeps its own 4:3 shape (whole, uncropped); photos keep the torn 16:9.
+          aspect={banner?.aspect ?? 'aspect-[16/9]'}
+          torn={!banner}
           priority={priority}
+          className={banner ? 'border-b-2 border-line bg-white' : undefined}
         />
         <div className="absolute inset-x-3 top-3 flex items-start justify-between gap-2">
           <StatusChip status={event.status} isNext={event.isNext} />

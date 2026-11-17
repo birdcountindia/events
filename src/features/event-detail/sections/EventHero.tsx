@@ -12,6 +12,7 @@ import { Chip } from '@/components/ui/Chip';
 import { StatBlock, StatRow } from '@/components/ui/StatBlock';
 import { StatusChip } from '@/components/events/StatusChip';
 import { BirdImage } from '@/components/media/BirdImage';
+import { eventBanner } from '@/content/eventBanners';
 import { Tape } from '@/components/collage/Tape';
 import { ArrowLeft, CalendarIcon } from '@/components/icons';
 import { Congratulations } from './Congratulations';
@@ -46,6 +47,7 @@ interface EventHeroProps {
 export function EventHero({ event, showStats = true, subtitle }: EventHeroProps) {
   const long = event.name.length > 48;
   const hasResults = event.dataStage !== 'none' && event.hasResults !== false;
+  const banner = eventBanner(event, 'L');
   return (
     <header className="relative">
       <Breadcrumbs
@@ -141,17 +143,22 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
         </div>
         <div className="relative mx-auto w-full max-w-md lg:max-w-none">
           <BirdImage
-            src={event.image.src}
-            alt={event.image.alt}
-            caption={event.image.src ? undefined : 'Photo coming soon'}
+            src={banner?.src ?? event.image.src}
+            alt={banner?.alt ?? event.image.alt}
+            caption={banner || event.image.src ? undefined : 'Photo coming soon'}
             silhouette={event.image.placeholder?.silhouette}
             tone={event.image.placeholder?.tone}
-            aspect="aspect-[4/3]"
+            aspect={banner?.aspect ?? 'aspect-[4/3]'}
             priority
-            className="border-2 border-line shadow-brut-lg"
+            className={cn('border-2 border-line shadow-brut-lg', banner && 'bg-white')}
           />
-          <Tape className="-top-3 left-8" rotate={-6} />
-          <Tape className="-right-4 bottom-8" rotate={70} tone="blue" />
+          {/* Decorative tape only on photos: it would cover a banner's lettering. */}
+          {!banner && (
+            <>
+              <Tape className="-top-3 left-8" rotate={-6} />
+              <Tape className="-right-4 bottom-8" rotate={70} tone="blue" />
+            </>
+          )}
         </div>
       </div>
     </header>

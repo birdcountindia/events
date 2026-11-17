@@ -135,6 +135,10 @@ Every image goes through `BirdImage`, which shows a skeleton while loading and a
 
 Only use photos you have the rights to, and fill in `credit`.
 
+### Event banners
+
+Each count series has a banner in [`public/images/event_banners/drive-Banners/`](public/images/event_banners/drive-Banners/), as supplied: `<CODE>_L.png` (900×600) and `<CODE>_S.png` (400×300). [`src/content/eventBanners.ts`](src/content/eventBanners.ts) maps each event's `seriesId` to its banner and is the only place paths are built. Cards, list rows and the home carousel use the small banner; event pages use the large one. Frames take the banner's own shape (4:3 or 3:2), so nothing is cropped or stretched. An event whose series has no banner (Campus Bird Count) keeps its illustrated placeholder. To add one: drop both files in the folder and add a line to `EVENT_BANNERS`; a unit test checks that every mapped file exists and every file is mapped or listed as unused.
+
 ### Species photo library (Species page)
 
 The Species page reads photos straight from two folders, matched by filename:

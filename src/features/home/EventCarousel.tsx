@@ -11,11 +11,13 @@ import { ErrorState } from '@/components/ui/ErrorState';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { LoadingRegion, Skeleton } from '@/components/ui/Skeleton';
 import { BirdImage } from '@/components/media/BirdImage';
+import { eventBanner } from '@/content/eventBanners';
 import { StatusChip } from '@/components/events/StatusChip';
 import { CalendarIcon, ChevronLeft, ChevronRight, PinIcon } from '@/components/icons';
 
 function Slide({ event, index, total }: { event: EventWithStatus; index: number; total: number }) {
   const titleId = `carousel-${event.slug}`;
+  const banner = eventBanner(event, 'S');
   return (
     <li
       role="group"
@@ -29,11 +31,12 @@ function Slide({ event, index, total }: { event: EventWithStatus; index: number;
       >
         <div className="relative">
           <BirdImage
-            src={event.image.src}
-            alt={event.image.alt}
+            src={banner?.src ?? event.image.src}
+            alt={banner?.alt ?? event.image.alt}
             silhouette={event.image.placeholder?.silhouette}
             tone={event.image.placeholder?.tone}
-            aspect="aspect-[16/10]"
+            aspect={banner?.aspect ?? 'aspect-[16/10]'}
+            className={banner ? 'border-b-2 border-line bg-white' : undefined}
           />
           <StatusChip
             status={event.status}

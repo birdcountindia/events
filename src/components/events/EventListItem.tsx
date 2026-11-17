@@ -5,6 +5,7 @@ import { DATA_STAGE_LABEL } from '@/lib/eventPresentation';
 import type { EventWithStatus } from '@/hooks/queries';
 import { ArrowRight, CalendarIcon } from '@/components/icons';
 import { BirdImage } from '@/components/media/BirdImage';
+import { eventBanner } from '@/content/eventBanners';
 import { Chip } from '@/components/ui/Chip';
 import { StatusChip } from './StatusChip';
 
@@ -22,6 +23,7 @@ export function EventListItem({
   event: EventWithStatus;
   parentName?: string;
 }) {
+  const banner = eventBanner(event, 'S');
   const highlighted = event.status !== 'past';
   return (
     <article
@@ -33,11 +35,15 @@ export function EventListItem({
       )}
     >
       <BirdImage
-        src={event.image.src}
+        src={banner?.src ?? event.image.src}
         alt=""
         silhouette={event.image.placeholder?.silhouette}
         tone={event.image.placeholder?.tone}
-        className="aspect-square self-start border border-hairline sm:aspect-[4/3]"
+        className={
+          banner
+            ? cn(banner.aspect, 'self-start border border-hairline bg-white')
+            : 'aspect-square self-start border border-hairline sm:aspect-[4/3]'
+        }
       />
       <div className="min-w-0">
         <div className="mb-1.5 flex flex-wrap items-center gap-1.5">

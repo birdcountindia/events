@@ -843,3 +843,37 @@ test('trend charts are titled "eBirding over the years" on event and report page
     ).toHaveCount(0);
   }
 });
+
+test('event banners: small on cards, large on event pages, placeholder without one', async ({
+  page,
+}) => {
+  // Home Featured events: the small banner of each count, uncropped (4:3).
+  await page.goto('/');
+  const onamCard = page
+    .locator('section[aria-labelledby="featured-title"] article')
+    .filter({ hasText: 'Onam Bird Count 2026' });
+  const cardImg = onamCard.getByRole('img', { name: 'Onam Bird Count banner' });
+  await expect(cardImg).toHaveAttribute('src', '/images/event_banners/drive-Banners/OBC_S.png');
+  await expect
+    .poll(() => cardImg.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth))
+    .toBe(400);
+  const box = (await cardImg.boundingBox())!;
+  expect(box.width / box.height).toBeCloseTo(4 / 3, 1);
+
+  // Event page: the large banner; navigating to another count changes it.
+  await page.goto('/events/onam-bird-count-2026');
+  await expect(page.getByRole('img', { name: 'Onam Bird Count banner' })).toHaveAttribute(
+    'src',
+    '/images/event_banners/drive-Banners/OBC_L.png',
+  );
+  await page.goto('/events/magh-bihu-bird-count-2026');
+  await expect(page.getByRole('img', { name: 'Bihu Bird Count banner' })).toHaveAttribute(
+    'src',
+    '/images/event_banners/drive-Banners/BBC_L.png',
+  );
+
+  // No banner for Campus Bird Count: the usual placeholder.
+  await page.goto('/events/campus-bird-count-2026');
+  await expect(page.locator('img[src*="event_banners"]')).toHaveCount(0);
+  await expect(page.getByText('Photo coming soon')).toBeVisible();
+});
