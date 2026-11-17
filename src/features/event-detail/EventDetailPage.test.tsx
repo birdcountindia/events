@@ -17,7 +17,7 @@ describe('EventDetailPage layout variants', () => {
     expect(await heading(/great backyard bird count 2026/i)).toBeInTheDocument();
     expect(document.querySelector('[data-layout="national-state-map"]')).not.toBeNull();
     expect(await heading(/where did people bird/i)).toBeInTheDocument();
-    expect(await heading(/^trends/i)).toBeInTheDocument();
+    expect(await heading(/^ebirding over the years/i)).toBeInTheDocument();
     expect(
       screen.queryByRole('heading', { name: /participating countries/i }),
     ).not.toBeInTheDocument();
@@ -31,7 +31,7 @@ describe('EventDetailPage layout variants', () => {
     expect(bhutan).toHaveTextContent('107');
     expect(bhutan).toHaveTextContent('303');
     expect(bhutan).toHaveTextContent('12 of 20 states/provinces');
-    expect(screen.getByRole('link', { name: /results \/ trends/i })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /ebirding over the years/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /^species$/i })).toBeInTheDocument();
   });
 

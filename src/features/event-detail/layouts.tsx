@@ -33,7 +33,7 @@ function NationalStateMapLayout({ event, results }: LayoutProps) {
       <DayByDaySection query={results} />
       <StateMapSection event={event} query={results} />
       <DistrictRankingsSection query={results} />
-      <LookingBackSection event={event} query={results} title="Trends" />
+      <LookingBackSection event={event} query={results} />
       <SpeciesHighlights event={event} query={results} />
       <EventPhotosSection event={event} />
       <StoriesSection query={results} />

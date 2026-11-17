@@ -825,3 +825,21 @@ test('event report: congratulations under the name, no results-stage banner', as
   await expect(page).toHaveURL(/\/events\/onam-bird-count-2026#participants$/);
   await expect(page.locator('#participants')).toBeInViewport();
 });
+
+test('trend charts are titled "eBirding over the years" on event and report pages', async ({
+  page,
+}) => {
+  for (const url of [
+    '/events/gbbc-2026',
+    '/events/onam-bird-count-2026',
+    '/events/onam-bird-count-2026/results',
+  ]) {
+    await page.goto(url);
+    await expect(
+      page.locator('#trends').getByRole('heading', { name: 'eBirding over the years' }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole('heading', { name: /Year-wise comparison & trends|Looking back|^Trends$/ }),
+    ).toHaveCount(0);
+  }
+});

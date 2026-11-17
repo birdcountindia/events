@@ -25,7 +25,7 @@ export function StoriesSection({ query }: { query: ResultsQuery }) {
 export function LookingBackSection({
   event,
   query,
-  title = 'Looking back',
+  title = 'eBirding over the years',
 }: {
   event: BCIEvent;
   query: ResultsQuery;

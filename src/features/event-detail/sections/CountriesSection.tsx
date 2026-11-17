@@ -101,7 +101,7 @@ export function CountriesSection({ event, query }: { event: BCIEvent; query: Res
           className="flex items-center justify-between gap-3 border-2 border-line bg-mustard p-4 font-display text-xl text-on-accent shadow-brut-sm hover:shadow-brut"
         >
           <span className="flex items-center gap-2">
-            <ChartIcon className="size-6" /> Results / Trends
+            <ChartIcon className="size-6" /> eBirding over the years
           </span>
           <ArrowRight className="size-5" />
         </Link>

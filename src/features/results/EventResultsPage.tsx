@@ -139,7 +139,7 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
               <DailyFigures days={results.daily} />
             </Block>
           )}
-          <Block id="trends" title="Year-wise comparison & trends">
+          <Block id="trends" title="eBirding over the years">
             <div className="space-y-10">
               <TrendsPanel history={results.history} year={event.year} />
               <OutputVisuals
