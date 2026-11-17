@@ -1,71 +1,60 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import type { BCIEvent, EventResults } from '@/api/types';
 import { cn } from '@/lib/cn';
-import { CARD_HEIGHT, CARD_WIDTH, resultsCardBlob, resultsCardFilename } from '@/lib/resultsCard';
+import { resultsCardBlob, resultsCardFilename } from '@/lib/resultsCard';
 import { DownloadIcon } from '@/components/icons';
 import { buttonClasses } from '@/components/ui/buttonStyles';
-import { Skeleton } from '@/components/ui/Skeleton';
 
 /**
- * Preview of the event's results card with a JPG download. The card is drawn
- * in the browser from the same data as the page.
+ * Download button for the event's results card (a 1080×1350 JPG, sized for
+ * Instagram). The card is drawn in the browser, from the same data as the
+ * page, only when the button is pressed.
  */
 export function ResultsCardDownload({
   event,
   results,
-  preview = true,
   className,
 }: {
   event: BCIEvent;
   results: EventResults;
-  /** Show the card itself above the button. */
-  preview?: boolean;
   className?: string;
 }) {
-  const [url, setUrl] = useState<string | null>(null);
-  const [failed, setFailed] = useState(false);
+  const [state, setState] = useState<'idle' | 'drawing' | 'failed'>('idle');
 
-  useEffect(() => {
-    let active = true;
-    let made: string | null = null;
-    resultsCardBlob(event, results)
-      .then((blob) => {
-        made = URL.createObjectURL(blob);
-        if (active) setUrl(made);
-        else URL.revokeObjectURL(made);
-      })
-      .catch(() => active && setFailed(true));
-    return () => {
-      active = false;
-      if (made) URL.revokeObjectURL(made);
-    };
-  }, [event, results]);
+  const download = async () => {
+    setState('drawing');
+    try {
+      const blob = await resultsCardBlob(event, results);
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = resultsCardFilename(event);
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 10_000);
+      setState('idle');
+    } catch {
+      setState('failed');
+    }
+  };
 
   return (
-    <div className={cn('space-y-3', className)}>
-      {preview &&
-        (url ? (
-          <img
-            src={url}
-            width={CARD_WIDTH}
-            height={CARD_HEIGHT}
-            alt={`Results card for ${event.name}`}
-            className="h-auto w-full max-w-xs border-2 border-line shadow-brut-sm"
-          />
-        ) : (
-          !failed && <Skeleton className="aspect-[4/5] w-full max-w-xs" />
-        ))}
-      {failed ? (
-        <p className="text-sm text-muted">The results card couldn’t be drawn in this browser.</p>
-      ) : (
-        <a
-          href={url ?? undefined}
-          download={resultsCardFilename(event)}
-          aria-disabled={!url}
-          className={buttonClasses({ variant: 'primary', size: 'sm' })}
-        >
-          <DownloadIcon className="size-4" /> Download results card (JPG)
-        </a>
+    <div className={cn('space-y-2', className)}>
+      <button
+        type="button"
+        onClick={download}
+        disabled={state === 'drawing'}
+        className={buttonClasses({ variant: 'primary', size: 'sm' })}
+      >
+        <DownloadIcon className="size-4" />
+        {state === 'drawing' ? 'Preparing card…' : 'Download results card (JPG)'}
+      </button>
+      <p className="text-xs text-muted">1080 × 1350, sized for Instagram posts.</p>
+      {state === 'failed' && (
+        <p className="text-sm text-muted" role="status">
+          The results card couldn’t be drawn in this browser.
+        </p>
       )}
     </div>
   );

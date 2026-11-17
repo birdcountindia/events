@@ -541,12 +541,11 @@ test('district rankings rank by the chosen figure, with ties sharing a rank', as
 
 test('each event has a downloadable JPG results card', async ({ page }) => {
   await page.goto('/events/onam-bird-count-2026/results#download');
-  await expect(
-    page.getByRole('img', { name: /Results card for Onam Bird Count 2026/ }),
-  ).toBeVisible();
+  // Only a download button: no preview of the card on the page.
+  await expect(page.locator('#download img')).toHaveCount(0);
   const [download] = await Promise.all([
     page.waitForEvent('download'),
-    page.getByRole('link', { name: /Download results card/ }).click(),
+    page.getByRole('button', { name: /Download results card/ }).click(),
   ]);
   expect(download.suggestedFilename()).toBe('onam-bird-count-2026-results-card.jpg');
   const { readFileSync } = await import('node:fs');

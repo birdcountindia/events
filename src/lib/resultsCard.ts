@@ -1,24 +1,29 @@
 /**
- * Draws an event's results card (1080×1350 JPG, a size that suits social
- * media) on a canvas: logo, name, dates and place, the three headline
- * numbers, the area covered, the top district and the most reported species.
+ * Draws an event's results card on a canvas: a 1080×1350 JPG (Instagram's 4:5
+ * portrait size). A photo of the count's most commonly reported species fills
+ * the top (whole, uncropped, with its photographer's credit); below it, on
+ * deep green, the event name, dates and place, and the headline numbers.
  * Everything comes from the event's results; nothing is filled in.
  */
 import type { BCIEvent, EventResults, StatItem } from '@/api/types';
+import { photoForSpecies } from '@/content/speciesPhotos';
 import { formatDateRange, formatNumber, formatShort } from './format';
-import { rankDistricts } from './districtRanking';
 
 export const CARD_WIDTH = 1080;
 export const CARD_HEIGHT = 1350;
+/** The species photos are 3:2, so at full width the photo is 720px tall. */
+const PHOTO_HEIGHT = 720;
+/** Strip above the photo for the logo and tag, so they never cover the bird. */
+const HEADER = 128;
+const PHOTO_BOTTOM = HEADER + PHOTO_HEIGHT;
 
 const C = {
-  bg: '#f4eddc',
-  surface: '#f8f3e6',
+  cream: '#f8f3e6',
   ink: '#1a1a17',
-  muted: '#5c584d',
   mustard: '#e9c032',
   forest: '#1f4b3a',
-  white: '#fdfbf5',
+  forestDeep: '#163a2c',
+  sage: '#b9d3c2',
 };
 const DISPLAY = "'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif";
 const SANS = "'DM Sans Variable', 'DM Sans', system-ui, sans-serif";
@@ -59,6 +64,24 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, width: number, max: n
   return lines;
 }
 
+/** Largest font size (down to `min`) at which `text` wraps into `maxLines` within `width`. */
+function fitTitle(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  width: number,
+  maxLines: number,
+  start: number,
+  min: number,
+) {
+  for (let size = start; size >= min; size -= 4) {
+    ctx.font = font(800, size);
+    const lines = wrap(ctx, text, width, 99);
+    if (lines.length <= maxLines) return { size, lines };
+  }
+  ctx.font = font(800, min);
+  return { size: min, lines: wrap(ctx, text, width, maxLines) };
+}
+
 const stat = (results: EventResults, key: StatItem['key']) =>
   results.kpis.find((k) => k.key === key) ?? null;
 
@@ -68,169 +91,197 @@ function placeOf(event: BCIEvent, results: EventResults): string {
   return 'India';
 }
 
-/** Draws the card for an event; resolves once fonts and the logo are ready. */
+/** Rounded rectangle path. */
+function roundRect(
+  ctx: CanvasRenderingContext2D,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  r: number,
+) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+
+/** The photo for the card: the most reported species with a library photo. */
+function heroPhoto(results: EventResults) {
+  for (const s of results.topSpecies.slice(0, 10)) {
+    const photo = photoForSpecies(s);
+    if (photo) return { species: s.commonName, src: photo.full, credit: photo.contributor ?? null };
+  }
+  return null;
+}
+
+/** Draws the card for an event; resolves once fonts and images are ready. */
 export async function drawResultsCard(
   event: BCIEvent,
   results: EventResults,
 ): Promise<HTMLCanvasElement> {
   await Promise.all([
     document.fonts?.load(font(800, 64)),
+    document.fonts?.load(font(700, 30)),
     document.fonts?.load(font(600, 30, SANS)),
     document.fonts?.load(font(400, 30, SANS)),
   ]).catch(() => undefined);
-  const logo = await loadImage(LOGO);
+  const hero = heroPhoto(results);
+  const [logo, photo] = await Promise.all([
+    loadImage(LOGO),
+    hero ? loadImage(hero.src) : Promise.resolve(null),
+  ]);
 
   const canvas = document.createElement('canvas');
   canvas.width = CARD_WIDTH;
   canvas.height = CARD_HEIGHT;
   const ctx = canvas.getContext('2d')!;
-  const pad = 72;
+  const pad = 64;
   const inner = CARD_WIDTH - pad * 2;
 
-  // Paper and frame.
-  ctx.fillStyle = C.bg;
+  // Background: deep green.
+  ctx.fillStyle = C.forest;
   ctx.fillRect(0, 0, CARD_WIDTH, CARD_HEIGHT);
-  ctx.strokeStyle = C.ink;
-  ctx.lineWidth = 6;
-  ctx.strokeRect(28, 28, CARD_WIDTH - 56, CARD_HEIGHT - 56);
 
-  // Logo and label.
-  let y = pad + 8;
-  if (logo) {
-    const h = 96;
-    const w = (logo.width / logo.height) * h;
-    ctx.drawImage(logo, pad, y, w, h);
+  // Photo across the top (whole 3:2 frame), fading into the green below.
+  if (photo) {
+    ctx.drawImage(photo, 0, HEADER, CARD_WIDTH, PHOTO_HEIGHT);
+    const fade = ctx.createLinearGradient(0, PHOTO_BOTTOM - 300, 0, PHOTO_BOTTOM);
+    fade.addColorStop(0, 'rgba(31,75,58,0)');
+    fade.addColorStop(1, 'rgba(31,75,58,1)');
+    ctx.fillStyle = fade;
+    ctx.fillRect(0, PHOTO_BOTTOM - 300, CARD_WIDTH, 300);
+  } else {
+    // No photo: soft mustard circles on the green.
+    ctx.fillStyle = 'rgba(233,192,50,0.10)';
+    ctx.beginPath();
+    ctx.arc(CARD_WIDTH - 120, 260, 300, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = 'rgba(248,243,230,0.05)';
+    ctx.beginPath();
+    ctx.arc(140, CARD_HEIGHT - 300, 220, 0, Math.PI * 2);
+    ctx.fill();
   }
-  ctx.font = font(800, 24);
+
+  // Logo on a cream pill, top left; "Event report" tag, top right.
+  if (logo) {
+    const h = 68;
+    const w = (logo.width / logo.height) * h;
+    ctx.fillStyle = C.cream;
+    roundRect(ctx, pad - 18, 24, w + 36, h + 20, 18);
+    ctx.fill();
+    ctx.drawImage(logo, pad, 34, w, h);
+  }
+  ctx.font = font(800, 26);
+  const tag = 'EVENT REPORT';
+  const tagW = ctx.measureText(tag).width + 44;
+  ctx.fillStyle = C.mustard;
+  roundRect(ctx, CARD_WIDTH - pad - tagW, 36, tagW, 56, 28);
+  ctx.fill();
   ctx.fillStyle = C.ink;
-  ctx.textAlign = 'right';
-  ctx.fillText('EVENT REPORT', CARD_WIDTH - pad, y + 34);
-  ctx.font = font(400, 22, SANS);
-  ctx.fillStyle = C.muted;
-  ctx.fillText(
-    results.dataStage === 'final' ? 'Final results' : 'Preliminary',
-    CARD_WIDTH - pad,
-    y + 66,
-  );
+  ctx.textAlign = 'center';
+  ctx.fillText(tag, CARD_WIDTH - pad - tagW / 2, 74);
   ctx.textAlign = 'left';
 
-  // Title.
-  y += 96 + 96;
-  ctx.font = font(800, 76);
-  ctx.fillStyle = C.ink;
-  const title = wrap(ctx, event.name.toUpperCase(), inner, 3);
-  for (const line of title) {
-    ctx.fillText(line, pad, y);
-    y += 80;
+  // Photo credit, on the photo's lower left.
+  if (photo && hero) {
+    ctx.font = font(500, 20, SANS);
+    const credit = `${hero.species}${hero.credit ? `  ·  © ${hero.credit}` : ''}`;
+    const w = ctx.measureText(credit).width + 28;
+    ctx.fillStyle = 'rgba(0,0,0,0.55)';
+    roundRect(ctx, pad - 14, PHOTO_BOTTOM - 330, w, 38, 19);
+    ctx.fill();
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText(credit, pad, PHOTO_BOTTOM - 304);
   }
-  ctx.font = font(400, 32, SANS);
-  ctx.fillStyle = C.muted;
-  ctx.fillText(
-    `${formatDateRange(event.startDate, event.endDate)}  ·  ${placeOf(event, results)}`,
-    pad,
-    y + 4,
-  );
-  y += 50;
 
-  // Headline numbers.
-  const lead = (['eBirders', 'checklists', 'species'] as const)
+  // Event name, overlapping the faded bottom of the photo.
+  let y = photo ? PHOTO_BOTTOM - 190 : 400;
+  const { size, lines } = fitTitle(ctx, event.name.toUpperCase(), inner, 2, 96, 60);
+  ctx.font = font(800, size);
+  ctx.fillStyle = C.cream;
+  ctx.shadowColor = 'rgba(0,0,0,0.35)';
+  ctx.shadowBlur = 18;
+  for (const line of lines) {
+    ctx.fillText(line, pad, y);
+    y += size * 1.02;
+  }
+  ctx.shadowBlur = 0;
+  ctx.shadowColor = 'transparent';
+
+  // Dates · place · days.
+  const parts = [formatDateRange(event.startDate, event.endDate), placeOf(event, results)];
+  if (results.daily.length > 1) parts.push(`${results.daily.length} days`);
+  ctx.font = font(600, 32, SANS);
+  ctx.fillStyle = C.mustard;
+  ctx.fillText(wrap(ctx, parts.join('  ·  '), inner, 1)[0]!, pad, y + 8);
+  y += 70;
+
+  // Headline numbers: eBirders, checklists, species (and locations when known).
+  const keys = ['eBirders', 'checklists', 'species', 'locations'] as const;
+  const found = keys
     .map((k) => stat(results, k))
-    .filter((k): k is StatItem => k !== null);
-  const boxes = lead.length ? lead : results.kpis.slice(0, 3);
-  const gap = 24;
-  const boxW = (inner - gap * (boxes.length - 1)) / Math.max(boxes.length, 1);
-  const boxH = 210;
+    .filter((k): k is StatItem => k !== null && k.value !== null);
+  const boxes = found.length ? found : results.kpis.filter((k) => k.value !== null).slice(0, 3);
+  const footerTop = CARD_HEIGHT - 120;
+  const gap = 20;
+  const cols = Math.max(boxes.length, 1);
+  const boxW = (inner - gap * (cols - 1)) / cols;
+  const boxH = Math.min(230, footerTop - 120 - y);
+  const numberMax = Math.min(cols >= 4 ? 80 : 104, Math.round(boxH * 0.45));
   boxes.forEach((k, i) => {
     const x = pad + i * (boxW + gap);
-    ctx.fillStyle = C.ink;
-    ctx.fillRect(x + 8, y + 8, boxW, boxH);
-    ctx.fillStyle = C.surface;
-    ctx.fillRect(x, y, boxW, boxH);
-    ctx.strokeStyle = C.ink;
-    ctx.lineWidth = 4;
-    ctx.strokeRect(x, y, boxW, boxH);
-    ctx.fillStyle = C.ink;
-    ctx.font = font(800, 92);
-    ctx.fillText(k.value === null ? '—' : formatShort(k.value), x + 26, y + 104);
-    ctx.font = font(400, 24, SANS);
-    ctx.fillStyle = C.muted;
-    if (k.value !== null && k.value >= 1000) ctx.fillText(formatNumber(k.value), x + 28, y + 142);
-    ctx.font = font(700, 30);
-    ctx.fillStyle = C.ink;
-    ctx.fillText(k.label, x + 26, y + boxH - 28);
-  });
-  y += boxH + 52;
-
-  // Area covered and top district.
-  const facts: string[] = [];
-  const area = stat(results, 'districts') ?? stat(results, 'states') ?? stat(results, 'countries');
-  if (area?.value != null) facts.push(`${formatNumber(area.value)} ${area.label.toLowerCase()}`);
-  if (results.daily.length > 1) facts.push(`${results.daily.length} days`);
-  const top = rankDistricts(results.districts ?? [], 'checklists')[0];
-  ctx.font = font(400, 30, SANS);
-  ctx.fillStyle = C.ink;
-  if (facts.length) {
-    ctx.fillText(facts.join('  ·  '), pad, y);
-    y += 46;
-  }
-  if (top) {
-    ctx.fillText(`Most checklists: ${top.name} (${formatNumber(top.checklists)})`, pad, y);
-    y += 46;
-  }
-  y += 8;
-
-  // Most reported species (or, for campus counts, campuses with most species).
-  const species = results.topSpecies.slice(0, 5);
-  const campuses = [...results.campuses]
-    .filter((c) => c.species != null)
-    .sort((a, b) => (b.species ?? 0) - (a.species ?? 0))
-    .slice(0, 5);
-  const rows: [string, string][] = species.length
-    ? species.map((s) => [
-        s.commonName,
-        s.frequency == null ? '' : `${s.frequency.toLocaleString('en-IN')}% of lists`,
-      ])
-    : campuses.map((c) => [c.name, `${formatNumber(c.species)} species`]);
-  const footerTop = CARD_HEIGHT - 132;
-  if (rows.length) {
-    const panelH = Math.min(footerTop - 24 - y, 76 + rows.length * 48);
-    ctx.fillStyle = C.forest;
-    ctx.fillRect(pad, y, inner, panelH);
+    ctx.fillStyle = 'rgba(248,243,230,0.08)';
+    roundRect(ctx, x, y, boxW, boxH, 22);
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(233,192,50,0.55)';
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.fillStyle = C.cream;
+    // Shrink the number until it fits its box.
+    const text = formatShort(k.value!);
+    let numberSize = numberMax;
+    ctx.font = font(800, numberSize);
+    while (ctx.measureText(text).width > boxW - 44 && numberSize > 40) {
+      numberSize -= 4;
+      ctx.font = font(800, numberSize);
+    }
+    ctx.fillText(text, x + 24, y + 22 + numberMax * 0.82);
+    if (k.value! >= 1000) {
+      ctx.font = font(400, 22, SANS);
+      ctx.fillStyle = C.sage;
+      ctx.fillText(formatNumber(k.value!), x + 26, y + 22 + numberMax * 0.82 + 32);
+    }
+    ctx.font = font(700, 28);
     ctx.fillStyle = C.mustard;
-    ctx.font = font(800, 26);
-    ctx.fillText(
-      species.length ? 'MOST REPORTED SPECIES' : 'CAMPUSES WITH MOST SPECIES',
-      pad + 32,
-      y + 48,
-    );
-    let ry = y + 96;
-    rows.forEach(([name, value], i) => {
-      if (ry > y + panelH - 14) return;
-      ctx.fillStyle = C.white;
-      ctx.font = font(700, 30);
-      const label = wrap(ctx, `${i + 1}. ${name}`, inner - 330, 1)[0]!;
-      ctx.fillText(label, pad + 32, ry);
-      ctx.font = font(400, 26, SANS);
-      ctx.textAlign = 'right';
-      ctx.fillText(value, CARD_WIDTH - pad - 32, ry);
-      ctx.textAlign = 'left';
-      ry += 48;
-    });
-  }
+    ctx.fillText(wrap(ctx, k.label.toUpperCase(), boxW - 44, 1)[0]!, x + 24, y + boxH - 28);
+  });
 
-  // Footer.
-  ctx.fillStyle = C.mustard;
-  ctx.fillRect(28, CARD_HEIGHT - 110, CARD_WIDTH - 56, 82);
-  ctx.fillStyle = C.ink;
-  ctx.font = font(800, 30);
-  ctx.fillText('birdcount.in', pad, CARD_HEIGHT - 58);
-  ctx.font = font(400, 22, SANS);
-  ctx.textAlign = 'right';
+  // Thank-you line, between the numbers and the footer.
+  const birders = stat(results, 'eBirders')?.value;
+  ctx.font = font(700, 34);
+  ctx.fillStyle = C.cream;
   ctx.fillText(
-    'Figures: Bird Count India analysis of eBird data',
-    CARD_WIDTH - pad,
-    CARD_HEIGHT - 60,
+    birders
+      ? `Thank you to all ${formatNumber(birders)} eBirders who took part!`
+      : 'Thank you to everyone who took part!',
+    pad,
+    y + boxH + 70,
   );
+
+  // Footer band.
+  ctx.fillStyle = C.mustard;
+  ctx.fillRect(0, footerTop, CARD_WIDTH, CARD_HEIGHT - footerTop);
+  ctx.fillStyle = C.ink;
+  ctx.font = font(800, 40);
+  ctx.fillText('birdcount.in', pad, footerTop + 72);
+  ctx.font = font(500, 21, SANS);
+  ctx.textAlign = 'right';
+  ctx.fillText('Bird Count India analysis of eBird data', CARD_WIDTH - pad, footerTop + 56);
+  ctx.fillText('Figures may change as checklists are reviewed', CARD_WIDTH - pad, footerTop + 86);
   ctx.textAlign = 'left';
 
   return canvas;

@@ -39,7 +39,7 @@ export function CountAtAGlance({ event, query }: { event: EventWithStatus; query
                   {results.asOf && <> · Updated {formatTimestampDate(results.asOf)}</>}
                   {results.caveat && <> · {results.caveat}</>}
                 </p>
-                <ResultsCardDownload event={event} results={results} preview={false} />
+                <ResultsCardDownload event={event} results={results} />
               </div>
             </div>
           )}
