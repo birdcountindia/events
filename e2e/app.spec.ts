@@ -126,17 +126,24 @@ test.describe('results', () => {
       'Congratulations and thank you to all 7,518 eBirders who took part!',
     );
     const link = page.getByRole('link', {
-      name: /overall statistics.*GBBC_2026_stats_overall.json/i,
+      name: /overall statistics.*GBBC_2026_stats_overall.xlsx/i,
     });
     await expect(link).toHaveAttribute(
       'href',
-      '/outputs/outputs/GBBC/2026/GBBC_2026_stats_overall.json',
+      '/outputs/outputs/GBBC/2026/GBBC_2026_stats_overall.xlsx',
     );
     const [download] = await Promise.all([page.waitForEvent('download'), link.click()]);
-    expect(download.suggestedFilename()).toBe('GBBC_2026_stats_overall.json');
+    expect(download.suggestedFilename()).toBe('GBBC_2026_stats_overall.xlsx');
     const { readFileSync } = await import('node:fs');
-    const json = JSON.parse(readFileSync(await download.path(), 'utf8'));
-    expect(json['Overall stats'][0]).toEqual({ 'Number of': 'eBirders', Values: 7518 });
+    expect(
+      readFileSync(await download.path())
+        .subarray(0, 2)
+        .toString(),
+    ).toBe('PK'); // XLSX (zip)
+    // No JSON files are offered, and they are not served either.
+    await expect(page.locator('#download a[href$=".json"]')).toHaveCount(0);
+    const res = await page.request.get('/outputs/outputs/GBBC/2026/GBBC_2026_stats_overall.json');
+    expect(res.status()).toBe(404);
   });
 
   test('raw records and participant lists are not offered or served', async ({ page, request }) => {

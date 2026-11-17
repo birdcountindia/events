@@ -255,7 +255,8 @@ const publicUrl = (absolute) => {
 };
 
 async function downloadsFor(dir, only) {
-  const files = readdirSync(dir).filter((f) => !only || only.test(f));
+  // Spreadsheets, maps and text only: JSON files aren't offered for download.
+  const files = readdirSync(dir).filter((f) => !/.json$/i.test(f) && (!only || only.test(f)));
   const out = [];
   for (const f of files.sort()) {
     const abs = join(dir, f);
