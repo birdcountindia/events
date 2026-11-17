@@ -763,3 +763,11 @@ test('event page: photos of the five most common and five most reported SoIB Hig
   await expect(priority.getByRole('link', { name: /SoIB factsheet/ }).first()).toBeVisible();
   await expect(page.locator('#species')).not.toContainText('Also recorded');
 });
+
+test('event report: species highlights without the frequency table', async ({ page }) => {
+  await page.goto('/events/onam-bird-count-2026/results');
+  const section = page.locator('#species-highlights');
+  await expect(section.locator('li').first()).toContainText('House Crow');
+  await expect(section.getByRole('table')).toHaveCount(0);
+  await expect(section.getByRole('searchbox')).toHaveCount(0);
+});
