@@ -44,3 +44,10 @@ describe('DataDisclaimer and MapDisclaimer', () => {
     expect(screen.getByText(/Boundaries are indicative/)).toBeInTheDocument();
   });
 });
+
+describe('DataDisclaimer accuracy note', () => {
+  it('says the numbers are not exact and may change', () => {
+    renderWithProviders(<DataDisclaimer />);
+    expect(screen.getByText(/These numbers are not exact and may change\./)).toBeInTheDocument();
+  });
+});

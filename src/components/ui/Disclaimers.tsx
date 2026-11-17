@@ -15,11 +15,15 @@ export function DataDisclaimer({ className }: { className?: string }) {
       data-disclaimer="data"
     >
       <h2 className="mb-1 text-xs font-bold tracking-wide text-ink uppercase">About the data</h2>
+      <p className="mb-1.5 font-semibold text-ink" data-disclaimer-accuracy>
+        These numbers are not exact and may change. Checklists can be submitted, edited, reviewed or
+        removed after a count ends, so totals may differ slightly from those published elsewhere or
+        later.
+      </p>
       <p>
         Counts, species lists and maps on this page are Bird Count India’s analysis of checklists
-        that birdwatchers submitted to eBird during each count. Figures are as of the date shown and
-        can change as checklists are added, edited or reviewed. They describe what participants
-        reported and where they went birding, not complete bird populations.
+        that birdwatchers submitted to eBird during each count, as of the date shown. They describe
+        what participants reported and where they went birding, not complete bird populations.
       </p>
       <p className="mt-1.5">
         Source: eBird. {year}. eBird: An online database of bird distribution and abundance [web
