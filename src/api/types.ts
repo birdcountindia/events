@@ -91,7 +91,7 @@ export interface GalleryPhoto {
 
 /**
  * A photo an event's coordinators picked from the Macaulay Library
- * (public/data/event-photos.csv → npm run photos → event-photos.json).
+ * (results/<event>/photos.csv → npm run photos → public/data/event-photos.json).
  * Details come from the asset's Macaulay Library page; null = not stated there.
  */
 export interface EventPhoto {

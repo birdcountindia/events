@@ -1,13 +1,14 @@
 /**
- * Event photo galleries from public/data/event-photos.csv.
+ * Event photo galleries from results/<event>/photos.csv.
  *
- * Event coordinators pick photos taken during their count and list them in
- * the CSV, one row per photo:
+ * Each event has its own folder under results/, named after the event's
+ * address on the dashboard (/events/<event>), e.g. results/gbbc-2026/. The
+ * event's coordinators list the photos they pick in its photos.csv, one row
+ * per photo:
  *
- *   event,common_name,ml_asset_id,license,sample
- *   gbbc-2026,Indian Peafowl,612488413,,
+ *   common_name,ml_asset_id,license,photographer_name,sample
+ *   Indian Peafowl,612488413,,,
  *
- * - event: the event's address on the dashboard (/events/<event>), e.g. gbbc-2026.
  * - common_name: the bird, as the coordinator names it.
  * - ml_asset_id: the Macaulay Library asset number. "ML612488413" or the full
  *   https://macaulaylibrary.org/asset/612488413 link work too.
@@ -30,16 +31,31 @@
  * themselves are not copied: the dashboard shows them from the Macaulay
  * Library's image server and links each one to its page there.
  *
+ * Every event on the dashboard gets a folder and an empty photos.csv if it
+ * has none. All events' photos are written to public/data/event-photos.json.
+ *
  * Run: npm run photos   (also safe offline once every asset is in the cache)
  */
-import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import {
+  existsSync,
+  mkdirSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  statSync,
+  writeFileSync,
+} from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 /** This file's path, or null when loaded by a test runner (no file: URL). */
 const SELF = import.meta.url.startsWith('file:') ? fileURLToPath(import.meta.url) : null;
 const ROOT = SELF ? join(SELF, '..', '..', '..') : process.cwd();
-export const CSV_PATH = join(ROOT, 'public', 'data', 'event-photos.csv');
+/** One folder per event: results/<event>/photos.csv. */
+export const RESULTS_DIR = join(ROOT, 'results');
+export const CSV_NAME = 'photos.csv';
+/** The single CSV used before per-event files; split up once, then removed. */
+const LEGACY_CSV = join(ROOT, 'public', 'data', 'event-photos.csv');
 export const CACHE_PATH = join(ROOT, 'reference-data', 'ml-assets.json');
 export const OUT_PATH = join(ROOT, 'public', 'data', 'event-photos.json');
 const EVENTS_PATH = join(ROOT, 'public', 'data', 'bci', 'events.json');
@@ -66,6 +82,15 @@ export const DETAIL_COLUMNS = [
 ];
 
 const YES = /^(y|yes|true|1)$/i;
+
+/** Header of a new, empty event CSV. */
+export const INPUT_COLUMNS = [
+  'common_name',
+  'ml_asset_id',
+  'license',
+  'photographer_name',
+  'sample',
+];
 
 /** One CSV line; fields with commas, quotes or line breaks are quoted. */
 export const csvLine = (fields) =>
@@ -183,13 +208,22 @@ export function licenseUrl(license) {
 }
 
 /**
- * Reads the CSV rows into photos, using `lookup(id)` for each asset's details
+ * Reads CSV rows into photos, using `lookup(id)` for each asset's details
  * ({ commonName, scientificName, photographer, location, date, width, height },
- * or null when unknown). `scientificFor(commonName)` fills a scientific name
- * the asset page leaves out (from the eBird taxonomy). Returns photos grouped
- * by event, warnings, and the CSV with the retrieved details filled in.
+ * or null when unknown). Options:
+ * - event: the event every row belongs to (an event's own photos.csv). Without
+ *   it, each row needs an `event` column.
+ * - knownEvents: events on the dashboard; rows for others are skipped.
+ * - scientificFor(commonName): fills a scientific name the asset page leaves
+ *   out (from the eBird taxonomy).
+ * Returns photos grouped by event, warnings, and the CSV with the retrieved
+ * details filled in.
  */
-export async function buildEventPhotos(csvText, lookup, knownEvents = null, scientificFor = null) {
+export async function buildEventPhotos(
+  csvText,
+  lookup,
+  { event: fileEvent = null, knownEvents = null, scientificFor = null } = {},
+) {
   const [header = [], ...rows] = parseCsv(csvText);
   const col = (name) => header.findIndex((h) => h.trim().toLowerCase() === name);
   const C = {
@@ -201,8 +235,10 @@ export async function buildEventPhotos(csvText, lookup, knownEvents = null, scie
     photographer: col('photographer_name'),
   };
   const warnings = [];
-  if (C.event < 0 || C.name < 0 || C.id < 0) {
-    throw new Error('event-photos.csv needs the columns event, common_name, ml_asset_id');
+  if ((C.event < 0 && !fileEvent) || C.name < 0 || C.id < 0) {
+    throw new Error(
+      `photos CSV needs the columns ${fileEvent ? '' : 'event, '}common_name, ml_asset_id`,
+    );
   }
   const events = {};
   const seen = new Set();
@@ -229,7 +265,7 @@ export async function buildEventPhotos(csvText, lookup, knownEvents = null, scie
   };
   for (const [n, row] of rows.entries()) {
     const line = n + 2;
-    const event = (row[C.event] ?? '').trim();
+    const event = (C.event >= 0 ? (row[C.event] ?? '').trim() : '') || fileEvent || '';
     const commonName = (row[C.name] ?? '').trim();
     const id = parseAssetId(row[C.id]);
     if (!event || id === null) {
@@ -320,15 +356,66 @@ async function fetchAsset(id) {
   return { ...meta, ...(size ?? { width: null, height: null }) };
 }
 
-async function main() {
-  if (!existsSync(CSV_PATH)) {
-    console.log('No public/data/event-photos.csv; nothing to do.');
-    return;
+const csvPath = (event) => join(RESULTS_DIR, event, CSV_NAME);
+const display = (event) => `results/${event}/${CSV_NAME}`;
+
+/**
+ * Splits the old single CSV (with an `event` column) into per-event files,
+ * once. An event whose own file already has rows is left as it is.
+ */
+function migrateLegacy(warn) {
+  if (!existsSync(LEGACY_CSV)) return;
+  const [header = [], ...rows] = parseCsv(readFileSync(LEGACY_CSV, 'utf8'));
+  const e = header.findIndex((h) => h.trim().toLowerCase() === 'event');
+  if (e < 0) return;
+  const keep = header.map((_, i) => i).filter((i) => i !== e);
+  const byEvent = new Map();
+  for (const row of rows) {
+    const event = (row[e] ?? '').trim();
+    if (!event) continue;
+    if (!byEvent.has(event)) byEvent.set(event, []);
+    byEvent.get(event).push(keep.map((i) => row[i] ?? ''));
   }
-  const cache = existsSync(CACHE_PATH) ? JSON.parse(readFileSync(CACHE_PATH, 'utf8')) : {};
+  for (const [event, list] of byEvent) {
+    const file = csvPath(event);
+    if (existsSync(file) && parseCsv(readFileSync(file, 'utf8')).length > 1) {
+      warn(
+        `${display(event)} already has photos; its rows in public/data/event-photos.csv were not copied`,
+      );
+      continue;
+    }
+    mkdirSync(join(RESULTS_DIR, event), { recursive: true });
+    writeFileSync(
+      file,
+      [keep.map((i) => header[i].trim()), ...list].map(csvLine).join('\n') + '\n',
+    );
+  }
+  rmSync(LEGACY_CSV);
+  console.log(
+    `event-photos: moved public/data/event-photos.csv into ${byEvent.size} event folders`,
+  );
+}
+
+async function main() {
+  const warnings = [];
+  const warn = (w) => warnings.push(w);
+  migrateLegacy(warn);
+
   const knownEvents = existsSync(EVENTS_PATH)
-    ? new Set(JSON.parse(readFileSync(EVENTS_PATH, 'utf8')).map((e) => e.slug))
-    : null;
+    ? JSON.parse(readFileSync(EVENTS_PATH, 'utf8')).map((e) => e.slug)
+    : [];
+  // Every event gets its folder and CSV.
+  let created = 0;
+  for (const event of knownEvents) {
+    if (existsSync(csvPath(event))) continue;
+    mkdirSync(join(RESULTS_DIR, event), { recursive: true });
+    writeFileSync(csvPath(event), csvLine(INPUT_COLUMNS) + '\n');
+    created++;
+  }
+  if (created)
+    console.log(`event-photos: created ${created} empty ${CSV_NAME} files under results/`);
+
+  const cache = existsSync(CACHE_PATH) ? JSON.parse(readFileSync(CACHE_PATH, 'utf8')) : {};
   let fetched = 0;
   const lookup = async (id) => {
     if (cache[id]) return cache[id];
@@ -341,19 +428,34 @@ async function main() {
       return null;
     }
   };
-  const original = readFileSync(CSV_PATH, 'utf8');
   // Scientific names from the public eBird taxonomy, by common name.
   const scientific = new Map();
   if (existsSync(TAXONOMY_PATH)) {
     const [, ...taxa] = parseCsv(readFileSync(TAXONOMY_PATH, 'utf8'));
     for (const [common, sci] of taxa) if (common && sci) scientific.set(common.toLowerCase(), sci);
   }
-  const { events, warnings, csv } = await buildEventPhotos(original, lookup, knownEvents, (name) =>
-    name ? (scientific.get(name.toLowerCase()) ?? null) : null,
-  );
+  const scientificFor = (name) => (name ? (scientific.get(name.toLowerCase()) ?? null) : null);
+
+  const known = new Set(knownEvents);
+  const folders = existsSync(RESULTS_DIR)
+    ? readdirSync(RESULTS_DIR).filter((d) => statSync(join(RESULTS_DIR, d)).isDirectory())
+    : [];
+  const events = {};
+  for (const event of folders.sort()) {
+    const file = csvPath(event);
+    if (!existsSync(file)) continue;
+    if (known.size && !known.has(event)) {
+      warn(`${display(event)}: no event "${event}" on the dashboard; skipped`);
+      continue;
+    }
+    const original = readFileSync(file, 'utf8');
+    const result = await buildEventPhotos(original, lookup, { event, scientificFor });
+    for (const w of result.warnings) warn(`${display(event)} ${w}`);
+    // The retrieved details go back into the event's CSV, next to each row.
+    if (result.csv !== original) writeFileSync(file, result.csv);
+    if (result.events[event]?.length) events[event] = result.events[event];
+  }
   writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 2) + '\n');
-  // The retrieved details go back into the CSV, next to each row.
-  if (csv !== original) writeFileSync(CSV_PATH, csv);
   writeFileSync(OUT_PATH, JSON.stringify({ events }));
   for (const w of warnings) console.warn(`event-photos: ${w}`);
   const total = Object.values(events).reduce((n, list) => n + list.length, 0);

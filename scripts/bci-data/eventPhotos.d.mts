@@ -11,7 +11,9 @@ export interface AssetDetails {
   height?: number | null;
 }
 
-export const CSV_PATH: string;
+export const RESULTS_DIR: string;
+export const CSV_NAME: string;
+export const INPUT_COLUMNS: string[];
 export const CACHE_PATH: string;
 export const OUT_PATH: string;
 export function ML_PAGE(id: number): string;
@@ -27,6 +29,9 @@ export function licenseUrl(license: string | null | undefined): string | null;
 export function buildEventPhotos(
   csvText: string,
   lookup: (id: number) => Promise<AssetDetails | null> | AssetDetails | null,
-  knownEvents?: Set<string> | null,
-  scientificFor?: ((commonName: string | null) => string | null) | null,
+  options?: {
+    event?: string | null;
+    knownEvents?: Set<string> | null;
+    scientificFor?: ((commonName: string | null) => string | null) | null;
+  },
 ): Promise<{ events: Record<string, EventPhoto[]>; warnings: string[]; csv: string }>;

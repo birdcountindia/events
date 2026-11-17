@@ -6,7 +6,7 @@ import { Section } from './Section';
 
 /**
  * "Photos from the count": birds photographed during this event, as picked by
- * its coordinators (public/data/event-photos.csv). Hidden until there are some.
+ * its coordinators (results/<event>/photos.csv). Hidden until there are some.
  */
 export function EventPhotosSection({ event }: { event: BCIEvent }) {
   const { data: photos } = useEventPhotos(event.slug);

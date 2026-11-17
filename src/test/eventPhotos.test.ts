@@ -84,7 +84,7 @@ describe('event photos CSV', () => {
     const { events, warnings } = await buildEventPhotos(
       csv,
       (id) => (id === 641000000 ? { ...meta, width: 320, height: 213 } : null),
-      new Set(['gbbc-2026']),
+      { knownEvents: new Set(['gbbc-2026']) },
     );
     expect(events['gbbc-2026']).toHaveLength(2);
     const [first, second] = events['gbbc-2026']!;
@@ -175,20 +175,19 @@ describe('event photos CSV', () => {
       location: null,
       date: null,
     };
+    // An event's own results/<event>/photos.csv: no event column.
     const csv =
-      'event,common_name,ml_asset_id,photographer_name,sample\n' +
-      'gbbc-2026,House Crow,126364891,mathew thekkethala,yes\n' +
-      'gbbc-2026,Common Myna,97324171,,\n';
+      'common_name,ml_asset_id,photographer_name,sample\n' +
+      'House Crow,126364891,mathew thekkethala,yes\n' +
+      'Common Myna,97324171,,\n';
     const {
       events,
       warnings,
       csv: out,
-    } = await buildEventPhotos(
-      csv,
-      () => bare,
-      null,
-      (name) => (name === 'House Crow' ? 'Corvus splendens' : null),
-    );
+    } = await buildEventPhotos(csv, () => bare, {
+      event: 'gbbc-2026',
+      scientificFor: (name) => (name === 'House Crow' ? 'Corvus splendens' : null),
+    });
     const [crow, myna] = events['gbbc-2026']!;
     expect(crow).toMatchObject({
       photographer: 'mathew thekkethala',
