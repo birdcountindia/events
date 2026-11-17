@@ -741,3 +741,22 @@ test('disclaimers: data at the bottom of data pages, under maps, and photo right
   await expect(page.locator('main h1').first()).toBeVisible();
   await expect(page.locator('[data-disclaimer]')).toHaveCount(0);
 });
+
+test('event page: photos of the five most common and five most reported SoIB High-priority species', async ({
+  page,
+}) => {
+  await page.goto('/events/onam-bird-count-2026');
+  const common = page.locator('#common-species');
+  await expect(common.getByRole('heading', { name: 'Most common species' })).toBeVisible();
+  await expect(common.locator('li')).toHaveCount(5);
+  await expect(common.locator('li').first()).toContainText('House Crow');
+  const priority = page.locator('#priority-species');
+  await expect(priority.getByRole('heading', { name: 'SoIB High-priority species' })).toBeVisible();
+  await expect(priority).toContainText(
+    '24 species reported in this count are classed as High priority',
+  );
+  await expect(priority.locator('li')).toHaveCount(5);
+  await expect(priority.locator('li').first()).toContainText('Tibetan Sand-Plover');
+  await expect(priority.getByRole('link', { name: /SoIB factsheet/ }).first()).toBeVisible();
+  await expect(page.getByText('Also recorded (19):')).toBeVisible();
+});
