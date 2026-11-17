@@ -813,3 +813,15 @@ test('event page: congratulations, every participant by name, glossary and Macau
   ).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#participants').getByRole('button', { name: 'All' })).toHaveCount(0);
 });
+
+test('event report: congratulations under the name, no results-stage banner', async ({ page }) => {
+  await page.goto('/events/onam-bird-count-2026/results');
+  const header = page.locator('header').filter({ has: page.getByRole('heading', { level: 1 }) });
+  await expect(header.locator('[data-congratulations]')).toContainText(
+    'Congratulations and thank you to all 259 eBirders who took part!',
+  );
+  await expect(page.getByText('Final results', { exact: true })).toHaveCount(0);
+  await header.getByRole('link', { name: /See their names/ }).click();
+  await expect(page).toHaveURL(/\/events\/onam-bird-count-2026#participants$/);
+  await expect(page.locator('#participants')).toBeInViewport();
+});

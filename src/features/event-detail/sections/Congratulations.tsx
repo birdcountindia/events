@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import type { EventWithStatus } from '@/hooks/queries';
 import { formatNumber } from '@/lib/format';
 
@@ -5,7 +6,14 @@ import { formatNumber } from '@/lib/format';
  * A line under the event's name thanking everyone who took part: with the
  * number of eBirders once the count is over, and a link to their names.
  */
-export function Congratulations({ event }: { event: EventWithStatus }) {
+export function Congratulations({
+  event,
+  namesHref = '#participants',
+}: {
+  event: EventWithStatus;
+  /** Where "See their names" goes (the event page's participants section). */
+  namesHref?: string;
+}) {
   const birders = event.stats.find((s) => s.key === 'eBirders')?.value ?? null;
   const message =
     event.status === 'upcoming'
@@ -27,9 +35,9 @@ export function Congratulations({ event }: { event: EventWithStatus }) {
         {message}
       </span>
       {event.status === 'past' && birders ? (
-        <a href="#participants" className="text-sm underline underline-offset-2">
-          See their names ↓
-        </a>
+        <Link to={namesHref} className="text-sm underline underline-offset-2">
+          See their names {namesHref.startsWith('#') ? '↓' : '→'}
+        </Link>
       ) : null}
     </p>
   );

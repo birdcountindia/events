@@ -23,7 +23,7 @@ import { DistrictRankings } from '@/components/report/DistrictRankings';
 import { ResultsCardDownload } from '@/components/report/ResultsCardDownload';
 import { formatNumber } from '@/lib/format';
 import { NotFoundContent } from '@/features/not-found/NotFoundContent';
-import { StatusBanner } from './StatusBanner';
+import { Congratulations } from '@/features/event-detail/sections/Congratulations';
 import { GeoCoverage } from './GeoCoverage';
 import { SpeciesResults } from './SpeciesResults';
 import { ResultsDataTable } from './ResultsDataTable';
@@ -279,14 +279,10 @@ export default function EventResultsPage() {
           {e.name}
         </h1>
         <p className="mt-2 text-lg font-semibold">Event report</p>
+        <div>
+          <Congratulations event={e} namesHref={`/events/${e.slug}#participants`} />
+        </div>
       </header>
-      <StatusBanner
-        stage={results.data?.dataStage ?? e.dataStage}
-        status={e.status}
-        asOf={results.data?.asOf ?? e.lastUpdated}
-        startDate={e.startDate}
-        endDate={e.endDate}
-      />
       {results.isPending ? (
         <PageSkeleton label="Loading results" />
       ) : results.isError ? (
