@@ -664,3 +664,30 @@ test('event photos: no section until coordinators pick photos', async ({ page })
   await expect(page.locator('#species')).toBeVisible();
   await expect(page.locator('#photos')).toHaveCount(0);
 });
+
+test('event photos: every event shows its sample photos until coordinators pick their own', async ({
+  page,
+}) => {
+  // Real list (public/data/event-photos.json); images aren't needed for this check.
+  await page.route('https://cdn.download.ams.birds.cornell.edu/**', (route) => route.abort());
+  const { events } = JSON.parse(readFileSync('public/data/event-photos.json', 'utf8')) as {
+    events: Record<string, { sample?: boolean; photographer: string | null }[]>;
+  };
+  const slugs = (
+    JSON.parse(readFileSync('public/data/bci/events.json', 'utf8')) as { slug: string }[]
+  ).map((e) => e.slug);
+  // Every event has photos, all marked as samples and credited.
+  expect(Object.keys(events).sort()).toEqual([...slugs].sort());
+  for (const list of Object.values(events)) {
+    expect(list.length).toBeGreaterThan(0);
+    expect(list.every((p) => p.sample && p.photographer)).toBe(true);
+  }
+  for (const slug of ['onam-bird-count-2026', 'bihu-bird-count-2026', 'campus-bird-count-2026']) {
+    await page.goto(`/events/${slug}`);
+    const section = page.locator('#photos');
+    await expect(section).toContainText('Sample photos from the Macaulay Library');
+    await expect(section.getByRole('button', { name: /^Photo details:/ })).toHaveCount(
+      events[slug]!.length,
+    );
+  }
+});

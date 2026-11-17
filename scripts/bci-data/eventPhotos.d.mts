@@ -17,6 +17,8 @@ export const OUT_PATH: string;
 export function ML_PAGE(id: number): string;
 export function ML_EMBED(id: number): string;
 export function ML_IMAGE(id: number, width: number): string;
+export const DETAIL_COLUMNS: string[];
+export function csvLine(fields: unknown[]): string;
 export function parseCsv(text: string): string[][];
 export function parseAssetId(value: unknown): number | null;
 export function parseAssetMeta(html: string): AssetDetails | null;
@@ -26,4 +28,5 @@ export function buildEventPhotos(
   csvText: string,
   lookup: (id: number) => Promise<AssetDetails | null> | AssetDetails | null,
   knownEvents?: Set<string> | null,
-): Promise<{ events: Record<string, EventPhoto[]>; warnings: string[] }>;
+  scientificFor?: ((commonName: string | null) => string | null) | null,
+): Promise<{ events: Record<string, EventPhoto[]>; warnings: string[]; csv: string }>;

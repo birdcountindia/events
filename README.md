@@ -148,22 +148,26 @@ Photo credits come from [`public/data/image-contributors.xlsx`](public/data/imag
 
 ### Event photo galleries (Macaulay Library)
 
-Event pages (and results pages) show a "Photos from the count" masonry grid of birds photographed during that event, picked by the event's coordinators. The section stays hidden until an event has photos.
+Event pages (and results pages) show a "Photos from the count" masonry grid of birds photographed during that event, picked by the event's coordinators. The section stays hidden for an event with no photos.
+
+**For now every event has sample photos** (`sample` = `yes`): its 8 most reported species, each with that species' main photo on eBird, credited to the photographer eBird names. The page says they are samples, not picked by the coordinators and not necessarily taken during the count. Replace an event's rows with the coordinators' picks (and leave `sample` blank) when they arrive.
 
 1. Add one row per photo to [`public/data/event-photos.csv`](public/data/event-photos.csv):
 
    ```csv
-   event,common_name,ml_asset_id,license
-   gbbc-2026,Indian Peafowl,612488413,
-   gbbc-2026,Asian Koel,ML625011234,CC BY-SA 4.0
+   event,common_name,ml_asset_id,license,photographer_name,sample
+   gbbc-2026,Indian Peafowl,612488413,,,
+   gbbc-2026,Asian Koel,ML625011234,CC BY-SA 4.0,,
    ```
 
    - `event`: the event's address on the dashboard (`/events/<event>`), e.g. `gbbc-2026`.
    - `common_name`: the bird.
    - `ml_asset_id`: the Macaulay Library asset number. `ML612488413` or the whole `https://macaulaylibrary.org/asset/612488413` link work too.
    - `license` (optional): fill in only when the photographer has released that photo under a licence, e.g. `CC BY-SA 4.0` (linked to its Creative Commons deed). Left blank, the credit reads "© photographer", which is how the Macaulay Library lists its photos.
+   - `photographer_name` (optional): the photographer, when the Macaulay Library page names someone else. Pages of curated species photos (such as eBird's main species photos) give only "© <staff member who uploaded it>", with no species, place or date; the script warns about those so the credit can be checked.
+   - `sample` (optional): `yes` for placeholder photos.
 
-2. Run `npm run photos`. For each new asset it reads the photographer, species, place and date from the asset's Macaulay Library embed page (`https://macaulaylibrary.org/asset/<id>/embed`), plus the image's shape, and keeps them in `reference-data/ml-assets.json` so later runs work offline. It writes `public/data/event-photos.json` and prints a warning for a row it can't use: an unknown event, a duplicate, an unreadable id, or an asset whose species on the Macaulay Library differs from the CSV's `common_name` (usually a mistyped id).
+2. Run `npm run photos`. For each new asset it reads the photographer, species, place and date from the asset's Macaulay Library embed page (`https://macaulaylibrary.org/asset/<id>/embed`), plus the image's shape, and keeps them in `reference-data/ml-assets.json` so later runs work offline. It then **writes what it found back into the CSV**, in columns after yours: `ml_common_name`, `scientific_name` (from the eBird taxonomy when the page leaves it out), `photographer`, `location`, `date`, `width`, `height`, `ml_page`, `embed_url` and `image_url`. Those columns are filled by the script, so edits to them are overwritten. It writes `public/data/event-photos.json` and prints a warning for a row it can't use: an unknown event, a duplicate, an unreadable id, or an asset whose species on the Macaulay Library differs from the CSV's `common_name` (usually a mistyped id).
 
 3. Build and deploy as usual.
 

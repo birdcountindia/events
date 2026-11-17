@@ -1,6 +1,7 @@
 import type { BCIEvent } from '@/api/types';
 import { useEventPhotos } from '@/hooks/queries';
 import { EventPhotoGallery } from '@/components/report/EventPhotoGallery';
+import { photosDescription } from '@/lib/macaulay';
 import { Section } from './Section';
 
 /**
@@ -14,7 +15,7 @@ export function EventPhotosSection({ event }: { event: BCIEvent }) {
     <Section
       id="photos"
       title="Photos from the count"
-      description={`Birds photographed during ${event.shortName ?? event.name}, picked by the event’s coordinators.`}
+      description={photosDescription(photos, event.shortName ?? event.name)}
     >
       <EventPhotoGallery photos={photos} eventName={event.shortName ?? event.name} />
     </Section>

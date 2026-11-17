@@ -122,4 +122,85 @@ describe('event photos CSV', () => {
     );
     expect(warnings[0]).toContain('"Lewis\'s Woodpecker" on the Macaulay Library');
   });
+
+  it('writes the retrieved details back into the CSV, keeping the input columns', async () => {
+    const { csv } = await buildEventPhotos(
+      "event,common_name,ml_asset_id,license\ngbbc-2026,Lewis's Woodpecker,641000000,\n",
+      () => ({ ...parseAssetMeta(PAGE)!, width: 320, height: 213 }),
+    );
+    expect(parseCsv(csv)).toEqual([
+      [
+        'event',
+        'common_name',
+        'ml_asset_id',
+        'license',
+        'ml_common_name',
+        'scientific_name',
+        'photographer',
+        'location',
+        'date',
+        'width',
+        'height',
+        'ml_page',
+        'embed_url',
+        'image_url',
+      ],
+      [
+        'gbbc-2026',
+        "Lewis's Woodpecker",
+        '641000000',
+        '',
+        "Lewis's Woodpecker",
+        'Melanerpes lewis',
+        'Grant Beverage',
+        'Boulder, Colorado, United States',
+        '28 Aug 2025',
+        '320',
+        '213',
+        'https://macaulaylibrary.org/asset/641000000',
+        'https://macaulaylibrary.org/asset/641000000/embed',
+        'https://cdn.download.ams.birds.cornell.edu/api/v2/asset/641000000/1200',
+      ],
+    ]);
+    // Places with commas are quoted.
+    expect(csv).toContain('"Boulder, Colorado, United States"');
+  });
+
+  it('uses photographer_name over the page, fills a missing scientific name, and flags samples', async () => {
+    // A curated species photo: the page names the uploader and nothing else.
+    const bare = {
+      commonName: null,
+      scientificName: null,
+      photographer: 'Andrew Spencer',
+      location: null,
+      date: null,
+    };
+    const csv =
+      'event,common_name,ml_asset_id,photographer_name,sample\n' +
+      'gbbc-2026,House Crow,126364891,mathew thekkethala,yes\n' +
+      'gbbc-2026,Common Myna,97324171,,\n';
+    const {
+      events,
+      warnings,
+      csv: out,
+    } = await buildEventPhotos(
+      csv,
+      () => bare,
+      null,
+      (name) => (name === 'House Crow' ? 'Corvus splendens' : null),
+    );
+    const [crow, myna] = events['gbbc-2026']!;
+    expect(crow).toMatchObject({
+      photographer: 'mathew thekkethala',
+      scientificName: 'Corvus splendens',
+      sample: true,
+    });
+    expect(myna).toMatchObject({ photographer: 'Andrew Spencer', scientificName: null });
+    expect(myna!.sample).toBeUndefined();
+    // Without photographer_name, the incomplete page is flagged for checking.
+    expect(warnings).toEqual([
+      expect.stringContaining('check that "Andrew Spencer" is the photographer'),
+    ]);
+    expect(parseCsv(out)[1]).toContain('mathew thekkethala');
+  });
 });

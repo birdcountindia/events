@@ -50,7 +50,9 @@ export function EventPhotoGallery({ photos, eventName }: EventPhotoGalleryProps)
         </div>
       )}
       <p className="mt-4 text-xs text-muted">
-        Photos picked by the event’s coordinators from the{' '}
+        {photos.some((p) => p.sample)
+          ? 'Sample photos: each species’ main photo on eBird, not necessarily taken during this event. From the '
+          : 'Photos picked by the event’s coordinators from the '}
         <ExternalLink href={ML_HOME}>{ML_NAME}</ExternalLink>, shown for non-commercial use. Select
         a photo for its details; each links to its original page.
       </p>
@@ -201,8 +203,9 @@ export function EventPhotoDetails({
       </section>
 
       <p className="border-t border-hairline pt-3 text-xs text-muted">
-        Picked by the coordinators of {eventName ?? 'this event'}. Details as listed on the Macaulay
-        Library.
+        {p.sample
+          ? `Sample photo for ${eventName ?? 'this event'}: not picked by its coordinators and not necessarily taken during the count. Photographer as credited by eBird.`
+          : `Picked by the coordinators of ${eventName ?? 'this event'}. Details as listed on the Macaulay Library.`}
       </p>
     </div>
   );

@@ -111,6 +111,8 @@ export interface EventPhoto {
   /** e.g. "CC BY-SA 4.0" when the photographer released it so; null = © photographer. */
   license: string | null;
   licenseUrl: string | null;
+  /** A placeholder (sample = yes in the CSV), not picked by the coordinators. */
+  sample?: boolean;
   /** The asset's page on the Macaulay Library. */
   sourceUrl: string;
   embedUrl: string;

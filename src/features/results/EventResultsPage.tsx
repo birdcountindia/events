@@ -14,6 +14,7 @@ import { TrendsPanel } from '@/components/report/TrendsPanel';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PhotoGallery } from '@/components/report/PhotoGallery';
 import { EventPhotoGallery } from '@/components/report/EventPhotoGallery';
+import { photosDescription } from '@/lib/macaulay';
 import { DownloadPanel } from '@/components/data/DownloadPanel';
 import { DailyFigures } from '@/components/report/DailyFigures';
 import { OutputVisuals } from '@/components/report/OutputVisuals';
@@ -179,7 +180,7 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
           <Block
             id="photos"
             title="Photos from the count"
-            description="Birds photographed during this event, picked by its coordinators."
+            description={photosDescription(photos, event.shortName ?? event.name)}
           >
             <EventPhotoGallery photos={photos} eventName={event.shortName ?? event.name} />
           </Block>

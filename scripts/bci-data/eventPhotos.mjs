@@ -4,8 +4,8 @@
  * Event coordinators pick photos taken during their count and list them in
  * the CSV, one row per photo:
  *
- *   event,common_name,ml_asset_id,license
- *   gbbc-2026,Indian Peafowl,612488413,
+ *   event,common_name,ml_asset_id,license,sample
+ *   gbbc-2026,Indian Peafowl,612488413,,
  *
  * - event: the event's address on the dashboard (/events/<event>), e.g. gbbc-2026.
  * - common_name: the bird, as the coordinator names it.
@@ -13,6 +13,16 @@
  *   https://macaulaylibrary.org/asset/612488413 link work too.
  * - license (optional): e.g. "CC BY-SA 4.0" when the photographer has released
  *   the photo under that licence. Left blank, the credit reads "© photographer".
+ * - photographer_name (optional): the photographer, when the Macaulay Library
+ *   page names someone else (pages of curated species photos can name the
+ *   staff member who uploaded them). Wins over the page's name.
+ * - sample (optional): "yes" for placeholder photos that coordinators haven't
+ *   picked; the dashboard then says they are samples.
+ *
+ * After reading the Macaulay Library, the script writes what it found back
+ * into the CSV, in the columns after these (ml_common_name, scientific_name,
+ * photographer, location, date, width, height, ml_page, embed_url, image_url).
+ * Those columns are filled by the script; edits to them are overwritten.
  *
  * For each asset the script reads the photographer, species, place and date
  * from the asset's Macaulay Library embed page (once; the answers are kept in
@@ -33,12 +43,38 @@ export const CSV_PATH = join(ROOT, 'public', 'data', 'event-photos.csv');
 export const CACHE_PATH = join(ROOT, 'reference-data', 'ml-assets.json');
 export const OUT_PATH = join(ROOT, 'public', 'data', 'event-photos.json');
 const EVENTS_PATH = join(ROOT, 'public', 'data', 'bci', 'events.json');
+const TAXONOMY_PATH = join(ROOT, 'reference-data', 'ebird-taxonomy-species.csv');
 
 export const ML_PAGE = (id) => `https://macaulaylibrary.org/asset/${id}`;
 export const ML_EMBED = (id) => `https://macaulaylibrary.org/asset/${id}/embed`;
 /** Macaulay Library image server; width in px (160, 320, 480, 640, 900, 1200, 1800, 2400). */
 export const ML_IMAGE = (id, width) =>
   `https://cdn.download.ams.birds.cornell.edu/api/v2/asset/${id}/${width}`;
+
+/** Columns the script fills in from the Macaulay Library (in this order). */
+export const DETAIL_COLUMNS = [
+  'ml_common_name',
+  'scientific_name',
+  'photographer',
+  'location',
+  'date',
+  'width',
+  'height',
+  'ml_page',
+  'embed_url',
+  'image_url',
+];
+
+const YES = /^(y|yes|true|1)$/i;
+
+/** One CSV line; fields with commas, quotes or line breaks are quoted. */
+export const csvLine = (fields) =>
+  fields
+    .map((v) => {
+      const t = v == null ? '' : String(v);
+      return /[",\r\n]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t;
+    })
+    .join(',');
 
 /** Minimal CSV reader: quoted fields, doubled quotes, CRLF, BOM. */
 export function parseCsv(text) {
@@ -149,9 +185,11 @@ export function licenseUrl(license) {
 /**
  * Reads the CSV rows into photos, using `lookup(id)` for each asset's details
  * ({ commonName, scientificName, photographer, location, date, width, height },
- * or null when unknown). Returns photos grouped by event, plus warnings.
+ * or null when unknown). `scientificFor(commonName)` fills a scientific name
+ * the asset page leaves out (from the eBird taxonomy). Returns photos grouped
+ * by event, warnings, and the CSV with the retrieved details filled in.
  */
-export async function buildEventPhotos(csvText, lookup, knownEvents = null) {
+export async function buildEventPhotos(csvText, lookup, knownEvents = null, scientificFor = null) {
   const [header = [], ...rows] = parseCsv(csvText);
   const col = (name) => header.findIndex((h) => h.trim().toLowerCase() === name);
   const C = {
@@ -159,6 +197,8 @@ export async function buildEventPhotos(csvText, lookup, knownEvents = null) {
     name: col('common_name'),
     id: col('ml_asset_id'),
     license: col('license'),
+    sample: col('sample'),
+    photographer: col('photographer_name'),
   };
   const warnings = [];
   if (C.event < 0 || C.name < 0 || C.id < 0) {
@@ -166,6 +206,27 @@ export async function buildEventPhotos(csvText, lookup, knownEvents = null) {
   }
   const events = {};
   const seen = new Set();
+  // The CSV as written back: input columns as they were, details filled in.
+  const outHeader = [...header.map((h) => h.trim())];
+  for (const c of DETAIL_COLUMNS)
+    if (!outHeader.some((h) => h.toLowerCase() === c)) outHeader.push(c);
+  const at = (name) => outHeader.findIndex((h) => h.toLowerCase() === name);
+  const outRows = rows.map((r) => outHeader.map((_, i) => r[i] ?? ''));
+  const fill = (n, id, meta) => {
+    const values = {
+      ml_common_name: meta?.commonName,
+      scientific_name: meta?.scientificName,
+      photographer: meta?.photographer,
+      location: meta?.location,
+      date: meta?.date,
+      width: meta?.width,
+      height: meta?.height,
+      ml_page: ML_PAGE(id),
+      embed_url: ML_EMBED(id),
+      image_url: ML_IMAGE(id, 1200),
+    };
+    for (const c of DETAIL_COLUMNS) outRows[n][at(c)] = values[c] ?? '';
+  };
   for (const [n, row] of rows.entries()) {
     const line = n + 2;
     const event = (row[C.event] ?? '').trim();
@@ -184,8 +245,28 @@ export async function buildEventPhotos(csvText, lookup, knownEvents = null) {
       continue;
     }
     seen.add(`${event}:${id}`);
-    const meta = await lookup(id);
-    if (!meta) warnings.push(`line ${line}: couldn't read details for ML${id}; shown without them`);
+    const found = await lookup(id);
+    // A photographer named in the CSV wins over the asset page's.
+    const named = C.photographer >= 0 ? (row[C.photographer] ?? '').trim() : '';
+    const scientific =
+      found?.scientificName || scientificFor?.(found?.commonName || commonName) || null;
+    const meta =
+      found || named || scientific
+        ? {
+            ...found,
+            photographer: named || found?.photographer || null,
+            scientificName: scientific,
+          }
+        : null;
+    fill(n, id, meta);
+    if (!found)
+      warnings.push(`line ${line}: couldn't read details for ML${id}; shown without them`);
+    else if (!found.commonName && !found.date && !named) {
+      // Pages of curated species photos can name the uploader, not the photographer.
+      warnings.push(
+        `line ${line}: the Macaulay Library page for ML${id} lists no species or date; check that "${found.photographer}" is the photographer (or fill in photographer_name)`,
+      );
+    }
     if (
       meta?.commonName &&
       commonName &&
@@ -197,6 +278,7 @@ export async function buildEventPhotos(csvText, lookup, knownEvents = null) {
     }
     const license = C.license >= 0 ? (row[C.license] ?? '').trim() : '';
     const speciesName = commonName || meta?.commonName || `ML${id}`;
+    const sample = C.sample >= 0 && YES.test((row[C.sample] ?? '').trim());
     (events[event] ??= []).push({
       id: `ML${id}`,
       assetId: id,
@@ -209,6 +291,7 @@ export async function buildEventPhotos(csvText, lookup, knownEvents = null) {
       height: meta?.height ?? null,
       license: license || null,
       licenseUrl: licenseUrl(license),
+      ...(sample ? { sample: true } : {}),
       sourceUrl: ML_PAGE(id),
       embedUrl: ML_EMBED(id),
       image: {
@@ -218,7 +301,8 @@ export async function buildEventPhotos(csvText, lookup, knownEvents = null) {
       },
     });
   }
-  return { events, warnings };
+  const csv = [outHeader, ...outRows].map(csvLine).join('\n') + '\n';
+  return { events, warnings, csv };
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -257,12 +341,19 @@ async function main() {
       return null;
     }
   };
-  const { events, warnings } = await buildEventPhotos(
-    readFileSync(CSV_PATH, 'utf8'),
-    lookup,
-    knownEvents,
+  const original = readFileSync(CSV_PATH, 'utf8');
+  // Scientific names from the public eBird taxonomy, by common name.
+  const scientific = new Map();
+  if (existsSync(TAXONOMY_PATH)) {
+    const [, ...taxa] = parseCsv(readFileSync(TAXONOMY_PATH, 'utf8'));
+    for (const [common, sci] of taxa) if (common && sci) scientific.set(common.toLowerCase(), sci);
+  }
+  const { events, warnings, csv } = await buildEventPhotos(original, lookup, knownEvents, (name) =>
+    name ? (scientific.get(name.toLowerCase()) ?? null) : null,
   );
   writeFileSync(CACHE_PATH, JSON.stringify(cache, null, 2) + '\n');
+  // The retrieved details go back into the CSV, next to each row.
+  if (csv !== original) writeFileSync(CSV_PATH, csv);
   writeFileSync(OUT_PATH, JSON.stringify({ events }));
   for (const w of warnings) console.warn(`event-photos: ${w}`);
   const total = Object.values(events).reduce((n, list) => n + list.length, 0);

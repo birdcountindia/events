@@ -12,6 +12,13 @@ export const mlImageUrl = (assetId: number, width: number) =>
 export const mlSrcSet = (assetId: number) =>
   [320, 480, 640, 900].map((w) => `${mlImageUrl(assetId, w)} ${w}w`).join(', ');
 
+/** Section description: coordinators' picks, or a note that these are samples. */
+export function photosDescription(photos: Pick<EventPhoto, 'sample'>[], eventName: string): string {
+  return photos.every((p) => p.sample)
+    ? `Sample photos from the Macaulay Library of birds reported at ${eventName}, shown until the event’s coordinators pick photos from the count.`
+    : `Birds photographed during ${eventName}, picked by the event’s coordinators.`;
+}
+
 /** "Eric Bodker" or, when the page doesn't say, "Unknown photographer". */
 export const photographerName = (p: Pick<EventPhoto, 'photographer'>) =>
   p.photographer ?? 'Unknown photographer';
