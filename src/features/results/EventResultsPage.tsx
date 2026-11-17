@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import type { EventResults } from '@/api/types';
+import type { EventResults, StatItem } from '@/api/types';
 import { useEvent, useEventPhotos, useEventResults, type EventWithStatus } from '@/hooks/queries';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
@@ -9,7 +9,8 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { PageSkeleton } from '@/components/ui/PageSkeleton';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { ArrowLeft, ClipboardIcon } from '@/components/icons';
-import { KpiGrid } from '@/components/report/KpiGrid';
+import { KpiGrid, MoreNumbers } from '@/components/report/KpiGrid';
+import { splitKpis } from '@/lib/kpis';
 import { TrendsPanel } from '@/components/report/TrendsPanel';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PhotoGallery } from '@/components/report/PhotoGallery';
@@ -99,18 +100,28 @@ function BroadRegions({ results }: { results: EventResults }) {
   );
 }
 
+/** The report's main highlights, in this order. */
+const HIGHLIGHTS: StatItem['key'][] = ['eBirders', 'checklists', 'species', 'locations'];
+
 function ResultsBody({ event, results }: { event: EventWithStatus; results: EventResults }) {
   const { data: photos } = useEventPhotos(event.slug);
   const hasData = results.kpis.some((k) => k.value !== null);
+  // The main highlights up top; every other figure in "More numbers" lower down.
+  const { rest } = splitKpis(results.kpis, HIGHLIGHTS);
   return (
     <div className="grid grid-cols-1 gap-10 xl:grid-cols-[minmax(0,1fr)_20rem]">
       <div className="min-w-0 space-y-12">
         <div className="space-y-12">
           <h2 className="sr-only">Results visualisation</h2>
-          <Block id="kpis" title="Key numbers">
+          <Block id="kpis" title="Highlights">
             {hasData ? (
               <>
-                <KpiGrid kpis={results.kpis} previous={results.previousYear} />
+                <KpiGrid
+                  kpis={results.kpis}
+                  previous={results.previousYear}
+                  primary={HIGHLIGHTS}
+                  showRest={false}
+                />
                 {results.caveat && <p className="mt-2 text-xs text-muted">{results.caveat}</p>}
               </>
             ) : (
@@ -174,6 +185,15 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
               <p className="text-sm text-muted">{NOT_IN_OUTPUTS}</p>
             )}
           </Block>
+          {hasData && rest.length > 0 && (
+            <Block
+              id="more-numbers"
+              title="More numbers"
+              description="Other figures from this edition’s outputs."
+            >
+              <MoreNumbers kpis={rest} />
+            </Block>
+          )}
         </div>
 
         {photos && photos.length > 0 && (

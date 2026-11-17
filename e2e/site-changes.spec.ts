@@ -701,3 +701,23 @@ test('event report pages lead with the event name', async ({ page }) => {
   await expect(page.locator('main')).not.toContainText('Event results');
   await expect(page).toHaveTitle(/^Onam Bird Count 2026 report/);
 });
+
+test('event report: highlights up top (with locations), other figures in "More numbers"', async ({
+  page,
+}) => {
+  await page.goto('/events/onam-bird-count-2026/results');
+  const highlights = page.locator('#kpis');
+  await expect(highlights.getByRole('heading', { name: 'Highlights' })).toBeVisible();
+  await expect(highlights.locator('dt')).toHaveText([
+    'eBirders',
+    'Checklists',
+    'Species',
+    'Locations',
+  ]);
+  await expect(highlights.getByText('757', { exact: true })).toBeVisible();
+  await expect(highlights).not.toContainText('Districts');
+  const more = page.locator('#more-numbers');
+  await expect(more.getByRole('heading', { name: 'More numbers' })).toBeVisible();
+  await expect(more.locator('dt')).toHaveText(['Districts']);
+  await expect(more).toContainText('14');
+});

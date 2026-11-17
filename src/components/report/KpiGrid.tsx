@@ -2,6 +2,7 @@ import type { StatItem, YearPoint } from '@/api/types';
 import { cn } from '@/lib/cn';
 import { formatNumber, formatPercentChange, formatShort, percentChange } from '@/lib/format';
 import { ArrowDown, ArrowUp } from '@/components/icons';
+import { PRIMARY_KPIS, splitKpis } from '@/lib/kpis';
 
 const COMPARABLE: Partial<Record<StatItem['key'], keyof YearPoint>> = {
   eBirders: 'eBirders',
@@ -9,9 +10,6 @@ const COMPARABLE: Partial<Record<StatItem['key'], keyof YearPoint>> = {
   species: 'species',
   districts: 'districts',
 };
-
-/** The three headline numbers; everything else goes in the "More numbers" strip. */
-const PRIMARY_KPIS: StatItem['key'][] = ['eBirders', 'checklists', 'species'];
 
 function Change({ value }: { value: number | null }) {
   if (value === null) return null;
@@ -34,17 +32,24 @@ function Change({ value }: { value: number | null }) {
 const missing = (k: StatItem) => (k.pending ? 'Pending' : 'Not available');
 
 /**
- * Headline numbers: eBirders, checklists and species as large tiles in K/M
- * (exact figure underneath), and any other figures as a compact strip below.
- * Year-on-year change shows where a comparable figure exists.
+ * Headline numbers as large tiles in K/M (exact figure underneath), with
+ * year-on-year change where a comparable figure exists. By default
+ * eBirders, checklists and species, with any other figures as a compact
+ * "More numbers" strip below (`showRest={false}` leaves that out, for pages
+ * that show it elsewhere with <MoreNumbers>).
  */
-export function KpiGrid({ kpis, previous }: { kpis: StatItem[]; previous?: YearPoint | null }) {
-  const primary = PRIMARY_KPIS.map((key) => kpis.find((k) => k.key === key)).filter(
-    (k): k is StatItem => Boolean(k),
-  );
-  // Counts without the usual three (e.g. Campus Bird Count) lead with what they have.
-  const lead = primary.length ? primary : kpis.slice(0, 3);
-  const rest = kpis.filter((k) => !lead.includes(k));
+export function KpiGrid({
+  kpis,
+  previous,
+  primary = PRIMARY_KPIS,
+  showRest = true,
+}: {
+  kpis: StatItem[];
+  previous?: YearPoint | null;
+  primary?: StatItem['key'][];
+  showRest?: boolean;
+}) {
+  const { lead, rest } = splitKpis(kpis, primary);
   const change = (k: StatItem) => {
     const field = COMPARABLE[k.key];
     const prev = field && previous ? (previous[field] as number | null | undefined) : null;
@@ -56,7 +61,13 @@ export function KpiGrid({ kpis, previous }: { kpis: StatItem[]; previous?: YearP
       <dl
         className={cn(
           'grid gap-px border-2 border-line bg-line',
-          lead.length === 1 ? 'grid-cols-1' : lead.length === 2 ? 'grid-cols-2' : 'grid-cols-3',
+          lead.length === 1
+            ? 'grid-cols-1'
+            : lead.length === 2
+              ? 'grid-cols-2'
+              : lead.length === 4
+                ? 'grid-cols-2 sm:grid-cols-4'
+                : 'grid-cols-3',
         )}
       >
         {lead.map((k) => (
@@ -86,33 +97,40 @@ export function KpiGrid({ kpis, previous }: { kpis: StatItem[]; previous?: YearP
         ))}
       </dl>
 
-      {rest.length > 0 && (
+      {showRest && rest.length > 0 && (
         <div className="border-2 border-hairline bg-surface-2/50 px-4 py-3">
           <h3 className="mb-2 text-xs font-bold tracking-wide text-muted uppercase">
             More numbers
           </h3>
-          <dl className="grid grid-cols-1 gap-x-6 gap-y-2 min-[480px]:grid-cols-2 lg:grid-cols-4">
-            {rest.map((k) => (
-              <div
-                key={k.key}
-                className="flex items-baseline justify-between gap-3 border-b border-hairline pb-1.5"
-              >
-                <dt className="text-sm text-muted">{k.label}</dt>
-                <dd
-                  className="m-0 font-display text-lg tabular"
-                  title={k.value === null ? undefined : formatNumber(k.value)}
-                >
-                  {k.value === null ? (
-                    <span className="text-sm font-normal text-muted">{missing(k)}</span>
-                  ) : (
-                    formatShort(k.value)
-                  )}
-                </dd>
-              </div>
-            ))}
-          </dl>
+          <MoreNumbers kpis={rest} />
         </div>
       )}
     </div>
+  );
+}
+
+/** Secondary figures as a compact list, in K/M with the exact value on hover. */
+export function MoreNumbers({ kpis }: { kpis: StatItem[] }) {
+  return (
+    <dl className="grid grid-cols-1 gap-x-6 gap-y-2 min-[480px]:grid-cols-2 lg:grid-cols-4">
+      {kpis.map((k) => (
+        <div
+          key={k.key}
+          className="flex items-baseline justify-between gap-3 border-b border-hairline pb-1.5"
+        >
+          <dt className="text-sm text-muted">{k.label}</dt>
+          <dd
+            className="m-0 font-display text-lg tabular"
+            title={k.value === null ? undefined : formatNumber(k.value)}
+          >
+            {k.value === null ? (
+              <span className="text-sm font-normal text-muted">{missing(k)}</span>
+            ) : (
+              formatShort(k.value)
+            )}
+          </dd>
+        </div>
+      ))}
+    </dl>
   );
 }

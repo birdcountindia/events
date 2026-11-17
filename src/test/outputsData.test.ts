@@ -165,3 +165,25 @@ describe('dashboard data matches the R outputs', () => {
     }
   });
 });
+
+describe('locations counted from the raw records', () => {
+  const counts = JSON.parse(
+    fs.readFileSync(`${cwd}/reference-data/event-locations.json`, 'utf8'),
+  ) as Record<string, { locations: number; completeChecklists: number; observers: number }>;
+
+  it('reproduce the national outputs’ own locations figures', () => {
+    expect(counts['EBD/2026']!.locations).toBe(kpi('endemic-bird-day-2026', 'locations'));
+    expect(counts['WBD/2025']!.locations).toBe(kpi('wild-bird-day-2025', 'locations'));
+    expect(counts['HBC/2026']!.locations).toBe(kpi('himalayan-bird-count-2026', 'locations'));
+  });
+
+  it.each(REGIONAL)(
+    '%s: locations shown only where the raw records match the outputs',
+    (slug, code, year) => {
+      const c = counts[`${code}/${year}`]!;
+      expect(c.completeChecklists).toBe(kpi(slug, 'checklists'));
+      expect(c.observers).toBe(kpi(slug, 'eBirders'));
+      expect(kpi(slug, 'locations')).toBe(c.locations);
+    },
+  );
+});

@@ -349,6 +349,33 @@ const note = (slug, paragraphs, source) =>
 
 // ---------------------------------------------------------------- eBird references
 
+/**
+ * Locations per edition, counted from the raw records (npm run locations →
+ * reference-data/event-locations.json), for the regional outputs, which don't
+ * state them. Used only when the same records reproduce that edition's own
+ * observers and checklists (see regionalLocations).
+ */
+const EVENT_LOCATIONS = existsSync(join(ROOT, 'reference-data', 'event-locations.json'))
+  ? readJson(join(ROOT, 'reference-data', 'event-locations.json'))
+  : {};
+
+/**
+ * Locations for a regional edition, or null. The regional outputs count
+ * complete checklists (ALL.SPECIES.REPORTED) as "checklists"; the count is
+ * used only if the raw records give the same checklists and observers.
+ */
+function regionalLocations(code, year, eBirders, checklists) {
+  const e = EVENT_LOCATIONS[`${code}/${year}`];
+  if (!e) return null;
+  if (e.completeChecklists !== checklists || e.observers !== eBirders) {
+    warn(
+      `${code}/${year}: locations not shown; the raw records give ${e.completeChecklists} checklists and ${e.observers} observers, the outputs ${checklists} and ${eBirders}`,
+    );
+    return null;
+  }
+  return e.locations;
+}
+
 /** eBird region codes by name, as written in the raw CSVs (reference-data/ebird-regions.json). */
 const EBIRD_REGIONS = existsSync(join(ROOT, 'reference-data', 'ebird-regions.json'))
   ? readJson(join(ROOT, 'reference-data', 'ebird-regions.json'))
@@ -583,6 +610,7 @@ async function regional(code, year, dir) {
         stat('eBirders', eBirders, 'outputs', asOf),
         stat('checklists', checklists, 'outputs', asOf),
         stat('species', speciesCount, 'outputs', asOf),
+        stat('locations', regionalLocations(code, year, eBirders, checklists), 'outputs', asOf),
         stat('districts', regions.filter((r) => r.checklists).length, 'outputs', asOf),
       ],
       daily,

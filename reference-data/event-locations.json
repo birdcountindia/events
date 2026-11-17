@@ -1,0 +1,104 @@
+{
+  "BiBC/2026": {
+    "locations": 300,
+    "checklists": 775,
+    "completeChecklists": 657,
+    "observers": 176
+  },
+  "BiBC_Bohag/2026": {
+    "locations": 300,
+    "checklists": 775,
+    "completeChecklists": 657,
+    "observers": 176
+  },
+  "BiBC_Magh/2026": {
+    "locations": 267,
+    "checklists": 563,
+    "completeChecklists": 514,
+    "observers": 145
+  },
+  "EBD/2026": {
+    "locations": 1798,
+    "checklists": 3594,
+    "completeChecklists": 3257,
+    "observers": 1420
+  },
+  "GBBC/2026": {
+    "locations": 12815,
+    "checklists": 62014,
+    "completeChecklists": 59189,
+    "observers": 7519
+  },
+  "HBC/2026": {
+    "locations": 795,
+    "checklists": 1467,
+    "completeChecklists": 1336,
+    "observers": 534
+  },
+  "HaBC/2026": {
+    "locations": 627,
+    "checklists": 1285,
+    "completeChecklists": 1180,
+    "observers": 227
+  },
+  "OBC/2025": {
+    "locations": 884,
+    "checklists": 4721,
+    "completeChecklists": 4572,
+    "observers": 322
+  },
+  "OBC/2026": {
+    "locations": 757,
+    "checklists": 1900,
+    "completeChecklists": 1845,
+    "observers": 259
+  },
+  "PBBC/2026": {
+    "locations": 237,
+    "checklists": 471,
+    "completeChecklists": 437,
+    "observers": 162
+  },
+  "PBC/2025": {
+    "locations": 1702,
+    "checklists": 4348,
+    "completeChecklists": 3854,
+    "observers": 478
+  },
+  "PBC/2026": {
+    "locations": 1331,
+    "checklists": 2962,
+    "completeChecklists": 2632,
+    "observers": 520
+  },
+  "RBC/2025": {
+    "locations": 190,
+    "checklists": 670,
+    "completeChecklists": 659,
+    "observers": 61
+  },
+  "RBC/2026": {
+    "locations": 219,
+    "checklists": 862,
+    "completeChecklists": 851,
+    "observers": 83
+  },
+  "TEBC/2025": {
+    "locations": 136,
+    "checklists": 478,
+    "completeChecklists": 416,
+    "observers": 111
+  },
+  "UBC/2025": {
+    "locations": 502,
+    "checklists": 1417,
+    "completeChecklists": 1331,
+    "observers": 297
+  },
+  "WBD/2025": {
+    "locations": 2214,
+    "checklists": 4775,
+    "completeChecklists": 4430,
+    "observers": 1634
+  }
+}

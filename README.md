@@ -22,6 +22,7 @@ npm run dev            # http://localhost:5173
 | Script                | What it does                                                                     |
 | --------------------- | -------------------------------------------------------------------------------- |
 | `npm run data`        | Rebuild the dashboard data from `outputs/outputs/`                               |
+| `npm run locations`   | Count locations per edition from the raw records (after new outputs arrive)      |
 | `npm run photos`      | Rebuild the event photo galleries from `results/<event>/photos.csv`              |
 | `npm run dev`         | Start the dev server                                                             |
 | `npm run build`       | Type-check and build to `dist/`                                                  |
