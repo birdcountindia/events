@@ -245,8 +245,13 @@ The images aren't copied: each comes from the Macaulay Library's image server (`
 
 ## Map data and licences
 
-- State and district boundaries are from [DataMeet `maps`](https://github.com/datameet/maps), **CC BY 4.0** (© DataMeet contributors). They were simplified with mapshaper and follow India's official boundary depiction.
-- Map boundaries are credited directly under every map, as the licence requires.
+- State and UT boundaries come from Bird Count India's `states_map.geojson` (written by `convert.R` from `maps.RData`, `states_sf`).
+  - The full file (170 MB) lives in `reference-data/geo/` and is not in git or the site.
+  - `npm run boundaries` turns it into the 156 KB (50 KB gzipped) `src/assets/geo/india-states.topo.json` the map loads; run it only when the boundaries change.
+  - Each feature's `STATE.NAME` is matched to the dashboard's state list (`src/api/reference/states.ts`) for its id (`IN-KL`). "Andaman and Nicobar Islands" is an alias, and "Dadra and Nagar Haveli" and "Daman and Diu" become the merged UT (`IN-DH`). An unknown name or a state without a boundary stops the script.
+  - Each state's simplified area is checked against the file's `AREA` (all within 4%).
+- Kerala district boundaries are from [DataMeet `maps`](https://github.com/datameet/maps), **CC BY 4.0** (© DataMeet contributors), simplified with mapshaper.
+- Each map credits its boundary source directly beneath it, as the DataMeet licence requires.
 - Photos (Wikimedia Commons, credited next to each photo):
   - Asian Green Bee-eaters, Singur (West Bengal), by [Tisha Mukherjee](https://commons.wikimedia.org/wiki/File:Asian_green_bee-eater_in_Singur_October_2024_by_Tisha_Mukherjee_01.jpg), **CC BY-SA 4.0** (cropped; the cropped file is shared under the same licence)
   - Great Hornbill, Pakke Tiger Reserve (Arunachal Pradesh), **CC BY-SA 4.0**, by [Malyasri Bhattacharya](<https://commons.wikimedia.org/wiki/File:Great_Hornbill_(Buceros_bicornis).jpg>)

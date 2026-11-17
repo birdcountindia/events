@@ -886,11 +886,11 @@ test('event banners: large on the home page and event pages, small on the Events
     '/images/event_banners/drive-Banners/BBC_L.png',
   );
 
-  // Campus Bird Count uses the GBBC banner for now.
+  // Campus Bird Count has its own banner.
   await page.goto('/events/campus-bird-count-2026');
   await expect(page.locator('main img[src*="event_banners"]').first()).toHaveAttribute(
     'src',
-    '/images/event_banners/drive-Banners/GBBC_L.png',
+    '/images/event_banners/drive-Banners/CBC_L.png',
   );
   await expect(page.getByText('Photo coming soon')).toHaveCount(0);
 });

@@ -3,19 +3,49 @@ import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import type { Feature, FeatureCollection, Geometry } from 'geojson';
 
+/** Who drew a boundary file, shown under its map. */
+export interface GeoCredit {
+  text: string;
+  href?: string;
+  linkText?: string;
+}
+
 /**
  * Boundary files live in src/assets/geo and are loaded on demand (each is its
  * own chunk). To add a district map for another state, drop a TopoJSON file
  * there with an object named "districts" whose features carry `id` (e.g.
  * "AS-KMM", matching the data) and `name`, then register it below.
+ *
+ * india-states.topo.json is generated from reference-data/geo/states_map.geojson
+ * by `npm run boundaries` (scripts/bci-data/stateBoundaries.mjs).
  */
-const LAYERS: Record<string, { load: () => Promise<unknown>; object: string }> = {
-  states: { load: () => import('@/assets/geo/india-states.topo.json'), object: 'states' },
-  'IN-KL': { load: () => import('@/assets/geo/kerala-districts.topo.json'), object: 'districts' },
+const LAYERS: Record<
+  string,
+  { load: () => Promise<unknown>; object: string; credit: GeoCredit }
+> = {
+  states: {
+    load: () => import('@/assets/geo/india-states.topo.json'),
+    object: 'states',
+    credit: { text: 'State boundaries: Bird Count India' },
+  },
+  'IN-KL': {
+    load: () => import('@/assets/geo/kerala-districts.topo.json'),
+    object: 'districts',
+    // CC BY 4.0: the licence requires this credit.
+    credit: {
+      text: 'contributors, CC BY 4.0',
+      href: 'https://github.com/datameet/maps',
+      linkText: 'Boundaries © DataMeet',
+    },
+  },
 };
 
 export function hasGeoLayer(key: string | undefined): boolean {
   return Boolean(key && key in LAYERS);
+}
+
+export function geoCredit(key: string | undefined): GeoCredit | null {
+  return (key && LAYERS[key]?.credit) || null;
 }
 
 export interface GeoShape {

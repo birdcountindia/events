@@ -11,7 +11,7 @@ import { MapIcon } from '@/components/icons';
 import { ChoroplethMap } from './ChoroplethMap';
 import type { MapMetric } from './mapScale';
 import { MapLegend } from './MapLegend';
-import { hasGeoLayer, loadGeoLayer } from './geoData';
+import { geoCredit, hasGeoLayer, loadGeoLayer } from './geoData';
 
 export interface RegionMapProps {
   /** "states" for India, or a state code ("IN-KL") for its districts. */
@@ -104,6 +104,7 @@ export function RegionMap({
 }: RegionMapProps) {
   const [view, setView] = useState<'map' | 'table'>('map');
   const available = hasGeoLayer(layerKey);
+  const credit = geoCredit(layerKey);
   const geo = useQuery({
     queryKey: ['geo', layerKey],
     queryFn: () => loadGeoLayer(layerKey),
@@ -194,14 +195,17 @@ export function RegionMap({
           )}
         </div>
       )}
-      {/* Required by the CC BY 4.0 licence of the boundary data. */}
-      {available && !showTable && (
-        <p className="mt-2 text-[0.7rem] text-muted">
-          Boundaries ©{' '}
-          <a className="underline" href="https://github.com/datameet/maps">
-            DataMeet
-          </a>{' '}
-          contributors, CC BY 4.0
+      {/* The boundary file's source (DataMeet's CC BY 4.0 licence requires its credit). */}
+      {credit && !showTable && (
+        <p className="mt-2 text-[0.7rem] text-muted" data-map-credit>
+          {credit.href && (
+            <>
+              <a className="underline" href={credit.href}>
+                {credit.linkText}
+              </a>{' '}
+            </>
+          )}
+          {credit.text}
         </p>
       )}
       {available && !showTable && <MapDisclaimer className="mt-1" />}

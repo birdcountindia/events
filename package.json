@@ -18,7 +18,8 @@
     "data": "node scripts/bci-data/build.mjs",
     "photos": "node scripts/bci-data/eventPhotos.mjs",
     "locations": "node scripts/bci-data/locations.mjs",
-    "participants": "node scripts/bci-data/participants.mjs"
+    "participants": "node scripts/bci-data/participants.mjs",
+    "boundaries": "node --max-old-space-size=8000 scripts/bci-data/stateBoundaries.mjs"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.0",

@@ -14,3 +14,7 @@ test-results
 # Raw eBird records from the R pipeline (400 MB, observer names; never published).
 # The rest of outputs/outputs/ is committed so the site builds anywhere.
 outputs/outputs/**/*_full_data.csv
+
+# Full-detail state boundaries (170 MB; written by convert.R). The map uses the
+# simplified src/assets/geo/india-states.topo.json made from it (npm run boundaries).
+reference-data/geo/states_map.geojson
