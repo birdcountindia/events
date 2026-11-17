@@ -8,7 +8,7 @@ describe('PhotoRights', () => {
     render(<PhotoRights credits={['Ramesh Desai', 'Albin Jacob', 'Ramesh Desai']} />);
     expect(
       screen.getByText(
-        'Photos © Ramesh Desai and Albin Jacob. All rights reserved by the photographers; not to be reused without their permission.',
+        'Photos © Ramesh Desai and Albin Jacob / Macaulay Library at the Cornell Lab of Ornithology. All rights reserved by the photographers; not to be reused without their permission.',
       ),
     ).toBeInTheDocument();
   });
@@ -16,7 +16,7 @@ describe('PhotoRights', () => {
   it('says how many photos have no photographer on record', () => {
     const { container } = render(<PhotoRights credits={['Albin Jacob', null, undefined]} />);
     expect(container).toHaveTextContent(
-      'Photos © Albin Jacob. All rights reserved by the photographer; not to be reused without their permission. 2 photos have no photographer on record.',
+      'Photos © Albin Jacob / Macaulay Library at the Cornell Lab of Ornithology. All rights reserved by the photographer; not to be reused without their permission. 2 photos have no photographer on record.',
     );
   });
 

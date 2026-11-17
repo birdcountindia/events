@@ -1,0 +1,3 @@
+# Names to leave out of the participants lists on event pages, one per line,
+# exactly as they appear on the site (case does not matter). Lines starting
+# with # are ignored. Run npm run data after editing.

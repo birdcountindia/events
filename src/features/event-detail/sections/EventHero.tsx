@@ -14,6 +14,7 @@ import { StatusChip } from '@/components/events/StatusChip';
 import { BirdImage } from '@/components/media/BirdImage';
 import { Tape } from '@/components/collage/Tape';
 import { ArrowLeft, CalendarIcon } from '@/components/icons';
+import { Congratulations } from './Congratulations';
 
 const CATEGORY_LABEL = {
   main: 'Main event',
@@ -81,6 +82,9 @@ export function EventHero({ event, showStats = true, subtitle }: EventHeroProps)
           >
             {event.name}
           </h1>
+          <div>
+            <Congratulations event={event} />
+          </div>
           {subtitle && <p className="mt-3 text-lg font-semibold">{subtitle}</p>}
           <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium">
             <span className="inline-flex items-center gap-1.5">

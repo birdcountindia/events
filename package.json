@@ -17,7 +17,8 @@
     "check": "npm run typecheck && npm run lint && npm run test && npm run build",
     "data": "node scripts/bci-data/build.mjs",
     "photos": "node scripts/bci-data/eventPhotos.mjs",
-    "locations": "node scripts/bci-data/locations.mjs"
+    "locations": "node scripts/bci-data/locations.mjs",
+    "participants": "node scripts/bci-data/participants.mjs"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.0",

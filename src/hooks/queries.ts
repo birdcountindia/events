@@ -89,3 +89,27 @@ export function useEventPhotos(slug: string | undefined) {
     enabled: Boolean(slug),
   });
 }
+
+/** Names of an event's participants (public/data/bci/participants/<slug>.json). */
+export interface Participants {
+  /** Distinct eBird observers in the outputs. */
+  observers: number;
+  /** Their names, alphabetical; people who asked not to be listed are left out. */
+  names: string[];
+}
+
+/** An event's participants; null when the outputs have no list for it. */
+export function useParticipants(slug: string | undefined) {
+  return useQuery({
+    queryKey: ['participants', slug ?? ''] as const,
+    queryFn: async (): Promise<Participants | null> => {
+      const res = await fetch(`${import.meta.env.BASE_URL}data/bci/participants/${slug}.json`, {
+        headers: { Accept: 'application/json' },
+      });
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error(`participants: HTTP ${res.status}`);
+      return (await res.json()) as Participants;
+    },
+    enabled: Boolean(slug),
+  });
+}

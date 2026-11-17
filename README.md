@@ -19,21 +19,22 @@ npm run data           # outputs/outputs → public/data/bci (rerun when the out
 npm run dev            # http://localhost:5173
 ```
 
-| Script                | What it does                                                                     |
-| --------------------- | -------------------------------------------------------------------------------- |
-| `npm run data`        | Rebuild the dashboard data from `outputs/outputs/`                               |
-| `npm run locations`   | Count locations per edition from the raw records (after new outputs arrive)      |
-| `npm run photos`      | Rebuild the event photo galleries from `results/<event>/photos.csv`              |
-| `npm run dev`         | Start the dev server                                                             |
-| `npm run build`       | Type-check and build to `dist/`                                                  |
-| `npm run preview`     | Serve the production build                                                       |
-| `npm run typecheck`   | TypeScript (strict)                                                              |
-| `npm run lint`        | ESLint (including accessibility rules)                                           |
-| `npm run format`      | Prettier                                                                         |
-| `npm test`            | Unit and component tests (Vitest + React Testing Library)                        |
-| `npm run e2e`         | End-to-end tests (Playwright). Run `npx playwright install chromium` once first. |
-| `npm run screenshots` | Regenerate `docs/screenshots/*.png`                                              |
-| `npm run check`       | Typecheck, lint, test and build in one go                                        |
+| Script                 | What it does                                                                     |
+| ---------------------- | -------------------------------------------------------------------------------- |
+| `npm run data`         | Rebuild the dashboard data from `outputs/outputs/`                               |
+| `npm run locations`    | Count locations per edition from the raw records (after new outputs arrive)      |
+| `npm run participants` | Collect participants' names per edition (after new outputs arrive)               |
+| `npm run photos`       | Rebuild the event photo galleries from `results/<event>/photos.csv`              |
+| `npm run dev`          | Start the dev server                                                             |
+| `npm run build`        | Type-check and build to `dist/`                                                  |
+| `npm run preview`      | Serve the production build                                                       |
+| `npm run typecheck`    | TypeScript (strict)                                                              |
+| `npm run lint`         | ESLint (including accessibility rules)                                           |
+| `npm run format`       | Prettier                                                                         |
+| `npm test`             | Unit and component tests (Vitest + React Testing Library)                        |
+| `npm run e2e`          | End-to-end tests (Playwright). Run `npx playwright install chromium` once first. |
+| `npm run screenshots`  | Regenerate `docs/screenshots/*.png`                                              |
+| `npm run check`        | Typecheck, lint, test and build in one go                                        |
 
 `VITE_REFERENCE_DATE=2026-10-01` pins "today", so event statuses come out the same every time (tests use it).
 

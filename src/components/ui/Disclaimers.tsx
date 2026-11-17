@@ -30,6 +30,11 @@ export function DataDisclaimer({ className }: { className?: string }) {
         application]. eBird, Cornell Lab of Ornithology, Ithaca, New York. Available:{' '}
         <ExternalLink href="https://ebird.org">www.ebird.org</ExternalLink>.
       </p>
+      <p className="mt-1.5">
+        Bird photographs: Macaulay Library at the Cornell Lab of Ornithology,{' '}
+        <ExternalLink href="https://www.macaulaylibrary.org/">macaulaylibrary.org</ExternalLink>. ©
+        their photographers.
+      </p>
     </aside>
   );
 }
@@ -68,9 +73,9 @@ export function PhotoRights({
     <p className={cn('text-[0.7rem] leading-snug text-muted', className)} data-disclaimer="photos">
       {names.length > 0 && (
         <>
-          Photos © {listNames(names)}. All rights reserved by the{' '}
-          {names.length === 1 ? 'photographer' : 'photographers'}; not to be reused without their
-          permission.
+          Photos © {listNames(names)} / Macaulay Library at the Cornell Lab of Ornithology. All
+          rights reserved by the {names.length === 1 ? 'photographer' : 'photographers'}; not to be
+          reused without their permission.
         </>
       )}
       {unknown > 0 &&

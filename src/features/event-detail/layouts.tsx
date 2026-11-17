@@ -9,6 +9,7 @@ import { CountriesSection } from './sections/CountriesSection';
 import { SubEventsSection } from './sections/SubEventsSection';
 import { SpeciesHighlights } from './sections/SpeciesHighlights';
 import { EventPhotosSection } from './sections/EventPhotosSection';
+import { ParticipantsSection } from './sections/ParticipantsSection';
 import {
   DayByDaySection,
   DistrictRankingsSection,
@@ -36,6 +37,7 @@ function NationalStateMapLayout({ event, results }: LayoutProps) {
       <SpeciesHighlights event={event} query={results} />
       <EventPhotosSection event={event} />
       <StoriesSection query={results} />
+      <ParticipantsSection event={event} />
       <PartnersSection event={event} />
     </>
   );
@@ -54,6 +56,7 @@ function MultiCountryLayout({ event, results }: LayoutProps) {
       <EventPhotosSection event={event} />
       <StoriesSection query={results} />
       <LookingBackSection event={event} query={results} />
+      <ParticipantsSection event={event} />
       <PartnersSection event={event} />
     </>
   );
@@ -72,6 +75,7 @@ function StateDistrictMapLayout({ event, results }: LayoutProps) {
       <EventPhotosSection event={event} />
       <StoriesSection query={results} />
       <LookingBackSection event={event} query={results} />
+      <ParticipantsSection event={event} />
       <PartnersSection event={event} />
     </>
   );
@@ -88,6 +92,7 @@ function ParentWithSubeventsLayout({ event, results }: LayoutProps) {
         <EventHero event={event} subtitle={event.tagline} />
         <SubEventsSection event={event} />
         <EventPhotosSection event={event} />
+        <ParticipantsSection event={event} />
         <PartnersSection event={event} />
       </>
     );
@@ -101,6 +106,7 @@ function ParentWithSubeventsLayout({ event, results }: LayoutProps) {
       <LookingBackSection event={event} query={results} />
       <EventPhotosSection event={event} />
       <StoriesSection query={results} />
+      <ParticipantsSection event={event} />
       <PartnersSection event={event} />
     </>
   );

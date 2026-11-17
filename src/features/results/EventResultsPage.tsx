@@ -28,6 +28,7 @@ import { GeoCoverage } from './GeoCoverage';
 import { SpeciesResults } from './SpeciesResults';
 import { ResultsDataTable } from './ResultsDataTable';
 import { DataDisclaimer } from '@/components/ui/Disclaimers';
+import { Glossary } from '@/components/ui/Glossary';
 
 function Block({
   id,
@@ -311,6 +312,7 @@ export default function EventResultsPage() {
       ) : (
         <ResultsBody event={e} results={results.data} />
       )}
+      <Glossary />
       <DataDisclaimer />
     </div>
   );

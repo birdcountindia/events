@@ -189,7 +189,7 @@ export async function drawResultsCard(
   // Photo credit, on the photo's lower left.
   if (photo && hero) {
     ctx.font = font(500, 20, SANS);
-    const credit = `${hero.species}${hero.credit ? `  ·  © ${hero.credit}` : ''}`;
+    const credit = `${hero.species}  ·  ${hero.credit ? `© ${hero.credit} / ` : ''}Macaulay Library`;
     const w = ctx.measureText(credit).width + 28;
     ctx.fillStyle = 'rgba(0,0,0,0.55)';
     roundRect(ctx, pad - 14, PHOTO_BOTTOM - 330, w, 38, 19);

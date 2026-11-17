@@ -453,7 +453,11 @@ test.describe('page features', () => {
       await expect(page.locator('#partners')).toBeVisible();
       await expect(page.locator('#explore-data')).toHaveCount(0);
       await expect(page.getByRole('heading', { name: /explore the data/i })).toHaveCount(0);
-      expect(await page.locator('article section').last().getAttribute('id')).toBe('partners');
+      // Partners close the event's own sections; only the glossary and data note follow.
+      const ids = await page
+        .locator('article > section')
+        .evaluateAll((els) => els.map((e) => e.id));
+      expect(ids.slice(-2)).toEqual(['partners', 'glossary']);
     }
   });
 
@@ -770,4 +774,42 @@ test('event report: species highlights without the frequency table', async ({ pa
   await expect(section.locator('li').first()).toContainText('House Crow');
   await expect(section.getByRole('table')).toHaveCount(0);
   await expect(section.getByRole('searchbox')).toHaveCount(0);
+});
+
+test('event page: congratulations, every participant by name, glossary and Macaulay Library credit', async ({
+  page,
+}) => {
+  await page.goto('/events/onam-bird-count-2026');
+  await expect(page.locator('[data-congratulations]')).toContainText(
+    'Congratulations and thank you to all 259 eBirders who took part!',
+  );
+  const people = page.locator('#participants');
+  await expect(people.getByRole('heading', { name: 'Thank you, eBirders!' })).toBeVisible();
+  await expect(people).toContainText('The 259 birdwatchers who counted for OBC 2026');
+  await expect(people.getByRole('list', { name: 'Participants' }).locator('li')).toHaveCount(256);
+  await people.getByRole('searchbox', { name: 'Find a name' }).fill('aadithyan');
+  await expect(people.getByRole('list', { name: 'Participants' }).locator('li')).toHaveText([
+    'Aadithyan S',
+  ]);
+  // No anonymous accounts.
+  await expect(people).not.toContainText('Anonymous');
+
+  const glossary = page.locator('#glossary');
+  await expect(glossary.getByRole('link', { name: /^Checklist/ })).toHaveAttribute(
+    'href',
+    'https://www.google.com/search?q=eBird%20checklist',
+  );
+  await expect(page.locator('#species [data-disclaimer="photos"]')).toContainText(
+    'Macaulay Library at the Cornell Lab of Ornithology',
+  );
+  await expect(page.locator('[data-disclaimer="data"]')).toContainText(
+    'Bird photographs: Macaulay Library at the Cornell Lab of Ornithology',
+  );
+
+  // Big counts open on one letter at a time.
+  await page.goto('/events/gbbc-2026');
+  await expect(
+    page.locator('#participants').getByRole('button', { name: 'A', exact: true }),
+  ).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#participants').getByRole('button', { name: 'All' })).toHaveCount(0);
 });

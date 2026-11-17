@@ -376,6 +376,31 @@ function regionalLocations(code, year, eBirders, checklists) {
   return e.locations;
 }
 
+/**
+ * Participants' names per edition (npm run participants →
+ * reference-data/participants.json). Anonymous eBird accounts and anyone in
+ * reference-data/participants-optout.txt (one name per line) are left out.
+ */
+const PARTICIPANTS = existsSync(join(ROOT, 'reference-data', 'participants.json'))
+  ? readJson(join(ROOT, 'reference-data', 'participants.json'))
+  : {};
+const OPT_OUT_FILE = join(ROOT, 'reference-data', 'participants-optout.txt');
+const OPT_OUT = new Set(
+  (existsSync(OPT_OUT_FILE) ? readFileSync(OPT_OUT_FILE, 'utf8') : '')
+    .split(/\r?\n/)
+    .map((l) => l.trim().toLowerCase())
+    .filter((l) => l && !l.startsWith('#')),
+);
+const participantsBySlug = {};
+function participantsFor(slug, code, year) {
+  const entry = PARTICIPANTS[`${code}/${year}`];
+  if (!entry) return;
+  const names = entry.names.filter(
+    (n) => !/^anonymous( anonymous)?$/i.test(n) && !OPT_OUT.has(n.toLowerCase()),
+  );
+  participantsBySlug[slug] = { observers: entry.observers, names };
+}
+
 /** eBird region codes by name, as written in the raw CSVs (reference-data/ebird-regions.json). */
 const EBIRD_REGIONS = existsSync(join(ROOT, 'reference-data', 'ebird-regions.json'))
   ? readJson(join(ROOT, 'reference-data', 'ebird-regions.json'))
@@ -1119,6 +1144,7 @@ async function main() {
       ...(parent ? { parentSlug: parent } : {}),
       lastUpdated: d.asOf,
     });
+    participantsFor(slug, ed.code, ed.year);
     results.push({
       slug,
       dataStage: 'final',
@@ -1237,6 +1263,9 @@ async function main() {
   const write = (file, value) => writeFileSync(join(DEST, file), JSON.stringify(value));
   write('events.json', events);
   for (const r of results) write(`results/${r.slug}.json`, r);
+  // Participants' names, one file per event (loaded only by its own page).
+  mkdirSync(join(DEST, 'participants'), { recursive: true });
+  for (const [slug, p] of Object.entries(participantsBySlug)) write(`participants/${slug}.json`, p);
   write('species.json', speciesList);
   write('home.json', home);
   write('files.json', [...served].sort());
