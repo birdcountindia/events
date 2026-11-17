@@ -34,13 +34,16 @@ class NoopObserver {
 globalThis.ResizeObserver ??= NoopObserver as unknown as typeof ResizeObserver;
 globalThis.IntersectionObserver ??= NoopObserver as unknown as typeof IntersectionObserver;
 
-// Data comes from the generated pipeline outputs in public/data/bci (see
+// Data comes from the generated pipeline outputs in public/data/bci and
+// public/data/event-photos.json (see
 // scripts/bci-data). In tests, fetch reads those files from disk.
 const realFetch = globalThis.fetch;
 globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
   const url = typeof input === 'string' ? input : input instanceof URL ? input.href : input.url;
   const path = url.replace(/^https?:\/\/[^/]+/, '');
-  if (!path.startsWith('/data/bci/')) return realFetch(input, init);
+  if (!path.startsWith('/data/bci/') && path !== '/data/event-photos.json') {
+    return realFetch(input, init);
+  }
   // Node APIs, typed loosely: this file is compiled with the browser tsconfig.
   const fs = (await import('node:fs' as string)) as {
     existsSync: (file: string) => boolean;

@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import type { EventResults } from '@/api/types';
-import { useEvent, useEventResults, type EventWithStatus } from '@/hooks/queries';
+import { useEvent, useEventPhotos, useEventResults, type EventWithStatus } from '@/hooks/queries';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { ErrorState } from '@/components/ui/ErrorState';
@@ -13,6 +13,7 @@ import { KpiGrid } from '@/components/report/KpiGrid';
 import { TrendsPanel } from '@/components/report/TrendsPanel';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PhotoGallery } from '@/components/report/PhotoGallery';
+import { EventPhotoGallery } from '@/components/report/EventPhotoGallery';
 import { DownloadPanel } from '@/components/data/DownloadPanel';
 import { DailyFigures } from '@/components/report/DailyFigures';
 import { OutputVisuals } from '@/components/report/OutputVisuals';
@@ -98,6 +99,7 @@ function BroadRegions({ results }: { results: EventResults }) {
 }
 
 function ResultsBody({ event, results }: { event: EventWithStatus; results: EventResults }) {
+  const { data: photos } = useEventPhotos(event.slug);
   const hasData = results.kpis.some((k) => k.value !== null);
   return (
     <div className="grid grid-cols-1 gap-10 xl:grid-cols-[minmax(0,1fr)_20rem]">
@@ -172,6 +174,16 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
             )}
           </Block>
         </div>
+
+        {photos && photos.length > 0 && (
+          <Block
+            id="photos"
+            title="Photos from the count"
+            description="Birds photographed during this event, picked by its coordinators."
+          >
+            <EventPhotoGallery photos={photos} eventName={event.shortName ?? event.name} />
+          </Block>
+        )}
 
         {results.gallery.length > 0 && (
           <Block id="gallery" title="Photo gallery" description="Most rated photos from the event.">

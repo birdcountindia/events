@@ -54,8 +54,8 @@ export function Lightbox({ photos, index, onChange }: LightboxProps) {
 
   // A new photo's details start from the top.
   useEffect(() => {
-    panel.current?.scrollTo({ top: 0 });
-    dialog.current?.scrollTo({ top: 0 });
+    panel.current?.scrollTo?.({ top: 0 });
+    dialog.current?.scrollTo?.({ top: 0 });
   }, [index]);
 
   if (!open || index === null) return null;

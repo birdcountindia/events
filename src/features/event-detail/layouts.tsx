@@ -8,6 +8,7 @@ import { DistrictMapSection } from './sections/DistrictMapSection';
 import { CountriesSection } from './sections/CountriesSection';
 import { SubEventsSection } from './sections/SubEventsSection';
 import { SpeciesHighlights } from './sections/SpeciesHighlights';
+import { EventPhotosSection } from './sections/EventPhotosSection';
 import {
   DayByDaySection,
   DistrictRankingsSection,
@@ -33,6 +34,7 @@ function NationalStateMapLayout({ event, results }: LayoutProps) {
       <DistrictRankingsSection query={results} />
       <LookingBackSection event={event} query={results} title="Trends" />
       <SpeciesHighlights event={event} query={results} />
+      <EventPhotosSection event={event} />
       <StoriesSection query={results} />
       <PartnersSection event={event} />
     </>
@@ -49,6 +51,7 @@ function MultiCountryLayout({ event, results }: LayoutProps) {
       <CountriesSection event={event} query={results} />
       <DistrictRankingsSection query={results} />
       <SpeciesHighlights event={event} query={results} />
+      <EventPhotosSection event={event} />
       <StoriesSection query={results} />
       <LookingBackSection event={event} query={results} />
       <PartnersSection event={event} />
@@ -66,6 +69,7 @@ function StateDistrictMapLayout({ event, results }: LayoutProps) {
       <DistrictMapSection event={event} query={results} />
       <DistrictRankingsSection query={results} />
       <SpeciesHighlights event={event} query={results} />
+      <EventPhotosSection event={event} />
       <StoriesSection query={results} />
       <LookingBackSection event={event} query={results} />
       <PartnersSection event={event} />
@@ -83,6 +87,7 @@ function ParentWithSubeventsLayout({ event, results }: LayoutProps) {
       <>
         <EventHero event={event} subtitle={event.tagline} />
         <SubEventsSection event={event} />
+        <EventPhotosSection event={event} />
         <PartnersSection event={event} />
       </>
     );
@@ -94,6 +99,7 @@ function ParentWithSubeventsLayout({ event, results }: LayoutProps) {
       <CountAtAGlance event={event} query={results} />
       <DayByDaySection query={results} />
       <LookingBackSection event={event} query={results} />
+      <EventPhotosSection event={event} />
       <StoriesSection query={results} />
       <PartnersSection event={event} />
     </>

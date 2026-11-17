@@ -22,6 +22,7 @@ npm run dev            # http://localhost:5173
 | Script                | What it does                                                                     |
 | --------------------- | -------------------------------------------------------------------------------- |
 | `npm run data`        | Rebuild the dashboard data from `outputs/outputs/`                               |
+| `npm run photos`      | Rebuild the event photo galleries from `public/data/event-photos.csv`            |
 | `npm run dev`         | Start the dev server                                                             |
 | `npm run build`       | Type-check and build to `dist/`                                                  |
 | `npm run preview`     | Serve the production build                                                       |
@@ -144,6 +145,29 @@ Name each file after the species' common name, for example `Yellow-bellied Fairy
 Photo credits come from [`public/data/image-contributors.xlsx`](public/data/image-contributors.xlsx), which has the columns `COMMON.NAME`, `SCIENTIFIC.NAME` and `contributor`. The same plugin reads it at build time, so the browser never downloads the spreadsheet. Columns are found by name (ignoring case, spaces and punctuation), and extra spaces inside names are tidied. Each tile and the enlarged view show “Photo: _name_”; a photo with no matching row shows “Contributor information unavailable.” Saving the spreadsheet, or adding or removing a photo, reloads the page in `npm run dev`.
 
 [`src/content/speciesPhotos.ts`](src/content/speciesPhotos.ts) matches photos and credits to species, by scientific name first and then by common name. Name matching ignores case, accents, spaces, punctuation and Grey/Gray spelling. Photographed species the data source doesn't list yet are added without counts. The page shows 50 species at a time, with Previous / page number / Next controls; the current page is kept in `?page=`.
+
+### Event photo galleries (Macaulay Library)
+
+Event pages (and results pages) show a "Photos from the count" masonry grid of birds photographed during that event, picked by the event's coordinators. The section stays hidden until an event has photos.
+
+1. Add one row per photo to [`public/data/event-photos.csv`](public/data/event-photos.csv):
+
+   ```csv
+   event,common_name,ml_asset_id,license
+   gbbc-2026,Indian Peafowl,612488413,
+   gbbc-2026,Asian Koel,ML625011234,CC BY-SA 4.0
+   ```
+
+   - `event`: the event's address on the dashboard (`/events/<event>`), e.g. `gbbc-2026`.
+   - `common_name`: the bird.
+   - `ml_asset_id`: the Macaulay Library asset number. `ML612488413` or the whole `https://macaulaylibrary.org/asset/612488413` link work too.
+   - `license` (optional): fill in only when the photographer has released that photo under a licence, e.g. `CC BY-SA 4.0` (linked to its Creative Commons deed). Left blank, the credit reads "© photographer", which is how the Macaulay Library lists its photos.
+
+2. Run `npm run photos`. For each new asset it reads the photographer, species, place and date from the asset's Macaulay Library embed page (`https://macaulaylibrary.org/asset/<id>/embed`), plus the image's shape, and keeps them in `reference-data/ml-assets.json` so later runs work offline. It writes `public/data/event-photos.json` and prints a warning for a row it can't use: an unknown event, a duplicate, an unreadable id, or an asset whose species on the Macaulay Library differs from the CSV's `common_name` (usually a mistyped id).
+
+3. Build and deploy as usual.
+
+The images aren't copied: each comes from the Macaulay Library's image server (`https://cdn.download.ams.birds.cornell.edu/api/v2/asset/<id>/<width>`) at the size its column needs, and every photo links to its page on the Macaulay Library. Selecting a photo opens its details: species, photographer, date, place, asset number, licence and a full credit line, for example “Asian Koel” by Asha Rao, Macaulay Library at the Cornell Lab of Ornithology (ML625011234), licensed under CC BY-SA 4.0.
 
 ## Connecting the real backends
 

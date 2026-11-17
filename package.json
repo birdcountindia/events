@@ -15,7 +15,8 @@
     "e2e": "playwright test e2e/app.spec.ts e2e/site-changes.spec.ts",
     "screenshots": "playwright test e2e/screenshots.spec.ts",
     "check": "npm run typecheck && npm run lint && npm run test && npm run build",
-    "data": "node scripts/bci-data/build.mjs"
+    "data": "node scripts/bci-data/build.mjs",
+    "photos": "node scripts/bci-data/eventPhotos.mjs"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.0",

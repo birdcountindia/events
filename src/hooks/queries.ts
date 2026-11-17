@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '@/api/client';
-import type { BCIEvent } from '@/api/types';
+import type { BCIEvent, EventPhoto } from '@/api/types';
 import { getToday } from '@/lib/dates';
 import { compareByStatus, deriveStatus, withStatus, type WithStatus } from '@/lib/status';
 
@@ -12,6 +12,7 @@ export const queryKeys = {
   results: (slug: string) => ['events', slug, 'results'] as const,
   summary: ['summary'] as const,
   species: ['species'] as const,
+  eventPhotos: ['event-photos'] as const,
 };
 
 export type EventWithStatus = WithStatus<BCIEvent>;
@@ -66,4 +67,25 @@ export function useHomeSummary() {
 
 export function useSpecies() {
   return useQuery({ queryKey: queryKeys.species, queryFn: api.listSpecies });
+}
+
+/**
+ * Photos the event's coordinators picked (public/data/event-photos.json).
+ * A missing file means no photos yet, not an error.
+ */
+export function useEventPhotos(slug: string | undefined) {
+  return useQuery({
+    queryKey: queryKeys.eventPhotos,
+    queryFn: async (): Promise<Record<string, EventPhoto[]>> => {
+      const res = await fetch(`${import.meta.env.BASE_URL}data/event-photos.json`, {
+        headers: { Accept: 'application/json' },
+      });
+      if (res.status === 404) return {};
+      if (!res.ok) throw new Error(`event photos: HTTP ${res.status}`);
+      const body = (await res.json()) as { events?: Record<string, EventPhoto[]> };
+      return body.events ?? {};
+    },
+    select: (events) => (slug ? (events[slug] ?? []) : []),
+    enabled: Boolean(slug),
+  });
 }

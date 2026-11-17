@@ -89,6 +89,34 @@ export interface GalleryPhoto {
   image: ImageRef;
 }
 
+/**
+ * A photo an event's coordinators picked from the Macaulay Library
+ * (public/data/event-photos.csv → npm run photos → event-photos.json).
+ * Details come from the asset's Macaulay Library page; null = not stated there.
+ */
+export interface EventPhoto {
+  /** "ML612488413" */
+  id: string;
+  assetId: number;
+  /** As the coordinator named it in the CSV. */
+  speciesName: string;
+  scientificName: string | null;
+  photographer: string | null;
+  location: string | null;
+  /** As written on the Macaulay Library, e.g. "20 Dec 2023". */
+  date: string | null;
+  /** Image shape, so the masonry grid can reserve space before it loads. */
+  width: number | null;
+  height: number | null;
+  /** e.g. "CC BY-SA 4.0" when the photographer released it so; null = © photographer. */
+  license: string | null;
+  licenseUrl: string | null;
+  /** The asset's page on the Macaulay Library. */
+  sourceUrl: string;
+  embedUrl: string;
+  image: { src: string; fullSrc: string; alt: string };
+}
+
 export interface SpeciesSummary {
   code: string; // eBird species code
   commonName: string;

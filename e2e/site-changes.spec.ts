@@ -576,3 +576,91 @@ test('home Featured events cards show dates, not numbers', async ({ page }) => {
   await expect(card).not.toContainText('eBirders');
   await expect(card).not.toContainText('1,845');
 });
+
+test('event photos: masonry grid of coordinator-picked Macaulay Library photos, with details', async ({
+  page,
+}) => {
+  // A fixture list, and stand-in images, so the test doesn't depend on Cornell's servers.
+  const shapes: [number, number, number][] = [
+    [111111, 320, 213],
+    [222222, 240, 320],
+    [333333, 320, 320],
+    [444444, 320, 180],
+  ];
+  const photos = shapes.map(([id, width, height], i) => ({
+    id: `ML${id}`,
+    assetId: id,
+    speciesName: ['Indian Peafowl', 'Asian Koel', 'Common Myna', 'House Crow'][i],
+    scientificName: null,
+    photographer: `Photographer ${i + 1}`,
+    location: 'Pune, Maharashtra, India',
+    date: '14 Feb 2026',
+    width,
+    height,
+    license: i === 0 ? 'CC BY-SA 4.0' : null,
+    licenseUrl: i === 0 ? 'https://creativecommons.org/licenses/by-sa/4.0/' : null,
+    sourceUrl: `https://macaulaylibrary.org/asset/${id}`,
+    embedUrl: `https://macaulaylibrary.org/asset/${id}/embed`,
+    image: {
+      src: `https://cdn.download.ams.birds.cornell.edu/api/v2/asset/${id}/640`,
+      fullSrc: `https://cdn.download.ams.birds.cornell.edu/api/v2/asset/${id}/1200`,
+      alt: `Photo ${id}`,
+    },
+  }));
+  await page.route('**/data/event-photos.json', (route) =>
+    route.fulfill({ json: { events: { 'gbbc-2026': photos } } }),
+  );
+  const svg = (w: number, h: number) =>
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"><rect width="100%" height="100%" fill="#6a8"/></svg>`;
+  await page.route('https://cdn.download.ams.birds.cornell.edu/**', (route) => {
+    const id = Number(
+      route
+        .request()
+        .url()
+        .match(/asset\/(\d+)/)![1],
+    );
+    const [, w, h] = shapes.find(([s]) => s === id)!;
+    return route.fulfill({ contentType: 'image/svg+xml', body: svg(w, h) });
+  });
+
+  await page.goto('/events/gbbc-2026');
+  const section = page.locator('#photos');
+  await expect(section.getByRole('heading', { name: 'Photos from the count' })).toBeVisible();
+  // Masonry: columns, each photo in its own shape (portrait taller than landscape).
+  await expect(section.getByRole('list', { name: 'Event photos' })).toHaveCSS('column-count', '4');
+  const tiles = section.getByRole('button', { name: /^Photo details:/ });
+  await expect(tiles).toHaveCount(4);
+  const [landscape, portrait] = await Promise.all([
+    tiles.nth(0).boundingBox(),
+    tiles.nth(1).boundingBox(),
+  ]);
+  expect(portrait!.height).toBeGreaterThan(landscape!.height * 1.5);
+  // Every photo links to its original page.
+  await expect(
+    section.getByRole('link', { name: /^ML222222 on the Macaulay Library/ }),
+  ).toHaveAttribute('href', 'https://macaulaylibrary.org/asset/222222');
+
+  // Selecting a photo opens its details.
+  await tiles.nth(0).click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog.getByRole('heading', { name: 'Indian Peafowl', level: 2 })).toBeVisible();
+  await expect(dialog).toContainText('Photographer 1');
+  await expect(dialog).toContainText('14 Feb 2026');
+  await expect(dialog).toContainText(
+    '“Indian Peafowl” by Photographer 1, Macaulay Library at the Cornell Lab of Ornithology (ML111111), licensed under CC BY-SA 4.0.',
+  );
+  await expect(dialog.locator('[data-photo-credit]')).toHaveText(
+    'Photographer 1 / Macaulay Library',
+  );
+  await page.getByRole('button', { name: 'Next photo' }).click();
+  await expect(dialog).toContainText('© Photographer 2. All rights reserved by the photographer.');
+  await page.keyboard.press('Escape');
+  await expect(dialog).toBeHidden();
+});
+
+test('event photos: no section until coordinators pick photos', async ({ page }) => {
+  await page.route('**/data/event-photos.json', (route) => route.fulfill({ json: { events: {} } }));
+  await page.goto('/events/onam-bird-count-2026');
+  await expect(page.locator('#species')).toBeVisible();
+  await expect(page.locator('#photos')).toHaveCount(0);
+});
