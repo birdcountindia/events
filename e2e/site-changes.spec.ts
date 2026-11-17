@@ -202,6 +202,11 @@ test.describe('Out in the field carousel', () => {
       await page.clock.install();
       await page.goto('/');
       await expect(page.locator('#moments-slide')).toBeVisible();
+      // Let late sections (photos, panels, the data note) finish so the page stops growing.
+      await page.waitForLoadState('networkidle');
+      await expect(page.locator('[data-disclaimer="data"]')).toBeVisible();
+      await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+      await page.waitForTimeout(300);
       await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
       const before = await page.evaluate(() => window.scrollY);
       expect(before).toBeGreaterThan(500);
@@ -747,16 +752,15 @@ test('event page: photos of the five most common and five most reported SoIB Hig
 }) => {
   await page.goto('/events/onam-bird-count-2026');
   const common = page.locator('#common-species');
-  await expect(common.getByRole('heading', { name: 'Most common species' })).toBeVisible();
+  await expect(common.getByRole('heading', { name: 'Top 5 most common species' })).toBeVisible();
   await expect(common.locator('li')).toHaveCount(5);
   await expect(common.locator('li').first()).toContainText('House Crow');
   const priority = page.locator('#priority-species');
-  await expect(priority.getByRole('heading', { name: 'SoIB High-priority species' })).toBeVisible();
-  await expect(priority).toContainText(
-    '24 species reported in this count are classed as High priority',
-  );
+  await expect(
+    priority.getByRole('heading', { name: 'Top 5 species with SoIB priority' }),
+  ).toBeVisible();
   await expect(priority.locator('li')).toHaveCount(5);
   await expect(priority.locator('li').first()).toContainText('Tibetan Sand-Plover');
   await expect(priority.getByRole('link', { name: /SoIB factsheet/ }).first()).toBeVisible();
-  await expect(page.getByText('Also recorded (19):')).toBeVisible();
+  await expect(page.locator('#species')).not.toContainText('Also recorded');
 });
