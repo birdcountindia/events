@@ -29,11 +29,11 @@ describe('event banners', () => {
       ...UNUSED_BANNERS,
     ]);
     const files = fs.readdirSync(folder).filter((f) => f.endsWith('.png'));
-    expect(files).toHaveLength(26);
+    expect(files).toHaveLength(28);
     for (const f of files) expect(known, f).toContain(f.replace(/_(L|S)\.png$/, ''));
   });
 
-  it('every event has a banner (Campus Bird Count uses GBBC’s for now)', () => {
+  it('every event has a banner', () => {
     const without = events.filter((e) => !eventBanner(e, 'S')).map((e) => e.slug);
     expect(without).toEqual([]);
     const code = (slug: string) =>
@@ -49,7 +49,7 @@ describe('event banners', () => {
     expect(code('magh-bihu-bird-count-2026')).toBe('BBC_L.png');
     expect(code('bihu-bird-count-2026')).toBe('BBC_L.png');
     expect(code('gbbc-2026')).toBe('GBBC_L.png');
-    expect(code('campus-bird-count-2026')).toBe('GBBC_L.png');
+    expect(code('campus-bird-count-2026')).toBe('CBC_L.png');
   });
 
   it('gives each size its own file, shape and alt text', () => {

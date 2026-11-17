@@ -34,8 +34,7 @@ interface BannerEntry {
 /** seriesId → banner. */
 export const EVENT_BANNERS: Record<string, BannerEntry> = {
   gbbc: { code: 'GBBC', title: 'Great Backyard Bird Count' },
-  // Campus Bird Count runs alongside GBBC and uses its banner for now (no banner of its own).
-  'campus-bird-count': { code: 'GBBC', title: 'Great Backyard Bird Count' },
+  'campus-bird-count': { code: 'CBC', title: 'Campus Bird Count' },
   'endemic-bird-day': { code: 'EBD', title: 'Endemic Bird Day' },
   'wild-bird-day': { code: 'WBD', title: 'Wild Bird Day' },
   'himalayan-bird-count': { code: 'HBC', title: 'Himalayan Bird Count' },
