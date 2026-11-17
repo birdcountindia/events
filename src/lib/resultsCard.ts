@@ -104,7 +104,7 @@ export async function drawResultsCard(
   ctx.font = font(800, 24);
   ctx.fillStyle = C.ink;
   ctx.textAlign = 'right';
-  ctx.fillText('EVENT RESULTS', CARD_WIDTH - pad, y + 34);
+  ctx.fillText('EVENT REPORT', CARD_WIDTH - pad, y + 34);
   ctx.font = font(400, 22, SANS);
   ctx.fillStyle = C.muted;
   ctx.fillText(

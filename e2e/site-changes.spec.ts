@@ -691,3 +691,13 @@ test('event photos: every event shows its sample photos until coordinators pick 
     );
   }
 });
+
+test('event report pages lead with the event name', async ({ page }) => {
+  await page.goto('/events/onam-bird-count-2026/results');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Onam Bird Count 2026');
+  await expect(
+    page.locator('header').filter({ has: page.getByRole('heading', { level: 1 }) }),
+  ).toContainText('Event report');
+  await expect(page.locator('main')).not.toContainText('Event results');
+  await expect(page).toHaveTitle(/^Onam Bird Count 2026 report/);
+});

@@ -220,7 +220,7 @@ export default function EventResultsPage() {
   const { slug } = useParams();
   const event = useEvent(slug);
   const results = useEventResults(slug);
-  usePageTitle(event.data ? `${event.data.name} results` : 'Results');
+  usePageTitle(event.data ? `${event.data.name} report` : 'Event report');
 
   if (event.isPending) return <PageSkeleton label="Loading results" />;
   if (event.isError)
@@ -242,7 +242,7 @@ export default function EventResultsPage() {
           { label: 'Home', to: '/' },
           { label: 'Events', to: '/events' },
           { label: e.shortName ?? e.name, to: `/events/${e.slug}` },
-          { label: 'Results' },
+          { label: 'Event report' },
         ]}
       />
       <header>
@@ -252,10 +252,11 @@ export default function EventResultsPage() {
         >
           <ArrowLeft className="size-4" /> Back to event
         </Link>
-        <h1 className="font-display text-[clamp(2.2rem,5vw,3.75rem)] !leading-[0.95]">
-          Event results
+        {/* The event's name leads; "Event report" labels the page. */}
+        <h1 className="font-display text-[clamp(2.2rem,5vw,3.75rem)] break-words !leading-[0.95]">
+          {e.name}
         </h1>
-        <p className="mt-2 text-lg font-semibold break-words">{e.name}</p>
+        <p className="mt-2 text-lg font-semibold">Event report</p>
       </header>
       <StatusBanner
         stage={results.data?.dataStage ?? e.dataStage}
