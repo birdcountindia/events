@@ -265,7 +265,7 @@ export function BirdingMomentsCarousel() {
       <ol
         ref={filmstrip}
         aria-label="Choose a photo"
-        className="-mx-1 mt-4 flex gap-3 overflow-x-auto px-1 pt-1 pb-2 [scrollbar-width:thin]"
+        className="relative -mx-1 mt-4 flex gap-3 overflow-x-auto px-1 pt-1 pb-2 [scrollbar-width:thin]"
       >
         {MOMENTS.map((m, i) => {
           const active = i === index;

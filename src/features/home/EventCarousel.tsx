@@ -27,7 +27,7 @@ function Slide({ event, index, total }: { event: EventWithStatus; index: number;
     >
       <article
         aria-labelledby={titleId}
-        className="flex h-full flex-col border-2 border-line bg-surface shadow-brut-sm"
+        className="relative flex h-full flex-col border-2 border-line bg-surface shadow-brut-sm"
       >
         <div className="relative">
           <BirdImage
@@ -188,7 +188,7 @@ export function EventCarousel() {
           role="region"
           tabIndex={0}
           aria-label="Events, scroll horizontally"
-          className="-mx-1 overflow-x-auto scroll-px-1 px-1 pt-1 pb-4 [scrollbar-width:thin] snap-x snap-mandatory"
+          className="relative -mx-1 overflow-x-auto scroll-px-1 px-1 pt-1 pb-4 [scrollbar-width:thin] snap-x snap-mandatory"
         >
           <ul className="flex gap-5">
             {events.map((event, i) => (

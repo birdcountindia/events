@@ -15,6 +15,8 @@ export interface Column<T> {
   sortable?: boolean;
   /** Row header cell (first column, usually the name). */
   rowHeader?: boolean;
+  /** Hidden on phones, so the table fits the screen without scrolling sideways. */
+  hideOnMobile?: boolean;
 }
 
 interface DataTableProps<T> {
@@ -110,7 +112,7 @@ export function DataTable<T>({
       </div>
 
       <div className="overflow-x-auto border-2 border-line">
-        <table className="w-full min-w-[36rem] text-sm tabular">
+        <table className="w-full text-sm tabular">
           <caption className="sr-only">
             {caption}. {filtered.length} rows
             {sort
@@ -130,8 +132,9 @@ export function DataTable<T>({
                       active ? (sort.dir === 'asc' ? 'ascending' : 'descending') : undefined
                     }
                     className={cn(
-                      'px-3 py-2.5 font-bold whitespace-nowrap',
+                      'px-2 py-2.5 font-bold whitespace-nowrap max-sm:text-[0.65rem] sm:px-3',
                       c.align === 'right' ? 'text-right' : 'text-left',
+                      c.hideOnMobile && 'hidden sm:table-cell',
                     )}
                   >
                     {c.sortable === false ? (
@@ -153,7 +156,8 @@ export function DataTable<T>({
                             <ArrowDown className="size-3.5" />
                           )
                         ) : (
-                          <SortIcon className="size-3.5 opacity-40" />
+                          // The faint "sortable" icon is left out on phones to save width.
+                          <SortIcon className="size-3.5 opacity-40 max-sm:hidden" />
                         )}
                       </button>
                     )}
@@ -174,12 +178,16 @@ export function DataTable<T>({
                 <tr key={rowKey(row)} className="border-t border-hairline hover:bg-surface-2">
                   {columns.map((c) => {
                     const content = c.render ? c.render(row) : (c.value(row) ?? '–');
-                    const cls = cn('px-3 py-2', c.align === 'right' ? 'text-right' : 'text-left');
+                    const cls = cn(
+                      'px-2 py-2 sm:px-3',
+                      c.align === 'right' ? 'text-right' : 'text-left',
+                      c.hideOnMobile && 'hidden sm:table-cell',
+                    );
                     return c.rowHeader ? (
                       <th
                         key={c.key}
                         scope="row"
-                        className={cn(cls, 'max-w-[26rem] font-medium break-words')}
+                        className={cn(cls, 'max-w-[26rem] font-medium [overflow-wrap:anywhere]')}
                       >
                         {content}
                       </th>

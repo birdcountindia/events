@@ -33,6 +33,7 @@ const CAMPUS_COLUMNS: Column<Campus>[] = [
   },
   {
     key: 'common',
+    hideOnMobile: true,
     header: 'Most common species',
     value: (c) => c.mostCommonSpecies,
     render: (c) => c.mostCommonSpecies ?? <span className="text-muted">Not available</span>,
@@ -64,6 +65,7 @@ const REGION_COLUMNS: Column<RegionStat>[] = [
   },
   {
     key: 'ebird',
+    hideOnMobile: true,
     header: 'eBird',
     value: () => null,
     sortable: false,

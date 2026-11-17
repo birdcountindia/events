@@ -36,18 +36,18 @@ function RegionTable({ regions, metric }: { regions: RegionStat[]; metric: MapMe
     <div className="max-h-96 overflow-auto border-2 border-line">
       <table className="w-full text-sm tabular">
         <caption className="sr-only">Figures by region</caption>
-        <thead className="sticky top-0 bg-surface-2 text-left text-xs uppercase">
+        <thead className="sticky top-0 bg-surface-2 text-left text-xs uppercase max-sm:text-[0.65rem]">
           <tr>
-            <th scope="col" className="px-3 py-2">
+            <th scope="col" className="px-2 py-2 sm:px-3">
               Region
             </th>
-            <th scope="col" className="px-3 py-2 text-right">
+            <th scope="col" className="px-2 py-2 text-right sm:px-3">
               Checklists
             </th>
-            <th scope="col" className="px-3 py-2 text-right">
+            <th scope="col" className="px-2 py-2 text-right sm:px-3">
               Species
             </th>
-            <th scope="col" className="px-3 py-2 text-right">
+            <th scope="col" className="px-2 py-2 text-right sm:px-3">
               eBirders
             </th>
           </tr>
@@ -55,12 +55,15 @@ function RegionTable({ regions, metric }: { regions: RegionStat[]; metric: MapMe
         <tbody>
           {sorted.map((r) => (
             <tr key={r.id} className="border-t border-hairline">
-              <th scope="row" className="px-3 py-1.5 text-left font-medium">
+              <th
+                scope="row"
+                className="px-2 py-1.5 text-left font-medium [overflow-wrap:anywhere] sm:px-3"
+              >
                 {r.name}
               </th>
-              <td className="px-3 py-1.5 text-right">{formatNumber(r.checklists, '–')}</td>
-              <td className="px-3 py-1.5 text-right">{formatNumber(r.species, '–')}</td>
-              <td className="px-3 py-1.5 text-right">{formatNumber(r.eBirders, '–')}</td>
+              <td className="px-2 py-1.5 text-right sm:px-3">{formatNumber(r.checklists, '–')}</td>
+              <td className="px-2 py-1.5 text-right sm:px-3">{formatNumber(r.species, '–')}</td>
+              <td className="px-2 py-1.5 text-right sm:px-3">{formatNumber(r.eBirders, '–')}</td>
             </tr>
           ))}
         </tbody>

@@ -18,21 +18,21 @@ export function DailyFigures({ days }: { days: DayPoint[] }) {
         <caption className="sr-only">Figures for each day of the count</caption>
         <thead className="bg-surface-2 text-left text-xs uppercase">
           <tr>
-            <th scope="col" className="px-3 py-2">
+            <th scope="col" className="px-2 py-2 sm:px-3">
               Day
             </th>
-            <th scope="col" className="px-3 py-2 text-right">
+            <th scope="col" className="px-2 py-2 sm:px-3 text-right">
               eBirders
             </th>
-            <th scope="col" className="px-3 py-2 text-right">
+            <th scope="col" className="px-2 py-2 sm:px-3 text-right">
               Checklists
             </th>
             {hasSpecies && (
-              <th scope="col" className="px-3 py-2 text-right">
+              <th scope="col" className="px-2 py-2 sm:px-3 text-right">
                 Species
               </th>
             )}
-            <th scope="col" className="hidden w-1/3 px-3 py-2 sm:table-cell">
+            <th scope="col" className="hidden w-1/3 px-2 py-2 sm:px-3 sm:table-cell">
               <span className="sr-only">Checklists, as a bar</span>
             </th>
           </tr>
@@ -40,18 +40,18 @@ export function DailyFigures({ days }: { days: DayPoint[] }) {
         <tbody>
           {days.map((d) => (
             <tr key={d.day} className="border-t border-hairline bg-surface">
-              <th scope="row" className="px-3 py-2 text-left font-medium whitespace-nowrap">
+              <th scope="row" className="px-2 py-2 text-left font-medium sm:px-3">
                 Day {d.day}
                 {d.date && (
-                  <span className="ml-2 font-normal text-muted">
+                  <span className="block font-normal text-muted sm:ml-2 sm:inline sm:whitespace-nowrap">
                     <time dateTime={d.date}>{formatDate(d.date)}</time>
                   </span>
                 )}
               </th>
-              <td className="px-3 py-2 text-right">{cell(d.eBirders)}</td>
-              <td className="px-3 py-2 text-right">{cell(d.checklists)}</td>
-              {hasSpecies && <td className="px-3 py-2 text-right">{cell(d.species)}</td>}
-              <td aria-hidden className="hidden px-3 py-2 sm:table-cell">
+              <td className="px-2 py-2 sm:px-3 text-right">{cell(d.eBirders)}</td>
+              <td className="px-2 py-2 sm:px-3 text-right">{cell(d.checklists)}</td>
+              {hasSpecies && <td className="px-2 py-2 sm:px-3 text-right">{cell(d.species)}</td>}
+              <td aria-hidden className="hidden px-2 py-2 sm:px-3 sm:table-cell">
                 <span className="block h-2.5 bg-hairline">
                   <span
                     className="block h-full bg-[var(--chart-1)]"
