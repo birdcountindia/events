@@ -250,8 +250,12 @@ The images aren't copied: each comes from the Macaulay Library's image server (`
   - `npm run boundaries` turns it into the 156 KB (50 KB gzipped) `src/assets/geo/india-states.topo.json` the map loads; run it only when the boundaries change.
   - Each feature's `STATE.NAME` is matched to the dashboard's state list (`src/api/reference/states.ts`) for its id (`IN-KL`). "Andaman and Nicobar Islands" is an alias, and "Dadra and Nagar Haveli" and "Daman and Diu" become the merged UT (`IN-DH`). An unknown name or a state without a boundary stops the script.
   - Each state's simplified area is checked against the file's `AREA` (all within 4%).
-- Kerala district boundaries are from [DataMeet `maps`](https://github.com/datameet/maps), **CC BY 4.0** (© DataMeet contributors), simplified with mapshaper.
-- Each map credits its boundary source directly beneath it, as the DataMeet licence requires.
+- District boundaries come from the same `maps.RData` (`dists_sf`): 735 districts, the list the national outputs use.
+  - `convert.R` writes them to `reference-data/geo/districts_map.geojson` (162 MB, not in git).
+  - `npm run boundaries` also writes one file per state or UT, `src/assets/geo/districts/<state id>.topo.json` (1–94 KB, 1.2 MB in all). A page loads only its own state's file.
+  - Each district's id is `<state id>:<name slug>`, e.g. `IN-KL:thrissur`.
+  - The state counts' outputs use eBird's district names. 12 that the boundary file spells differently (Angul/Anugul, Haridwar/Hardwar, Korea/Koriya…) are listed in `DISTRICT_ALIASES` in `scripts/bci-data/districtBoundaries.mjs`. Every district of every state count is on its map, and a unit test keeps it that way.
+- Each map credits its boundary source directly beneath it.
 - Photos (Wikimedia Commons, credited next to each photo):
   - Asian Green Bee-eaters, Singur (West Bengal), by [Tisha Mukherjee](https://commons.wikimedia.org/wiki/File:Asian_green_bee-eater_in_Singur_October_2024_by_Tisha_Mukherjee_01.jpg), **CC BY-SA 4.0** (cropped; the cropped file is shared under the same licence)
   - Great Hornbill, Pakke Tiger Reserve (Arunachal Pradesh), **CC BY-SA 4.0**, by [Malyasri Bhattacharya](<https://commons.wikimedia.org/wiki/File:Great_Hornbill_(Buceros_bicornis).jpg>)
@@ -262,8 +266,6 @@ The images aren't copied: each comes from the Macaulay Library's image server (`
 
 - Partners: the outputs name none, so partner sections show empty logo slots. Event photos are placeholders.
 - Names marked `verify: true` in `scripts/bci-data/catalog.mjs` (WBD, RBC, TEBC, UBC, PBBC) were inferred from the folder code, state and dates; confirm them.
-- District maps exist only for Kerala; other states show their district figures as a table.
-- Only Kerala has a district boundary file. Other state-level events show a labelled placeholder and a district table.
 - Apart from the home banner and the About page hornbill, image slots (events, species, gallery) still show illustrated placeholders.
 - Search and filtering run in the browser. That's fine for hundreds of events; the backend should paginate if the catalogue grows far beyond that.
 

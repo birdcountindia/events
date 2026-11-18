@@ -180,3 +180,16 @@ Choices made where the brief, wireframes and mockups were ambiguous or in tensio
     - **Size:** 156 KB (50 KB gzipped, lazy-loaded with the map) against 48 KB (15 KB) before, for far more accurate outlines.
     - **Credit:** under the state map it now reads "State boundaries: Bird Count India"; the Kerala district map keeps the DataMeet CC BY credit.
     - **Not changed:** the national outputs (EBD, GBBC, WBD) list Dadra and Nagar Haveli and Daman and Diu separately. Adding their figures together would double-count species and eBirders, so they stay in tables only, as before.
+78. **District maps for every state and UT** (from `maps.RData` `dists_sf`, replacing DataMeet's Kerala-only file).
+    - **The source:** `maps.RData` holds three sf objects, all in WGS84 (OGC:CRS84):
+      - `states_sf`: 37 rows; see 77.
+      - `dists_sf`: 735 districts with `STATE.NAME`, `DISTRICT.NAME` and `AREA` (km²). All are MultiPolygons and all valid, with no empty geometries and no duplicate state + district pairs.
+      - `india_sf`: one national outline.
+    - **Same list as the national outputs:** GBBC, EBD and WBD name exactly these 735 districts.
+    - **Export:** `convert.R` now also writes `reference-data/geo/districts_map.geojson` (162 MB, git-ignored).
+    - **Conversion:** `scripts/bci-data/districtBoundaries.mjs` (part of `npm run boundaries`) writes one TopoJSON per state or UT to `src/assets/geo/districts/`, loaded lazily through `import.meta.glob`. It shares its simplification code with the state script (`encodeTopology` in `stateBoundaries.mjs`; the state file regenerates byte-identical). Each state is simplified relative to its own size (1/1500 of its larger side), so small states keep detail. Every district's area is within 10% of the source (the largest change is Lakshadweep, −7.9%; most are well under 1%). Names are tidied: "Almora" had a stray newline. Dadra and Nagar Haveli and Daman and Diu share the merged UT's file (`IN-DH`, 3 districts).
+    - **Ids:** each district's id is `<state id>:<name slug>` (`IN-KL:thrissur`), made from the boundary file's own names. No codes were invented.
+    - **Joining the data:** the state counts' outputs use eBird's district names. 12 differ from the boundary file and are listed as aliases: Chhattisgarh (Raigarh/Raigad, Korea/Koriya, Kanker/Uttar Bastar Kanker, Kabirdham/Kabeerdham, Dantewada/Dakshin Bastar Dantewada, Bemetara/Bametara), Odisha (Baleswar/Baleshwar, Jajpur/Jajapur, Angul/Anugul), Uttarakhand (Pauri Garhwal/Garhwal, Haridwar/Hardwar) and West Bengal (Paschim Medinipur/Medinipur West). All 259 district rows across the 12 state-count editions now match a shape. Rebuilding the data changed only those rows' ids; every figure is identical.
+    - **Tooltip names:** the map tooltip and labels use the data's spelling of a district where there is one, so Chhattisgarh's Raigarh isn't shown as the boundary file's "Raigad".
+    - **Kerala:** the DataMeet file is gone, so every map's credit now reads "Boundaries: Bird Count India".
+    - **Not done:** a district view for national counts (e.g. districts of the state picked on the India map). The data exists (each national edition lists all 735 districts by these exact names), but it would be a new feature.

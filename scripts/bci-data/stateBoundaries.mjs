@@ -47,7 +47,7 @@ const SMALL_KM2 = 1000;
 const SMALL_TOLERANCE = 0.001;
 const EARTH_RADIUS_KM = 6371.0088;
 
-const key = (s) =>
+export const key = (s) =>
   String(s)
     .toLowerCase()
     .replace(/&/g, 'and')
@@ -120,7 +120,7 @@ function signedArea(ring) {
  * (closed), or null if it shrinks below a triangle. Split at the point
  * farthest from the start so a small island keeps its shape.
  */
-function simplifyRing(ring, tolerance, origin) {
+function simplifyRing(ring, tolerance, origin, GRID) {
   const open = ring.slice(0, -1);
   if (open.length < 3) return null;
   const [sx, sy] = open[0];
@@ -149,8 +149,64 @@ function simplifyRing(ring, tolerance, origin) {
 }
 
 /** Polygons of a GeoJSON geometry. */
-const polygonsOf = (g) =>
+export const polygonsOf = (g) =>
   !g ? [] : g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
+
+/** Area of a GeoJSON feature in km², refusing shapes wound inside out. */
+export function areaKm2(f) {
+  const sr = geoArea(f);
+  if (!(sr > 0 && sr < 2 * Math.PI)) throw new Error(`${f.properties?.name}: bad winding`);
+  return sr * EARTH_RADIUS_KM ** 2;
+}
+
+/**
+ * Shapes → a TopoJSON topology with one object (`objectName`). Each shape is
+ * { polygons (GeoJSON polygon coordinates), properties, tolerance }. Rings
+ * are simplified, snapped to a `grid`-degree lattice anchored at `origin`
+ * ([minLon, minLat]), wound for d3-geo and delta-encoded. A shape that
+ * simplifies to nothing is an error.
+ */
+export function encodeTopology(objectName, shapes, { origin: [x0, y0], grid }) {
+  const origin = [Math.floor(x0 / grid) * grid, Math.floor(y0 / grid) * grid];
+  const arcs = [];
+  const geometries = [];
+  for (const shape of shapes) {
+    const polygons = [];
+    for (const poly of shape.polygons) {
+      const rings = [];
+      for (const [i, ring] of poly.entries()) {
+        const r = simplifyRing(ring, shape.tolerance, origin, grid);
+        // A polygon whose outer ring vanished is a speck: drop it whole.
+        if (!r && i === 0) break;
+        if (!r) continue;
+        // d3-geo: outer rings clockwise, holes anticlockwise (y up).
+        const clockwise = signedArea(r) < 0;
+        if ((i === 0) !== clockwise) r.reverse();
+        rings.push(r);
+      }
+      if (rings.length) polygons.push(rings);
+    }
+    if (!polygons.length) throw new Error(`${shape.properties.name} vanished when simplified`);
+    const arcIndexes = polygons.map((rings) =>
+      rings.map((r) => {
+        // Delta-encoded, as TopoJSON expects with a transform.
+        arcs.push(r.map(([x, y], i) => (i ? [x - r[i - 1][0], y - r[i - 1][1]] : [x, y])));
+        return [arcs.length - 1];
+      }),
+    );
+    geometries.push({
+      type: polygons.length === 1 ? 'Polygon' : 'MultiPolygon',
+      arcs: polygons.length === 1 ? arcIndexes[0] : arcIndexes,
+      properties: shape.properties,
+    });
+  }
+  return {
+    type: 'Topology',
+    transform: { scale: [grid, grid], translate: origin },
+    objects: { [objectName]: { type: 'GeometryCollection', geometries } },
+    arcs,
+  };
+}
 
 /**
  * Source GeoJSON → TopoJSON topology with objects.states. Returns the
@@ -184,56 +240,23 @@ export function buildStateTopology(source, { tolerance = TOLERANCE } = {}) {
   const missing = INDIA_STATES.filter((s) => !groups.get(s.id)?.polygons.length).map((s) => s.name);
   if (missing.length) throw new Error(`No boundary for: ${missing.join(', ')}`);
 
-  const origin = [Math.floor(x0 / GRID) * GRID, Math.floor(y0 / GRID) * GRID];
-  const arcs = [];
-  const geometries = [];
-  for (const state of INDIA_STATES) {
-    const g = groups.get(state.id);
-    const polygons = [];
-    const tol = g.sourceArea < SMALL_KM2 ? Math.min(tolerance, SMALL_TOLERANCE) : tolerance;
-    for (const poly of g.polygons) {
-      const rings = [];
-      for (const [i, ring] of poly.entries()) {
-        const r = simplifyRing(ring, tol, origin);
-        // A polygon whose outer ring vanished is a speck: drop it whole.
-        if (!r && i === 0) break;
-        if (!r) continue;
-        // d3-geo: outer rings clockwise, holes anticlockwise (y up).
-        const clockwise = signedArea(r) < 0;
-        if ((i === 0) !== clockwise) r.reverse();
-        rings.push(r);
-      }
-      if (rings.length) polygons.push(rings);
-    }
-    if (!polygons.length) throw new Error(`${state.name} vanished when simplified`);
-    const arcIndexes = polygons.map((rings) =>
-      rings.map((r) => {
-        // Delta-encoded, as TopoJSON expects with a transform.
-        const arc = r.map(([x, y], i) => (i ? [x - r[i - 1][0], y - r[i - 1][1]] : [x, y]));
-        arcs.push(arc);
-        return [arcs.length - 1];
-      }),
-    );
-    geometries.push({
-      type: polygons.length === 1 ? 'Polygon' : 'MultiPolygon',
-      arcs: polygons.length === 1 ? arcIndexes[0] : arcIndexes,
-      properties: { id: state.id, name: state.name },
-    });
-  }
-
-  const topology = {
-    type: 'Topology',
-    transform: { scale: [GRID, GRID], translate: origin },
-    objects: { states: { type: 'GeometryCollection', geometries } },
-    arcs,
-  };
+  const topology = encodeTopology(
+    'states',
+    INDIA_STATES.map((state) => {
+      const g = groups.get(state.id);
+      return {
+        polygons: g.polygons,
+        properties: { id: state.id, name: state.name },
+        tolerance: g.sourceArea < SMALL_KM2 ? Math.min(tolerance, SMALL_TOLERANCE) : tolerance,
+      };
+    }),
+    { origin: [x0, y0], grid: GRID },
+  );
 
   // Checks: every shape is a sane size and close to the source's own area.
   const report = [];
   for (const f of feature(topology, topology.objects.states).features) {
-    const sr = geoArea(f);
-    if (!(sr > 0 && sr < 2 * Math.PI)) throw new Error(`${f.properties.name}: bad winding`);
-    const km2 = sr * EARTH_RADIUS_KM ** 2;
+    const km2 = areaKm2(f);
     const g = groups.get(f.properties.id);
     report.push({
       id: f.properties.id,

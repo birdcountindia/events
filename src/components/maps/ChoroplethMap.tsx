@@ -55,7 +55,7 @@ export function ChoroplethMap({
   const describe = (id: string, name: string) => {
     const r = byId.get(id);
     const value = r?.[metric];
-    return `${name}: ${value ? `${formatNumber(value)} ${METRIC_LABEL[metric]}` : 'no data'}`;
+    return `${r?.name || name}: ${value ? `${formatNumber(value)} ${METRIC_LABEL[metric]}` : 'no data'}`;
   };
 
   const placeTooltipAt = (id: string) => {
@@ -188,7 +188,8 @@ export function ChoroplethMap({
             transform: `translate(${hover.flip ? 'calc(-100% - 12px)' : '12px'}, -50%)`,
           }}
         >
-          <p className="mb-1 text-sm font-bold">{hovered.name}</p>
+          {/* The data's name where there is one (it can be spelt differently in the boundary file). */}
+          <p className="mb-1 text-sm font-bold">{hoveredStats?.name || hovered.name}</p>
           {hoveredStats && (hoveredStats.checklists || hoveredStats.species) ? (
             <dl className="grid grid-cols-[auto_auto] gap-x-3 gap-y-0.5 tabular">
               <dt className="text-muted">Checklists</dt>

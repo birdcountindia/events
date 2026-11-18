@@ -34,6 +34,7 @@ import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import readWorkbook from 'read-excel-file/node';
 import { CATALOG } from './catalog.mjs';
+import { DISTRICT_DIR, districtMatcher } from './districtBoundaries.mjs';
 
 const ROOT = fileURLToPath(new URL('../../', import.meta.url));
 const OUTPUTS = join(ROOT, 'outputs', 'outputs');
@@ -151,14 +152,19 @@ const STATE_IDS = new Map(
 STATE_IDS.set(key('Andaman and Nicobar Islands'), 'IN-AN');
 const stateId = (name) => STATE_IDS.get(key(name)) ?? null;
 
-// District map ids by name, for states that have a district boundary file.
-const DISTRICT_LAYERS = {
-  'IN-KL': new Map(
-    readJson(
-      join(ROOT, 'src/assets/geo/kerala-districts.topo.json'),
-    ).objects.districts.geometries.map((g) => [key(g.properties.name), g.properties.id]),
-  ),
-};
+// District map ids by name, per state (src/assets/geo/districts/<state id>.topo.json,
+// from npm run boundaries). Accepts eBird's spellings where the boundary file differs.
+const DISTRICT_LAYERS = Object.fromEntries(
+  (existsSync(DISTRICT_DIR) ? readdirSync(DISTRICT_DIR) : [])
+    .filter((f) => f.endsWith('.topo.json'))
+    .map((f) => {
+      const stateId = f.replace('.topo.json', '');
+      const names = readJson(join(DISTRICT_DIR, f)).objects.districts.geometries.map(
+        (g) => g.properties.name,
+      );
+      return [stateId, districtMatcher(stateId, names)];
+    }),
+);
 
 const slugify = (text) =>
   text
@@ -558,7 +564,7 @@ async function regional(code, year, dir) {
   merge(stats['Observers per subregion'], 'eBirders');
   const layer = DISTRICT_LAYERS[stateCode];
   const regions = [...byRegion.values()].map((r) => ({
-    id: layer?.get(key(r.name)) ?? r.code,
+    id: layer?.(r.name) ?? r.code,
     code: r.code,
     ebirdRegion: r.code,
     name: r.name,

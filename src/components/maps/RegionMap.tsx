@@ -195,7 +195,7 @@ export function RegionMap({
           )}
         </div>
       )}
-      {/* The boundary file's source (DataMeet's CC BY 4.0 licence requires its credit). */}
+      {/* The boundary file's source. */}
       {credit && !showTable && (
         <p className="mt-2 text-[0.7rem] text-muted" data-map-credit>
           {credit.href && (

@@ -18,3 +18,4 @@ outputs/outputs/**/*_full_data.csv
 # Full-detail state boundaries (170 MB; written by convert.R). The map uses the
 # simplified src/assets/geo/india-states.topo.json made from it (npm run boundaries).
 reference-data/geo/states_map.geojson
+reference-data/geo/districts_map.geojson
