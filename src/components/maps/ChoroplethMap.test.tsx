@@ -11,7 +11,12 @@ const layer: GeoLayer = {
   height: 20,
   shapes: [
     { id: 'IN-GJ', name: 'Gujarat', d: square(0), centroid: [5, 5] },
-    { id: 'IN-DH:dadra-and-nagar-haveli', name: 'Dadra and Nagar Haveli', d: square(20), centroid: [25, 5] },
+    {
+      id: 'IN-DH:dadra-and-nagar-haveli',
+      name: 'Dadra and Nagar Haveli',
+      d: square(20),
+      centroid: [25, 5],
+    },
     { id: 'IN-DH:daman', name: 'Daman', d: square(40), centroid: [45, 5] },
     { id: 'IN-DH:diu', name: 'Diu', d: square(60), centroid: [65, 5] },
   ],
@@ -88,5 +93,39 @@ describe('ChoroplethMap: places drawn separately within a region', () => {
     expect(shape('IN-DH:diu').getAttribute('aria-pressed')).toBe('true');
     expect(shape('IN-GJ').getAttribute('aria-pressed')).toBe('false');
     expect(screen.getAllByRole('button').filter((b) => b.tabIndex === 0)).toHaveLength(1);
+  });
+});
+
+describe('ChoroplethMap: tiny places', () => {
+  it('outlines a tiny place in its own colour with a rim, so it can be seen', () => {
+    const tinyLayer: GeoLayer = {
+      width: 100,
+      height: 20,
+      shapes: [
+        { id: 'IN-KL', name: 'Kerala', d: square(0), centroid: [5, 5] },
+        {
+          id: 'IN-LD',
+          name: 'Lakshadweep',
+          d: 'M50,5h0.2v0.2h-0.2z',
+          centroid: [50, 5],
+          tiny: true,
+        },
+      ],
+    };
+    render(
+      <ChoroplethMap
+        layer={tinyLayer}
+        regions={[stat('IN-KL', 'Kerala', 500), stat('IN-LD', 'Lakshadweep', 5)]}
+        metric="checklists"
+        buckets={buckets}
+        label="Map"
+      />,
+    );
+    const ld = shape('IN-LD');
+    expect(ld.getAttribute('stroke')).toBe(ld.getAttribute('fill'));
+    expect(Number(ld.getAttribute('stroke-width'))).toBeGreaterThan(2);
+    expect(ld.previousElementSibling?.getAttribute('aria-hidden')).toBe('true');
+    expect(shape('IN-KL').getAttribute('stroke')).toBe('var(--map-stroke)');
+    expect(ld.getAttribute('aria-label')).toBe('Lakshadweep: 5 checklists');
   });
 });

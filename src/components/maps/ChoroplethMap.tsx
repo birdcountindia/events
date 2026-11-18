@@ -159,36 +159,61 @@ export function ChoroplethMap({
           );
           const selected = isSelected(shape.id);
           return (
-            <path
-              key={shape.id}
-              ref={(el) => {
-                if (el) shapeRefs.current.set(shape.id, el);
-                else shapeRefs.current.delete(shape.id);
-              }}
-              d={shape.d}
-              fill={fill}
-              stroke={selected ? 'var(--ink)' : 'var(--map-stroke)'}
-              strokeWidth={selected ? 2.5 : 0.8}
-              strokeLinejoin="round"
-              role={onSelect ? 'button' : 'img'}
-              tabIndex={shape.id === tabbableId ? 0 : -1}
-              aria-label={describe(shape.id, shape.name)}
-              aria-pressed={onSelect ? selected : undefined}
-              data-region={shape.id}
-              className={cn(
-                'outline-none transition-[filter] duration-150 focus-visible:[stroke:var(--focus)] focus-visible:[stroke-width:3px]',
-                onSelect && 'cursor-pointer',
-                hover?.id === shape.id && 'brightness-110 dark:brightness-125',
+            <g key={shape.id}>
+              {/* A dark rim under a tiny place's coloured dots, so even the lightest
+                colour stands out from the background (like the legend swatches). */}
+              {shape.tiny && !selected && (
+                <path
+                  d={shape.d}
+                  fill="none"
+                  stroke="var(--map-tiny-rim, var(--muted))"
+                  strokeWidth={4.5}
+                  strokeLinejoin="round"
+                  aria-hidden
+                  pointerEvents="none"
+                />
               )}
-              onPointerMove={(e) => onPointerMove(e, shape.id)}
-              onClick={() => select(shape.id)}
-              onFocus={() => {
-                setFocusId(shape.id);
-                placeTooltipAt(shape.id);
-              }}
-              onBlur={() => setHover(null)}
-              onKeyDown={(e) => onKeyDown(e, shape.id)}
-            />
+              <path
+                ref={(el) => {
+                  if (el) shapeRefs.current.set(shape.id, el);
+                  else shapeRefs.current.delete(shape.id);
+                }}
+                d={shape.d}
+                fill={fill}
+                // A tiny place (e.g. Lakshadweep's islands) is outlined thickly in
+                // its own colour so it shows as dots; muted when it has no data.
+                stroke={
+                  selected
+                    ? 'var(--ink)'
+                    : shape.tiny
+                      ? fill.startsWith('url(')
+                        ? 'var(--muted)'
+                        : fill
+                      : 'var(--map-stroke)'
+                }
+                strokeWidth={shape.tiny ? (selected ? 4 : 3) : selected ? 2.5 : 0.8}
+                data-tiny={shape.tiny || undefined}
+                strokeLinejoin="round"
+                role={onSelect ? 'button' : 'img'}
+                tabIndex={shape.id === tabbableId ? 0 : -1}
+                aria-label={describe(shape.id, shape.name)}
+                aria-pressed={onSelect ? selected : undefined}
+                data-region={shape.id}
+                className={cn(
+                  'outline-none transition-[filter] duration-150 focus-visible:[stroke:var(--focus)] focus-visible:[stroke-width:3px]',
+                  onSelect && 'cursor-pointer',
+                  hover?.id === shape.id && 'brightness-110 dark:brightness-125',
+                )}
+                onPointerMove={(e) => onPointerMove(e, shape.id)}
+                onClick={() => select(shape.id)}
+                onFocus={() => {
+                  setFocusId(shape.id);
+                  placeTooltipAt(shape.id);
+                }}
+                onBlur={() => setHover(null)}
+                onKeyDown={(e) => onKeyDown(e, shape.id)}
+              />
+            </g>
           );
         })}
       </svg>

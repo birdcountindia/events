@@ -23,23 +23,21 @@ const CREDIT: GeoCredit = { text: 'Boundaries: Bird Count India' };
 
 const districtFiles = import.meta.glob('../../assets/geo/districts/*.topo.json');
 
-const LAYERS: Record<
-  string,
-  { load: () => Promise<unknown>; object: string; credit: GeoCredit }
-> = {
-  states: {
-    load: () => import('@/assets/geo/india-states.topo.json'),
-    object: 'states',
-    credit: CREDIT,
-  },
-  // One district layer per state, keyed by its id ("IN-KL").
-  ...Object.fromEntries(
-    Object.entries(districtFiles).map(([path, load]) => [
-      path.split('/').pop()!.replace('.topo.json', ''),
-      { load, object: 'districts', credit: CREDIT },
-    ]),
-  ),
-};
+const LAYERS: Record<string, { load: () => Promise<unknown>; object: string; credit: GeoCredit }> =
+  {
+    states: {
+      load: () => import('@/assets/geo/india-states.topo.json'),
+      object: 'states',
+      credit: CREDIT,
+    },
+    // One district layer per state, keyed by its id ("IN-KL").
+    ...Object.fromEntries(
+      Object.entries(districtFiles).map(([path, load]) => [
+        path.split('/').pop()!.replace('.topo.json', ''),
+        { load, object: 'districts', credit: CREDIT },
+      ]),
+    ),
+  };
 
 export function hasGeoLayer(key: string | undefined): boolean {
   return Boolean(key && key in LAYERS);
@@ -54,7 +52,15 @@ export interface GeoShape {
   name: string;
   d: string;
   centroid: [number, number];
+  /**
+   * Too small to see at the map's size (e.g. Lakshadweep's islands, each a
+   * fraction of a pixel): drawn with a thick outline in its own colour.
+   */
+  tiny?: boolean;
 }
+
+/** Shapes smaller than this (in square map units, the map being 600 wide) are `tiny`. */
+const TINY_AREA = 3;
 
 export interface GeoLayer {
   width: number;
@@ -94,6 +100,6 @@ export async function loadGeoLayer(key: string, width = 600): Promise<GeoLayer> 
     // Largest first, so small places (Daman, Diu, Chandigarh, Delhi…) are drawn
     // on top: a big neighbour's simplified edge can overlap them slightly.
     .sort((a, b) => b.area - a.area)
-    .map(({ area: _area, ...shape }) => shape);
+    .map(({ area, ...shape }) => (area < TINY_AREA ? { ...shape, tiny: true } : shape));
   return { width, height, shapes };
 }
