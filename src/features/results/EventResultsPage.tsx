@@ -176,7 +176,11 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
           )}
           <Block id="species-highlights" title="Species highlights">
             {results.topSpecies.length > 0 ? (
-              <SpeciesResults results={results} />
+              <SpeciesResults
+                results={results}
+                stateCode={event.scope.stateCode}
+                stateName={event.scope.stateName}
+              />
             ) : (
               <p className="text-sm text-muted">{NOT_IN_OUTPUTS}</p>
             )}

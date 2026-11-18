@@ -1,0 +1,147 @@
+import { lazy, Suspense, useMemo, useState } from 'react';
+import type { EventResults } from '@/api/types';
+import { BirdImage } from '@/components/media/BirdImage';
+import { Chip } from '@/components/ui/Chip';
+import { PhotoRights } from '@/components/ui/Disclaimers';
+import { Skeleton } from '@/components/ui/Skeleton';
+import { photoForSpecies } from '@/content/speciesPhotos';
+
+const RegionMap = lazy(() =>
+  import('@/components/maps/RegionMap').then((m) => ({ default: m.RegionMap })),
+);
+
+/** The species list as the cards it replaces (all districts at once). */
+export function SpeciesByRegionCards({
+  list,
+}: {
+  list: NonNullable<EventResults['speciesByRegion']>;
+}) {
+  return (
+    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      {list.map((r) => (
+        <li key={r.region} className="border-2 border-hairline bg-surface p-4">
+          <p className="mb-2 text-sm font-bold">{r.region}</p>
+          <ol className="list-decimal space-y-0.5 pl-5 text-sm">
+            {r.species.map((name) => (
+              <li key={name}>{name}</li>
+            ))}
+          </ol>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+/**
+ * Most common species by district on the state's district map. Hovering over
+ * (or focusing) a district shows its species, each with its photo; selecting
+ * one keeps it on screen. Starts on the district with the most checklists.
+ */
+export function SpeciesByRegionMap({
+  results,
+  stateCode,
+  stateName,
+}: {
+  results: EventResults;
+  stateCode: string;
+  stateName: string;
+}) {
+  const list = useMemo(() => results.speciesByRegion ?? [], [results.speciesByRegion]);
+  // District id → its species (matched by the district's name in the results).
+  const { speciesById, nameById } = useMemo(() => {
+    const idByName = new Map(results.regions.map((r) => [r.name, r.id]));
+    const speciesById = new Map<string, string[]>();
+    const nameById = new Map<string, string>();
+    for (const r of list) {
+      const id = idByName.get(r.region);
+      if (id) {
+        speciesById.set(id, r.species);
+        nameById.set(id, r.region);
+      }
+    }
+    return { speciesById, nameById };
+  }, [results.regions, list]);
+  const busiest = useMemo(
+    () =>
+      [...results.regions]
+        .filter((r) => speciesById.has(r.id))
+        .sort((a, b) => (b.checklists ?? 0) - (a.checklists ?? 0))[0]?.id ?? null,
+    [results.regions, speciesById],
+  );
+  const [selected, setSelected] = useState<string | null>(null);
+  const [hovered, setHovered] = useState<string | null>(null);
+  const selectedId = selected ?? busiest;
+  const activeId = hovered && speciesById.has(hovered) ? hovered : selectedId;
+  const species = (activeId && speciesById.get(activeId)) || [];
+  const photos = species.map((name) => photoForSpecies({ commonName: name, scientificName: '' }));
+  const hoveredOther = hovered && hovered !== selectedId && speciesById.has(hovered);
+
+  return (
+    <div className="space-y-4">
+      <p className="text-sm text-muted">
+        Hover over or select a district on the map to see its most commonly reported species.
+      </p>
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-start">
+        <Suspense fallback={<Skeleton className="aspect-[4/3] w-full" />}>
+          <RegionMap
+            layerKey={stateCode}
+            regions={results.regions}
+            label={`Map of ${stateName}: select a district to see its most common species`}
+            selectedId={selectedId}
+            onSelect={setSelected}
+            onHover={setHovered}
+            legend="below"
+            mapClassName="mx-auto max-w-[24rem]"
+          />
+        </Suspense>
+        <section
+          aria-live="polite"
+          aria-label="Most common species in the district"
+          className="border-2 border-line bg-surface p-4 shadow-brut-sm"
+          data-species-by-region
+        >
+          {activeId ? (
+            <>
+              <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
+                <h4 className="font-display text-2xl">{nameById.get(activeId)}</h4>
+                <Chip tone="ongoing">
+                  {hoveredOther ? 'Hovered district' : 'Selected district'}
+                </Chip>
+              </div>
+              <ol className="space-y-2">
+                {species.map((name, i) => (
+                  <li key={name} className="grid grid-cols-[1.5rem_5.5rem_1fr] items-center gap-3">
+                    <span className="text-right font-display text-lg text-muted tabular">
+                      {i + 1}
+                    </span>
+                    <BirdImage
+                      src={photos[i]?.thumb}
+                      alt={name}
+                      aspect="aspect-[3/2]"
+                      className="border border-hairline"
+                    />
+                    <span className="text-sm font-semibold">{name}</span>
+                  </li>
+                ))}
+              </ol>
+              <PhotoRights
+                credits={photos.filter((p) => p).map((p) => p!.contributor ?? null)}
+                className="mt-3"
+              />
+            </>
+          ) : (
+            <p className="text-sm text-muted">No district has species figures for this count.</p>
+          )}
+        </section>
+      </div>
+      <details className="group">
+        <summary className="cursor-pointer text-sm font-semibold underline underline-offset-4">
+          All {list.length} districts as a list
+        </summary>
+        <div className="mt-4">
+          <SpeciesByRegionCards list={list} />
+        </div>
+      </details>
+    </div>
+  );
+}

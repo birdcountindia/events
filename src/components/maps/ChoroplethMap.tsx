@@ -1,4 +1,12 @@
-import { useId, useMemo, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
+import {
+  useEffect,
+  useId,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent,
+  type PointerEvent,
+} from 'react';
 import type { RegionStat } from '@/api/types';
 import { cn } from '@/lib/cn';
 import { bucketFor, type Bucket } from '@/lib/buckets';
@@ -14,6 +22,8 @@ interface ChoroplethMapProps {
   label: string;
   selectedId?: string | null;
   onSelect?: (id: string) => void;
+  /** Called with the region under the pointer or keyboard focus (null when none). */
+  onHover?: (id: string | null) => void;
   className?: string;
 }
 
@@ -38,12 +48,19 @@ export function ChoroplethMap({
   label,
   selectedId,
   onSelect,
+  onHover,
   className,
 }: ChoroplethMapProps) {
   const uid = useId().replace(/:/g, '');
   const wrapper = useRef<HTMLDivElement>(null);
   const shapeRefs = useRef(new Map<string, SVGPathElement>());
   const [hover, setHover] = useState<Hover | null>(null);
+  const hoverId = hover?.id ?? null;
+  useEffect(() => {
+    onHover?.(hoverId);
+    // Report only when the region changes, not on every pointer move.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hoverId]);
   // Figures by shape id, including places drawn separately (a region's `parts`),
   // and the region each such place belongs to (selecting it selects that region).
   const { byId, parentOf } = useMemo(() => {

@@ -3,6 +3,7 @@ import { SpeciesTile } from '@/components/species/SpeciesTile';
 import { PhotoRights } from '@/components/ui/Disclaimers';
 import { tileCredits } from '@/content/speciesPhotos';
 import { NotableSpeciesList } from '@/components/report/NotableSpeciesList';
+import { SpeciesByRegionCards, SpeciesByRegionMap } from './SpeciesByRegionMap';
 
 /**
  * Species highlights: the five most reported species as photo tiles, flagged
@@ -10,7 +11,16 @@ import { NotableSpeciesList } from '@/components/report/NotableSpeciesList';
  * with reporting frequencies is on the Species page, choosing this event, and
  * in the downloads.)
  */
-export function SpeciesResults({ results }: { results: EventResults }) {
+export function SpeciesResults({
+  results,
+  stateCode,
+  stateName,
+}: {
+  results: EventResults;
+  /** The state of a state-level count, for its district map. */
+  stateCode?: string;
+  stateName?: string;
+}) {
   const ranked = results.topSpecies.map((s, i) => ({ ...s, rank: i + 1 }));
   return (
     <div className="space-y-8">
@@ -26,18 +36,18 @@ export function SpeciesResults({ results }: { results: EventResults }) {
       {results.speciesByRegion && results.speciesByRegion.length > 0 && (
         <div>
           <h3 className="mb-3 font-display text-xl">Most common species by region</h3>
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {results.speciesByRegion.map((r) => (
-              <li key={r.region} className="border-2 border-hairline bg-surface p-4">
-                <p className="mb-2 text-sm font-bold">{r.region}</p>
-                <ol className="list-decimal space-y-0.5 pl-5 text-sm">
-                  {r.species.map((name) => (
-                    <li key={name}>{name}</li>
-                  ))}
-                </ol>
-              </li>
-            ))}
-          </ul>
+          {/* Districts are on the state's district map. The national counts' broad
+              regions aren't whole states (their checklists don't add up from the
+              state figures), and there's no country map, so those stay as a list. */}
+          {results.regionLevel === 'district' && stateCode ? (
+            <SpeciesByRegionMap
+              results={results}
+              stateCode={stateCode}
+              stateName={stateName ?? 'the state'}
+            />
+          ) : (
+            <SpeciesByRegionCards list={results.speciesByRegion} />
+          )}
         </div>
       )}
     </div>

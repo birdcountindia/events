@@ -22,6 +22,8 @@ export interface RegionMapProps {
   label: string;
   selectedId?: string | null;
   onSelect?: (id: string) => void;
+  /** Called with the region under the pointer or keyboard focus (null when none). */
+  onHover?: (id: string | null) => void;
   /** Legend placement. */
   legend?: 'side' | 'below' | 'none';
   /** Rendered next to the legend (e.g. a north arrow or hand note). */
@@ -97,6 +99,7 @@ export function RegionMap({
   label,
   selectedId,
   onSelect,
+  onHover,
   legend = 'side',
   aside,
   className,
@@ -168,6 +171,7 @@ export function RegionMap({
                 label={label}
                 selectedId={selectedId}
                 onSelect={onSelect}
+                onHover={onHover}
               />
             )}
           </div>

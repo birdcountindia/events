@@ -930,3 +930,31 @@ test('plots from the analysis are interactive charts, not images', async ({ page
   await expect(page.locator('#trends')).toBeVisible();
   await expect(page.locator('[data-analysis-chart]')).toHaveCount(0);
 });
+
+test('most common species by district: a map with each district’s species and photos', async ({
+  page,
+}) => {
+  await page.goto('/events/magh-bihu-bird-count-2026/results');
+  const panel = page.locator('[data-species-by-region]');
+  const map = page.locator('#species-highlights svg[role="group"]');
+  await expect(map.locator('path[data-region]')).toHaveCount(33);
+  // Starts on the district with the most checklists; five species, each with a photo.
+  await expect(panel.locator('h4')).toHaveText('Lakhimpur');
+  await expect(panel.locator('li')).toHaveCount(5);
+  await expect(panel.locator('li img')).toHaveCount(5);
+
+  // Hovering shows another district; selecting one keeps it.
+  await map.locator('path[aria-label^="Barpeta"]').hover({ force: true });
+  await expect(panel.locator('h4')).toHaveText('Barpeta');
+  await expect(panel).toContainText('Hovered district');
+  await map.locator('path[aria-label^="Jorhat"]').click({ force: true });
+  await page.mouse.move(0, 0);
+  await expect(panel.locator('h4')).toHaveText('Jorhat');
+  await expect(panel).toContainText('Little Cormorant');
+  await expect(panel.locator('[data-disclaimer="photos"]')).toContainText('Macaulay Library');
+
+  // National counts' broad regions aren't whole states: they stay as a list.
+  await page.goto('/events/gbbc-2026/results');
+  await expect(page.locator('#species-highlights')).toContainText('Most common species by region');
+  await expect(page.locator('[data-species-by-region]')).toHaveCount(0);
+});
