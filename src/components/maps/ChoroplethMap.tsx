@@ -23,7 +23,7 @@ interface ChoroplethMapProps {
   selectedId?: string | null;
   onSelect?: (id: string) => void;
   /** Called with the region under the pointer or keyboard focus (null when none). */
-  onHover?: (id: string | null) => void;
+  onHover?: (id: string | null, name?: string) => void;
   className?: string;
 }
 
@@ -56,11 +56,6 @@ export function ChoroplethMap({
   const shapeRefs = useRef(new Map<string, SVGPathElement>());
   const [hover, setHover] = useState<Hover | null>(null);
   const hoverId = hover?.id ?? null;
-  useEffect(() => {
-    onHover?.(hoverId);
-    // Report only when the region changes, not on every pointer move.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [hoverId]);
   // Figures by shape id, including places drawn separately (a region's `parts`),
   // and the region each such place belongs to (selecting it selects that region).
   const { byId, parentOf } = useMemo(() => {
@@ -75,6 +70,15 @@ export function ChoroplethMap({
     }
     return { byId, parentOf };
   }, [regions]);
+  useEffect(() => {
+    // With its name, also for regions that have no figures (the data's spelling first).
+    const name = hoverId
+      ? byId.get(hoverId)?.name || layer.shapes.find((s) => s.id === hoverId)?.name
+      : undefined;
+    onHover?.(hoverId, name);
+    // Report only when the region changes, not on every pointer move.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hoverId]);
   const select = (id: string) => onSelect?.(parentOf.get(id)?.id ?? id);
   const isSelected = (id: string) =>
     selectedId != null && (id === selectedId || parentOf.get(id)?.id === selectedId);

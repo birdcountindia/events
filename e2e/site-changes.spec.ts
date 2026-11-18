@@ -953,6 +953,15 @@ test('most common species by district: a map with each district’s species and 
   await expect(panel).toContainText('Little Cormorant');
   await expect(panel.locator('[data-disclaimer="photos"]')).toContainText('Macaulay Library');
 
+  // A district without figures says so, by name.
+  await map.locator('path[aria-label^="Hojai"]').click({ force: true });
+  await page.mouse.move(0, 0);
+  await expect(panel.locator('h4')).toHaveText('Hojai');
+  await expect(panel.locator('[data-no-species]')).toHaveText(
+    'No data is present for Hojai in this count: no checklists from this district are in the results.',
+  );
+  await expect(panel.locator('li')).toHaveCount(0);
+
   // National counts' broad regions aren't whole states: they stay as a list.
   await page.goto('/events/gbbc-2026/results');
   await expect(page.locator('#species-highlights')).toContainText('Most common species by region');

@@ -70,11 +70,23 @@ export function SpeciesByRegionMap({
   );
   const [selected, setSelected] = useState<string | null>(null);
   const [hovered, setHovered] = useState<string | null>(null);
+  // Names the map reports, including districts without figures.
+  const [mapNames, setMapNames] = useState<Map<string, string>>(new Map());
+  const onHover = (id: string | null, name?: string) => {
+    setHovered(id);
+    if (id && name && mapNames.get(id) !== name) setMapNames((m) => new Map(m).set(id, name));
+  };
   const selectedId = selected ?? busiest;
-  const activeId = hovered && speciesById.has(hovered) ? hovered : selectedId;
+  const activeId = hovered ?? selectedId;
+  const activeName = activeId
+    ? (nameById.get(activeId) ??
+      results.regions.find((r) => r.id === activeId)?.name ??
+      mapNames.get(activeId) ??
+      'This district')
+    : null;
   const species = (activeId && speciesById.get(activeId)) || [];
   const photos = species.map((name) => photoForSpecies({ commonName: name, scientificName: '' }));
-  const hoveredOther = hovered && hovered !== selectedId && speciesById.has(hovered);
+  const hoveredOther = Boolean(hovered && hovered !== selectedId);
 
   return (
     <div className="space-y-4">
@@ -89,7 +101,7 @@ export function SpeciesByRegionMap({
             label={`Map of ${stateName}: select a district to see its most common species`}
             selectedId={selectedId}
             onSelect={setSelected}
-            onHover={setHovered}
+            onHover={onHover}
             legend="below"
             mapClassName="mx-auto max-w-[24rem]"
           />
@@ -103,11 +115,18 @@ export function SpeciesByRegionMap({
           {activeId ? (
             <>
               <div className="mb-3 flex flex-wrap items-start justify-between gap-2">
-                <h4 className="font-display text-2xl">{nameById.get(activeId)}</h4>
+                <h4 className="font-display text-2xl">{activeName}</h4>
                 <Chip tone="ongoing">
                   {hoveredOther ? 'Hovered district' : 'Selected district'}
                 </Chip>
               </div>
+              {species.length === 0 && (
+                <p className="text-sm text-muted" data-no-species>
+                  {results.regions.find((r) => r.id === activeId)?.checklists
+                    ? `No species data is present for ${activeName} in this count’s results.`
+                    : `No data is present for ${activeName} in this count: no checklists from this district are in the results.`}
+                </p>
+              )}
               <ol className="space-y-2">
                 {species.map((name, i) => (
                   <li key={name} className="grid grid-cols-[1.5rem_5.5rem_1fr] items-center gap-3">

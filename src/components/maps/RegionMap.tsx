@@ -23,7 +23,7 @@ export interface RegionMapProps {
   selectedId?: string | null;
   onSelect?: (id: string) => void;
   /** Called with the region under the pointer or keyboard focus (null when none). */
-  onHover?: (id: string | null) => void;
+  onHover?: (id: string | null, name?: string) => void;
   /** Legend placement. */
   legend?: 'side' | 'below' | 'none';
   /** Rendered next to the legend (e.g. a north arrow or hand note). */
