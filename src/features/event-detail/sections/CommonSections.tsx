@@ -5,6 +5,7 @@ import { DistrictRankings } from '@/components/report/DistrictRankings';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PartnerGrid } from '@/components/report/PartnerGrid';
 import { TrendsPanel } from '@/components/report/TrendsPanel';
+import { AnalysisCharts } from '@/components/report/AnalysisCharts';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { Section, WithResults, type ResultsQuery } from './Section';
 
@@ -37,10 +38,11 @@ export function LookingBackSection({
         {(results) => (
           <div className="space-y-10">
             <TrendsPanel history={results.history} year={event.year} />
-            <OutputVisuals
-              assets={results.assets}
-              section="trends"
-              title="Plots from the analysis"
+            <AnalysisCharts
+              slug={event.slug}
+              history={results.history}
+              year={event.year}
+              hasSpeciesTrend={results.hasSpeciesTrend}
             />
           </div>
         )}

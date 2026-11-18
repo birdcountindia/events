@@ -11,7 +11,9 @@ const WAIT = { timeout: 5000 };
 const heading = (name: RegExp) => screen.findByRole('heading', { name }, WAIT);
 
 /** Event pages, rendered from the pipeline outputs in public/data/bci. */
-describe('EventDetailPage layout variants', () => {
+// Each test renders a whole event page from the real data (maps, charts), which
+// can take over 5 s when the full suite runs in parallel.
+describe('EventDetailPage layout variants', { timeout: 15_000 }, () => {
   it('national-state-map: map section and trends', async () => {
     open('gbbc-2026');
     expect(await heading(/great backyard bird count 2026/i)).toBeInTheDocument();

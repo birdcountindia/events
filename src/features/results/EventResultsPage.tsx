@@ -12,6 +12,7 @@ import { ArrowLeft, ClipboardIcon } from '@/components/icons';
 import { KpiGrid, MoreNumbers } from '@/components/report/KpiGrid';
 import { splitKpis } from '@/lib/kpis';
 import { TrendsPanel } from '@/components/report/TrendsPanel';
+import { AnalysisCharts } from '@/components/report/AnalysisCharts';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PhotoGallery } from '@/components/report/PhotoGallery';
 import { EventPhotoGallery } from '@/components/report/EventPhotoGallery';
@@ -145,10 +146,11 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
           <Block id="trends" title="eBirding over the years">
             <div className="space-y-10">
               <TrendsPanel history={results.history} year={event.year} />
-              <OutputVisuals
-                assets={results.assets}
-                section="trends"
-                title="Plots from the analysis"
+              <AnalysisCharts
+                slug={event.slug}
+                history={results.history}
+                year={event.year}
+                hasSpeciesTrend={results.hasSpeciesTrend}
               />
             </div>
           </Block>

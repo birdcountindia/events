@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { api } from '@/api/client';
-import type { BCIEvent, EventPhoto } from '@/api/types';
+import type { BCIEvent, EventPhoto, SpeciesTrend } from '@/api/types';
 import { getToday } from '@/lib/dates';
 import { compareByStatus, deriveStatus, withStatus, type WithStatus } from '@/lib/status';
 
@@ -99,6 +99,23 @@ export interface Participants {
 }
 
 /** An event's participants; null when the outputs have no list for it. */
+/** Species frequency per year for an edition (only fetched when `enabled`). */
+export function useSpeciesTrend(slug: string | undefined, enabled = true) {
+  return useQuery({
+    queryKey: ['species-trend', slug ?? ''] as const,
+    queryFn: async (): Promise<SpeciesTrend | null> => {
+      const res = await fetch(`${import.meta.env.BASE_URL}data/bci/species-trends/${slug}.json`, {
+        headers: { Accept: 'application/json' },
+      });
+      if (res.status === 404) return null;
+      if (!res.ok) throw new Error(`species trend: HTTP ${res.status}`);
+      return (await res.json()) as SpeciesTrend;
+    },
+    enabled: Boolean(slug) && enabled,
+    staleTime: Infinity,
+  });
+}
+
 export function useParticipants(slug: string | undefined) {
   return useQuery({
     queryKey: ['participants', slug ?? ''] as const,

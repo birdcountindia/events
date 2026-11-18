@@ -894,3 +894,32 @@ test('event banners: large on the home page and event pages, small on the Events
   );
   await expect(page.getByText('Photo coming soon')).toHaveCount(0);
 });
+
+test('plots from the analysis are interactive charts, not images', async ({ page }) => {
+  await page.goto('/events/gbbc-2026');
+  const cards = page.locator('[data-analysis-chart]');
+  await expect(cards).toHaveCount(5);
+  await expect(page.locator('#trends img[src*="overtime"]')).toHaveCount(0);
+
+  // The species chart starts with the analysis' three species, and takes more.
+  const species = cards.first();
+  await expect(species.getByRole('button', { name: /^Remove / })).toHaveCount(3);
+  await species.getByLabel('Add a species').fill('House Crow');
+  await species.getByRole('button', { name: 'Add' }).click();
+  await expect(species.getByRole('button', { name: 'Remove House Crow' })).toBeVisible();
+
+  // Hovering shows each year's values; a legend item hides its line.
+  const effort = cards.nth(1);
+  const surface = effort.locator('.recharts-surface');
+  const box = (await surface.boundingBox())!;
+  await surface.hover({ position: { x: box.width * 0.95, y: box.height * 0.5 } });
+  await expect(effort.locator('.recharts-tooltip-wrapper')).toContainText('2026');
+  await expect(effort.locator('.recharts-tooltip-wrapper')).toContainText('Person-hours');
+  await effort.getByRole('button', { name: 'Person-hours' }).click();
+  await expect(effort.locator('.recharts-line')).toHaveCount(2);
+
+  // Regional counts have no yearly analysis, so no charts.
+  await page.goto('/events/onam-bird-count-2026');
+  await expect(page.locator('#trends')).toBeVisible();
+  await expect(page.locator('[data-analysis-chart]')).toHaveCount(0);
+});

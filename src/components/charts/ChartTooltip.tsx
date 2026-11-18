@@ -4,6 +4,8 @@ interface Row {
   label: string;
   value: number | null | undefined;
   swatch?: string;
+  /** Formats the value (default: whole numbers). */
+  format?: (value: number | null | undefined) => string;
 }
 
 /** Shared tooltip body for Recharts (pass via `content`). Text uses ink tokens, not series colours. */
@@ -28,7 +30,7 @@ export function ChartTooltipCard({
               )}
               {r.label}
             </dt>
-            <dd className="text-right font-semibold">{formatNumber(r.value)}</dd>
+            <dd className="text-right font-semibold">{(r.format ?? formatNumber)(r.value)}</dd>
           </div>
         ))}
       </dl>

@@ -221,10 +221,35 @@ const yearPoint = (r) => ({
   year: num(r.YEAR),
   eBirders: num(r.PARTICIPANTS),
   checklists: num(r['LISTS.ALL']),
+  uniqueChecklists: num(r['LISTS.U']),
   species: num(r.SPECIES),
   districts: num(r.DISTRICTS),
   personHours: round(num(r.HOURS), 0),
 });
+
+/**
+ * Each species' reporting frequency (%) per year, from overtime.json's
+ * "Yearly common species" (what the pipeline's common-species plot draws).
+ * A year a species isn't listed for is null, not 0. Most frequent this year first.
+ */
+function speciesTrendFrom(overtime, year) {
+  const rows = overtime?.['Yearly common species'] ?? [];
+  if (!rows.length) return null;
+  const years = [...new Set(rows.map((r) => num(r.YEAR)))]
+    .filter((y) => y !== null)
+    .sort((a, b) => a - b);
+  const bySpecies = new Map();
+  for (const r of rows) {
+    const freq = bySpecies.get(r['COMMON.NAME']) ?? years.map(() => null);
+    freq[years.indexOf(num(r.YEAR))] = round(num(r['REP.FREQ']), 2);
+    bySpecies.set(r['COMMON.NAME'], freq);
+  }
+  const now = years.indexOf(year);
+  const species = [...bySpecies]
+    .map(([name, freq]) => ({ name, freq }))
+    .sort((a, b) => (b.freq[now] ?? -1) - (a.freq[now] ?? -1) || a.name.localeCompare(b.name));
+  return { years, species };
+}
 
 const speciesEntry = (name, frequency, scientificName = '') => ({
   code: `sp-${key(name)}`,
@@ -405,6 +430,8 @@ const OPT_OUT = new Set(
     .filter((l) => l && !l.startsWith('#')),
 );
 const participantsBySlug = {};
+/** Species frequency per year, per edition (written to species-trends/<slug>.json). */
+const speciesTrendsBySlug = {};
 function participantsFor(slug, code, year) {
   const entry = PARTICIPANTS[`${code}/${year}`];
   if (!entry) return;
@@ -758,6 +785,7 @@ async function national(code, year, dir) {
     end: daily.at(-1)?.date ?? null,
     asOf,
     scope: { level: 'national', ebirdRegion: 'IN' },
+    speciesTrend: speciesTrendFrom(overtime, year),
     headline: {
       eBirders: o.eBirders,
       checklists: o.checklists,
@@ -884,6 +912,7 @@ async function himalayan(code, year, dir) {
       regionNoun: 'countries',
     },
     history: (overtime['Yearly stats'] ?? []).map(yearPoint).sort((a, b) => a.year - b.year),
+    speciesTrend: speciesTrendFrom(overtime, year),
     results: {
       kpis: [
         stat('eBirders', o.eBirders, 'outputs', asOf),
@@ -1176,6 +1205,7 @@ async function main() {
       lastUpdated: d.asOf,
     });
     participantsFor(slug, ed.code, ed.year);
+    if (d.speciesTrend) speciesTrendsBySlug[slug] = d.speciesTrend;
     results.push({
       slug,
       dataStage: 'final',
@@ -1188,6 +1218,7 @@ async function main() {
       previousYear,
       campuses: [],
       gallery: [],
+      ...(d.speciesTrend && { hasSpeciesTrend: true }),
     });
   }
 
@@ -1297,6 +1328,10 @@ async function main() {
   // Participants' names, one file per event (loaded only by its own page).
   mkdirSync(join(DEST, 'participants'), { recursive: true });
   for (const [slug, p] of Object.entries(participantsBySlug)) write(`participants/${slug}.json`, p);
+  // Species frequency over the years (loaded only by the chart that draws it).
+  mkdirSync(join(DEST, 'species-trends'), { recursive: true });
+  for (const [slug, t] of Object.entries(speciesTrendsBySlug))
+    write(`species-trends/${slug}.json`, t);
   write('species.json', speciesList);
   write('home.json', home);
   write('files.json', [...served].sort());
