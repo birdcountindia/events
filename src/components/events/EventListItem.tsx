@@ -28,7 +28,7 @@ export function EventListItem({
   return (
     <article
       className={cn(
-        'group relative grid grid-cols-[4.5rem_1fr] gap-4 border-2 bg-surface p-3 transition-[transform,box-shadow] sm:grid-cols-[7rem_1fr_auto] sm:p-4',
+        'group relative grid grid-cols-[6rem_1fr] gap-4 border-2 bg-surface p-3 transition-[transform,box-shadow] sm:grid-cols-[10rem_1fr_auto] sm:gap-x-8 sm:p-4 lg:gap-x-10',
         highlighted
           ? 'border-line shadow-brut-sm hover:-translate-y-0.5 hover:shadow-brut'
           : 'border-hairline hover:border-line',
@@ -41,8 +41,8 @@ export function EventListItem({
         tone={event.image.placeholder?.tone}
         className={
           banner
-            ? cn(banner.aspect, 'self-start border border-hairline bg-white')
-            : 'aspect-square self-start border border-hairline sm:aspect-[4/3]'
+            ? cn(banner.aspect, 'self-start border-2 border-line bg-white')
+            : 'aspect-square self-start border-2 border-line sm:aspect-[4/3]'
         }
       />
       <div className="min-w-0">
