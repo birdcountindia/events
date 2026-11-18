@@ -795,10 +795,17 @@ test('event page: congratulations, every participant by name, glossary and Macau
   await expect(people).not.toContainText('Anonymous');
 
   const glossary = page.locator('#glossary');
-  await expect(glossary.getByRole('link', { name: /^Checklist/ })).toHaveAttribute(
+  await expect(glossary.getByRole('link', { name: /^Complete checklist/ })).toHaveAttribute(
     'href',
-    'https://www.google.com/search?q=eBird%20checklist',
+    'https://www.google.com/search?q=eBird%20complete%20checklist%20meaning',
   );
+  // Basic terms any birder knows are left out.
+  const terms = (await glossary.locator('dt').allTextContents()).map((t) =>
+    t.replace('(opens in a new tab)', '').trim(),
+  );
+  expect(terms).toHaveLength(11);
+  for (const basic of ['Bird count', 'eBird', 'eBirder', 'Checklist', 'Species'])
+    expect(terms).not.toContain(basic);
   await expect(page.locator('#species [data-disclaimer="photos"]')).toContainText(
     'Macaulay Library at the Cornell Lab of Ornithology',
   );

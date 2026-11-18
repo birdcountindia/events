@@ -8,47 +8,21 @@ interface Term {
   search: string;
 }
 
-/** Terms used on event and report pages, in plain words. */
+/**
+ * Terms used on event and report pages that a newcomer to birding may not
+ * know. Everyday ones (bird count, eBird, eBirder, checklist, species) are
+ * left out.
+ */
 const TERMS: Term[] = [
   {
-    term: 'Bird count',
-    meaning:
-      'An event where many people go birdwatching over the same days and record what they see, so the results can be put together.',
-    search: 'bird count citizen science',
-  },
-  {
-    term: 'eBird',
-    meaning:
-      'A free online platform, run by the Cornell Lab of Ornithology, where birdwatchers record the birds they see and hear.',
-    search: 'eBird Cornell Lab',
-  },
-  {
-    term: 'eBirder',
-    meaning: 'Someone who submitted at least one checklist to eBird during the count.',
-    search: 'what is an eBirder',
-  },
-  {
-    term: 'Checklist',
-    meaning:
-      'A list of the birds seen or heard at one place over one stretch of time, submitted to eBird.',
-    search: 'eBird checklist',
-  },
-  {
     term: 'Complete checklist',
-    meaning:
-      'A checklist where the birder reported every species they could identify, not just some of them. These are the most useful for analysis.',
+    meaning: 'Every species the birder could identify was reported. Best for analysis.',
     search: 'eBird complete checklist meaning',
   },
   {
     term: 'Unique checklist',
-    meaning:
-      'Birders out together can share one checklist; unique checklists count each shared outing only once.',
+    meaning: 'A checklist shared by birders out together, counted once.',
     search: 'eBird shared checklist unique checklist',
-  },
-  {
-    term: 'Species',
-    meaning: 'The number of different kinds of birds reported during the count.',
-    search: 'bird species definition',
   },
   {
     term: 'Observations',
@@ -57,48 +31,42 @@ const TERMS: Term[] = [
   },
   {
     term: 'Locations',
-    meaning: 'The number of different places from which checklists were submitted.',
+    meaning: 'Different places checklists were submitted from.',
     search: 'eBird hotspot personal location',
   },
   {
     term: 'Person-hours',
-    meaning: 'The total time everyone spent birdwatching, added together.',
+    meaning: 'Time everyone spent birding, added together.',
     search: 'person-hours meaning',
   },
   {
     term: 'Reporting frequency',
-    meaning:
-      'The share of checklists that recorded a species. A bird on 50% of checklists was reported on every other list.',
+    meaning: 'Share of checklists that recorded a species.',
     search: 'eBird frequency of reporting',
   },
   {
     term: 'SoIB priority',
-    meaning:
-      'State of India’s Birds classes species as High, Moderate or Low priority for conservation in India, based on how their numbers and range are changing.',
+    meaning: 'State of India’s Birds conservation priority: High, Moderate or Low.',
     search: "State of India's Birds 2023 priority species",
   },
   {
     term: 'IUCN Red List',
-    meaning:
-      'The global list of species’ risk of extinction, from Least Concern through Near Threatened, Vulnerable and Endangered to Critically Endangered.',
+    meaning: 'Global extinction risk, from Least Concern to Critically Endangered.',
     search: 'IUCN Red List categories',
   },
   {
     term: 'Endemic',
-    meaning:
-      'Found naturally in only one region, such as India or the Western Ghats, and nowhere else.',
+    meaning: 'Found naturally in only one region, such as India or the Western Ghats.',
     search: 'endemic bird species India',
   },
   {
     term: 'Migratory status',
-    meaning:
-      'Whether a species lives in India all year (resident) or visits for part of it, such as winter migrants.',
+    meaning: 'Resident all year, or a visitor for part of it (e.g. winter migrant).',
     search: 'bird migratory status resident winter migrant',
   },
   {
     term: 'Macaulay Library',
-    meaning:
-      'The Cornell Lab of Ornithology’s archive of wildlife photos, sounds and videos, many of them uploaded with eBird checklists.',
+    meaning: 'The Cornell Lab’s archive of wildlife photos, sounds and videos.',
     search: 'Macaulay Library Cornell Lab',
   },
 ];
@@ -106,27 +74,25 @@ const TERMS: Term[] = [
 const googleSearchUrl = (query: string) =>
   `https://www.google.com/search?q=${encodeURIComponent(query)}`;
 
-/** "Words used on this page": each term with its meaning and a Google search link. */
+/** "Words used on this page": a compact list of terms, each linked to a Google search. */
 export function Glossary({ className }: { className?: string }) {
   return (
     <section
       aria-labelledby="glossary-title"
-      className={cn('border-t-2 border-line pt-6', className)}
+      className={cn('border-t-2 border-line pt-5', className)}
       id="glossary"
     >
-      <h2 id="glossary-title" className="font-display text-2xl">
+      <h2 id="glossary-title" className="font-display text-lg">
         Words used on this page
       </h2>
-      <p className="mt-1 mb-5 text-sm text-muted">
-        What the terms mean. Each links to a Google search for more.
-      </p>
-      <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
+      <p className="mt-0.5 mb-3 text-xs text-muted">Each term links to a Google search for more.</p>
+      <dl className="grid gap-x-6 gap-y-2.5 text-xs sm:grid-cols-2 lg:grid-cols-4">
         {TERMS.map((t) => (
-          <div key={t.term} className="border-l-4 border-mustard pl-3">
-            <dt className="font-semibold">
+          <div key={t.term} className="border-l-2 border-mustard pl-2">
+            <dt className="text-sm font-semibold">
               <ExternalLink href={googleSearchUrl(t.search)}>{t.term}</ExternalLink>
             </dt>
-            <dd className="mt-0.5 text-sm text-muted">{t.meaning}</dd>
+            <dd className="text-muted">{t.meaning}</dd>
           </div>
         ))}
       </dl>
