@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import type { SpeciesStatus, SpeciesSummary } from '@/api/types';
 import { cn } from '@/lib/cn';
+import { formatFrequency } from '@/lib/format';
 import { bowSpeciesUrl, ebirdSpeciesUrl, soibSpeciesUrl } from '@/lib/externalLinks';
 import { ExternalLink } from '@/components/ui/ExternalLink';
 import { CONTRIBUTOR_UNKNOWN, photoSourceLabel } from '@/content/speciesPhotos';
@@ -63,8 +64,6 @@ function endemism(s: SpeciesStatus): { value: string; note?: string } {
   return { value: 'Not endemic', note: 'Also found outside the Indian subcontinent.' };
 }
 
-const pct = (n: number) => `${n.toLocaleString('en-IN', { maximumFractionDigits: 1 })}%`;
-
 /**
  * Everything known about a species, for the enlarged photo view: names,
  * reference links, how widely BCI counts reported it, and its classification
@@ -125,30 +124,32 @@ export function SpeciesInfoPanel({
         ) : (
           <>
             <p className="flex items-baseline gap-2">
-              <span className="font-display text-3xl tabular">{pct(freq)}</span>
+              <span className="font-display text-3xl tabular">{formatFrequency(freq)}</span>
               <span className="text-muted">
                 {reporting.eventName
                   ? `of checklists in ${reporting.eventName}`
-                  : `of checklists, averaged over ${recordedAt.length} ${recordedAt.length === 1 ? 'count' : 'counts'}`}
+                  : 'of checklists, averaged across BCI counts'}
               </span>
             </p>
             <div className="mt-1.5 h-2 border border-line bg-surface-2" aria-hidden>
-              <div className="h-full bg-forest" style={{ width: `${Math.min(freq, 100)}%` }} />
+              {/* At least a sliver, so a rarely reported species still shows. */}
+              <div
+                className="h-full bg-forest"
+                style={{ width: `${Math.min(Math.max(freq, 0.5), 100)}%` }}
+              />
             </div>
             {reporting.eventName && reporting.rank && reporting.rankOf ? (
-              <p className="mt-1.5 text-muted">
-                #{reporting.rank} most reported in this count, of{' '}
-                {reporting.rankOf.toLocaleString('en-IN')} species with a reporting frequency.
+              <p className="mt-3 flex items-center gap-3" data-species-rank>
+                <span className="inline-flex h-10 min-w-10 shrink-0 items-center justify-center rounded-full bg-forest px-3 font-display text-lg whitespace-nowrap text-white tabular">
+                  {reporting.rank.toLocaleString('en-IN')}
+                </span>
+                <span className="leading-snug text-muted">
+                  <span className="font-semibold text-ink">Rank</span> by how often it was reported,
+                  among {reporting.rankOf.toLocaleString('en-IN')} species in this count
+                </span>
               </p>
             ) : null}
           </>
-        )}
-        {recordedAt.length > 0 && (
-          <p className="mt-2 text-muted">
-            Recorded in {recordedAt.length} {recordedAt.length === 1 ? 'count' : 'counts'}:{' '}
-            {recordedAt.slice(0, 6).join(', ')}
-            {recordedAt.length > 6 ? ` and ${recordedAt.length - 6} more` : ''}.
-          </p>
         )}
       </section>
 

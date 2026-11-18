@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  formatFrequency,
   formatCompact,
   formatShort,
   formatDate,
@@ -98,5 +99,18 @@ describe('formatShort', () => {
     expect(formatShort(1234567)).toBe('1.2M');
     expect(formatShort(0)).toBe('0');
     expect(formatShort(null)).toBe('N/A');
+  });
+});
+
+describe('formatFrequency', () => {
+  it('never shows a reported species as 0%', () => {
+    expect(formatFrequency(0.004)).toBe('<0.1%');
+    expect(formatFrequency(0)).toBe('<0.1%');
+    expect(formatFrequency(0.09)).toBe('<0.1%');
+    expect(formatFrequency(0.1)).toBe('<1%');
+    expect(formatFrequency(0.95)).toBe('<1%');
+    expect(formatFrequency(1)).toBe('1%');
+    expect(formatFrequency(13.62)).toBe('13.6%');
+    expect(formatFrequency(null)).toBe('N/A');
   });
 });

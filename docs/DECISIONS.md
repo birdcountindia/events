@@ -227,3 +227,7 @@ Choices made where the brief, wireframes and mockups were ambiguous or in tensio
 86. **Thank-you note and closed name list.**
     - **The note:** the congratulations line under the event name is no longer a yellow sticker box with an emoji. It's a bold handwritten "Thank you, N eBirders!" in the site's margin-note hand (Caveat), over a plain sentence ("Congratulations to all N eBirders who took part.") and the "See their names" link, set off by a thin mustard rule. A highlighter stroke behind the line was tried and taken out at the user's request.
     - **The names:** the "Thank you, eBirders!" section now starts closed, with a "Show all N names" button. "See their names", which links to `#participants` from the event or report page, opens the names and scrolls to them.
+87. **Species panel: small frequencies, rank badge, no count list.** In the enlarged species view:
+    - **Small frequencies:** a reporting frequency that rounded to "0%" now reads "<0.1%" (under 0.1%) or "<1%" (0.1% up to 1%), via `formatFrequency` in `src/lib/format.ts`. The bar keeps a sliver so the species still shows.
+    - **The rank:** "#20 most reported…" became the number itself in a forest-green badge (round for short numbers, a pill for "1,027"), with "Rank by how often it was reported, among N species in this count" beside it.
+    - **The count list:** the "Recorded in 15 counts: OBC 2026, …" line is gone. Across all counts, the frequency is described as "averaged across BCI counts", without a count of counts.

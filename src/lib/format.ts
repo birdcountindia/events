@@ -13,6 +13,21 @@ export function isPresent(value: number | null | undefined): value is number {
   return typeof value === 'number' && Number.isFinite(value);
 }
 
+/**
+ * A reporting frequency (%) that never reads as 0 for a species that was
+ * reported: under 0.1 → "<0.1%", under 1 → "<1%", otherwise one decimal
+ * place ("13.6%").
+ */
+export function formatFrequency(
+  value: number | null | undefined,
+  fallback = NOT_AVAILABLE,
+): string {
+  if (!isPresent(value)) return fallback;
+  if (value < 0.1) return '<0.1%';
+  if (value < 1) return '<1%';
+  return `${value.toLocaleString('en-IN', { maximumFractionDigits: 1 })}%`;
+}
+
 /** 148932 → "1,48,932". Missing / non-finite values render as the fallback, never NaN. */
 export function formatNumber(value: number | null | undefined, fallback = NOT_AVAILABLE): string {
   return isPresent(value) ? integerFormatter.format(Math.round(value)) : fallback;
