@@ -29,7 +29,15 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { feature } from 'topojson-client';
-import { areaKm2, encodeTopology, key, polygonsOf, stateIdFor } from './stateBoundaries.mjs';
+import {
+  areaKm2,
+  districtId,
+  encodeTopology,
+  key,
+  polygonsOf,
+  stateIdFor,
+  tidy,
+} from './stateBoundaries.mjs';
 
 const SELF = import.meta.url.startsWith('file:') ? fileURLToPath(import.meta.url) : null;
 const ROOT = SELF ? join(SELF, '..', '..', '..') : process.cwd();
@@ -61,16 +69,8 @@ export const DISTRICT_ALIASES = {
   'IN-WB': { 'Paschim Medinipur': 'Medinipur West' },
 };
 
-const tidy = (s) => String(s).replace(/\s+/g, ' ').trim();
-const slug = (s) =>
-  tidy(s)
-    .toLowerCase()
-    .replace(/&/g, 'and')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '');
-
 /** A district's map id from its state id and boundary-file name. */
-export const districtId = (stateId, name) => `${stateId}:${slug(name)}`;
+export { districtId };
 
 /**
  * name → map id for one state's districts, accepting eBird spellings too.

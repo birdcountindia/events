@@ -151,6 +151,12 @@ const STATE_IDS = new Map(
 );
 STATE_IDS.set(key('Andaman and Nicobar Islands'), 'IN-AN');
 const stateId = (name) => STATE_IDS.get(key(name)) ?? null;
+// Places drawn on the India map inside a UT ("IN-DH:daman"), by name.
+const PART_IDS = new Map(
+  readJson(join(ROOT, 'src/assets/geo/india-states.topo.json'))
+    .objects.states.geometries.filter((g) => g.properties.partOf)
+    .map((g) => [key(g.properties.name), g.properties.id]),
+);
 
 // District map ids by name, per state (src/assets/geo/districts/<state id>.topo.json,
 // from npm run boundaries). Accepts eBird's spellings where the boundary file differs.
@@ -707,8 +713,25 @@ async function national(code, year, dir) {
       districtsByState.set(d['STATE.NAME'], (districtsByState.get(d['STATE.NAME']) ?? 0) + 1);
   const regions = (geo['Stats per state'] ?? []).map((r) => {
     const id = stateId(r['STATE.NAME']);
-    if (!id)
-      warn(`${code} ${year}: "${r['STATE.NAME']}" isn't on the India map; listed in tables only`);
+    // A row with no shape of its own (e.g. "Daman and Diu") whose districts are
+    // each drawn on the India map (Daman, Diu): the map shows each district
+    // with its own figures from "Stats per district". Tables keep the one row.
+    let parts;
+    if (!id) {
+      const rows = districtRows.filter((d) => d['STATE.NAME'] === r['STATE.NAME']);
+      if (rows.length && rows.every((d) => PART_IDS.has(key(d['DISTRICT.NAME'])))) {
+        parts = rows.map((d) => ({
+          id: PART_IDS.get(key(d['DISTRICT.NAME'])),
+          ebirdRegion: EBIRD_REGIONS.districts[`${d['STATE.NAME']}|${d['DISTRICT.NAME']}`],
+          name: d['DISTRICT.NAME'],
+          checklists: num(d['LISTS.ALL']),
+          species: num(d.SPECIES),
+          eBirders: num(d.PARTICIPANTS),
+        }));
+      } else {
+        warn(`${code} ${year}: "${r['STATE.NAME']}" isn't on the India map; listed in tables only`);
+      }
+    }
     return {
       id: id ?? `x-${slugify(r['STATE.NAME'])}`,
       ebirdRegion: EBIRD_REGIONS.states[`India|${r['STATE.NAME']}`] ?? undefined,
@@ -717,6 +740,7 @@ async function national(code, year, dir) {
       species: num(r.SPECIES),
       eBirders: num(r.PARTICIPANTS),
       districtsCovered: districtsByState.get(r['STATE.NAME']) ?? null,
+      ...(parts && { parts }),
     };
   });
 

@@ -44,13 +44,29 @@ export function ChoroplethMap({
   const wrapper = useRef<HTMLDivElement>(null);
   const shapeRefs = useRef(new Map<string, SVGPathElement>());
   const [hover, setHover] = useState<Hover | null>(null);
-  const byId = useMemo(() => new Map(regions.map((r) => [r.id, r])), [regions]);
+  // Figures by shape id, including places drawn separately (a region's `parts`),
+  // and the region each such place belongs to (selecting it selects that region).
+  const { byId, parentOf } = useMemo(() => {
+    const byId = new Map<string, RegionStat>();
+    const parentOf = new Map<string, RegionStat>();
+    for (const r of regions) {
+      byId.set(r.id, r);
+      for (const p of r.parts ?? []) {
+        byId.set(p.id, p);
+        parentOf.set(p.id, r);
+      }
+    }
+    return { byId, parentOf };
+  }, [regions]);
+  const select = (id: string) => onSelect?.(parentOf.get(id)?.id ?? id);
+  const isSelected = (id: string) =>
+    selectedId != null && (id === selectedId || parentOf.get(id)?.id === selectedId);
   const order = useMemo(
     () => [...layer.shapes].sort((a, b) => a.name.localeCompare(b.name)).map((s) => s.id),
     [layer.shapes],
   );
   const [focusId, setFocusId] = useState<string | null>(null);
-  const tabbableId = focusId ?? selectedId ?? order[0];
+  const tabbableId = focusId ?? order.find(isSelected) ?? order[0];
 
   const describe = (id: string, name: string) => {
     const r = byId.get(id);
@@ -84,7 +100,7 @@ export function ChoroplethMap({
     else if (e.key === 'End') next = order[order.length - 1];
     else if ((e.key === 'Enter' || e.key === ' ') && onSelect) {
       e.preventDefault();
-      onSelect(id);
+      select(id);
       return;
     } else if (e.key === 'Escape') {
       setHover(null);
@@ -99,11 +115,11 @@ export function ChoroplethMap({
   const hovered = hover ? layer.shapes.find((s) => s.id === hover.id) : undefined;
   const hoveredStats = hover ? byId.get(hover.id) : undefined;
   // Draw the selected shape last so its outline sits on top.
-  const shapes = useMemo(
-    () =>
-      [...layer.shapes].sort((a, b) => Number(a.id === selectedId) - Number(b.id === selectedId)),
-    [layer.shapes, selectedId],
-  );
+  const shapes = useMemo(() => {
+    const on = (id: string) =>
+      selectedId != null && (id === selectedId || parentOf.get(id)?.id === selectedId);
+    return [...layer.shapes].sort((a, b) => Number(on(a.id)) - Number(on(b.id)));
+  }, [layer.shapes, selectedId, parentOf]);
 
   return (
     <div ref={wrapper} className={cn('relative', className)}>
@@ -141,7 +157,7 @@ export function ChoroplethMap({
             buckets.length,
             `${uid}-hatch`,
           );
-          const selected = shape.id === selectedId;
+          const selected = isSelected(shape.id);
           return (
             <path
               key={shape.id}
@@ -165,7 +181,7 @@ export function ChoroplethMap({
                 hover?.id === shape.id && 'brightness-110 dark:brightness-125',
               )}
               onPointerMove={(e) => onPointerMove(e, shape.id)}
-              onClick={() => onSelect?.(shape.id)}
+              onClick={() => select(shape.id)}
               onFocus={() => {
                 setFocusId(shape.id);
                 placeTooltipAt(shape.id);
@@ -190,6 +206,9 @@ export function ChoroplethMap({
         >
           {/* The data's name where there is one (it can be spelt differently in the boundary file). */}
           <p className="mb-1 text-sm font-bold">{hoveredStats?.name || hovered.name}</p>
+          {parentOf.has(hover.id) && (
+            <p className="-mt-0.5 mb-1 text-muted">Part of {parentOf.get(hover.id)!.name}</p>
+          )}
           {hoveredStats && (hoveredStats.checklists || hoveredStats.species) ? (
             <dl className="grid grid-cols-[auto_auto] gap-x-3 gap-y-0.5 tabular">
               <dt className="text-muted">Checklists</dt>

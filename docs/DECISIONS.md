@@ -193,3 +193,13 @@ Choices made where the brief, wireframes and mockups were ambiguous or in tensio
     - **Tooltip names:** the map tooltip and labels use the data's spelling of a district where there is one, so Chhattisgarh's Raigarh isn't shown as the boundary file's "Raigad".
     - **Kerala:** the DataMeet file is gone, so every map's credit now reads "Boundaries: Bird Count India".
     - **Not done:** a district view for national counts (e.g. districts of the state picked on the India map). The data exists (each national edition lists all 735 districts by these exact names), but it would be a new feature.
+79. **Dadra and Nagar Haveli, Daman and Diu drawn separately on the India map** (supersedes the "Not changed" note in 77).
+    - **Why:** the national outputs (GBBC, EBD, WBD) have figures for "Dadra and Nagar Haveli" and "Daman and Diu" as separate states. Their "Stats per district" also has Daman and Diu separately. These were in tables only, with "no data" on the merged UT shape.
+    - **`convert.R`:** splits `states_sf`'s "Daman and Diu" feature into Daman and Diu, using the two districts' outlines from `dists_sf`. Areas: 58.3 + 33.5 = 91.8 km², the same as before. `states_map.geojson` now has 38 features.
+    - **State converter (`stateBoundaries.mjs`):** IN-DH is drawn as its parts (`DRAWN_AS_PARTS`). Each source feature becomes its own shape, with a district-style id and `partOf: 'IN-DH'`: `IN-DH:dadra-and-nagar-haveli`, `IN-DH:daman`, `IN-DH:diu`. The India file has 38 shapes. Ids and slugs now live in one place (`districtId`, shared with the district script).
+    - **Data build:** "Dadra and Nagar Haveli" matches its shape by name. "Daman and Diu" has no shape of its own, so its row gets `parts`: Daman and Diu with their own figures from "Stats per district". For GBBC 2026 these are 1 and 20 checklists, which add up to the row's 21. Tables, rankings and the states count still use the one "Daman and Diu" row, so nothing is double-counted. Colour classes are computed from the rows. The "isn't on the India map" build warnings are gone.
+    - **Map (`ChoroplethMap`):**
+      - Each part shows its own figures on hover and focus, with "Part of Daman and Diu".
+      - Clicking or pressing Enter on a part selects "Daman and Diu", outlining both Daman and Diu, and the selected-state panel shows the row's figures.
+      - Shapes are drawn largest first (`geoData.ts`). A big neighbour's simplified edge (Gujarat, Maharashtra) overlapped these tiny places and swallowed their hover. Every point inside Daman, Diu, Dadra and Nagar Haveli, Chandigarh, Delhi and Goa now reaches the place itself.
+    - **Tests:** a new `ChoroplethMap.test.tsx`, and an updated state boundary test.

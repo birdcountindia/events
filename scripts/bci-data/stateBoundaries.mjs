@@ -2,7 +2,7 @@
  * India state and UT boundaries for the map, from states_map.geojson.
  *
  * The source (written by convert.R from maps.RData `states_sf`) is a 170 MB
- * GeoJSON in WGS84 longitude/latitude: 37 features, each with "STATE.NAME" and
+ * GeoJSON in WGS84 longitude/latitude: 38 features, each with "STATE.NAME" and
  * "AREA" (km²), about 4.2 million points. It is far too large to send to
  * browsers, so this script turns it into the small TopoJSON file the map
  * already loads (src/assets/geo/india-states.topo.json, objects.states, each
@@ -12,8 +12,11 @@
  *   list (src/api/reference/states.ts), which gives the ISO-style `id`
  *   ("IN-KL") the event data uses. Display names are taken from that list too,
  *   because the data build matches eBird state names against them.
- * - The source predates the 2020 merger of Dadra and Nagar Haveli with Daman
- *   and Diu: both features become the one UT, IN-DH.
+ * - Dadra and Nagar Haveli and Daman and Diu (one UT since 2020, IN-DH) is
+ *   drawn as its three separate places, because the outputs give figures for
+ *   each: convert.R writes "Dadra and Nagar Haveli", "Daman" and "Diu" as
+ *   their own features, and each becomes its own shape, with an id like a
+ *   district's ("IN-DH:daman"). The UT itself is not a single shape.
  * - A name the list doesn't know, or a state left without a boundary, stops
  *   the script, so nothing is silently dropped or mis-joined.
  * - Neighbouring states in the source do not share exact border points (they
@@ -59,7 +62,12 @@ const ALIASES = {
   // Merged into one UT in January 2020.
   [key('Dadra and Nagar Haveli')]: 'IN-DH',
   [key('Daman and Diu')]: 'IN-DH',
+  [key('Daman')]: 'IN-DH',
+  [key('Diu')]: 'IN-DH',
 };
+
+/** States and UTs drawn as their separate places (one shape per source feature). */
+export const DRAWN_AS_PARTS = new Set(['IN-DH']);
 
 const BY_NAME = new Map(INDIA_STATES.map((s) => [key(s.name), s.id]));
 
@@ -67,6 +75,18 @@ const BY_NAME = new Map(INDIA_STATES.map((s) => [key(s.name), s.id]));
 export function stateIdFor(name) {
   return ALIASES[key(name)] ?? BY_NAME.get(key(name)) ?? null;
 }
+
+const tidy = (s) => String(s).replace(/\s+/g, ' ').trim();
+const slug = (s) =>
+  tidy(s)
+    .toLowerCase()
+    .replace(/&/g, 'and')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+
+/** A district's (or a UT part's) map id: "<state id>:<name slug>", e.g. "IN-KL:thrissur". */
+export const districtId = (stateId, name) => `${stateId}:${slug(name)}`;
+export { tidy };
 
 /** Douglas–Peucker on an open polyline (iterative; keeps both ends). */
 function simplifyLine(points, tolerance) {
@@ -227,29 +247,44 @@ export function buildStateTopology(source, { tolerance = TOLERANCE } = {}) {
       unknown.push(String(name));
       continue;
     }
-    const g = groups.get(id) ?? { polygons: [], sourceNames: [], sourceArea: 0 };
+    // One shape per state, or per source feature for a state drawn as its parts.
+    const part = DRAWN_AS_PARTS.has(id);
+    const shapeId = part ? districtId(id, name) : id;
+    const g = groups.get(shapeId) ?? {
+      stateId: id,
+      properties: part
+        ? { id: shapeId, name: tidy(name), partOf: id }
+        : { id, name: INDIA_STATES.find((s) => s.id === id).name },
+      polygons: [],
+      sourceNames: [],
+      sourceArea: 0,
+    };
     for (const poly of polygonsOf(f.geometry)) {
       g.polygons.push(poly);
       for (const ring of poly) for (const [x, y] of ring) (x0 = Math.min(x0, x)), (y0 = Math.min(y0, y));
     }
     g.sourceNames.push(name);
     g.sourceArea += Number(f.properties?.AREA) || 0;
-    groups.set(id, g);
+    groups.set(shapeId, g);
   }
   if (unknown.length) throw new Error(`Names not in the state list: ${unknown.join(', ')}`);
-  const missing = INDIA_STATES.filter((s) => !groups.get(s.id)?.polygons.length).map((s) => s.name);
+  const drawn = new Set([...groups.values()].filter((g) => g.polygons.length).map((g) => g.stateId));
+  const missing = INDIA_STATES.filter((s) => !drawn.has(s.id)).map((s) => s.name);
   if (missing.length) throw new Error(`No boundary for: ${missing.join(', ')}`);
 
+  const order = new Map(INDIA_STATES.map((s, i) => [s.id, i]));
+  const shapes = [...groups.values()].sort(
+    (a, b) =>
+      order.get(a.stateId) - order.get(b.stateId) ||
+      a.properties.name.localeCompare(b.properties.name),
+  );
   const topology = encodeTopology(
     'states',
-    INDIA_STATES.map((state) => {
-      const g = groups.get(state.id);
-      return {
-        polygons: g.polygons,
-        properties: { id: state.id, name: state.name },
-        tolerance: g.sourceArea < SMALL_KM2 ? Math.min(tolerance, SMALL_TOLERANCE) : tolerance,
-      };
-    }),
+    shapes.map((g) => ({
+      polygons: g.polygons,
+      properties: g.properties,
+      tolerance: g.sourceArea < SMALL_KM2 ? Math.min(tolerance, SMALL_TOLERANCE) : tolerance,
+    })),
     { origin: [x0, y0], grid: GRID },
   );
 

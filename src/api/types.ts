@@ -179,12 +179,18 @@ export interface Campus {
 
 /** State, UT, district or country with its participation numbers. */
 export interface RegionStat {
-  id: string; // ISO-like code: "IN-MH", "KL-TVM", "BT"
+  id: string; // ISO-like code: "IN-MH", "IN-KL:thrissur", "BT"
   name: string;
   checklists: number | null;
   species: number | null;
   eBirders: number | null;
   districtsCovered?: number | null;
+  /**
+   * Places drawn separately on the map for a region without a shape of its
+   * own, each with its own figures (e.g. "Daman and Diu" → Daman, Diu).
+   * Map only: tables and rankings use the region's own row.
+   */
+  parts?: RegionStat[];
   campuses?: string[]; // campus ids
   /** eBird region code (e.g. "IN-KL", "IN-KL-TV", "NP"), for links to eBird. */
   ebirdRegion?: string;

@@ -88,7 +88,12 @@ export async function loadGeoLayer(key: string, width = 600): Promise<GeoLayer> 
       name: f.properties.name,
       d: path(f) ?? '',
       centroid: path.centroid(f) as [number, number],
+      area: path.area(f),
     }))
-    .filter((s) => s.d);
+    .filter((s) => s.d)
+    // Largest first, so small places (Daman, Diu, Chandigarh, Delhi…) are drawn
+    // on top: a big neighbour's simplified edge can overlap them slightly.
+    .sort((a, b) => b.area - a.area)
+    .map(({ area: _area, ...shape }) => shape);
   return { width, height, shapes };
 }

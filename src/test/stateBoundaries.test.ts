@@ -15,13 +15,19 @@ const states = feature(
 ) as FeatureCollection<Geometry, Props>;
 
 describe('state boundary file (from states_map.geojson)', () => {
-  it('has exactly one shape per state and UT, with the dashboard’s ids and names', () => {
-    const shapes = states.features.map((f) => f.properties);
-    expect(shapes).toHaveLength(INDIA_STATES.length);
+  it('has one shape per state and UT, with the dashboard’s ids and names', () => {
+    const shapes = states.features.map((f) => f.properties as Props & { partOf?: string });
     expect(new Set(shapes.map((s) => s.id)).size).toBe(shapes.length);
-    for (const s of INDIA_STATES) {
+    for (const s of INDIA_STATES.filter((x) => x.id !== 'IN-DH')) {
       expect(shapes.find((x) => x.id === s.id)?.name, s.id).toBe(s.name);
     }
+    // Dadra and Nagar Haveli and Daman and Diu: its three places, each its own shape.
+    expect(shapes.filter((s) => s.partOf === 'IN-DH')).toEqual([
+      { id: 'IN-DH:dadra-and-nagar-haveli', name: 'Dadra and Nagar Haveli', partOf: 'IN-DH' },
+      { id: 'IN-DH:daman', name: 'Daman', partOf: 'IN-DH' },
+      { id: 'IN-DH:diu', name: 'Diu', partOf: 'IN-DH' },
+    ]);
+    expect(shapes).toHaveLength(INDIA_STATES.length - 1 + 3);
   });
 
   it('winds every shape the way d3 expects (no shape covers the globe)', () => {
@@ -39,6 +45,8 @@ describe('matching states_map.geojson names to the dashboard', () => {
     expect(stateIdFor('Andaman and Nicobar Islands')).toBe('IN-AN');
     expect(stateIdFor('Dadra and Nagar Haveli')).toBe('IN-DH');
     expect(stateIdFor('Daman and Diu')).toBe('IN-DH');
+    expect(stateIdFor('Daman')).toBe('IN-DH');
+    expect(stateIdFor('Diu')).toBe('IN-DH');
     expect(stateIdFor('Jammu & Kashmir')).toBe('IN-JK');
     expect(stateIdFor('Atlantis')).toBeNull();
   });

@@ -248,7 +248,8 @@ The images aren't copied: each comes from the Macaulay Library's image server (`
 - State and UT boundaries come from Bird Count India's `states_map.geojson` (written by `convert.R` from `maps.RData`, `states_sf`).
   - The full file (170 MB) lives in `reference-data/geo/` and is not in git or the site.
   - `npm run boundaries` turns it into the 156 KB (50 KB gzipped) `src/assets/geo/india-states.topo.json` the map loads; run it only when the boundaries change.
-  - Each feature's `STATE.NAME` is matched to the dashboard's state list (`src/api/reference/states.ts`) for its id (`IN-KL`). "Andaman and Nicobar Islands" is an alias, and "Dadra and Nagar Haveli" and "Daman and Diu" become the merged UT (`IN-DH`). An unknown name or a state without a boundary stops the script.
+  - Each feature's `STATE.NAME` is matched to the dashboard's state list (`src/api/reference/states.ts`) for its id (`IN-KL`). "Andaman and Nicobar Islands" is an alias. An unknown name or a state without a boundary stops the script.
+  - Dadra and Nagar Haveli and Daman and Diu (`IN-DH`) is drawn as its three places: `convert.R` splits "Daman and Diu" into Daman and Diu using the district layer. Each place has its own shape (`IN-DH:daman` etc.) and, on national counts, its own figures from the outputs. In tables and rankings, "Daman and Diu" stays one row, and clicking Daman or Diu selects it.
   - Each state's simplified area is checked against the file's `AREA` (all within 4%).
 - District boundaries come from the same `maps.RData` (`dists_sf`): 735 districts, the list the national outputs use.
   - `convert.R` writes them to `reference-data/geo/districts_map.geojson` (162 MB, not in git).
