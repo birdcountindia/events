@@ -127,44 +127,26 @@ export function SpeciesByRegionMap({
                     : `No data is present for ${activeName} in this count: no checklists from this district are in the results.`}
                 </p>
               )}
-              {/* Equal photo frames, two to a row (a 2×2 grid, then the fifth), kept
-                  short so the panel stays about as tall as the map beside it. */}
-              {/* The list's items and the photo credit share one grid, so with an odd
-                  number of species the credit fills the empty cell beside the last. */}
-              <div className="grid grid-cols-2 gap-x-3 gap-y-2">
-                <ol className="contents">
-                  {species.map((name, i) => (
-                    <li key={name}>
-                      <figure className="m-0">
-                        <div className="relative">
-                          <BirdImage
-                            src={photos[i]?.thumb}
-                            alt={name}
-                            aspect="aspect-[16/9]"
-                            className="border border-hairline"
-                          />
-                          <span
-                            aria-hidden
-                            className="absolute top-1.5 left-1.5 grid size-6 place-items-center rounded-full bg-surface font-display text-xs text-ink tabular shadow-sm"
-                          >
-                            {i + 1}
-                          </span>
-                        </div>
-                        <figcaption className="mt-0.5 text-sm leading-tight font-semibold">
-                          <span className="sr-only">{i + 1}. </span>
-                          {name}
-                        </figcaption>
-                      </figure>
-                    </li>
-                  ))}
-                </ol>
-                <PhotoRights
-                  credits={photos.filter((p) => p).map((p) => p!.contributor ?? null)}
-                  className={
-                    species.length % 2 === 1 ? 'self-end text-[0.68rem]' : 'col-span-2 mt-1'
-                  }
-                />
-              </div>
+              <ol className="space-y-2">
+                {species.map((name, i) => (
+                  <li key={name} className="grid grid-cols-[1.5rem_5.5rem_1fr] items-center gap-3">
+                    <span className="text-right font-display text-lg text-muted tabular">
+                      {i + 1}
+                    </span>
+                    <BirdImage
+                      src={photos[i]?.thumb}
+                      alt={name}
+                      aspect="aspect-[3/2]"
+                      className="border border-hairline"
+                    />
+                    <span className="text-sm font-semibold">{name}</span>
+                  </li>
+                ))}
+              </ol>
+              <PhotoRights
+                credits={photos.filter((p) => p).map((p) => p!.contributor ?? null)}
+                className="mt-3"
+              />
             </>
           ) : (
             <p className="text-sm text-muted">No district has species figures for this count.</p>
