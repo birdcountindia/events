@@ -535,12 +535,42 @@ test('count at a glance: three headline numbers in K/M, the rest below', async (
 test('district rankings rank by the chosen figure, with ties sharing a rank', async ({ page }) => {
   await page.goto('/events/onam-bird-count-2026');
   const section = page.locator('#district-rankings');
+  const first = section.locator('tbody tr').first();
   // OBC_2026_stats.json: Thiruvananthapuram has the most checklists (405).
-  await expect(section.getByRole('listitem').first()).toContainText('Thiruvananthapuram');
-  await expect(section.getByRole('listitem').first()).toContainText('405');
+  await expect(first).toContainText('Thiruvananthapuram');
+  await expect(first).toContainText('405');
   await section.getByRole('button', { name: 'eBirders' }).click();
   // ...and Thrissur the most observers (38).
-  await expect(section.getByRole('listitem').first()).toContainText('Thrissur');
+  await expect(first).toContainText('Thrissur');
+});
+
+test('district rankings and the data table are one section on state counts', async ({ page }) => {
+  await page.goto('/events/bohag-bihu-bird-count-2026/results');
+  const section = page.locator('#district-rankings');
+  // No second table with the same figures.
+  await expect(page.locator('#data-table')).toHaveCount(0);
+  // Every row has all three figures; Baksa leads on checklists.
+  const baksa = section.locator('tbody tr').first();
+  await expect(baksa.getByRole('rowheader')).toHaveText(/^Baksa/);
+  await expect(baksa).toContainText('124');
+  await expect(baksa).toContainText('223');
+  await expect(baksa).toContainText('24');
+  // The top three aren't picked out in yellow.
+  await expect(section.locator('.bg-mustard')).toHaveCount(0);
+  // Search keeps each district's rank.
+  await section.getByLabel('Search districts').fill('jor');
+  await expect(section.locator('tbody tr')).toHaveCount(1);
+  await expect(section.locator('tbody tr')).toContainText('Jorhat');
+  // The event page's data button leads here.
+  await page.goto('/events/bohag-bihu-bird-count-2026');
+  await expect(page.getByRole('link', { name: 'Birding data' })).toHaveAttribute(
+    'href',
+    '/events/bohag-bihu-bird-count-2026/results#district-rankings',
+  );
+  // National counts keep their state table: different figures from the district rankings.
+  await page.goto('/events/gbbc-2026/results');
+  await expect(page.locator('#data-table')).toBeVisible();
+  await expect(page.locator('#district-rankings')).toBeVisible();
 });
 
 test('each event has a downloadable JPG results card', async ({ page }) => {
@@ -781,11 +811,19 @@ test('event page: congratulations, every participant by name, glossary and Macau
 }) => {
   await page.goto('/events/onam-bird-count-2026');
   await expect(page.locator('[data-congratulations]')).toContainText(
-    'Congratulations and thank you to all 259 eBirders who took part!',
+    'Congratulations to all 259 eBirders who took part.',
   );
   const people = page.locator('#participants');
   await expect(people.getByRole('heading', { name: 'Thank you, eBirders!' })).toBeVisible();
   await expect(people).toContainText('The 259 birdwatchers who counted for OBC 2026');
+  // The names stay closed until asked for; "See their names" opens them and goes there.
+  await expect(people.getByRole('list', { name: 'Participants' })).toHaveCount(0);
+  await expect(people.getByRole('button', { name: 'Show all 256 names' })).toBeVisible();
+  await page
+    .locator('[data-congratulations]')
+    .getByRole('link', { name: /See their names/ })
+    .click();
+  await expect(people).toBeInViewport();
   await expect(people.getByRole('list', { name: 'Participants' }).locator('li')).toHaveCount(256);
   await people.getByRole('searchbox', { name: 'Find a name' }).fill('aadithyan');
   await expect(people.getByRole('list', { name: 'Participants' }).locator('li')).toHaveText([
@@ -815,6 +853,10 @@ test('event page: congratulations, every participant by name, glossary and Macau
 
   // Big counts open on one letter at a time.
   await page.goto('/events/gbbc-2026');
+  await page
+    .locator('#participants')
+    .getByRole('button', { name: /^Show all .* names$/ })
+    .click();
   await expect(
     page.locator('#participants').getByRole('button', { name: 'A', exact: true }),
   ).toHaveAttribute('aria-pressed', 'true');
@@ -825,12 +867,16 @@ test('event report: congratulations under the name, no results-stage banner', as
   await page.goto('/events/onam-bird-count-2026/results');
   const header = page.locator('header').filter({ has: page.getByRole('heading', { level: 1 }) });
   await expect(header.locator('[data-congratulations]')).toContainText(
-    'Congratulations and thank you to all 259 eBirders who took part!',
+    'Congratulations to all 259 eBirders who took part.',
   );
   await expect(page.getByText('Final results', { exact: true })).toHaveCount(0);
   await header.getByRole('link', { name: /See their names/ }).click();
   await expect(page).toHaveURL(/\/events\/onam-bird-count-2026#participants$/);
   await expect(page.locator('#participants')).toBeInViewport();
+  // Arriving from that link opens the names.
+  await expect(
+    page.locator('#participants').getByRole('list', { name: 'Participants' }).locator('li'),
+  ).toHaveCount(256);
 });
 
 test('trend charts are titled "eBirding over the years" on event and report pages', async ({

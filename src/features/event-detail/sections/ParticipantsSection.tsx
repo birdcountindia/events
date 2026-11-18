@@ -1,4 +1,5 @@
-import { useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useLocation } from 'react-router-dom';
 import type { BCIEvent } from '@/api/types';
 import { useParticipants } from '@/hooks/queries';
 import { cn } from '@/lib/cn';
@@ -37,14 +38,38 @@ const styleOf = (name: string) => {
  */
 export function ParticipantsSection({ event }: { event: BCIEvent }) {
   const { data } = useParticipants(event.slug);
-  if (!data || data.names.length === 0) return null;
+  const location = useLocation();
+  const [opened, setOpened] = useState(false);
+  const hasNames = Boolean(data && data.names.length > 0);
+  // The names open (and the page goes to them) only when asked: from "See
+  // their names", which links to #participants, or this section's own button.
+  const asked = location.hash === '#participants';
+  const open = opened || asked;
+  useEffect(() => {
+    if (!asked || !hasNames) return;
+    requestAnimationFrame(() =>
+      document.getElementById('participants')?.scrollIntoView({ block: 'start' }),
+    );
+  }, [asked, location.key, hasNames]);
+  if (!data || !hasNames) return null;
   return (
     <Section
       id="participants"
       title="Thank you, eBirders!"
       description={`The ${formatNumber(data.observers)} birdwatchers who counted for ${event.shortName ?? event.name}, in alphabetical order.`}
     >
-      <NameWall names={data.names} />
+      {open ? (
+        <NameWall names={data.names} />
+      ) : (
+        <button
+          type="button"
+          onClick={() => setOpened(true)}
+          aria-expanded={false}
+          className="border-2 border-line bg-surface px-4 py-2 text-sm font-semibold shadow-brut-sm hover:bg-mustard hover:text-on-accent"
+        >
+          Show all {formatNumber(data.names.length)} names
+        </button>
+      )}
     </Section>
   );
 }

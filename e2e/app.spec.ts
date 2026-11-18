@@ -123,7 +123,7 @@ test.describe('results', () => {
   test('downloads come from the event’s own output folder', async ({ page }) => {
     await page.goto('/events/gbbc-2026/results');
     await expect(page.locator('[data-congratulations]')).toContainText(
-      'Congratulations and thank you to all 7,518 eBirders who took part!',
+      'Congratulations to all 7,518 eBirders who took part.',
     );
     const link = page.getByRole('link', {
       name: /overall statistics.*GBBC_2026_stats_overall.xlsx/i,

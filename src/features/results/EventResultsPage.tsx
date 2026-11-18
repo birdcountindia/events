@@ -112,6 +112,7 @@ const HIGHLIGHTS: StatItem['key'][] = ['eBirders', 'checklists', 'species', 'loc
 function ResultsBody({ event, results }: { event: EventWithStatus; results: EventResults }) {
   const { data: photos } = useEventPhotos(event.slug);
   const hasData = results.kpis.some((k) => k.value !== null);
+  const hasRankings = (results.districts ?? []).some((d) => (d.checklists ?? 0) > 0);
   // The main highlights up top; every other figure in "More numbers" lower down.
   const { rest } = splitKpis(results.kpis, HIGHLIGHTS);
   return (
@@ -169,7 +170,7 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
               />
             </div>
           </Block>
-          {(results.districts ?? []).some((d) => (d.checklists ?? 0) > 0) && (
+          {hasRankings && (
             <Block id="district-rankings" title="District rankings">
               <DistrictRankings districts={results.districts!} />
             </Block>
@@ -185,17 +186,21 @@ function ResultsBody({ event, results }: { event: EventWithStatus; results: Even
               <p className="text-sm text-muted">{NOT_IN_OUTPUTS}</p>
             )}
           </Block>
-          <Block
-            id="data-table"
-            title={results.campuses.length > 0 ? 'Campus table' : 'Data table'}
-            description={results.campuses.length > 0 ? 'Every participating campus.' : undefined}
-          >
-            {results.regions.length > 0 || results.campuses.length > 0 ? (
-              <ResultsDataTable results={results} />
-            ) : (
-              <p className="text-sm text-muted">{NOT_IN_OUTPUTS}</p>
-            )}
-          </Block>
+          {/* For state counts the districts are the regions, so District rankings
+              (above) already lists every figure: no second, identical table. */}
+          {!(results.regionLevel === 'district' && hasRankings) && (
+            <Block
+              id="data-table"
+              title={results.campuses.length > 0 ? 'Campus table' : 'Data table'}
+              description={results.campuses.length > 0 ? 'Every participating campus.' : undefined}
+            >
+              {results.regions.length > 0 || results.campuses.length > 0 ? (
+                <ResultsDataTable results={results} />
+              ) : (
+                <p className="text-sm text-muted">{NOT_IN_OUTPUTS}</p>
+              )}
+            </Block>
+          )}
           {hasData && rest.length > 0 && (
             <Block
               id="more-numbers"

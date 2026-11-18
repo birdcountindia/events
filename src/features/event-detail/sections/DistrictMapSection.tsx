@@ -46,7 +46,11 @@ export function DistrictMapSection({ event, query }: { event: BCIEvent; query: R
                   {event.dataStage === 'live' ? ' so far.' : '.'}
                 </p>
                 <div className="flex flex-wrap gap-3">
-                  <ButtonLink to={`/events/${event.slug}/results#data-table`} variant="dark" arrow>
+                  <ButtonLink
+                    to={`/events/${event.slug}/results#district-rankings`}
+                    variant="dark"
+                    arrow
+                  >
                     Birding data
                   </ButtonLink>
                   <ButtonLink to={`/events/${event.slug}/results`} variant="outline" arrow>
