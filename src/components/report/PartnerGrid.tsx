@@ -17,7 +17,7 @@ function EmptySlot() {
   return (
     <li
       aria-hidden
-      className="flex min-h-36 flex-col items-center justify-center gap-2 border-2 border-dashed border-hairline p-4 text-center text-muted"
+      className="flex min-h-36 flex-col items-center justify-center gap-2 border-2 border-dashed border-line p-4 text-center text-muted"
     >
       <ImageIcon className="size-7 opacity-60" />
       <span className="text-xs">Partner logo</span>
@@ -69,7 +69,7 @@ export function PartnerGrid({ partners, minSlots = PER_ROW, emptyNote }: Partner
                   {body}
                 </a>
               ) : (
-                <div className={`${tile} border-hairline`}>{body}</div>
+                <div className={`${tile} border-line`}>{body}</div>
               )}
             </li>
           );
