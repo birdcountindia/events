@@ -360,7 +360,8 @@ test.describe('page features', () => {
     await expect(label).toHaveAttribute('aria-hidden', 'true');
     await expect(label).toHaveCSS('pointer-events', 'none');
     const [img, tag] = await Promise.all([
-      big.locator('img').last().boundingBox(),
+      // The photo itself (the panel's conservation logos are images too).
+      big.getByRole('img', { name: 'Yellow-bellied Fairy-Fantail', exact: true }).boundingBox(),
       label.boundingBox(),
     ]);
     expect(tag!.x).toBeGreaterThanOrEqual(img!.x);
@@ -1012,4 +1013,52 @@ test('most common species by district: a map with each district’s species and 
   await page.goto('/events/gbbc-2026/results');
   await expect(page.locator('#species-highlights')).toContainText('Most common species by region');
   await expect(page.locator('[data-species-by-region]')).toHaveCount(0);
+});
+
+test('conservation logos: IUCN and SoIB marks in the species panel and gallery, none when unknown', async ({
+  page,
+}) => {
+  const broken: string[] = [];
+  page.on('response', (r) => {
+    if (r.url().includes('/conservation-logos/') && r.status() >= 400) broken.push(r.url());
+  });
+  await page.goto('/species?sort=iucn');
+  // Gallery labels carry the matching logo.
+  const first = page.locator('main ul > li figure').first();
+  await expect(first).toContainText('IUCN: Critically Endangered');
+  await expect(first.locator('img[src*="conservation-logos"]')).toHaveAttribute(
+    'src',
+    /iucn\/png\/Critically%20Endangered\.png$/,
+  );
+  // The panel: the IUCN and SoIB logos beside their words.
+  await first.getByRole('button', { name: /^Enlarge photo:/ }).click();
+  const status = page.getByRole('dialog').locator('[aria-labelledby="sp-status"]');
+  const logos = status.locator('img[src*="conservation-logos"]');
+  await expect(logos).toHaveCount(2);
+  await expect(logos.nth(0)).toHaveAttribute('title', 'IUCN Red List: Critically Endangered');
+  await expect(logos.nth(1)).toHaveAttribute('title', 'State of India’s Birds: High priority');
+  for (const img of await logos.all()) {
+    expect(await img.evaluate((e: HTMLImageElement) => e.naturalWidth)).toBeGreaterThan(0);
+  }
+  await page.keyboard.press('Escape');
+
+  // A species SoIB didn't assess gets the words only, no logo.
+  await page.goto('/species?sort=soib');
+  const search = page.getByRole('searchbox', { name: /search species/i });
+  await search.fill('Spotted Owlet');
+  const owlet = page.locator('main ul > li figure').first();
+  await expect(owlet).toContainText('SoIB: not assessed');
+  await expect(owlet.locator('img[src*="conservation-logos"]')).toHaveCount(0);
+  // Nor in the panel, while its IUCN category keeps its logo.
+  await owlet.getByRole('button', { name: /^Enlarge photo:/ }).click();
+  await expect(status.locator('img[src*="conservation-logos"]')).toHaveCount(1);
+  await expect(status).toContainText('Not assessed');
+  await page.keyboard.press('Escape');
+
+  // A species missing from the reference sheet: no logos at all.
+  await search.fill('Spiny Babbler');
+  const babbler = page.locator('main ul > li figure').first();
+  await expect(babbler).toContainText('Classification unavailable');
+  await expect(babbler.locator('img[src*="conservation-logos"]')).toHaveCount(0);
+  expect(broken).toEqual([]);
 });

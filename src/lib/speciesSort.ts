@@ -1,4 +1,5 @@
 import type { SpeciesStatus, SpeciesSummary } from '@/api/types';
+import { iucnLogo, soibLogo, type ConservationLogo } from '@/content/conservationLogos';
 
 export type SpeciesSort = 'reported' | 'least' | 'az' | 'iucn' | 'soib' | 'endemic' | 'migratory';
 
@@ -124,6 +125,13 @@ export function statusBadge(species: SpeciesSummary, sort: SpeciesSort): string 
     case 'migratory':
       return s.migratory ?? 'Migratory status not available';
   }
+}
+
+/** The logo for the label above, under the IUCN and SoIB sorts only (null when unknown). */
+export function statusLogo(species: SpeciesSummary, sort: SpeciesSort): ConservationLogo | null {
+  if (sort === 'iucn') return iucnLogo(species.status?.iucn);
+  if (sort === 'soib') return soibLogo(species.status?.soib);
+  return null;
 }
 
 const region = (s: SpeciesStatus) =>

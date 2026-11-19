@@ -5,6 +5,8 @@ import { formatFrequency } from '@/lib/format';
 import { bowSpeciesUrl, ebirdSpeciesUrl, soibSpeciesUrl } from '@/lib/externalLinks';
 import { ExternalLink } from '@/components/ui/ExternalLink';
 import { CONTRIBUTOR_UNKNOWN, photoSourceLabel } from '@/content/speciesPhotos';
+import { iucnLogo, soibLogo, type ConservationLogo } from '@/content/conservationLogos';
+import { ConservationBadge } from './ConservationBadge';
 
 /** What the panel knows about how widely the species was reported. */
 export interface SpeciesReporting {
@@ -25,24 +27,6 @@ interface SpeciesInfoPanelProps {
   contributor?: string | null;
   className?: string;
 }
-
-const IUCN_CODE: Record<string, string> = {
-  'Critically Endangered': 'CR',
-  Endangered: 'EN',
-  Vulnerable: 'VU',
-  'Near Threatened': 'NT',
-  'Least Concern': 'LC',
-  'Data Deficient': 'DD',
-};
-
-/** Chip colour: threatened categories stand out. */
-const IUCN_TONE: Record<string, string> = {
-  CR: 'bg-coral text-white',
-  EN: 'bg-coral text-white',
-  VU: 'bg-orange text-on-accent',
-  NT: 'bg-mustard text-on-accent',
-  LC: 'bg-forest text-white',
-};
 
 const SOIB_NOTE: Record<string, string> = {
   High: 'Of high conservation concern in India; needs urgent attention.',
@@ -85,7 +69,6 @@ export function SpeciesInfoPanel({
         { label: 'eBird species page', href: ebirdSpeciesUrl(code, 'IN') },
       ]
     : [];
-  const iucnCode = s?.iucn ? IUCN_CODE[s.iucn] : undefined;
   const endemic = s ? endemism(s) : null;
   const freq = species.frequency ?? null;
   const { recordedAt } = reporting;
@@ -160,30 +143,22 @@ export function SpeciesInfoPanel({
         {s ? (
           <dl className="divide-y divide-hairline border-y border-hairline">
             <Row term="IUCN Red List">
-              <span className="flex flex-wrap items-center gap-2">
-                {iucnCode && (
-                  <span
-                    className={cn(
-                      'px-1.5 py-0.5 text-xs font-bold',
-                      IUCN_TONE[iucnCode] ?? 'border border-line',
-                    )}
-                  >
-                    {iucnCode}
-                  </span>
-                )}
+              <WithLogo logo={iucnLogo(s.iucn)}>
                 {s.iucn ?? 'Not available'}
-              </span>
-              {s.iucn === 'Not recognized' && (
-                <Note>IUCN does not treat this as a separate species.</Note>
-              )}
+                {s.iucn === 'Not recognized' && (
+                  <Note>IUCN does not treat this as a separate species.</Note>
+                )}
+              </WithLogo>
             </Row>
             <Row term="SoIB priority">
-              {s.soib ? `${s.soib} priority` : 'Not assessed'}
-              <Note>
-                {s.soib
-                  ? SOIB_NOTE[s.soib]
-                  : 'State of India’s Birds 2023 did not have enough data to assess it.'}
-              </Note>
+              <WithLogo logo={soibLogo(s.soib)}>
+                {s.soib ? `${s.soib} priority` : 'Not assessed'}
+                <Note>
+                  {s.soib
+                    ? SOIB_NOTE[s.soib]
+                    : 'State of India’s Birds 2023 did not have enough data to assess it.'}
+                </Note>
+              </WithLogo>
             </Row>
             <Row term="Endemic">
               {endemic!.value}
@@ -224,6 +199,18 @@ function Row({ term, children }: { term: string; children: ReactNode }) {
       <dt className="font-semibold">{term}</dt>
       <dd className="min-w-0 break-words">{children}</dd>
     </div>
+  );
+}
+
+/** A status value with its logo (when there is one) to its left. */
+function WithLogo({ logo, children }: { logo: ConservationLogo | null; children: ReactNode }) {
+  if (!logo) return <>{children}</>;
+  return (
+    <span className="flex items-center gap-2.5">
+      {/* The words beside it say the same, so the logo is decorative. */}
+      <ConservationBadge logo={logo} size="lg" decorative />
+      <span className="min-w-0">{children}</span>
+    </span>
   );
 }
 

@@ -231,3 +231,21 @@ Choices made where the brief, wireframes and mockups were ambiguous or in tensio
     - **Small frequencies:** a reporting frequency that rounded to "0%" now reads "<0.1%" (under 0.1%) or "<1%" (0.1% up to 1%), via `formatFrequency` in `src/lib/format.ts`. The bar keeps a sliver so the species still shows.
     - **The rank:** "#20 most reported…" became the number itself in a forest-green badge (round for short numbers, a pill for "1,027"), with "Rank by how often it was reported, among N species in this count" beside it.
     - **The count list:** the "Recorded in 15 counts: OBC 2026, …" line is gone. Across all counts, the frequency is described as "averaged across BCI counts", without a count of counts.
+88. **Conservation logos (IUCN and SoIB).** The supplied logos are in `public/images/conservation-logos/`, sorted by what they show. Original filenames are kept.
+    - **The files:**
+      - `iucn/svg/` has all nine IUCN categories (CR, EN, VU, NT, LC, DD, NE, EW, EX).
+      - `iucn/png/` has a raster set of five categories (CR, EN, VU, NT, LC).
+      - `soib-priority/` has High, Moderate and Low, the State of India's Birds 2023 priority tiles.
+      - `unidentified/` has two octagons marked "I" and "II".
+    - **Mapping:** `src/content/conservationLogos.ts` maps each value exactly as the reference sheet states it to its logo.
+      - Values with no entry get no logo, only their words: IUCN "Not recognized", SoIB not assessed, and species missing from the sheet.
+      - The PNGs are used where they exist. The SVGs set their letters in the FreeSans font, which most browsers lack, so the letters could change face. DD, NE, EW and EX exist only as SVGs, and no species has them today.
+      - `ConservationBadge` draws a logo at a fixed square size (16, 24 or 32 px), with the full meaning as alt text and tooltip.
+    - **Where the logos appear:**
+      - **Species panel:** "Conservation status" shows a 32 px logo next to the IUCN category and the SoIB priority. The IUCN logo replaces the CSS-coloured code chip that was there. The words stay beside each logo, so the logo is decorative for screen readers.
+      - **Species gallery:** under the "IUCN Red List" and "SoIB priority" sorts, each tile's status label starts with a 16 px logo.
+      - **Event pages:** a High logo sits beside "Top 5 species with SoIB priority".
+      - **Report pages:** a High logo sits beside "Conservation-priority species reported", shown only when every species listed is High (as in all current outputs).
+    - **Not used:**
+      - The IUCN SVGs for CR to LC, which the PNGs cover.
+      - The two octagons. They may be CITES appendix or Wildlife Protection Act schedule marks, but nothing says which, and the data has neither field.

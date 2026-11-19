@@ -4,6 +4,8 @@ import { BirdImage } from '@/components/media/BirdImage';
 import { Skeleton } from '@/components/ui/Skeleton';
 import { photoForSpecies, tilePhoto } from '@/content/speciesPhotos';
 import { speciesLinks } from '@/lib/externalLinks';
+import type { ConservationLogo } from '@/content/conservationLogos';
+import { ConservationBadge } from './ConservationBadge';
 
 /** The species photos are 480×320 / 960×640 (3:2): frames match so nothing is cropped. */
 const SPECIES_PHOTO_ASPECT = 'aspect-[3/2]';
@@ -16,6 +18,8 @@ interface SpeciesTileProps {
   showScientific?: boolean;
   /** Small status label under the name (e.g. "IUCN: VU"). */
   badge?: string | null;
+  /** Conservation logo shown before the badge text (e.g. the IUCN "VU" mark). */
+  badgeLogo?: ConservationLogo | null;
   /** Tailwind aspect utility for the photo (default 3:2, the species photos' shape). */
   imageAspect?: string;
   /** Long grids: fetch the photo only when it nears the viewport (see BirdImage). */
@@ -34,6 +38,7 @@ export function SpeciesTile({
   showScientific = false,
   showLinks = true,
   badge,
+  badgeLogo,
   imageAspect = SPECIES_PHOTO_ASPECT,
   loadWhenNear,
   onOpen,
@@ -103,7 +108,8 @@ export function SpeciesTile({
           </span>
         )}
         {badge && (
-          <span className="mt-1 inline-block border border-hairline bg-surface-2 px-1.5 py-0.5 text-[0.65rem] font-bold tracking-wide uppercase">
+          <span className="mt-1 flex w-fit items-center gap-1.5 border border-hairline bg-surface-2 px-1.5 py-0.5 text-[0.65rem] font-bold tracking-wide uppercase">
+            <ConservationBadge logo={badgeLogo ?? null} size="sm" decorative />
             {badge}
           </span>
         )}

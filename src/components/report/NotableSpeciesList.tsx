@@ -1,11 +1,18 @@
 import type { NotableSpecies } from '@/api/types';
+import { soibLogo } from '@/content/conservationLogos';
+import { ConservationBadge } from '@/components/species/ConservationBadge';
 
 /** Species the outputs flag as State of India's Birds priority (and endemic, where stated). */
 export function NotableSpeciesList({ species }: { species: NotableSpecies[] }) {
   if (species.length === 0) return null;
+  // The outputs list High priority species; show that level's logo only if every one has it.
+  const level = species.every((s) => s.soib === species[0]!.soib) ? species[0]!.soib : null;
   return (
     <div>
-      <h3 className="mb-1 font-display text-xl">Conservation-priority species reported</h3>
+      <h3 className="mb-1 flex items-center gap-2.5 font-display text-xl">
+        <ConservationBadge logo={soibLogo(level)} size="lg" />
+        Conservation-priority species reported
+      </h3>
       <p className="mb-3 text-sm text-muted">
         Classed as High priority in the{' '}
         <a

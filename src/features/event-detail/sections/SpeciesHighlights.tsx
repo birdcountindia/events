@@ -9,6 +9,8 @@ import { PhotoRights } from '@/components/ui/Disclaimers';
 import { tileCredits } from '@/content/speciesPhotos';
 import { PhotoGallery } from '@/components/report/PhotoGallery';
 import { highPrioritySpecies, withCatalogueStatus } from '@/lib/prioritySpecies';
+import { soibLogo, type ConservationLogo } from '@/content/conservationLogos';
+import { ConservationBadge } from '@/components/species/ConservationBadge';
 import { Section, WithResults, type ResultsQuery } from './Section';
 
 /** Photos per group. */
@@ -67,6 +69,7 @@ function SpeciesGroups({ results }: { results: EventResults }) {
           <Group
             id="priority-species"
             title="Top 5 species with SoIB priority"
+            logo={soibLogo('High')}
             species={priorityShown}
             badge={(s) => (s.status?.endemicToIndia ? 'Endemic to India' : null)}
           />
@@ -85,9 +88,18 @@ function SpeciesGroups({ results }: { results: EventResults }) {
   );
 }
 
-function GroupHeading({ id, title }: { id: string; title: string }) {
+function GroupHeading({
+  id,
+  title,
+  logo,
+}: {
+  id: string;
+  title: string;
+  logo?: ConservationLogo | null;
+}) {
   return (
-    <h3 id={id} className="mb-4 font-display text-xl">
+    <h3 id={id} className="mb-4 flex items-center gap-2.5 font-display text-xl">
+      <ConservationBadge logo={logo ?? null} size="lg" />
       {title}
     </h3>
   );
@@ -98,15 +110,18 @@ function Group({
   title,
   species,
   badge,
+  logo,
 }: {
   id: string;
   title: string;
   species: SpeciesSummary[];
   badge?: (s: SpeciesSummary) => string | null;
+  /** Shown before the title: the SoIB level every species in the group has. */
+  logo?: ConservationLogo | null;
 }) {
   return (
     <section aria-labelledby={`${id}-title`} id={id}>
-      <GroupHeading id={`${id}-title`} title={title} />
+      <GroupHeading id={`${id}-title`} title={title} logo={logo} />
       <ol className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
         {species.map((sp) => (
           <li key={sp.code}>

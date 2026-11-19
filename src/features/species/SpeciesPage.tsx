@@ -27,6 +27,7 @@ import {
   SPECIES_SORT_OPTIONS,
   isClassificationSort,
   statusBadge,
+  statusLogo,
 } from '@/lib/speciesSort';
 
 /** Series shown when nothing is searched: the latest Great Backyard Bird Count. */
@@ -326,6 +327,7 @@ export default function SpeciesPage() {
                   <SpeciesTile
                     species={s}
                     badge={statusBadge(s, sort)}
+                    badgeLogo={statusLogo(s, sort)}
                     loadWhenNear
                     onOpen={photoIndex >= 0 ? () => setOpenPhoto(photoIndex) : undefined}
                   />
