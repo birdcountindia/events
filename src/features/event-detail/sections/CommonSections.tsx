@@ -4,6 +4,7 @@ import { OutputVisuals } from '@/components/report/OutputVisuals';
 import { DistrictRankings } from '@/components/report/DistrictRankings';
 import { OrganizerNotes } from '@/components/report/OrganizerNotes';
 import { PartnerGrid } from '@/components/report/PartnerGrid';
+import { eventPartners } from '@/content/eventPartners';
 import { TrendsPanel } from '@/components/report/TrendsPanel';
 import { AnalysisCharts } from '@/components/report/AnalysisCharts';
 import { Skeleton } from '@/components/ui/Skeleton';
@@ -101,7 +102,7 @@ export function PartnersSection({ event }: { event: BCIEvent }) {
       title="Partners and collaborators"
       description="Organisations partnering on this count."
     >
-      <PartnerGrid partners={event.partners} />
+      <PartnerGrid partners={eventPartners(event)} />
     </Section>
   );
 }

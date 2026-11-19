@@ -9,8 +9,7 @@ import { PhotoCredit } from '@/components/media/PhotoCredit';
 import { RawDataCsvButton } from '@/components/data/RawDataCsvButton';
 import { HORNBILL_PHOTO } from '@/content/photos';
 import { PartnerGrid } from '@/components/report/PartnerGrid';
-import { Skeleton } from '@/components/ui/Skeleton';
-import type { Partner } from '@/api/types';
+import { allPartners } from '@/content/eventPartners';
 import { Highlighter } from '@/components/collage/Highlighter';
 import { Binoculars, Feather, PinDoodle } from '@/components/collage/doodles';
 import { DataDisclaimer } from '@/components/ui/Disclaimers';
@@ -50,14 +49,9 @@ const CATEGORIES = {
 
 export default function AboutPage() {
   usePageTitle('About BCI');
-  const { data: events, isPending } = useEvents();
+  const { data: events } = useEvents();
   // Every organisation that partners on any count, listed once.
-  const partners = useMemo(() => {
-    const seen = new Map<string, Partner>();
-    for (const e of events ?? [])
-      for (const p of e.partners) if (!seen.has(p.id)) seen.set(p.id, p);
-    return [...seen.values()];
-  }, [events]);
+  const partners = useMemo(() => allPartners(events), [events]);
   const counts = useMemo(() => {
     const c = { main: 0, regional: 0, partner: 0 };
     for (const e of events ?? []) c[e.category] += 1;
@@ -167,15 +161,11 @@ export default function AboutPage() {
           sparks
           className="mb-6"
         />
-        {isPending ? (
-          <Skeleton className="h-40 w-full" />
-        ) : (
-          <PartnerGrid
-            partners={partners}
-            minSlots={10}
-            emptyNote="Partner organisations will be listed here."
-          />
-        )}
+        <PartnerGrid
+          partners={partners}
+          minSlots={10}
+          emptyNote="Partner organisations will be listed here."
+        />
       </section>
       <DataDisclaimer />
     </div>

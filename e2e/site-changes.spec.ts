@@ -94,8 +94,11 @@ test.describe('navigation', () => {
       await expect(
         page.getByRole('banner').getByRole('img', { name: /^Bird Count India/ }),
       ).toBeVisible();
+      // (Bird Count India's partner tile, listed as a partner of some counts, is the exception.)
       await expect(
-        page.locator('main').getByRole('img', { name: /^Bird Count India/ }),
+        page.locator(
+          'main img[alt^="Bird Count India"]:not(#partners img, [aria-labelledby="partners-title"] img)',
+        ),
       ).toHaveCount(0);
       const footer = page.getByRole('contentinfo');
       await expect(footer.getByRole('img', { name: /^Bird Count India/ })).toBeVisible();
@@ -437,8 +440,34 @@ test.describe('page features', () => {
   test('individual event pages keep Partners and Collaborators', async ({ page }) => {
     await page.goto('/events/onam-bird-count-2026');
     await expect(page.getByRole('heading', { name: /partners and collaborators/i })).toBeVisible();
-    // The outputs name no partners, so none are invented.
-    await expect(page.locator('#partners').getByText(/haven’t been listed yet/)).toBeVisible();
+    // Only this count's partners, each with its logo.
+    const section = page.locator('#partners');
+    await expect(section.locator('li:not([aria-hidden])')).toHaveText([
+      'Kerala Bird Monitoring',
+      'WWF',
+    ]);
+    await expect(section.getByRole('img', { name: 'Kerala Bird Monitoring logo' })).toHaveAttribute(
+      'src',
+      '/images/Partners%20and%20Collaborators%20logos/logos/KBM.png',
+    );
+    await expect(section).not.toContainText('Bird Count India');
+  });
+
+  test('partners without a logo are named; every partner logo loads', async ({ page }) => {
+    const broken: string[] = [];
+    page.on('response', (r) => {
+      if (r.url().includes('Partners%20and') && r.status() >= 400) broken.push(r.url());
+    });
+    await page.goto('/events/tokhu-emong-bird-count-2025');
+    const section = page.locator('#partners');
+    await expect(section.locator('li:not([aria-hidden])')).toHaveCount(4);
+    await expect(section.locator('img')).toHaveCount(2);
+    await expect(section.getByText('Nagaland Forest Management Project')).toBeVisible();
+    await page.goto('/events/poila-baishakh-bird-count-2026');
+    await expect(
+      page.locator('#partners').getByRole('img', { name: 'Birdwatchers’ Society logo' }),
+    ).toHaveAttribute('src', /\/BS\.png$/);
+    expect(broken).toEqual([]);
   });
 
   test('event pages end with their own partners and have no Explore the data section', async ({
@@ -463,10 +492,15 @@ test.describe('page features', () => {
   });
 
   test('event pages reserve logo space, even when no partners are listed yet', async ({ page }) => {
-    await page.goto('/events/pongal-bird-count-2026');
+    // Campus Bird Count isn't on the partner sheet: nothing is invented.
+    await page.goto('/events/campus-bird-count-2026');
     const section = page.locator('#partners');
     await expect(section.getByText(/haven’t been listed yet/)).toBeVisible();
     await expect(section.getByText('Partner logo')).toHaveCount(5);
+    // One partner: the rest of the row stays open for more.
+    await page.goto('/events/pongal-bird-count-2026');
+    await expect(page.locator('#partners').getByText('Tamil Birders Network')).toBeVisible();
+    await expect(page.locator('#partners').getByText('Partner logo')).toHaveCount(4);
   });
 
   test('About BCI ends with all partners and collaborators', async ({ page }) => {
@@ -474,7 +508,13 @@ test.describe('page features', () => {
     const heading = page.getByRole('heading', { name: /partners and collaborators/i });
     await expect(heading).toBeVisible();
     const section = page.locator('section[aria-labelledby="partners-title"]');
-    await expect(section.getByText('Partner logo').first()).toBeVisible();
+    // All 24 organisations across the counts, each once; 17 have logos.
+    const tiles = section.locator('li:not([aria-hidden])');
+    await expect(tiles).toHaveCount(24);
+    await expect(section.locator('img')).toHaveCount(17);
+    await expect(tiles.filter({ hasText: /^WWF$/ })).toHaveCount(1);
+    await expect(tiles.filter({ hasText: /^Bird Count India$/ })).toHaveCount(1);
+    await expect(section.getByText('Karnataka Bird Monitoring Network')).toBeVisible();
     // It is the last section on the page.
     expect(await page.locator('main section').last().getAttribute('aria-labelledby')).toBe(
       'partners-title',

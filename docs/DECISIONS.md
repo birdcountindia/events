@@ -249,3 +249,18 @@ Choices made where the brief, wireframes and mockups were ambiguous or in tensio
     - **Not used:**
       - The IUCN SVGs for CR to LC, which the PNGs cover.
       - The two octagons. They may be CITES appendix or Wildlife Protection Act schedule marks, but nothing says which, and the data has neither field.
+89. **Partners and collaborators, from the partner sheet.** The existing "Partners and collaborators" sections now list real organisations: one per event page, and one at the end of About BCI. No new section was added.
+    - **The mapping:** `src/content/eventPartners.ts` is the single source.
+      - `ORGANISATIONS` lists each organisation once: its name, and its logo from `public/images/Partners and Collaborators logos/logos/` (as supplied, paths URL-encoded), or `null` when no confirmed logo exists.
+      - `SERIES_PARTNERS` lists each count's organisations, keyed on the event's `seriesId` like the banners. Both Bihu counts and the Bihu page share ABMN. Karnataka Rajyotsava has no event yet, but its partners appear on About.
+      - `eventPartners(event)` uses the event's own `partners` when its data lists any, otherwise the sheet. `allPartners()` gives every organisation once, for About: 24 organisations, 17 with logos.
+    - **Logos checked against the files:**
+      - **Birdwatchers' Society:** BS.png reads "Birdwatchers' Society", so it is that organisation's logo (the sheet's code is BWS).
+      - **Bird Count India:** BCI.png, the round version, matches the other round logos. Not used: the wide wordmark, the bird-only marks (birdcountindia.png, unnamed.jpg) and "ebird in(1).png", which isn't on the sheet.
+      - **FES:** FES.png reads "Foundation for Ecological Security", so the logo's wording is used. The sheet says "Society" for GBBC and "Security" for Hareli.
+      - **KRBC.png:** it is the Karnataka Rajyotsava Bird Count's own logo, so neither Karnataka organisation gets it. They are listed by name.
+      - **WWF:** Onam's and Hareli's WWF share the WWF logo, which is the same organisation's logo as on GBBC.
+    - **Display:**
+      - `PartnerLogo` shows the logo at 96 px, square, with object-contain so the logo keeps its shape, and alt text "<name> logo". The monogram stamp is gone: an organisation without a logo is shown by name only.
+      - `PartnerGrid` and its "Partner logo" spare slots are unchanged. Campus Bird Count, which isn't on the sheet, keeps its "haven't been listed yet" note.
+    - **Bird Count India's own logo:** it now also appears mid-page, but only as a partner tile. The header/footer-only test allows that one exception.
