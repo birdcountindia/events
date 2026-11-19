@@ -8,8 +8,8 @@ import { ButtonLink } from '@/components/ui/Button';
 import { PhotoCredit } from '@/components/media/PhotoCredit';
 import { RawDataCsvButton } from '@/components/data/RawDataCsvButton';
 import { HORNBILL_PHOTO } from '@/content/photos';
-import { PartnerGrid } from '@/components/report/PartnerGrid';
-import { allPartners } from '@/content/eventPartners';
+import { PartnersAndCollaborators } from '@/components/report/PartnersAndCollaborators';
+import { allPartnerLogos } from '@/content/eventPartners';
 import { Highlighter } from '@/components/collage/Highlighter';
 import { Binoculars, Feather, PinDoodle } from '@/components/collage/doodles';
 import { DataDisclaimer } from '@/components/ui/Disclaimers';
@@ -50,8 +50,6 @@ const CATEGORIES = {
 export default function AboutPage() {
   usePageTitle('About BCI');
   const { data: events } = useEvents();
-  // Every organisation that partners on any count, listed once.
-  const partners = useMemo(() => allPartners(events), [events]);
   const counts = useMemo(() => {
     const c = { main: 0, regional: 0, partner: 0 };
     for (const e of events ?? []) c[e.category] += 1;
@@ -161,9 +159,9 @@ export default function AboutPage() {
           sparks
           className="mb-6"
         />
-        <PartnerGrid
-          partners={partners}
-          minSlots={10}
+        {/* Every partner logo across the counts, each once. */}
+        <PartnersAndCollaborators
+          logos={allPartnerLogos()}
           emptyNote="Partner organisations will be listed here."
         />
       </section>

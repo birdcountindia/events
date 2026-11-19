@@ -264,3 +264,17 @@ Choices made where the brief, wireframes and mockups were ambiguous or in tensio
       - `PartnerLogo` shows the logo at 96 px, square, with object-contain so the logo keeps its shape, and alt text "<name> logo". The monogram stamp is gone: an organisation without a logo is shown by name only.
       - `PartnerGrid` and its "Partner logo" spare slots are unchanged. Campus Bird Count, which isn't on the sheet, keeps its "haven't been listed yet" note.
     - **Bird Count India's own logo:** it now also appears mid-page, but only as a partner tile. The header/footer-only test allows that one exception.
+90. **Partners and collaborators: logos only (replaces 89's display and list).** The mentor's sheet was revised and is the source of truth.
+    - **Mapping:** `src/content/eventPartners.ts` now holds two plain tables. `PARTNER_LOGOS` maps a logo code to its organisation (used for alt text only) and file. `EVENT_PARTNER_LOGOS` maps an event code to its logo codes.
+    - **Event codes:** an event's code comes from its series via `eventCode()` in `eventBanners.ts`, the same codes the banners use.
+    - **About BCI:** `allPartnerLogos()` takes every logo across the counts, each once, from the same table: 18 logos.
+    - **Future data source:** a loader, for example from a spreadsheet, can later supply the same two tables without changing the UI.
+    - **Left out:** collaborators the sheet marks in red, and every partner without a logo:
+      - TEBC: the Nagaland environment department and the Nagaland Forest Management Project.
+      - HaBC: the Chhattisgarh forest department and WWF. Hareli also loses Yuvan and the Chhattisgarh Wildlife Society, which have no logos.
+      - Onam: shows KBM only, as the sheet lists.
+    - **KRBC:** shows KRBC.png, the count's own logo, as the sheet maps it.
+    - **Display:** `PartnersAndCollaborators` replaces `PartnerGrid` and `PartnerLogo`. It shows logos only, with no names, captions or spare "Partner logo" slots.
+      - Each logo sits in a same-size square panel with a black border and a forest-green background. The white logo circles stand out against it, in light and dark mode.
+      - The logo fills the panel (object-contain, small padding) without being stretched.
+      - A count not on the sheet (Campus Bird Count) keeps its "haven't been listed yet" note.

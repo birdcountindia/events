@@ -1,101 +1,79 @@
 import { describe, expect, it } from 'vitest';
-import type { Partner } from '@/api/types';
 import {
-  allPartners,
-  eventPartners,
-  ORGANISATIONS,
-  SERIES_PARTNERS,
+  allPartnerLogos,
+  eventPartnerLogos,
+  EVENT_PARTNER_LOGOS,
+  partnerLogosForCode,
+  PARTNER_LOGOS,
 } from '@/content/eventPartners';
+import { eventCode } from '@/content/eventBanners';
 
 // The supplied logo files (keys only; nothing is loaded).
 const FILES = new Set(
   Object.keys(import.meta.glob('/public/images/Partners and Collaborators logos/logos/*')),
 );
-const onDisk = (src: string) => FILES.has(`/public${decodeURIComponent(src)}`);
-const names = (seriesId: string) => eventPartners({ seriesId, partners: [] }).map((p) => p.name);
-const fileOf = (p: Partner) =>
-  decodeURIComponent(p.logo ?? '')
-    .split('/')
-    .pop();
+const fileOf = (src: string) => decodeURIComponent(src).split('/').pop();
+const codes = (eventCodeValue: string) => partnerLogosForCode(eventCodeValue).map((l) => l.code);
 
-describe('event partners', () => {
-  it('lists each count’s partners from the sheet', () => {
-    expect(names('gbbc')).toEqual([
-      'Foundation for Ecological Security',
-      'WWF',
-      'Bird Count India',
-    ]);
-    expect(names('onam-bird-count')).toEqual(['Kerala Bird Monitoring', 'WWF']);
-    expect(names('wild-bird-day')).toEqual(['Bird Count India']);
-    expect(names('endemic-bird-day')).toEqual(['Bird Count India']);
-    expect(names('himalayan-bird-count')).toEqual([
-      'Royal Society for Protection of Nature',
-      'Bird Conservation Nepal',
-      'Bird Count India',
-    ]);
-    expect(names('tokhu-emong-bird-count')).toHaveLength(4);
+describe('partner logos', () => {
+  it('shows each event’s logos exactly as the sheet maps them', () => {
+    expect(EVENT_PARTNER_LOGOS).toEqual({
+      GBBC: ['FES', 'WWF', 'BCI'],
+      OBC: ['KBM'],
+      WBD: ['BCI'],
+      EBD: ['BCI'],
+      HBC: ['RSFPON', 'BCN', 'BCI'],
+      TEBC: ['EWN', 'FABMITH'],
+      BBC: ['ABMN'],
+      PBC: ['TBN'],
+      PBBC: ['BWS'],
+      RBC: ['TBBW', 'NZP', 'MM'],
+      UBC: ['TT', 'DNW'],
+      HaBC: ['BAWOC', 'FES'],
+      KRBC: ['KRBC'],
+    });
+    for (const [event, logos] of Object.entries(EVENT_PARTNER_LOGOS))
+      expect(codes(event), event).toEqual(logos);
+  });
+
+  it('finds an event’s logos through its series', () => {
+    const of = (seriesId: string) => eventPartnerLogos({ seriesId }).map((l) => l.code);
+    expect(of('gbbc')).toEqual(['FES', 'WWF', 'BCI']);
+    expect(of('hareli-bird-count')).toEqual(['BAWOC', 'FES']);
     for (const bihu of ['bihu-bird-count', 'bohag-bihu-bird-count', 'magh-bihu-bird-count'])
-      expect(names(bihu)).toEqual(['Assam Bird Monitoring Network']);
-    expect(names('pongal-bird-count')).toEqual(['Tamil Birders Network']);
-    expect(names('poila-baishakh-bird-count')).toEqual(['Birdwatchers’ Society']);
-    expect(names('rajo-bird-count')).toEqual([
-      'The Bhubaneswar Bird Walks',
-      'Nandankanan Zoological Park',
-      'Mad Martins',
-    ]);
-    expect(names('uttarakhand-bird-count')).toEqual(['Titli Trust', 'Doon Nature Walks']);
-    expect(names('hareli-bird-count')).toHaveLength(6);
-    expect(names('karnataka-rajyotsava-bird-count')).toEqual([
-      'Karnataka Forest Department',
-      'Karnataka Bird Monitoring Network',
-    ]);
-    // Counts not on the sheet have none (Campus Bird Count).
-    expect(names('campus-bird-count')).toEqual([]);
+      expect(of(bihu)).toEqual(['ABMN']);
+    // Campus Bird Count isn't on the sheet.
+    expect(eventCode({ seriesId: 'campus-bird-count' })).toBe('CBC');
+    expect(of('campus-bird-count')).toEqual([]);
   });
 
-  it('gives each logo code to its own organisation, and every logo file exists', () => {
-    const expected: Record<string, string> = {
-      bci: 'BCI.png',
-      fes: 'FES.png',
-      wwf: 'WWF.png',
-      kbm: 'KBM.png',
-      rspn: 'RSFPON.png',
-      bcn: 'BCN.png',
-      ewn: 'EWN.png',
-      fabmith: 'FABMITH.png',
-      abmn: 'ABMN.png',
-      tbn: 'TBN.png',
-      bws: 'BS.png',
-      tbbw: 'TBBW.png',
-      nzp: 'NZP.png',
-      mm: 'MM.png',
-      tt: 'TT.png',
-      dnw: 'DNW.png',
-      bawoc: 'BAWOC.png',
-    };
-    for (const p of allPartners()) {
-      if (expected[p.id]) {
-        expect(fileOf(p), p.id).toBe(expected[p.id]);
-        expect(onDisk(p.logo!), p.logo!).toBe(true);
-      } else {
-        expect(p.logo, p.id).toBeNull();
-      }
-    }
-    // The Karnataka Rajyotsava event logo isn't given to either organisation.
-    expect(allPartners().some((p) => p.logo?.includes('KRBC'))).toBe(false);
+  it('uses only supplied files, with BWS as BS.png and BCI as the round logo', () => {
+    for (const l of allPartnerLogos())
+      expect(FILES.has(`/public${decodeURIComponent(l.src)}`), l.src).toBe(true);
+    const file = (code: string) => fileOf(allPartnerLogos().find((l) => l.code === code)!.src);
+    expect(file('BWS')).toBe('BS.png');
+    expect(file('BCI')).toBe('BCI.png');
+    expect(
+      Object.keys(PARTNER_LOGOS).every(
+        (c) => fileOf(PARTNER_LOGOS[c]!.file) === `${c}.png` || c === 'BWS',
+      ),
+    ).toBe(true);
   });
 
-  it('lists every organisation once on the About page', () => {
-    const all = allPartners();
-    expect(all).toHaveLength(Object.keys(ORGANISATIONS).length);
-    expect(new Set(all.map((p) => p.id)).size).toBe(all.length);
-    const used = new Set(Object.values(SERIES_PARTNERS).flat());
-    expect(used.size).toBe(all.length);
+  it('leaves out the collaborators marked in red', () => {
+    const names = allPartnerLogos().map((l) => l.name);
+    expect(codes('HaBC')).not.toContain('WWF');
+    for (const left of [
+      'Forest Department',
+      'Nagaland Forest Management',
+      'Department of Environment',
+    ])
+      expect(names.some((n) => n.includes(left))).toBe(false);
   });
 
-  it('prefers partners listed in the event’s own data', () => {
-    const own = [{ id: 'x', name: 'Listed in data' }];
-    expect(eventPartners({ seriesId: 'gbbc', partners: own })).toBe(own);
-    expect(allPartners([{ seriesId: 'gbbc', partners: own }]).at(-1)?.name).toBe('Listed in data');
+  it('lists every logo once on About BCI: 18 in all', () => {
+    const all = allPartnerLogos();
+    expect(all).toHaveLength(18);
+    expect(new Set(all.map((l) => l.code)).size).toBe(18);
   });
 });

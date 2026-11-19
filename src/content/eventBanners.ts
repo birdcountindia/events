@@ -57,6 +57,10 @@ export const EVENT_BANNERS: Record<string, BannerEntry> = {
  */
 export const UNUSED_BANNERS = ['KRBC'] as const;
 
+/** The event's code (GBBC, OBC, HaBC…), from its series; null if it has none. */
+export const eventCode = (event: Pick<BCIEvent, 'seriesId'>): string | null =>
+  EVENT_BANNERS[event.seriesId]?.code ?? null;
+
 export interface EventBanner {
   src: string;
   alt: string;
