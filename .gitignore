@@ -11,6 +11,21 @@ test-results
 # Local Netlify folder
 .netlify
 
+# Local R pipeline workspace: copies of outputs/outputs, the Postgres/Drive
+# scripts and token.R (an eBird API key). Never commit.
+/data/
+token.R
+.Rhistory
+.Rproj.user/
+
+# Image tooling and its source files (the cropped photos the site uses are
+# committed under public/images/cropped_*).
+/images/
+/ml-scrapper/
+
+# Boundary source for convert.R (85 MB).
+/maps.RData
+
 # Raw eBird records from the R pipeline (400 MB, observer names; never published).
 # The rest of outputs/outputs/ is committed so the site builds anywhere.
 outputs/outputs/**/*_full_data.csv
