@@ -122,6 +122,32 @@ describe('dashboard data matches the R outputs', () => {
     }
   });
 
+  it('no committed output file carries eBird observer IDs', async () => {
+    // Names may be committed (they're public on the site); observer IDs may not.
+    // Checks what git tracks, so the git-ignored participant lists on disk don't count.
+    const { execFileSync } = (await import('node:child_process' as string)) as {
+      execFileSync: (cmd: string, args: string[], opts: { cwd: string; encoding: 'utf8' }) => string;
+    };
+    const { default: readWorkbook } = (await import('read-excel-file/node' as string)) as {
+      default: (file: string) => Promise<{ data: unknown[][] }[]>;
+    };
+    const tracked = execFileSync('git', ['ls-files', 'outputs/outputs'], { cwd, encoding: 'utf8' })
+      .split('\n')
+      .filter(Boolean);
+    expect(tracked.length).toBeGreaterThan(0);
+    const withIds: string[] = [];
+    for (const f of tracked) {
+      if (/\.(json|html|txt|csv)$/i.test(f)) {
+        if (/OBSERVER\.ID|\bobsr\d+/.test(fs.readFileSync(`${cwd}/${f}`, 'utf8'))) withIds.push(f);
+      } else if (/\.xlsx$/i.test(f)) {
+        const sheets = await readWorkbook(`${cwd}/${f}`);
+        if (sheets.some((s) => (s.data[0] ?? []).some((h) => String(h) === 'OBSERVER.ID')))
+          withIds.push(f);
+      }
+    }
+    expect(withIds).toEqual([]);
+  }, 60_000);
+
   it('each download points at a file in its own folder', () => {
     for (const e of OUTPUT_EVENTS.filter((x) => x.hasResults !== false)) {
       for (const d of outputResults(e.slug).downloads) {

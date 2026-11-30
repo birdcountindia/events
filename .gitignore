@@ -30,6 +30,13 @@ token.R
 # The rest of outputs/outputs/ is committed so the site builds anywhere.
 outputs/outputs/**/*_full_data.csv
 
+# Participant lists pair each name with its eBird observer ID. Only
+# `npm run participants` reads them, locally; it saves names alone to
+# reference-data/participants.json, which is what the site uses. Other committed
+# outputs must not carry OBSERVER.ID either (src/test/outputsData.test.ts checks).
+outputs/outputs/**/*_participants.json
+outputs/outputs/**/*_participants.xlsx
+
 # Full-detail state boundaries (170 MB; written by convert.R). The map uses the
 # simplified src/assets/geo/india-states.topo.json made from it (npm run boundaries).
 reference-data/geo/states_map.geojson
